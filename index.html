@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-g07Yu5rfooyWkOxgctsiYv6zKfJKzMViVTCi6r2ZUlY='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-K54O1xnbGu0lpC4imsVMq493Exn406Gq01cOwzgVIZc='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Alberto Janev · Fotografie</title>
@@ -327,8 +327,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <a class="btn" href="https://skylum.com/de/chk/luminar-st?clickid=USz0nnR5BxyZUq%3AWizQsiX3fUkry5GQueyVRTY0&amp;irpid=6447853&amp;utm_content=TEXT_LINK&amp;utm_source=Alberto%20Janev&amp;utm_campaign=mediapartner_cpa&amp;utm_medium=cpa&amp;aclid=&amp;platform=IR&amp;utm_term=__%5BDE%5D%20Luminar%20-%20Landing%20with%20checkout&amp;afsrc=1" target="_blank" rel="noopener noreferrer sponsored">Luminar jetzt kaufen</a>
       <p class="lum-ad dark">Werbung: Das ist ein Affiliate-Link. Kaufst du darüber, erhalte ich von Skylum eine Provision. Für dich ändert sich am Preis nichts.</p>
     </div>
-    <h3 class="lum-h"><img src="bilder/luminar-stern.png" alt="" width="20" height="20">Meine Produkte im Skylum Marketplace</h3>
-    <div class="pgrid" id="lum-grid"></div>
     <div class="lum-links">
       <a class="btn" href="https://marketplace.skylum.com/de/artists/alberto-janev" target="_blank" rel="noopener noreferrer">Mein Profil im Marketplace</a>
       <a class="btn ghost" href="#youtube">Luminar-Tutorials auf YouTube</a>
@@ -1017,7 +1015,6 @@ var hd=document.getElementById('ig-handle');hd.textContent='@'+INSTAGRAM;hd.href
 function card(p,big){return '<a class="card" href="'+esc(p.link)+'" target="_blank" rel="noopener noreferrer"><div class="im'+(p.freigestellt?' cut':'')+'"><img src="'+esc(p.bild)+'" alt="" loading="lazy"><span class="tag">'+esc(p.art)+'</span></div><div class="bd"><h3>'+esc(p.titel)+'</h3><span class="pr">'+esc(p.preis)+'</span>'+(big&&p.details?'<ul class="pdet">'+p.details.map(function(d){return '<li>'+esc(d)+'</li>'}).join('')+'</ul>':'')+'<span class="go">Im Marketplace ansehen →</span></div></a>'}
 var allCard='<a class="card all" href="'+esc(PROFIL)+'" target="_blank" rel="noopener noreferrer"><div class="im"><span>Alle Produkte<br>von Alberto Janev</span></div><div class="bd"><h3>Künstlerprofil</h3><span class="pr">Skylum Marketplace</span><span class="go">Zum Profil →</span></div></a>';
 document.getElementById('prod-grid').innerHTML=PRODUKTE.map(function(p){return card(p,true)}).join('')+allCard;
-document.getElementById('lum-grid').innerHTML=PRODUKTE.map(function(p){return card(p,false)}).join('');
 /* Vorher/Nachher-Regler mit Start-Animation */
 (function(){var ba=document.getElementById('ba');if(!ba)return;var inp=ba.querySelector('.ba-in'),busy=false,done=false,raf=0;
 function set(v){ba.style.setProperty('--p',v+'%');inp.value=v}
