@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-YjraewWaXImpDFHeXsigkDQJl+TT6PKolx/Fv8S8+vk='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-g07Yu5rfooyWkOxgctsiYv6zKfJKzMViVTCi6r2ZUlY='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Alberto Janev · Fotografie</title>
@@ -148,6 +148,22 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 .lum-h img{width:18px;height:18px;vertical-align:-4px;margin-right:12px}
 .pt-logo{width:120px;height:auto;margin-bottom:16px}
 .ill-logo{width:72%;height:auto;max-height:70%;object-fit:contain}
+.lum-buy{margin-top:30px}
+.lum-ad{display:block;margin-top:12px;font:500 .56rem/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.lum-ad.dark{color:var(--mut);letter-spacing:.04em;text-transform:none;font-size:.78rem;max-width:520px;margin:14px auto 0}
+.lum-ba-sub{text-align:center;color:var(--mut);margin:14px 0 26px}
+.lum-cta{text-align:center;margin:36px 0 0}
+.ba{position:relative;max-width:1100px;margin:0 auto;overflow:hidden;aspect-ratio:1600/1067;background:#111;user-select:none;-webkit-user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.ba-pre{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.4);pointer-events:none}
+.ba-knob{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.ba-knob svg{width:22px;height:22px;fill:none;stroke:#111;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ba-l{position:absolute;top:16px;padding:7px 12px;background:rgba(0,0,0,.55);color:#fff;font:600 .6rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;pointer-events:none}
+.ba-l1{left:16px}.ba-l2{right:16px}
+.ba-in{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.ba-in:focus-visible+.x{outline:none}
+.ba:has(.ba-in:focus-visible){outline:2px solid var(--ink);outline-offset:4px}
 .lum-intro{max-width:720px;margin:50px auto 0;text-align:center}
 .lum-intro .lead{font-size:clamp(1.15rem,2.2vw,1.45rem);line-height:1.55;margin:0 0 22px}
 .lum-intro p{color:#444;line-height:1.75}
@@ -285,7 +301,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 
 <!-- ================= LUMINAR ================= -->
 <section class="page" data-page="luminar" hidden>
-  <div class="lum-hero"><img src="bilder/luminar-weiss.png" alt="Luminar" width="720" height="137"><p>Partner &amp; Ambassador</p></div>
+  <div class="lum-hero"><img src="bilder/luminar-weiss.png" alt="Luminar" width="720" height="137"><p>Partner &amp; Ambassador</p><a class="btn light lum-buy" href="https://skylum.com/de/chk/luminar-st?clickid=USz0nnR5BxyZUq%3AWizQsiX3fUkry5GQueyVRTY0&amp;irpid=6447853&amp;utm_content=TEXT_LINK&amp;utm_source=Alberto%20Janev&amp;utm_campaign=mediapartner_cpa&amp;utm_medium=cpa&amp;aclid=&amp;platform=IR&amp;utm_term=__%5BDE%5D%20Luminar%20-%20Landing%20with%20checkout&amp;afsrc=1" target="_blank" rel="noopener noreferrer sponsored">Luminar kaufen</a><span class="lum-ad">Werbung · Affiliate-Link</span></div>
   <div class="wrap">
     <div class="phead"><h2 class="cap">Luminar</h2><p class="sub">Skylum Partner &amp; Ambassador · Photographer &amp; Educator im Skylum Marketplace</p></div>
     <div class="lum-intro">
@@ -298,6 +314,19 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <li><b>2</b><span>Videokurse</span></li>
       <li><b>1</b><span>Preset-Paket in Luminar Prime</span></li>
     </ul>
+    <h3 class="lum-h"><img src="bilder/luminar-stern.png" alt="" width="20" height="20">Vorher und nachher</h3>
+    <p class="lum-ba-sub">Bearbeitet mit Luminar Neo. Zieh den Regler, um beide Versionen zu vergleichen.</p>
+    <div class="ba" id="ba" style="--p:50%">
+      <img src="bilder/nachher.jpg" alt="Berglandschaft mit Wolken, nach der Bearbeitung in Luminar" width="1600" height="1067" loading="lazy">
+      <div class="ba-pre"><img src="bilder/vorher.jpg" alt="Dieselbe Berglandschaft vor der Bearbeitung" width="1600" height="1067" loading="lazy"></div>
+      <span class="ba-l ba-l1">Vorher</span><span class="ba-l ba-l2">Nachher</span>
+      <div class="ba-line" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+      <input class="ba-in" type="range" min="0" max="100" value="50" step="0.5" aria-label="Vorher-Nachher-Regler">
+    </div>
+    <div class="lum-cta">
+      <a class="btn" href="https://skylum.com/de/chk/luminar-st?clickid=USz0nnR5BxyZUq%3AWizQsiX3fUkry5GQueyVRTY0&amp;irpid=6447853&amp;utm_content=TEXT_LINK&amp;utm_source=Alberto%20Janev&amp;utm_campaign=mediapartner_cpa&amp;utm_medium=cpa&amp;aclid=&amp;platform=IR&amp;utm_term=__%5BDE%5D%20Luminar%20-%20Landing%20with%20checkout&amp;afsrc=1" target="_blank" rel="noopener noreferrer sponsored">Luminar jetzt kaufen</a>
+      <p class="lum-ad dark">Werbung: Das ist ein Affiliate-Link. Kaufst du darüber, erhalte ich von Skylum eine Provision. Für dich ändert sich am Preis nichts.</p>
+    </div>
     <h3 class="lum-h"><img src="bilder/luminar-stern.png" alt="" width="20" height="20">Meine Produkte im Skylum Marketplace</h3>
     <div class="pgrid" id="lum-grid"></div>
     <div class="lum-links">
@@ -652,6 +681,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <p><strong>Speicherdauer:</strong> Ich lösche Nachrichten, sobald deine Anfrage erledigt ist. Geschäftliche Korrespondenz bewahre ich so lange auf, wie es gesetzlich vorgeschrieben ist, in der Regel sieben Jahre (§ 132 Bundesabgabenordnung).</p>
       <h3>6. Links zu anderen Anbietern</h3>
       <p>Die Seiten YouTube und Instagram zeigen keine eingebetteten Videos oder Beiträge, sondern nur Links. Erst wenn du auf einen Link klickst, zum Beispiel zu YouTube, Instagram oder zum Skylum Marketplace, verlässt du diese Webseite. Dann gelten die Datenschutzerklärungen des jeweiligen Anbieters. Käufe im Skylum Marketplace wickelt Skylum ab; die dazugehörige Datenverarbeitung erfolgt ausschließlich bei Skylum.</p>
+      <p>Der Button „Luminar kaufen“ ist ein Affiliate-Link. Er enthält eine Partnerkennung, damit Skylum bzw. dessen Partnerprogramm (Impact) erkennen kann, dass du über meine Seite gekommen bist. Diese Kennung wird erst übertragen, wenn du auf den Link klickst; auf dieser Webseite selbst wird dabei nichts gespeichert. Für die weitere Verarbeitung ist Skylum verantwortlich.</p>
       <h3>7. Pflicht zur Bereitstellung und automatisierte Entscheidungen</h3>
       <p>Du bist nicht verpflichtet, mir Daten zu geben. Ohne die technisch nötigen Daten (vor allem die IP-Adresse) kann die Webseite aber nicht an deinen Browser ausgeliefert werden. Es gibt keine automatisierten Entscheidungen und kein Profiling (Art. 22 DSGVO).</p>
       <h3>8. Deine Rechte</h3>
@@ -988,6 +1018,15 @@ function card(p,big){return '<a class="card" href="'+esc(p.link)+'" target="_bla
 var allCard='<a class="card all" href="'+esc(PROFIL)+'" target="_blank" rel="noopener noreferrer"><div class="im"><span>Alle Produkte<br>von Alberto Janev</span></div><div class="bd"><h3>Künstlerprofil</h3><span class="pr">Skylum Marketplace</span><span class="go">Zum Profil →</span></div></a>';
 document.getElementById('prod-grid').innerHTML=PRODUKTE.map(function(p){return card(p,true)}).join('')+allCard;
 document.getElementById('lum-grid').innerHTML=PRODUKTE.map(function(p){return card(p,false)}).join('');
+/* Vorher/Nachher-Regler mit Start-Animation */
+(function(){var ba=document.getElementById('ba');if(!ba)return;var inp=ba.querySelector('.ba-in'),busy=false,done=false,raf=0;
+function set(v){ba.style.setProperty('--p',v+'%');inp.value=v}
+inp.addEventListener('input',function(){busy=true;cancelAnimationFrame(raf);ba.style.setProperty('--p',inp.value+'%')});
+function play(){if(done||busy||RM)return;done=true;var t0=null,D=3200;function f(ts){if(busy)return;if(t0===null)t0=ts;var k=Math.min(1,(ts-t0)/D),v;
+ if(k<.35)v=50+45*Math.sin(k/.35*Math.PI/2);else if(k<.75)v=95-85*((k-.35)/.4);else v=10+40*((k-.75)/.25);
+ v=50+(v-50);set(Math.round(v*10)/10);if(k<1)raf=requestAnimationFrame(f);else set(50)}raf=requestAnimationFrame(f)}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting&&!ba.closest('[hidden]')){play();io.disconnect()}},{threshold:.5});io.observe(ba)}
+})();
 function arrows(){}
 
 /* Bilder nach Orten */
