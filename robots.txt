@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://albertojanev.com/sitemap.xml
