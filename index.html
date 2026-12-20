@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-OjEhlfq2jZ+DF39BRh0DY0AZu3yNZGRJ6CVy//Dtt04='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-EsY953VPgu8ZU85BVe1tT7l12fGM6BGiaHHi5z1k/uY='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Alberto Janev · Fotografie</title>
@@ -89,6 +89,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
         <li><a href="#home">Home</a></li>
         <li><a href="#bilder">Bilder</a></li>
         <li><a href="#produkte">Produkte</a></li>
+        <li><a href="#luminar">Luminar</a></li>
         <li><a href="#ausruestung">Ausrüstung</a></li>
         <li><a href="#youtube">YouTube</a></li>
         
@@ -110,6 +111,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <li><a href="#home">Home</a></li>
       <li><a href="#bilder">Bilder</a></li>
       <li><a href="#produkte">Produkte</a></li>
+        <li><a href="#luminar">Luminar</a></li>
       <li><a href="#ausruestung">Ausrüstung</a></li>
       <li><a href="#youtube">YouTube</a></li>
       
@@ -140,6 +142,20 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 .pt p{margin:18px 0 0;color:#444;font-size:.95rem}
 .pt a{margin-top:auto;padding-top:18px;font:600 .64rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
 @media (max-width:860px){.pgrid3{grid-template-columns:1fr}}
+.lum-intro{max-width:720px;margin:50px auto 0;text-align:center}
+.lum-intro .lead{font-size:clamp(1.15rem,2.2vw,1.45rem);line-height:1.55;margin:0 0 22px}
+.lum-intro p{color:#444;line-height:1.75}
+.lum-facts{list-style:none;padding:0;margin:56px auto 0;max-width:820px;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#e5e5e5;border:1px solid #e5e5e5}
+.lum-facts li{background:#fff;padding:26px 12px;text-align:center}
+.lum-facts b{display:block;font:300 clamp(2rem,5vw,3rem)/1 var(--sans)}
+.lum-facts span{display:block;margin-top:10px;font:600 .6rem/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.lum-h{text-align:center;margin:80px 0 0;font:500 .72rem/1 var(--sans);letter-spacing:.3em;text-transform:uppercase}
+.lum-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:48px 0 26px}
+@media (max-width:600px){.lum-facts{grid-template-columns:1fr}}
+.lum-links .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.lum-links .btn.ghost:hover{background:var(--ink);color:#fff}
+@media (min-width:1000px){#lum-grid{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:600px) and (max-width:999px){#lum-grid{grid-template-columns:repeat(2,1fr)}}
 .essay{padding:clamp(80px,11vw,150px) 0 clamp(80px,10vw,130px);text-align:center}
 .essay h1.cap{font-size:clamp(1.5rem,3.4vw,2.5rem);line-height:1.35}
 .ess-body{max-width:640px;margin:44px auto 0;text-align:left}
@@ -218,7 +234,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <p class="intro">Zusammenarbeit</p>
       <h2 class="cap">Partner</h2>
       <div class="pgrid3">
-        <div class="pt"><b>Skylum</b><span>Partner &amp; Ambassador</span><p>Offizieller Partner und Ambassador von Skylum. Meine eigenen Kurse und Presets gibt es im Skylum Marketplace.</p><a href="#produkte">Meine Produkte →</a></div>
+        <div class="pt"><b>Skylum</b><span>Partner &amp; Ambassador</span><p>Offizieller Partner und Ambassador von Skylum. Meine eigenen Kurse und Presets gibt es im Skylum Marketplace.</p><a href="#luminar">Mehr dazu →</a></div>
         <div class="pt"><b>Rollei</b><span>Werbevideos</span><p>Für Rollei habe ich Werbevideos produziert.</p><a href="https://www.youtube.com/watch?v=ZoTzBCnzJjw" target="_blank" rel="noopener noreferrer">Video ansehen →</a></div>
         <div class="pt"><b>Noatanga</b><span>Ambassador · Paris</span><p>Ich unterstütze Noatanga aus Paris als Ambassador.</p></div>
       </div>
@@ -259,6 +275,32 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
   </div>
   <div class="gal" id="gal"></div>
   <div style="height:80px"></div>
+</section>
+
+<!-- ================= LUMINAR ================= -->
+<section class="page" data-page="luminar" hidden>
+  <div class="wrap">
+    <div class="phead"><h2 class="cap">Luminar</h2><p class="sub">Skylum Partner &amp; Ambassador · Photographer &amp; Educator im Skylum Marketplace</p></div>
+    <div class="lum-intro">
+      <p class="lead">Fotografie ist für mich eine Reise, die Gefühl, Kreativität und Sinn verbindet. Mit meiner Arbeit möchte ich zeigen, dass jeder mit dem Smartphone und der richtigen Einstellung etwas Außergewöhnliches schaffen kann.</p>
+      <p>Alle Richtungen, die mich fasziniert haben, habe ich mir selbst beigebracht: Landschaft, Astrofotografie, Porträt und Street. Meine Bilder bearbeite ich mit Luminar Neo, und genau das zeige ich in meinen Kursen, Presets und YouTube-Tutorials. Als Partner und Ambassador von Skylum veröffentliche ich meine Arbeiten im offiziellen Skylum Marketplace.</p>
+      <p>Meine Fotos sind in österreichischen Zeitungen erschienen. Ich setze mich gegen Lichtverschmutzung ein, bin Mitglied bei den Paten der Nacht und Ambassador für die Paten der Nacht und für Noatanga.</p>
+    </div>
+    <ul class="lum-facts">
+      <li><b>4</b><span>Produkte im Marketplace</span></li>
+      <li><b>2</b><span>Videokurse</span></li>
+      <li><b>1</b><span>Preset-Paket in Luminar Prime</span></li>
+    </ul>
+    <h3 class="lum-h">Meine Produkte im Skylum Marketplace</h3>
+    <div class="pgrid" id="lum-grid"></div>
+    <div class="lum-links">
+      <a class="btn" href="https://marketplace.skylum.com/de/artists/alberto-janev" target="_blank" rel="noopener noreferrer">Mein Profil im Marketplace</a>
+      <a class="btn ghost" href="#youtube">Luminar-Tutorials auf YouTube</a>
+      <a class="btn ghost" href="https://noatanga.com/Albertojanev" target="_blank" rel="noopener noreferrer">Noatanga</a>
+    </div>
+    <span class="fine">Verkauf und Abwicklung erfolgen über den Skylum Marketplace. Preise laut Marketplace, Stand Dezember 2026. Luminar und Luminar Neo sind Marken von Skylum.</span>
+  </div>
+  <div style="height:90px"></div>
 </section>
 
 <!-- ================= PRODUKTE ================= -->
@@ -369,8 +411,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 @keyframes bagb{0%{transform:scale(1)}30%{transform:scale(1.06,.9)}60%{transform:scale(.97,1.04)}100%{transform:scale(1)}}
 .b3d.strain{animation:bags .5s linear 2}
 @keyframes bags{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px) rotate(-1deg)}40%{transform:translateX(6px) rotate(1deg)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
-.ghost{position:fixed;left:0;top:0;z-index:250;pointer-events:none;filter:drop-shadow(0 10px 14px rgba(0,0,0,.35))}
-.ghost svg{width:100%;height:100%}
 .bb-h{display:flex;justify-content:space-between;align-items:center}
 .gsnd{background:none;border:1px solid #ddd;font:600 .56rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:6px 8px;cursor:pointer;color:var(--mut)}
 .mascot{display:flex;align-items:flex-start;gap:10px;margin-top:12px}
@@ -899,7 +939,13 @@ var PRODUKTE = [
     details:["7 Video-Tutorials","eBook, 168 Seiten","13 Presets","8 RAW-Dateien"] },
   { titel:"New York: Workflow vom Smartphone bis zum Desktop", art:"Online-Kurs", preis:"$69", bild:"bilder/newyork-bundle.webp", freigestellt:true,
     link:"https://marketplace.skylum.com/de/products/new-york-mobile-to-desktop-workflow",
-    details:["13 Video-Tutorials","Über 30 Presets","6 LUTs","8 Himmel zum Austauschen","PDF-Guide zum Mitzieh-Effekt","14 RAW-Dateien"] }
+    details:["13 Video-Tutorials","Über 30 Presets","6 LUTs","8 Himmel zum Austauschen","PDF-Guide zum Mitzieh-Effekt","14 RAW-Dateien"] },
+  { titel:"Cinematic Smartphone Photography Bundle", art:"Bundle", preis:"$69", bild:"galerie/florida-DSC0018.jpg",
+    link:"https://marketplace.skylum.com/de/bundles/cinematic-smartphone-photography-bundle",
+    details:["Kino-Look für Smartphone-Fotos","Bundle für Luminar Neo","Mit Vorher-Nachher-Beispielen"] },
+  { titel:"Straßen der Welt", art:"Luminar Presets", preis:"$19", bild:"galerie/paris-SFT9573.jpg",
+    link:"https://marketplace.skylum.com/de/luminar-presets/streets-of-the-world",
+    details:["10 Presets für Luminar Neo","Für Street- und Stadtfotografie","In Luminar Prime enthalten"] }
 ];
 var PROFIL = "https://marketplace.skylum.com/de/artists/alberto-janev";
 
@@ -908,7 +954,7 @@ var AUSRUESTUNG = [
   { kategorie:"Kamera",    teile:[ { name:"Sony α6000", bild:"a6000" }, { name:"Sony α7R II", bild:"a7r" } ] },
   { kategorie:"Objektive", teile:[ { name:"Samyang 12 mm", bild:"s12" }, { name:"Sony 20 mm G", bild:"g20" }, { name:"Sony 50 mm", bild:"f50" }, { name:"Sony 85 mm", bild:"f85" } ] },
   { kategorie:"Stativ",    teile:[ { name:"Rollei Compact Traveller Swift Carbon", bild:"tri", text:"Leichtes Reisestativ aus Carbon, in Sekunden aufgebaut. Von Rollei zur Verfügung gestellt.", link:"https://www.youtube.com/watch?v=ZoTzBCnzJjw", linktext:"Zum Video" } ] },
-  { kategorie:"Software",  teile:[ { name:"Luminar", bild:"luminar", link:"#produkte", linktext:"Meine Produkte" } ] }
+  { kategorie:"Software",  teile:[ { name:"Luminar", bild:"luminar", link:"#luminar", linktext:"Luminar und Skylum" } ] }
 ];
 
 /* YouTube: Kanalname und Adresse (z. B. "https://www.youtube.com/@deinname") */
@@ -934,6 +980,7 @@ var hd=document.getElementById('ig-handle');hd.textContent='@'+INSTAGRAM;hd.href
 function card(p,big){return '<a class="card" href="'+esc(p.link)+'" target="_blank" rel="noopener noreferrer"><div class="im'+(p.freigestellt?' cut':'')+'"><img src="'+esc(p.bild)+'" alt="" loading="lazy"><span class="tag">'+esc(p.art)+'</span></div><div class="bd"><h3>'+esc(p.titel)+'</h3><span class="pr">'+esc(p.preis)+'</span>'+(big&&p.details?'<ul class="pdet">'+p.details.map(function(d){return '<li>'+esc(d)+'</li>'}).join('')+'</ul>':'')+'<span class="go">Im Marketplace ansehen →</span></div></a>'}
 var allCard='<a class="card all" href="'+esc(PROFIL)+'" target="_blank" rel="noopener noreferrer"><div class="im"><span>Alle Produkte<br>von Alberto Janev</span></div><div class="bd"><h3>Künstlerprofil</h3><span class="pr">Skylum Marketplace</span><span class="go">Zum Profil →</span></div></a>';
 document.getElementById('prod-grid').innerHTML=PRODUKTE.map(function(p){return card(p,true)}).join('')+allCard;
+document.getElementById('lum-grid').innerHTML=PRODUKTE.map(function(p){return card(p,false)}).join('');
 function arrows(){}
 
 /* Bilder nach Orten */
