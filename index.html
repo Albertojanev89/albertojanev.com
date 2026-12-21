@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-4mCmfzGhri4r6/GS8QKN88PRDp++rKoBtvfjIJsC0J0='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-0IxG3FosobEaHwxrHt3bV9YLuHVzF98YdLtfxsiBBB0='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Alberto Janev · Fotograf in Schärding, Oberösterreich</title>
@@ -176,7 +176,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 .qz-top{display:flex;justify-content:space-between;font:600 .66rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#8a8a8a;margin:0 0 14px}
 .qz-view{position:relative;height:min(58vh,540px);background:#000;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .qz-view img{max-width:100%;max-height:100%;display:block;transition:filter .18s}
-#qzNoise,#triNoise{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:overlay;opacity:0;transition:opacity .18s}
 .qz-ort{position:absolute;left:14px;bottom:12px;font:600 .6rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.75);text-shadow:0 1px 6px #000}
 .qz-cam{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px;padding:16px 10px;border-bottom:1px solid #1f1f1f;font:500 .82rem/1.3 var(--sans);color:#ddd;text-align:center}
 .qz-cam span{display:flex;flex-direction:column;gap:5px}
@@ -193,7 +192,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 .knob .arc{position:absolute;inset:6%;border-radius:50%;background:conic-gradient(from 225deg,hsl(var(--gh),var(--gs),58%) 0 calc(var(--p)*270deg),rgba(255,255,255,.07) 0 270deg,transparent 0);-webkit-mask:radial-gradient(circle,transparent 60%,#000 61%,#000 66%,transparent 67%);mask:radial-gradient(circle,transparent 60%,#000 61%,#000 66%,transparent 67%);filter:drop-shadow(0 0 4px hsl(var(--gh),var(--gs),55%));transition:filter .25s}
 .knob .ring{position:absolute;inset:0;border-radius:50%}
 .knob .ring b{position:absolute;transform:translate(-50%,-50%);pointer-events:none;transition:color .15s,background .15s}
-.knob .ring b.big{font:600 .47rem/1 ui-monospace,Menlo,monospace;color:#6a6a6a;white-space:nowrap}
+.knob .ring b.big{font:600 .44rem/1 ui-monospace,Menlo,monospace;color:#6a6a6a;white-space:nowrap}
 .knob .ring b.dot{width:2px;height:2px;border-radius:50%;background:#3a3a3a}
 .knob .ring b.big.on{color:hsl(var(--gh),var(--gs),62%)}
 .knob .ring b.dot.on{background:hsl(var(--gh),var(--gs),62%);box-shadow:0 0 6px hsl(var(--gh),var(--gs),60%)}
@@ -261,49 +260,101 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 .klicki .kb::after{content:"";position:absolute;left:var(--tx,20px);top:100%;border:8px solid transparent;border-top-color:#fff;border-bottom:0}
 @media (prefers-reduced-motion:reduce){.klicki *{animation:none!important}}
 /* Belichtungsdreieck */
-.tri{--th:120}
-.tri-stage{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;max-width:1100px;margin:0 auto}
-.tri-svg{width:100%;height:auto;display:block;overflow:visible}
-.tri-ref{fill:none;stroke:#2a2a2a;stroke-width:1;stroke-dasharray:3 5}
-.tri-ref.s{stroke:#1f1f1f}
-.tri-ax{stroke:#1c1c1c;stroke-width:1}
-.tri-glow{fill:none;stroke:hsl(var(--th),85%,55%);stroke-width:10;opacity:.55}
-.tri-poly{fill:hsla(var(--th),80%,50%,.14);stroke:hsl(var(--th),90%,62%);stroke-width:2.2;stroke-linejoin:round}
-.tri-v circle{fill:#0b0b0b;stroke:#f2b544;stroke-width:2.5;filter:drop-shadow(0 0 6px #f2b544)}
-.tri-v text{fill:#f2b544;font:700 11px var(--sans);letter-spacing:.24em;text-anchor:middle}
-.tri-ev{fill:#fff;font:300 40px var(--sans);text-anchor:middle}
-.tri-evs{fill:hsl(var(--th),85%,62%);font:600 9px var(--sans);letter-spacing:.24em;text-anchor:middle;text-transform:uppercase}
-.tri-photo{position:relative;overflow:hidden;background:#000;aspect-ratio:3/2;box-shadow:0 0 0 1px #222,0 0 60px hsla(var(--th),80%,45%,.18)}
-.tri-photo img{width:100%;height:100%;object-fit:cover;display:block}
-.tri-tag{position:absolute;left:12px;top:12px;font:600 .56rem/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:#111;background:#f2b544;padding:6px 8px}
-.tri-ref-l{position:absolute;left:12px;bottom:10px;font:500 .66rem/1.2 ui-monospace,Menlo,monospace;color:rgba(255,255,255,.8);text-shadow:0 1px 6px #000}
-.tri-knobs{margin-top:40px}
-.tri-chips{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:24px auto 0;max-width:760px}
-.tri-chips span{width:100%;text-align:center;font:600 .58rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#777;margin-bottom:4px}
-.tri-c{background:transparent;border:1px solid #333;color:#ccc;padding:11px 16px;font:600 .62rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:all .2s}
-.tri-c:hover{border-color:#f2b544;color:#f2b544}
-.tri-c.on{background:#f2b544;border-color:#f2b544;color:#111;box-shadow:0 0 18px rgba(242,181,68,.4)}
-.tri-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:60px auto 0;max-width:1100px}
-.tri-card{position:relative;border:1px solid #222;background:linear-gradient(180deg,#121212,#0b0b0b);padding:26px 22px 24px}
-.tri-card h3{margin:0 0 18px;font:400 1.05rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#fff}
-.tri-card p{color:#999;font-size:.88rem;line-height:1.7;margin:12px 0 0}
+.tri{--th:120;--tc:hsl(var(--th),88%,58%)}
+.tri-panel{position:relative;max-width:1120px;margin:0 auto;padding:clamp(16px,3vw,34px);border:1px solid #1e1e1e;background:radial-gradient(120% 80% at 50% 0%,#17130b 0%,#0d0d0d 55%,#0a0a0a 100%);box-shadow:0 30px 80px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.04)}
+.tri-panel::before{content:"";position:absolute;inset:-1px;pointer-events:none;border:1px solid transparent;background:linear-gradient(120deg,rgba(242,181,68,.55),transparent 30%,transparent 70%,rgba(242,181,68,.35)) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.tri-stage{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(18px,3vw,40px);align-items:center}
+.tri-photo{position:relative;overflow:hidden;background:#000;aspect-ratio:16/9;border-radius:4px;box-shadow:0 0 0 1px #262626,0 0 50px hsla(var(--th),80%,45%,.22);transition:box-shadow .4s}
+.tp-in{position:absolute;inset:0;transition:filter .25s}
+.tp-in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.tp-g{opacity:0;transition:transform .25s,opacity .25s}
+#triNoise,#qzNoise{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:overlay;opacity:0;transition:opacity .2s}
+.tp-tag{position:absolute;left:12px;top:12px;font:700 .54rem/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:#111;background:#f2b544;padding:6px 8px;border-radius:2px}
+.tp-st{position:absolute;right:12px;top:12px;font:700 .54rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#0b0b0b;background:var(--tc);padding:6px 8px;border-radius:2px;transition:background .3s}
+.tp-hud{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.75));font:600 .72rem/1 ui-monospace,Menlo,monospace;color:#fff;letter-spacing:.06em;display:flex;gap:16px;justify-content:center}
+.tri-svg{width:100%;max-width:460px;height:auto;display:block;margin:0 auto;overflow:visible}
+.tb-c{fill:none;stroke:#1d1d1d;stroke-width:1}
+.tb-r{fill:none;stroke:rgba(242,181,68,.22);stroke-width:1;stroke-dasharray:2 9;transform-origin:200px 225px;animation:trot 40s linear infinite}
+.tb-t{fill:none;stroke:#2a2a2a;stroke-width:1;stroke-dasharray:3 5}.tb-t.s{stroke:#1d1d1d}
+.tb-a{stroke:#1a1a1a;stroke-width:1}
+.tri-glow{fill:none;stroke:var(--tc);stroke-width:12;opacity:.5;animation:tglow 2.6s ease-in-out infinite}
+.tri-poly{fill:url(#tgFill);stroke:url(#tgS);stroke-width:3;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0}
+.tri.drawn .tri-poly{animation:tdraw 1.6s cubic-bezier(.6,.1,.2,1) both}
+.tri-flow{fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:.6 5;opacity:.55;animation:tflow 5s linear infinite}
+#tgS .s1{stop-color:var(--tc)}#tgS .s2{stop-color:#ffe6a8}
+#tgFill .f1{stop-color:var(--tc);stop-opacity:.32}#tgFill .f2{stop-color:var(--tc);stop-opacity:.05}
+.tpart{fill:#fff;filter:url(#tpF)}
+.tri-v{cursor:default}
+.tv-c{fill:#0d0d0d;stroke:#f2b544;stroke-width:2.5;filter:drop-shadow(0 0 7px rgba(242,181,68,.8))}
+.tv-p{fill:none;stroke:#f2b544;stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:tpulse 2.4s ease-out infinite}
+.tri-v[data-v="1"] .tv-p{animation-delay:.8s}.tri-v[data-v="2"] .tv-p{animation-delay:1.6s}
+.tv-i{fill:none;stroke:#f2b544;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tv-l{fill:#8a8a8a;font:700 9px var(--sans);letter-spacing:.28em;text-anchor:middle}
+.tv-n{fill:#fff;font:600 14px ui-monospace,Menlo,monospace;text-anchor:middle}
+.tri-v.pop .tv-c{animation:tpop .35s ease-out}
+.tc-bg{fill:rgba(10,10,10,.85);stroke:#222;stroke-width:5}
+.tc-ring{fill:none;stroke:var(--tc);stroke-width:5;stroke-linecap:round;stroke-dasharray:100 100;transition:stroke-dasharray .35s,stroke .3s;filter:drop-shadow(0 0 6px var(--tc))}
+.tc-ev{fill:#fff;font:300 21px var(--sans);text-anchor:middle}
+.tc-u{fill:var(--tc);font:700 7.5px var(--sans);letter-spacing:.3em;text-anchor:middle;text-transform:uppercase}
+@keyframes tdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes tflow{to{stroke-dashoffset:-100}}
+@keyframes tglow{0%,100%{opacity:.35}50%{opacity:.75}}
+@keyframes tpulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.1);opacity:0}}
+@keyframes tpop{0%{transform:scale(1)}40%{transform:scale(1.25)}100%{transform:scale(1)}}
+@keyframes trot{to{transform:rotate(360deg)}}
+.tri-v .tv-c{transform-box:fill-box;transform-origin:center}
+.tri-knobs{margin-top:30px}
+.tri-chips{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:10px;margin:26px auto 0}
+.tri-chips>span{width:100%;text-align:center;font:600 .58rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#8a8a8a;margin-bottom:4px}
+.tri-c{display:flex;flex-direction:column;gap:6px;align-items:center;min-width:130px;background:rgba(255,255,255,.02);border:1px solid #2e2e2e;color:#ddd;padding:12px 16px;cursor:pointer;transition:all .25s;border-radius:3px}
+.tri-c b{font:700 .66rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.tri-c small{font:500 .7rem/1.2 var(--sans);color:#888}
+.tri-c:hover{border-color:#f2b544}
+.tri-c.on{background:#f2b544;border-color:#f2b544;color:#111;box-shadow:0 0 24px rgba(242,181,68,.45)}.tri-c.on small{color:#3b2c0e}
+/* Eimer */
+.tri-bucket{display:grid;grid-template-columns:220px 1fr;gap:40px;align-items:center;max-width:900px;margin:70px auto 0}
+.tri-bucket h3{margin:0 0 14px;font:400 1.3rem/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.tri-bucket .intro{text-align:left;margin:0 0 12px}
+.tri-bucket p{color:#bbb;line-height:1.75;margin:0 0 14px}
+.tri-bucket ul{margin:0 0 14px;padding:0;list-style:none}
+.tri-bucket li{color:#ccc;line-height:1.6;padding:8px 0 8px 18px;border-bottom:1px solid #1c1c1c;position:relative}
+.tri-bucket li::before{content:"";position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;background:#f2b544;box-shadow:0 0 8px #f2b544}
+.tri-bucket li b{color:#f2b544}
+.bk-live{font:600 .78rem/1.5 ui-monospace,Menlo,monospace;color:var(--tc)!important}
+.bk{width:100%;height:auto;display:block;overflow:visible}
+.bk-tap{fill:#3a3a3a;stroke:#f2b544;stroke-width:1.5}
+.bk-str{fill:#8fd3ff;opacity:.85;transition:width .3s,x .3s}
+.bk-w{fill:#4fb3ff;opacity:.85;transition:y .5s cubic-bezier(.3,1.3,.5,1),height .5s cubic-bezier(.3,1.3,.5,1)}
+.bk-wv{fill:#7cc8ff;opacity:.9;animation:bkw 1.6s linear infinite}
+@keyframes bkw{from{transform:translateX(0)}to{transform:translateX(-40px)}}
+.bk-b{fill:none;stroke:#f2b544;stroke-width:3;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(242,181,68,.5))}
+.bk-full{stroke:#fff;stroke-width:1.2;stroke-dasharray:4 4;opacity:.7}
+.bk-t{fill:#fff;font:600 9px var(--sans);opacity:.7}
+.bk-d{fill:#7cc8ff;opacity:0}
+.bk-d.on{opacity:1}.bk-d.on circle{animation:bkdrop 1s ease-in infinite}
+.bk-d.on circle:nth-child(2){animation-delay:.3s}.bk-d.on circle:nth-child(3){animation-delay:.55s}.bk-d.on circle:nth-child(4){animation-delay:.8s}
+@keyframes bkdrop{from{transform:translateY(0);opacity:1}to{transform:translateY(90px);opacity:0}}
+/* Karten */
+.tri-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:70px auto 0;max-width:1120px}
+.tri-card{position:relative;border:1px solid #222;background:linear-gradient(180deg,#141414,#0b0b0b);padding:26px 22px 22px;border-radius:4px;transition:border-color .3s,transform .3s}
+.tri-card:hover{border-color:rgba(242,181,68,.5);transform:translateY(-3px)}
+.tri-card h3{margin:0;font:400 1.05rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#fff}
+.tri-card .tc-sub{margin:8px 0 16px;color:#f2b544;font:600 .62rem/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.tri-card p{color:#aaa;font-size:.9rem;line-height:1.7;margin:12px 0 0}
+.tri-card p b{color:#fff;font-weight:600}
 .tri-card .tc-cap{color:#f2b544;font:500 .78rem/1.5 ui-monospace,Menlo,monospace;min-height:2.4em}
+.tri-card .tc-tip{color:#ddd;font-size:.82rem;border-left:2px solid #f2b544;padding-left:10px}
 .tc-n{position:absolute;right:20px;top:22px;font:600 .62rem/1 ui-monospace,Menlo,monospace;color:#444}
-.iris{width:120px;height:120px;display:block;margin:0 auto 10px;filter:drop-shadow(0 0 14px rgba(242,181,68,.25))}
-.iris-o{fill:none;stroke:#f2b544;stroke-width:2}
-.iris-b{fill:#1b1b1b}
-.iris-h{fill:#f2b544;opacity:.92}
-.iris-l{stroke:#3c3c3c;stroke-width:1.4;fill:none}
-.dof{width:100%;height:auto;display:block;margin-top:6px;background:linear-gradient(#20242a,#121212)}
-.d-m{fill:#3c4a56}.d-s{fill:#f2b544;opacity:.8}.d-p{fill:#f2b544}
-.mot{width:100%;height:auto;display:block;background:linear-gradient(#16181b,#0e0e0e)}
-.m-l{stroke:#333;stroke-width:1}
-.m-g circle{fill:#f2b544}
-.isodemo{position:relative;height:120px;background:linear-gradient(135deg,#3a2a12,#b07a2a 45%,#f2d39a 70%,#4a5f73);overflow:hidden}
+.iris{width:120px;height:120px;display:block;margin:0 auto 6px;filter:drop-shadow(0 0 14px rgba(242,181,68,.25))}
+.iris-o{fill:none;stroke:#f2b544;stroke-width:2}.iris-b{fill:#1b1b1b}.iris-h{fill:#ffe2a0;transition:all .2s}.iris-l{stroke:#3c3c3c;stroke-width:1.4;fill:none}
+.mot{width:100%;height:auto;display:block;background:linear-gradient(#16181b,#0e0e0e);border-radius:3px}
+.m-l{stroke:#333;stroke-width:1}.m-g circle{fill:#f2b544}
+.isodemo{position:relative;height:120px;background:linear-gradient(135deg,#3a2a12,#b07a2a 45%,#f2d39a 70%,#4a5f73);overflow:hidden;border-radius:3px}
 #isoNoise{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:overlay;opacity:.05}
 .tri-rule{max-width:720px;margin:70px auto 0;text-align:center}
 .tri-rule p{color:#bbb;line-height:1.8;margin:0 0 30px}
-@media (max-width:820px){.tri-stage{grid-template-columns:1fr}.tri-cards{grid-template-columns:1fr}.tri-svg{max-width:440px;margin:0 auto}}
+@media (max-width:900px){.tri .cap{letter-spacing:.1em;font-size:1.35rem}.tri-chips{display:grid;grid-template-columns:1fr 1fr}.tri-chips>span{grid-column:1/-1}.tri-c{min-width:0}.qz-knobs{gap:8px}.tri-stage{grid-template-columns:1fr}.tri-svg{max-width:400px}.tri-cards{grid-template-columns:1fr}.tri-bucket{grid-template-columns:1fr;gap:20px}.tri-bucket .bk{max-width:200px;margin:0 auto}}
+@media (prefers-reduced-motion:reduce){.tri *{animation:none!important}}
 .local{text-align:center}
 .loc-text{max-width:680px;margin:18px auto 0;color:#444;line-height:1.8}
 .loc-list{list-style:none;padding:0;margin:34px auto 38px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:760px}
@@ -833,69 +884,121 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 
 <section class="page tri" data-page="dreieck" hidden>
   <div class="wrap">
-    <div class="phead"><h2 class="cap">Das Belichtungsdreieck</h2><p class="sub">Blende, Belichtungszeit und ISO bestimmen gemeinsam, wie hell dein Foto wird. Dreh an den Reglern und sieh zu, wie sich das Dreieck verändert.</p></div>
-    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="triMbF" x="-15%" y="0" width="130%" height="100%"><feGaussianBlur id="triMb" stdDeviation="0 0"/></filter></svg>
-    <div class="tri-stage">
-      <svg class="tri-svg" viewBox="0 0 400 330" role="img" aria-label="Belichtungsdreieck">
-        <defs>
-          <filter id="triGlowF" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
-          <radialGradient id="triBg" cx="50%" cy="60%" r="60%"><stop offset="0" stop-color="#f2b544" stop-opacity=".09"/><stop offset="1" stop-color="#f2b544" stop-opacity="0"/></radialGradient>
-        </defs>
-        <circle cx="200" cy="205" r="170" fill="url(#triBg)"/>
-        <polygon class="tri-ref" points="200,55 70.1,280 329.9,280"/>
-        <polygon class="tri-ref s" points="200,135.4 139.7,239.8 260.3,239.8"/>
-        <path class="tri-ax" d="M200 205V55M200 205L70.1 280M200 205L329.9 280"/>
-        <polygon id="triGlow" class="tri-glow" filter="url(#triGlowF)"/>
-        <polygon id="triPoly" class="tri-poly"/>
-        <g class="tri-v"><circle r="9"/><text y="-20">BLENDE</text></g>
-        <g class="tri-v"><circle r="9"/><text y="30">ZEIT</text></g>
-        <g class="tri-v"><circle r="9"/><text y="30">ISO</text></g>
-        <text id="triEv" class="tri-ev" x="200" y="214">±0</text>
-        <text id="triEvS" class="tri-evs" x="200" y="236">perfekt belichtet</text>
-      </svg>
-      <div class="tri-photo">
-        <img id="triImg" src="galerie/florida-DSC9992.jpg" alt="Foto von Alberto Janev: Straße in Florida" decoding="async">
-        <canvas id="triNoise" aria-hidden="true"></canvas>
-        <span class="tri-tag">Ergebnis</span>
-        <span class="tri-ref-l">Albertos Einstellung: f/8 · 1/125 · ISO 100</span>
+    <div class="phead"><h2 class="cap">Das Belichtungsdreieck</h2><p class="sub">Drei Regler entscheiden, wie hell dein Foto wird. Dreh daran und schau, was mit dem Dreieck und dem Foto passiert.</p></div>
+
+    <div class="tri-panel">
+      <div class="tri-stage">
+        <div class="tri-photo" id="triPhoto">
+          <div class="tp-in" id="triIn">
+            <img class="tp-b" src="bilder/dreieck.jpg" alt="Foto von Alberto Janev: Straße in New York" decoding="async">
+            <img class="tp-g" src="bilder/dreieck.jpg" alt="" aria-hidden="true"><img class="tp-g" src="bilder/dreieck.jpg" alt="" aria-hidden="true"><img class="tp-g" src="bilder/dreieck.jpg" alt="" aria-hidden="true"><img class="tp-g" src="bilder/dreieck.jpg" alt="" aria-hidden="true">
+          </div>
+          <canvas id="triNoise" aria-hidden="true"></canvas>
+          <span class="tp-tag">Live-Vorschau</span>
+          <span class="tp-st" id="triStat">Perfekt belichtet</span>
+          <span class="tp-hud" id="triHud"></span>
+        </div>
+        <svg class="tri-svg" id="triSvg" viewBox="0 0 400 380" role="img" aria-label="Belichtungsdreieck">
+          <defs>
+            <filter id="tgF" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+            <filter id="tpF" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.5"/></filter>
+            <linearGradient id="tgS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="s1"/><stop offset=".5" class="s2"/><stop offset="1" class="s1"/>
+              <animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="7s" repeatCount="indefinite"/></linearGradient>
+            <radialGradient id="tgFill" cx="50%" cy="58%" r="55%"><stop offset="0" class="f1"/><stop offset="1" class="f2"/></radialGradient>
+          </defs>
+          <g class="tri-bg">
+            <circle cx="200" cy="225" r="178" class="tb-c"/>
+            <circle cx="200" cy="225" r="160" class="tb-r"/>
+            <polygon class="tb-t" points="200,75 70.1,300 329.9,300"/>
+            <polygon class="tb-t s" points="200,135 122.1,270 277.9,270"/>
+            <polygon class="tb-t s" points="200,179 160.2,248 239.8,248"/>
+            <path class="tb-a" d="M200 225V75M200 225L70.1 300M200 225L329.9 300"/>
+          </g>
+          <polygon id="triGlow" class="tri-glow" filter="url(#tgF)"/>
+          <polygon id="triPoly" class="tri-poly" pathLength="1"/>
+          <polygon id="triFlow" class="tri-flow" pathLength="100"/>
+          <g id="triParts"><circle r="3" class="tpart"/><circle r="2.4" class="tpart"/><circle r="2" class="tpart"/></g>
+          <g class="tri-v" data-v="0"><circle r="20" class="tv-p"/><circle r="20" class="tv-c"/>
+            <g class="tv-i"><circle r="8"/><path d="M0-8L4 0M6.9-4L0 0M6.9 4L-4 0M0 8L-4 0M-6.9 4L0 0M-6.9-4L4 0"/></g>
+            <text class="tv-l" y="-44">BLENDE</text><text class="tv-n" y="-30" id="tvF">f/8</text></g>
+          <g class="tri-v" data-v="1"><circle r="20" class="tv-p"/><circle r="20" class="tv-c"/>
+            <g class="tv-i"><circle r="7.5" cy="1.5"/><path d="M0 1.5V-3M0 1.5L3 3.5M-2.5-8.5h5M0-8.5v2.5"/></g>
+            <text class="tv-l" y="40">ZEIT</text><text class="tv-n" y="56" id="tvT">1/250</text></g>
+          <g class="tri-v" data-v="2"><circle r="20" class="tv-p"/><circle r="20" class="tv-c"/>
+            <g class="tv-i"><rect x="-8" y="-8" width="16" height="16" rx="2"/><path d="M-3-8v16M3-8v16M-8-3h16M-8 3h16"/></g>
+            <text class="tv-l" y="40">ISO</text><text class="tv-n" y="56" id="tvI">100</text></g>
+          <circle cx="200" cy="225" r="32" class="tc-bg"/>
+          <circle cx="200" cy="225" r="32" class="tc-ring" id="triRing" pathLength="100" transform="rotate(-90 200 225)"/>
+          <text x="200" y="230" class="tc-ev" id="triEv">±0</text>
+          <text x="200" y="244" class="tc-u">Stufen</text>
+        </svg>
+      </div>
+
+      <div class="qz-knobs tri-knobs">
+        <div class="qz-k"><div class="knob" data-k="f" role="slider" tabindex="0" aria-label="Blende"></div><span class="kl">Blende</span></div>
+        <div class="qz-k"><div class="knob" data-k="t" role="slider" tabindex="0" aria-label="Belichtungszeit"></div><span class="kl">Zeit</span></div>
+        <div class="qz-k"><div class="knob" data-k="iso" role="slider" tabindex="0" aria-label="ISO"></div><span class="kl">ISO</span></div>
+      </div>
+
+      <div class="tri-chips">
+        <span>Probier aus – alle vier sind gleich hell:</span>
+        <button class="tri-c" type="button" data-v='[2.8,"1/2000",100]'><b>Porträt</b><small>Hintergrund unscharf</small></button>
+        <button class="tri-c" type="button" data-v='[4,"1/1000",100]'><b>Sport</b><small>Bewegung eingefroren</small></button>
+        <button class="tri-c on" type="button" data-v='[8,"1/250",100]'><b>Stadt</b><small>alles scharf</small></button>
+        <button class="tri-c" type="button" data-v='[22,"1/30",100]'><b>Bewegung</b><small>Menschen verwischt</small></button>
       </div>
     </div>
-    <div class="qz-knobs tri-knobs">
-      <div class="qz-k"><div class="knob" data-k="f" role="slider" tabindex="0" aria-label="Blende"></div><span class="kl">Blende</span></div>
-      <div class="qz-k"><div class="knob" data-k="t" role="slider" tabindex="0" aria-label="Belichtungszeit"></div><span class="kl">Zeit</span></div>
-      <div class="qz-k"><div class="knob" data-k="iso" role="slider" tabindex="0" aria-label="ISO"></div><span class="kl">ISO</span></div>
+
+    <div class="tri-bucket">
+      <svg class="bk" viewBox="0 0 160 170" aria-hidden="true">
+        <defs><clipPath id="bkClip"><path id="bkShape" d="M30 60H130L120 160H40Z"/></clipPath></defs>
+        <path d="M60 8H100V20H86V30H74V20H60Z" class="bk-tap"/>
+        <rect id="bkStream" x="78" y="30" width="4" height="120" class="bk-str"/>
+        <g clip-path="url(#bkClip)" id="bkG"><rect x="0" y="160" width="160" height="0" id="bkWater" class="bk-w"/><path id="bkWave" class="bk-wv" d=""/></g>
+        <path d="M30 60H130L120 160H40Z" class="bk-b" id="bkOut"/>
+        <path d="M32 78H128" class="bk-full" id="bkFull"/><text x="134" y="81" class="bk-t">voll</text>
+        <g id="bkDrops" class="bk-d"><circle cx="30" cy="64" r="2.2"/><circle cx="130" cy="64" r="2.2"/><circle cx="26" cy="70" r="1.8"/><circle cx="134" cy="70" r="1.8"/></g>
+      </svg>
+      <div>
+        <span class="intro">Ganz einfach erklärt</span>
+        <h3>Stell dir einen Eimer vor</h3>
+        <p>Dein Foto ist ein Eimer, den du mit Licht füllst. Ist er genau bis zum Strich voll, ist das Foto richtig belichtet. Zu wenig drin: zu dunkel. Läuft er über: zu hell.</p>
+        <ul>
+          <li><b>Blende</b> = wie weit du den Wasserhahn aufdrehst.</li>
+          <li><b>Zeit</b> = wie lange das Wasser läuft.</li>
+          <li><b>ISO</b> = wie groß der Eimer ist. Ein kleiner Eimer ist schneller voll.</li>
+        </ul>
+        <p class="bk-live" id="bkLive"></p>
+      </div>
     </div>
-    <div class="tri-chips">
-      <span>Gleiche Helligkeit, andere Wirkung:</span>
-      <button class="tri-c" type="button" data-v='[2.8,"1/1000",100]'>Porträt</button>
-      <button class="tri-c" type="button" data-v='[4,"1/1000",200]'>Sport</button>
-      <button class="tri-c on" type="button" data-v='[8,"1/125",100]'>Landschaft</button>
-      <button class="tri-c" type="button" data-v='[22,"1/15",100]'>Wasserfall</button>
-    </div>
+
     <div class="tri-cards">
       <div class="tri-card">
-        <span class="tc-n">01</span><h3>Blende</h3>
+        <span class="tc-n">01</span><h3>Blende</h3><p class="tc-sub">Das Fenster im Objektiv</p>
         <svg class="iris" viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="irisClip"><circle cx="60" cy="60" r="54"/></clipPath></defs><circle cx="60" cy="60" r="56" class="iris-o"/><g clip-path="url(#irisClip)"><circle cx="60" cy="60" r="54" class="iris-b"/><polygon id="irisHole" class="iris-h"/><path id="irisLines" class="iris-l"/></g></svg>
-        <svg class="dof" viewBox="0 0 200 80" aria-hidden="true"><defs><filter id="dofF" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur id="dofBlur" stdDeviation="0"/></filter></defs><g filter="url(#dofF)"><path d="M0 62L38 22L66 48L98 10L140 52L168 28L200 54V80H0Z" class="d-m"/><circle cx="160" cy="18" r="8" class="d-s"/></g><path d="M92 80V58a8 8 0 0 1 16 0V80Z M100 46a7 7 0 1 0 .1 0Z" class="d-p"/></svg>
         <p class="tc-cap" id="capF"></p>
-        <p>Die Blende ist die Öffnung im Objektiv. Eine kleine Zahl wie f/2 bedeutet eine große Öffnung: viel Licht und ein weicher, unscharfer Hintergrund. Eine große Zahl wie f/16 lässt wenig Licht durch, dafür ist alles scharf.</p>
+        <p>Die Blende ist ein Loch im Objektiv, das größer oder kleiner wird. <b>Kleine Zahl</b> (f/2) = großes Loch: viel Licht und ein schön unscharfer Hintergrund. <b>Große Zahl</b> (f/16) = kleines Loch: wenig Licht, dafür ist alles scharf.</p>
+        <p class="tc-tip">Merke: kleine Zahl, großes Loch.</p>
       </div>
       <div class="tri-card">
-        <span class="tc-n">02</span><h3>Belichtungszeit</h3>
-        <svg class="mot" viewBox="0 0 200 120" aria-hidden="true"><path d="M10 92H190" class="m-l"/><g id="ghosts" class="m-g"></g></svg>
+        <span class="tc-n">02</span><h3>Zeit</h3><p class="tc-sub">Wie lange die Kamera hinschaut</p>
+        <svg class="mot" viewBox="0 0 200 120" aria-hidden="true"><path d="M0 96H200" class="m-l"/><g id="ghosts" class="m-g"></g></svg>
         <p class="tc-cap" id="capT"></p>
-        <p>Die Zeit bestimmt, wie lange der Sensor Licht sammelt. Kurze Zeiten wie 1/1000 Sekunde frieren Bewegung ein. Lange Zeiten bringen mehr Licht und lassen Bewegung verwischen, etwa bei Wasser oder Lichtspuren.</p>
+        <p>So lange sammelt die Kamera Licht. <b>Kurz</b> (1/1000 Sekunde): Alles wirkt wie eingefroren. <b>Lang</b> (1/30 Sekunde und mehr): Es kommt mehr Licht herein, aber alles, was sich bewegt, verwischt.</p>
+        <p class="tc-tip">Merke: unter 1/60 Sekunde ruhig halten oder Stativ nehmen.</p>
       </div>
       <div class="tri-card">
-        <span class="tc-n">03</span><h3>ISO</h3>
+        <span class="tc-n">03</span><h3>ISO</h3><p class="tc-sub">Der Lautstärkeregler für Licht</p>
         <div class="isodemo"><canvas id="isoNoise" aria-hidden="true"></canvas></div>
         <p class="tc-cap" id="capI"></p>
-        <p>ISO ist die Lichtempfindlichkeit des Sensors. Höhere Werte machen das Foto heller, ohne Blende oder Zeit zu ändern. Der Preis dafür ist Bildrauschen. Deshalb gilt: so niedrig wie möglich, so hoch wie nötig.</p>
+        <p>ISO macht das Foto heller, ohne Blende oder Zeit zu ändern. Wie beim Radio: Drehst du zu laut, fängt es an zu rauschen. Beim Foto heißt das <b>Körnchen im Bild</b>.</p>
+        <p class="tc-tip">Merke: so niedrig wie möglich, so hoch wie nötig.</p>
       </div>
     </div>
+
     <div class="tri-rule">
       <span class="intro">Die goldene Regel</span>
-      <p>Änderst du einen Wert, musst du einen anderen ausgleichen. Eine Stufe mehr Licht durch die Blende, eine Stufe weniger durch die Zeit, und die Helligkeit bleibt gleich. Probier es oben mit den Beispielen aus: Porträt, Sport, Landschaft und Wasserfall ergeben fast dieselbe Helligkeit, aber ganz andere Bilder.</p>
+      <p>Gibst du bei einem Regler mehr Licht, nimm beim anderen wieder etwas weg. Dann bleibt das Foto gleich hell, sieht aber anders aus. Genau das zeigen die vier Beispiele oben.</p>
       <a class="btn" href="#quiz">Jetzt im Quiz testen</a>
     </div>
   </div>
@@ -1373,25 +1476,30 @@ var STOPS={
   T:['30"','15"','8"','4"','2"','1"','1/2','1/4','1/8','1/15','1/30','1/60','1/125','1/250','1/500','1/1000','1/2000','1/4000'],
   TS:[30,15,8,4,2,1,1/2,1/4,1/8,1/15,1/30,1/60,1/125,1/250,1/500,1/1000,1/2000,1/4000],
   ISO:[100,125,160,200,250,320,400,500,640,800,1000,1250,1600,2000,2500,3200,4000,5000,6400],
-  LAB:{f:[1.4,2.8,5.6,11,22],t:['30"','4"','1/2','1/15','1/125','1/1000'],iso:[100,200,400,800,1600,3200,6400]},
+  LAB:{f:[1.4,2.8,5.6,11,22],t:['30"','2"','1/8','1/60','1/500','1/4000'],iso:[100,200,400,800,1600,3200,6400]},
   PER:{f:3,t:1,iso:3}
 };
 function EV(f,t,iso){return Math.log(f*f/t)/Math.LN2-Math.log(iso/100)/Math.LN2}
-var AC=null,lastTick=0;
+var AC=null,CLK={},lastTick=0;
+function mkClick(f1,f2){var sr=AC.sampleRate,n=Math.floor(sr*.045),b=AC.createBuffer(1,n,sr),d=b.getChannelData(0);
+  for(var i=0;i<n;i++){var t=i/sr;d[i]=(Math.random()*2-1)*Math.exp(-t/.0012)*.9+Math.sin(2*Math.PI*f1*t)*Math.exp(-t/.005)*.45+Math.sin(2*Math.PI*f2*t)*Math.exp(-t/.012)*.3}
+  return b}
+function audioInit(){
+  try{
+    if(AC){if(AC.state!=='running')AC.resume();return}
+    try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(_){}
+    var C=window.AudioContext||window.webkitAudioContext;if(!C)return;AC=new C();
+    CLK.hi=mkClick(3400,1150);CLK.lo=mkClick(2700,900);
+    var s=AC.createBufferSource();s.buffer=AC.createBuffer(1,1,22050);s.connect(AC.destination);s.start(0);
+    if(AC.state!=='running')AC.resume();
+  }catch(e){}
+}
+['pointerdown','touchstart','touchend','mousedown','keydown','click'].forEach(function(ev){document.addEventListener(ev,function(e){if(e.target&&e.target.closest&&e.target.closest('.knob,.tri-c,.qz,.tri'))audioInit()},{capture:true,passive:true})});
 function tick(hi){
   try{
-    if(!AC){var C=window.AudioContext||window.webkitAudioContext;if(!C)return;AC=new C()}
-    if(AC.state==='suspended')AC.resume();
-    var now=AC.currentTime;if(now-lastTick<.025)return;lastTick=now;
-    var len=Math.floor(AC.sampleRate*.03),buf=AC.createBuffer(1,len,AC.sampleRate),d=buf.getChannelData(0);
-    for(var i=0;i<len;i++){d[i]=(Math.random()*2-1)*Math.pow(1-i/len,6)}
-    var src=AC.createBufferSource();src.buffer=buf;
-    var bp=AC.createBiquadFilter();bp.type='bandpass';bp.frequency.value=hi?5200:3400;bp.Q.value=3.5;
-    var g=AC.createGain();g.gain.value=.9;
-    var o=AC.createOscillator();o.type='square';o.frequency.value=hi?1900:1400;
-    var og=AC.createGain();og.gain.setValueAtTime(.06,now);og.gain.exponentialRampToValueAtTime(.0001,now+.018);
-    src.connect(bp);bp.connect(g);g.connect(AC.destination);o.connect(og);og.connect(AC.destination);
-    src.start(now);o.start(now);o.stop(now+.02);
+    if(!AC)audioInit();if(!AC)return;if(AC.state!=='running')AC.resume();
+    var now=AC.currentTime;if(now-lastTick<.022)return;lastTick=now;
+    var s=AC.createBufferSource(),g=AC.createGain();s.buffer=hi?CLK.hi:CLK.lo;g.gain.value=.85;s.connect(g);g.connect(AC.destination);s.start(now);
   }catch(e){}
 }
 function makeKnob(el,k,i0,onChange){
@@ -1401,7 +1509,7 @@ function makeKnob(el,k,i0,onChange){
   for(var j=0;j<n;j++){
     var a=(-135+j/(n-1)*270)*Math.PI/180,big=STOPS.LAB[k].indexOf(list[j])>=0,m=document.createElement('b');
     m.className=big?'big':'dot';m.dataset.i=j;if(big)m.textContent=list[j];
-    var r=big?42:33;m.style.left=(50+Math.sin(a)*r)+'%';m.style.top=(50-Math.cos(a)*r)+'%';ring.appendChild(m);
+    var r=big?40:32;m.style.left=(50+Math.sin(a)*r)+'%';m.style.top=(50-Math.cos(a)*r)+'%';ring.appendChild(m);
   }
   function draw(){
     el.querySelector('.dial').style.transform='rotate('+(-135+st.i/(n-1)*270)+'deg)';
@@ -1537,56 +1645,79 @@ load();
 /* ===== Belichtungsdreieck ===== */
 (function(){
 var sec=document.querySelector('[data-page="dreieck"]');if(!sec)return;
-var F=STOPS.F,TS=STOPS.TS,T=STOPS.T,ISO=STOPS.ISO,REF=EV(8,1/125,100);
-var poly=document.getElementById('triPoly'),polyG=document.getElementById('triGlow'),evT=document.getElementById('triEv'),evS=document.getElementById('triEvS'),
-    img=document.getElementById('triImg'),mb=document.getElementById('triMb'),nz=document.getElementById('triNoise'),
-    irisHole=document.getElementById('irisHole'),irisLines=document.getElementById('irisLines'),dof=document.getElementById('dofBlur'),ghosts=document.getElementById('ghosts'),
-    nzs=document.getElementById('isoNoise'),cF=document.getElementById('capF'),cT=document.getElementById('capT'),cI=document.getElementById('capI');
-var C={x:200,y:205},DIR=[[0,-1],[-.866,.5],[.866,.5]],VX=[].slice.call(sec.querySelectorAll('.tri-v')),cur=[0,0,0],goal=[0,0,0],raf=null;
-var KN={};
+var F=STOPS.F,TS=STOPS.TS,T=STOPS.T,ISO=STOPS.ISO,REF=EV(8,1/250,100),NS='http://www.w3.org/2000/svg';
+function $(id){return document.getElementById(id)}
+var poly=$('triPoly'),glow=$('triGlow'),flow=$('triFlow'),parts=[].slice.call($('triParts').children),ring=$('triRing'),evT=$('triEv'),
+    tin=$('triIn'),ghosts=[].slice.call(sec.querySelectorAll('.tp-g')),nz=$('triNoise'),nzs=$('isoNoise'),stat=$('triStat'),hud=$('triHud'),
+    irisHole=$('irisHole'),irisLines=$('irisLines'),gh=$('ghosts'),cF=$('capF'),cT=$('capT'),cI=$('capI'),
+    tvF=$('tvF'),tvT=$('tvT'),tvI=$('tvI'),VX=[].slice.call(sec.querySelectorAll('.tri-v')),
+    bkW=$('bkWater'),bkWave=$('bkWave'),bkS=$('bkStream'),bkD=$('bkDrops'),bkG=$('bkG'),bkOut=$('bkOut'),bkClip=$('bkShape'),bkFull=$('bkFull'),bkLive=$('bkLive');
+var C={x:200,y:225},DIR=[[0,-1],[-.866,.5],[.866,.5]],cur=[0,0,0],goal=[0,0,0],KN={},t0=0,running=false;
 function c01(k){var i=KN[k].get();return k==='f'?1-i/(F.length-1):k==='t'?1-i/(TS.length-1):i/(ISO.length-1)}
-function pts(arr){return arr.map(function(r,j){return(C.x+DIR[j][0]*r).toFixed(1)+','+(C.y+DIR[j][1]*r).toFixed(1)}).join(' ')}
-function anim(){
-  var moving=false;for(var j=0;j<3;j++){var d=goal[j]-cur[j];if(Math.abs(d)>.3){cur[j]+=d*.22;moving=true}else cur[j]=goal[j]}
-  var p=pts(cur);poly.setAttribute('points',p);polyG.setAttribute('points',p);
-  VX.forEach(function(v,j){v.setAttribute('transform','translate('+(C.x+DIR[j][0]*cur[j]).toFixed(1)+','+(C.y+DIR[j][1]*cur[j]).toFixed(1)+')')});
-  raf=moving?requestAnimationFrame(anim):null;
+function P(j){return[C.x+DIR[j][0]*cur[j],C.y+DIR[j][1]*cur[j]]}
+function loop(ts){
+  if(!running)return;
+  for(var j=0;j<3;j++){var d=goal[j]-cur[j];cur[j]=Math.abs(d)>.2?cur[j]+d*.16:goal[j]}
+  var p=[P(0),P(1),P(2)],s=p.map(function(a){return a[0].toFixed(1)+','+a[1].toFixed(1)}).join(' ');
+  poly.setAttribute('points',s);glow.setAttribute('points',s);flow.setAttribute('points',s);
+  VX.forEach(function(v,j){v.setAttribute('transform','translate('+p[j][0].toFixed(1)+','+p[j][1].toFixed(1)+')')});
+  /* Lichtpunkte wandern am Rand entlang */
+  var L=[0,0,0],tot=0;for(j=0;j<3;j++){var a=p[j],b=p[(j+1)%3];L[j]=Math.hypot(b[0]-a[0],b[1]-a[1]);tot+=L[j]}
+  parts.forEach(function(c,k){var u=(((ts||0)/1000*.11+k/3)%1)*tot,e=0;while(u>L[e]&&e<2){u-=L[e];e++}var a=p[e],b=p[(e+1)%3],r=Math.min(1,u/L[e]);
+    c.setAttribute('cx',(a[0]+(b[0]-a[0])*r).toFixed(1));c.setAttribute('cy',(a[1]+(b[1]-a[1])*r).toFixed(1))});
+  requestAnimationFrame(loop);
+}
+function start(){if(running)return;running=true;sec.classList.remove('drawn');void sec.offsetWidth;sec.classList.add('drawn');requestAnimationFrame(loop)}
+function stop(){running=false}
+function vis(){if((location.hash||'').slice(1)==='dreieck')start();else stop()}
+addEventListener('hashchange',vis);
+(function(){[nz,nzs].forEach(function(cv){var c=cv.getContext('2d');cv.width=320;cv.height=180;var d=c.createImageData(320,180);for(var i=0;i<d.data.length;i+=4){var v=Math.random()*255|0;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}c.putImageData(d,0,0)})})();
+function fmt(x){return Math.abs(x)<.05?'±0':(x>0?'+':'−')+Math.abs(x).toFixed(1).replace('.',',')}
+function update(changed){
+  var f=F[KN.f.get()],t=TS[KN.t.get()],iso=ISO[KN.iso.get()],ts=T[KN.t.get()],diff=REF-EV(f,t,iso),ad=Math.abs(diff);
+  goal=['f','t','iso'].map(function(k){return 84+70*c01(k)});
+  var h=Math.round(Math.max(0,1-ad/3)*120);sec.style.setProperty('--th',h);
+  ['f','t','iso'].forEach(function(k){KN[k].glow(h)});
+  evT.textContent=fmt(diff);ring.style.strokeDasharray=Math.max(4,100-ad/3*100).toFixed(1)+' 100';
+  var st=ad<.4?'Perfekt belichtet':diff>0?(ad>2?'Viel zu hell':'Zu hell'):(ad>2?'Viel zu dunkel':'Zu dunkel');stat.textContent=st;
+  tvF.textContent='f/'+f;tvT.textContent=ts;tvI.textContent=iso;
+  hud.innerHTML='<span>f/'+f+'</span><span>'+ts+(t>=1?' s':'')+'</span><span>ISO '+iso+'</span>';
+  if(changed!=null){var v=VX[changed];v.classList.remove('pop');void v.offsetWidth;v.classList.add('pop')}
+  /* Foto */
+  tin.style.filter='brightness('+Math.max(.05,Math.min(4.5,Math.pow(2,diff*.6))).toFixed(3)+')'+(diff>1.5?' contrast('+(1-Math.min(.35,(diff-1.5)*.12)).toFixed(2)+')':'');
+  var blur=t>1/250?Math.min(26,(Math.log(t*250)/Math.LN2)*3.4):0;
+  ghosts.forEach(function(g,j){g.style.opacity=blur>0?(.32-j*.05).toFixed(2):'0';g.style.transform='translateX('+((j+1)*blur/4).toFixed(1)+'px)'});
+  var no=Math.min(.6,Math.max(0,(Math.log(iso/100)/Math.LN2-.5)*.1));nz.style.opacity=no.toFixed(2);nzs.style.opacity=(no*1.4+.03).toFixed(2);
+  /* Blende */
+  var open=1-KN.f.get()/(F.length-1),r=6+40*open,rot=open*40,hp=[],ln='';
+  for(var j=0;j<6;j++){var a=(rot+j*60)*Math.PI/180,x=60+Math.cos(a)*r,y=60+Math.sin(a)*r;hp.push(x.toFixed(1)+','+y.toFixed(1));var a2=a+Math.PI/2;ln+='M'+x.toFixed(1)+' '+y.toFixed(1)+'L'+(x+Math.cos(a2)*60).toFixed(1)+' '+(y+Math.sin(a2)*60).toFixed(1)}
+  irisHole.setAttribute('points',hp.join(' '));irisLines.setAttribute('d',ln);
+  cF.textContent='f/'+f+' → '+(f<=2.8?'großes Loch: viel Licht, Hintergrund unscharf':f<=8?'mittleres Loch: ausgewogen':'kleines Loch: wenig Licht, alles scharf');
+  /* Zeit */
+  var n=t>=1/15?10:t>=1/60?7:t>=1/250?4:1,sp=t>=1/15?14:t>=1/60?10:6;gh.innerHTML='';
+  for(j=n-1;j>=0;j--){var c=document.createElementNS(NS,'circle');c.setAttribute('cx',160-j*sp);c.setAttribute('cy',66);c.setAttribute('r',18);c.setAttribute('opacity',(j===0?1:.45*(1-j/n)).toFixed(2));gh.appendChild(c)}
+  cT.textContent=ts+(t>=1?' Sekunden':' Sekunde')+' → '+(t<=1/500?'eingefroren, gestochen scharf':t<=1/60?'aus der Hand scharf':t<1?'Bewegung verwischt':'nur mit Stativ');
+  cI.textContent='ISO '+iso+' → '+(iso<=200?'sauber, kein Rauschen':iso<=1600?'ein bisschen Korn':'deutlich körnig');
+  /* Eimer */
+  var lvl=Math.max(.04,Math.min(1.08,.82*Math.pow(2,diff*.5))),s=1-KN.iso.get()/(ISO.length-1)*.42,
+      w=100*s,x0=80-w/2,x1=80+w/2,top=160-100*s,ins=10*s,full=160-(160-top)*.82;
+  var shape='M'+x0.toFixed(1)+' '+top.toFixed(1)+'H'+x1.toFixed(1)+'L'+(x1-ins).toFixed(1)+' 160H'+(x0+ins).toFixed(1)+'Z';
+  bkOut.setAttribute('d',shape);bkClip.setAttribute('d',shape);
+  bkFull.setAttribute('d','M'+(x0+2).toFixed(1)+' '+full.toFixed(1)+'H'+(x1-2).toFixed(1));
+  var wy=160-(160-top)*Math.min(1,lvl);bkW.setAttribute('y',wy.toFixed(1));bkW.setAttribute('height',(160-wy+2).toFixed(1));
+  var wv='M-40 '+(wy+1);for(var q=-40;q<200;q+=20)wv+=' q5 -4 10 0 t10 0';bkWave.setAttribute('d',wv+' V'+(wy+6)+' H-40Z');
+  var sw=2+9*open;bkS.setAttribute('width',sw.toFixed(1));bkS.setAttribute('x',(80-sw/2).toFixed(1));bkS.setAttribute('height',(wy-30).toFixed(1));
+  bkD.classList.toggle('on',diff>.4);
+  bkLive.textContent=ad<.4?'Genau voll: perfekt belichtet.':diff>0?'Läuft über: das Foto ist zu hell.':'Noch nicht voll: das Foto ist zu dunkel.';
 }
 [].forEach.call(sec.querySelectorAll('.tri-c'),function(c){c.addEventListener('click',function(){
   var v=JSON.parse(c.dataset.v);KN.f.set(F.indexOf(v[0]));KN.t.set(T.indexOf(v[1]));KN.iso.set(ISO.indexOf(v[2]));tick(true);update();
   [].forEach.call(sec.querySelectorAll('.tri-c'),function(b){b.classList.toggle('on',b===c)});
 })});
-(function(){[nz,nzs].forEach(function(cv){var c=cv.getContext('2d');cv.width=300;cv.height=200;var d=c.createImageData(300,200);for(var i=0;i<d.data.length;i+=4){var v=Math.random()*255|0;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}c.putImageData(d,0,0)})})();
-function update(){
-  var f=F[KN.f.get()],t=TS[KN.t.get()],iso=ISO[KN.iso.get()],diff=REF-EV(f,t,iso);
-  goal=['f','t','iso'].map(function(k){return 46+104*c01(k)});if(!raf)raf=requestAnimationFrame(anim);
-  var h=Math.round(Math.max(0,1-Math.abs(diff)/3)*120);
-  sec.style.setProperty('--th',h);
-  evT.textContent=(diff>0?'+':diff<0?'−':'±')+Math.abs(diff).toFixed(1).replace('.',',');
-  evS.textContent=Math.abs(diff)<.4?'perfekt belichtet':diff>0?'zu hell':'zu dunkel';
-  img.style.filter='url(#triMbF) brightness('+Math.max(.05,Math.min(4,Math.pow(2,diff*.6))).toFixed(3)+')';
-  mb.setAttribute('stdDeviation',(t>1/60?Math.min(14,Math.log(t*60)/Math.LN2*2.6+1):0).toFixed(1)+' 0');
-  var no=Math.min(.6,Math.max(0,(Math.log(iso/100)/Math.LN2-.5)*.1));nz.style.opacity=no.toFixed(2);nzs.style.opacity=(no*1.4+.02).toFixed(2);
-  /* Blende: Irisblende und Schärfentiefe */
-  var open=1-KN.f.get()/(F.length-1);
-  var r=6+40*open,rot=open*40,hp=[],ln='';
-  for(var j=0;j<6;j++){var a=(rot+j*60)*Math.PI/180,x=60+Math.cos(a)*r,y=60+Math.sin(a)*r;hp.push(x.toFixed(1)+','+y.toFixed(1));
-    var a2=a+Math.PI/2,L=60;ln+='M'+x.toFixed(1)+' '+y.toFixed(1)+'L'+(x+Math.cos(a2)*L).toFixed(1)+' '+(y+Math.sin(a2)*L).toFixed(1)}
-  irisHole.setAttribute('points',hp.join(' '));irisLines.setAttribute('d',ln);
-  dof.setAttribute('stdDeviation',(open*open*6).toFixed(2));
-  cF.textContent='f/'+f+(f<=2.8?': viel Licht, Hintergrund weich und unscharf':f<=8?': ausgewogen, das Motiv bleibt scharf':': wenig Licht, alles von vorne bis hinten scharf');
-  /* Zeit: Bewegung */
-  var n=t>=1/15?9:t>=1/60?6:t>=1/250?3:1,sp=t>=1/15?16:t>=1/60?10:6;
-  ghosts.innerHTML='';for(var j=n-1;j>=0;j--){var c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',150-j*sp);c.setAttribute('cy',60);c.setAttribute('r',16);c.setAttribute('opacity',(j===0?1:.5*(1-j/n)).toFixed(2));ghosts.appendChild(c)}
-  cT.textContent=T[KN.t.get()]+(t<=1/500?': Bewegung eingefroren':t<=1/60?': aus der Hand scharf':t<1?': Bewegung verwischt, ruhige Hand nötig':': Stativ nötig, Wasser wird seidig');
-  cI.textContent='ISO '+iso+(iso<=200?': sauber und rauscharm':iso<=1600?': etwas Korn, meist kein Problem':': deutliches Bildrauschen');
-}
-['f','t','iso'].forEach(function(k){
-  var el=sec.querySelector('.knob[data-k="'+k+'"]');
-  KN[k]=makeKnob(el,k,k==='f'?15:k==='t'?12:0,function(){[].forEach.call(sec.querySelectorAll('.tri-c'),function(b){b.classList.remove('on')});update()});
-  KN[k].glow(42);
+['f','t','iso'].forEach(function(k,j){
+  KN[k]=makeKnob(sec.querySelector('.knob[data-k="'+k+'"]'),k,k==='f'?15:k==='t'?13:0,function(){[].forEach.call(sec.querySelectorAll('.tri-c'),function(b){b.classList.remove('on')});update(j)});
 });
-cur=['f','t','iso'].map(function(k){return 46+104*c01(k)});update();
+update();cur=goal.slice();vis();
 })();
 </script>
 </body></html>
