@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-4BQISjVSMwvptOmq8jTP6en5i8h2quz/uqlIF+RaaUw='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-fPosayWm2FkvrSDbfC6hb5pgXDClXk6zgsrqAv7Cz/4='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Alberto Janev · Fotograf in Schärding, Oberösterreich</title>
@@ -95,6 +95,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
         <li><a href="#luminar">Luminar</a></li>
         <li><a href="#ausruestung">Ausrüstung</a></li>
         <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#dreieck">Belichtung</a></li>
         <li><a href="#youtube">YouTube</a></li>
         
       </ul>
@@ -118,6 +119,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
         <li><a href="#luminar">Luminar</a></li>
       <li><a href="#ausruestung">Ausrüstung</a></li>
       <li><a href="#quiz">Quiz</a></li>
+      <li><a href="#dreieck">Belichtung</a></li>
       <li><a href="#youtube">YouTube</a></li>
       
       <li><a href="#instagram">Instagram</a></li>
@@ -169,34 +171,46 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 .ba-in{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
 .ba-in:focus-visible+.x{outline:none}
 .ba:has(.ba-in:focus-visible){outline:2px solid var(--ink);outline-offset:4px}
-.quiz{background:#0b0b0b;color:#eee}
-.quiz .cap{color:#fff}.quiz .sub{color:#9a9a9a}
+.quiz,.tri{background:#0b0b0b;color:#eee}
+.quiz .cap,.tri .cap{color:#fff}.quiz .sub,.tri .sub{color:#9a9a9a}
 .qz{max-width:860px;margin:0 auto}
 .qz-top{display:flex;justify-content:space-between;font:600 .66rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#8a8a8a;margin:0 0 14px}
 .qz-view{position:relative;height:min(58vh,540px);background:#000;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .qz-view img{max-width:100%;max-height:100%;display:block;transition:filter .18s}
-#qzNoise{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:overlay;opacity:0;transition:opacity .18s}
+#qzNoise,#triNoise{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:overlay;opacity:0;transition:opacity .18s}
 .qz-ort{position:absolute;left:14px;bottom:12px;font:600 .6rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.75);text-shadow:0 1px 6px #000}
+.qz-cam{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px;padding:16px 10px;border-bottom:1px solid #1f1f1f;font:500 .82rem/1.3 var(--sans);color:#ddd;text-align:center}
+.qz-cam span{display:flex;flex-direction:column;gap:5px}
+.qz-cam em{font:600 .54rem/1 var(--sans);font-style:normal;letter-spacing:.24em;text-transform:uppercase;color:#f2b544}
 .qz-meter{position:relative;display:flex;justify-content:space-between;margin:22px auto 6px;max-width:420px;font:600 .62rem/1 ui-monospace,Menlo,monospace;color:#777;padding-bottom:14px;border-bottom:1px solid #333}
 .qz-meter .z{color:#fff}
-.qz-meter i{position:absolute;bottom:-5px;left:50%;width:2px;height:12px;background:#f2b544;box-shadow:0 0 8px #f2b544;transition:left .2s}
+.qz-meter i{--nh:42;position:absolute;bottom:-5px;left:50%;width:3px;height:14px;margin-left:-1.5px;border-radius:2px;background:hsl(var(--nh),85%,55%);box-shadow:0 0 10px hsl(var(--nh),85%,55%);transition:left .2s,background .2s}
 .qz-hint{text-align:center;font-size:.8rem;color:#8a8a8a;margin:10px 0 0}
 .qz-knobs{display:flex;justify-content:center;gap:clamp(0px,4vw,64px);margin:30px 0 8px}
-.qz-k{display:flex;flex-direction:column;align-items:center;gap:12px}
-.knob{--ks:clamp(104px,29vw,150px);position:relative;width:var(--ks);height:var(--ks);flex:none;border-radius:50%;cursor:grab;touch-action:none;outline:none;-webkit-user-select:none;user-select:none}
-.knob:active{cursor:grabbing}
-.knob:focus-visible .dial{box-shadow:0 0 0 2px #f2b544,0 10px 24px rgba(0,0,0,.7)}
+.qz-k{display:flex;flex-direction:column;align-items:center;gap:10px}
+/* Drehregler */
+.knob{--gh:42;--gs:90%;--p:.5;--ks:clamp(108px,30vw,160px);position:relative;width:var(--ks);height:var(--ks);flex:none;border-radius:50%;cursor:grab;touch-action:none;outline:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.knob.grab{cursor:grabbing}
+.knob .arc{position:absolute;inset:6%;border-radius:50%;background:conic-gradient(from 225deg,hsl(var(--gh),var(--gs),58%) 0 calc(var(--p)*270deg),rgba(255,255,255,.07) 0 270deg,transparent 0);-webkit-mask:radial-gradient(circle,transparent 60%,#000 61%,#000 66%,transparent 67%);mask:radial-gradient(circle,transparent 60%,#000 61%,#000 66%,transparent 67%);filter:drop-shadow(0 0 4px hsl(var(--gh),var(--gs),55%));transition:filter .25s}
 .knob .ring{position:absolute;inset:0;border-radius:50%}
-.knob .ring b{position:absolute;font:600 .46rem/1 ui-monospace,Menlo,monospace;color:#5e5e5e;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none;transition:color .15s}
-.knob .ring b.on{color:#f2b544}
-.knob .dial{position:absolute;inset:25%;border-radius:50%;background:repeating-conic-gradient(#262626 0 4deg,#3d3d3d 4deg 8deg);box-shadow:inset 0 0 0 4px #161616,0 10px 24px rgba(0,0,0,.75),inset 0 2px 2px rgba(255,255,255,.12);transition:transform .12s}
-.knob .dial::after{content:"";position:absolute;inset:16%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#5a5a5a,#1d1d1d 70%);box-shadow:inset 0 1px 1px rgba(255,255,255,.2)}
-.knob .dial i{position:absolute;left:50%;top:5%;width:3px;height:22%;margin-left:-1.5px;background:#f2b544;border-radius:2px;z-index:1;box-shadow:0 0 6px rgba(242,181,68,.7)}
-.kv{font:600 1rem/1 ui-monospace,Menlo,monospace;color:#fff;letter-spacing:.04em}
+.knob .ring b{position:absolute;transform:translate(-50%,-50%);pointer-events:none;transition:color .15s,background .15s}
+.knob .ring b.big{font:600 .47rem/1 ui-monospace,Menlo,monospace;color:#6a6a6a;white-space:nowrap}
+.knob .ring b.dot{width:2px;height:2px;border-radius:50%;background:#3a3a3a}
+.knob .ring b.big.on{color:hsl(var(--gh),var(--gs),62%)}
+.knob .ring b.dot.on{background:hsl(var(--gh),var(--gs),62%);box-shadow:0 0 6px hsl(var(--gh),var(--gs),60%)}
+.knob .halo{position:absolute;inset:27%;border-radius:50%;box-shadow:0 0 22px 5px hsla(var(--gh),var(--gs),55%,.55),0 0 60px 14px hsla(var(--gh),var(--gs),50%,.22);transition:box-shadow .25s}
+.knob .dial{position:absolute;inset:27%;border-radius:50%;background:repeating-conic-gradient(#191919 0 3deg,#4a4a4a 3deg 6deg);box-shadow:inset 0 0 0 1px hsla(var(--gh),var(--gs),60%,.75),0 12px 26px rgba(0,0,0,.85);transition:transform .09s ease-out}
+.knob .cap{position:absolute;inset:12%;border-radius:50%;background:conic-gradient(from 20deg,#2a2a2a,#8b8b8b 12%,#2c2c2c 26%,#6d6d6d 42%,#1e1e1e 56%,#9a9a9a 70%,#2a2a2a 85%,#2a2a2a);box-shadow:inset 0 2px 3px rgba(255,255,255,.25),inset 0 -3px 6px rgba(0,0,0,.6),0 0 0 2px #0e0e0e}
+.knob .cap::after{content:"";position:absolute;inset:30%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#4a4a4a,#121212 75%);box-shadow:inset 0 1px 1px rgba(255,255,255,.15)}
+.knob .dial i{position:absolute;left:50%;top:6%;width:4px;height:24%;margin-left:-2px;border-radius:3px;background:linear-gradient(#ffe2a0,#f2b544);z-index:1;box-shadow:0 0 8px rgba(242,181,68,.9)}
+.knob:focus-visible .dial{outline:2px solid #f2b544;outline-offset:4px}
+.knob.wrong .halo{animation:wrong .5s ease-out}
+@keyframes wrong{0%{box-shadow:0 0 30px 10px rgba(255,40,40,.9),0 0 80px 20px rgba(255,40,40,.45)}100%{box-shadow:0 0 22px 5px hsla(var(--gh),var(--gs),55%,.55),0 0 60px 14px hsla(var(--gh),var(--gs),50%,.22)}}
+.kv{font:600 1rem/1 ui-monospace,Menlo,monospace;color:#fff;letter-spacing:.04em;transition:color .2s}
 .kl{font:600 .58rem/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:#777}
 .qz-act{text-align:center;margin-top:26px}
-.quiz .btn{background:#f2b544;border-color:#f2b544;color:#111}
-.quiz .btn:hover{background:transparent;color:#f2b544}
+.quiz .btn,.tri .btn{background:#f2b544;border-color:#f2b544;color:#111}
+.quiz .btn:hover,.tri .btn:hover{background:transparent;color:#f2b544}
 .qz-res{margin:28px auto 0;max-width:620px;border:1px solid #2c2c2c;padding:22px 22px 18px;text-align:center}
 .qz-res table{width:100%;border-collapse:collapse;margin:0 0 14px;font:500 .85rem/1.4 ui-monospace,Menlo,monospace}
 .qz-res th{font:600 .56rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#777;padding:0 0 10px}
@@ -207,6 +221,90 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 .qz-res .v{color:#fff;margin-bottom:16px}
 .qz-res a{color:#f2b544}
 .qz-end .big{font-size:3rem}
+.klicki{position:fixed;left:0;bottom:10px;z-index:60;width:76px;transform:translateX(calc(100vw - 92px));pointer-events:none}
+.klicki.walk{animation:kwalk 6.6s linear forwards}
+@keyframes kwalk{from{transform:translateX(-90px)}to{transform:translateX(calc(100vw - 92px))}}
+.klicki .kf{display:block;width:76px;padding:0;border:0;background:none;cursor:pointer;pointer-events:auto;-webkit-tap-highlight-color:transparent}
+.klicki svg{width:100%;height:auto;display:block;overflow:visible;filter:drop-shadow(0 6px 10px rgba(0,0,0,.55)) drop-shadow(0 0 12px rgba(242,181,68,.35))}
+.klicki .lg,.klicki .ar,.klicki .a2,.klicki .bd,.klicki .pu,.klicki .kf{transform-box:fill-box}
+.klicki .leg{stroke:#6d7a36;stroke-width:7;stroke-linecap:round}.klicki .sh{fill:#7a5232;stroke:#4e321c;stroke-width:1}
+.klicki .ar{fill:none;stroke:#6d7a36;stroke-width:6;stroke-linecap:round}
+.klicki .fur{fill:#6f7c38;stroke:#55602a;stroke-width:1.5}.klicki .tuft{fill:none;stroke:#8f9a4e;stroke-width:1.6;stroke-linecap:round}
+.klicki .leaf{fill:#a7713d;stroke:#7a4e26;stroke-width:1}.klicki .vein{fill:none;stroke:#7a4e26;stroke-width:.9;stroke-linecap:round}
+.klicki .rope{fill:none;stroke:#d8c39a;stroke-width:1.6;stroke-linecap:round}
+.klicki .ear{fill:#e7b99a;stroke:#b98a6c;stroke-width:1}.klicki .earin{fill:#d98f86;opacity:.75}
+.klicki .sk{fill:#efc9ac;stroke:#c99a7b;stroke-width:.8}.klicki .ck{fill:#ef8f86;opacity:.45}
+.klicki .nose{fill:#e09a86}.klicki .brow{fill:none;stroke:#7a5232;stroke-width:1.4;stroke-linecap:round}
+.klicki .mo{fill:#7b2e25;stroke:#7b2e25;stroke-width:1.2;stroke-linejoin:round}
+.klicki .hat{fill:#9b6a3c;stroke:#6e4723;stroke-width:1.2}.klicki .brim{fill:#b07c48;stroke:#6e4723;stroke-width:1.2}.klicki .hatl{fill:none;stroke:#c99a63;stroke-width:1.2;stroke-linecap:round}
+.klicki .twig{fill:none;stroke:#6b4a2b;stroke-width:2.2;stroke-linecap:round}
+.klicki .cam{fill:#222;stroke:#f2b544;stroke-width:1}.klicki .caml{fill:#0b0b0b;stroke:#f2b544;stroke-width:1}
+.klicki .pu{animation:klook 5s infinite}
+
+.klicki .lg{transform-origin:50% 0}
+.klicki .a1{transform-origin:100% 0}.klicki .a2{transform-origin:0 100%}
+.klicki.walk .l1{animation:kleg .32s infinite alternate ease-in-out}
+.klicki.walk .l2{animation:kleg .32s infinite alternate-reverse ease-in-out}
+.klicki.walk .bd{animation:kbob .16s infinite alternate ease-in-out}
+.klicki.walk .a2{animation:karm .32s infinite alternate-reverse}
+.klicki.park .a2{transform-origin:0 100%;animation:kwave 4s infinite}
+.klicki.hop .kf{animation:khop .55s ease-out}
+@keyframes kleg{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+@keyframes kbob{from{transform:translateY(0)}to{transform:translateY(-2.5px)}}
+@keyframes karm{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+@keyframes kwave{0%,70%,100%{transform:rotate(0)}76%,88%{transform:rotate(-38deg)}82%,94%{transform:rotate(8deg)}}
+@keyframes khop{0%{transform:translateY(0)}35%{transform:translateY(-22px) rotate(-6deg)}65%{transform:translateY(0) scale(1.08,.92)}100%{transform:none}}
+@keyframes klook{0%,20%{transform:translate(0,0)}28%,45%{transform:translate(-3px,1px)}55%,70%{transform:translate(3px,-1px)}80%,100%{transform:translate(0,0)}}
+@keyframes kfl{0%,92%,100%{fill:#ffe7a3}95%{fill:#fff;filter:drop-shadow(0 0 8px #fff)}}
+.klicki .kb{position:absolute;left:0;bottom:calc(100% + 6px);width:max-content;max-width:min(230px,72vw);background:#fff;color:#111;font:600 .8rem/1.4 var(--sans);padding:10px 13px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 0 2px #f2b544;opacity:0;transform:translateY(6px) scale(.9);transform-origin:90% 100%;transition:opacity .2s,transform .25s cubic-bezier(.3,1.6,.5,1);pointer-events:none}
+.klicki .kb.on{opacity:1;transform:none}
+
+.klicki .kb::after{content:"";position:absolute;left:var(--tx,20px);top:100%;border:8px solid transparent;border-top-color:#fff;border-bottom:0}
+@media (prefers-reduced-motion:reduce){.klicki *{animation:none!important}}
+/* Belichtungsdreieck */
+.tri{--th:120}
+.tri-stage{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;max-width:1100px;margin:0 auto}
+.tri-svg{width:100%;height:auto;display:block;overflow:visible}
+.tri-ref{fill:none;stroke:#2a2a2a;stroke-width:1;stroke-dasharray:3 5}
+.tri-ref.s{stroke:#1f1f1f}
+.tri-ax{stroke:#1c1c1c;stroke-width:1}
+.tri-glow{fill:none;stroke:hsl(var(--th),85%,55%);stroke-width:10;opacity:.55}
+.tri-poly{fill:hsla(var(--th),80%,50%,.14);stroke:hsl(var(--th),90%,62%);stroke-width:2.2;stroke-linejoin:round}
+.tri-v circle{fill:#0b0b0b;stroke:#f2b544;stroke-width:2.5;filter:drop-shadow(0 0 6px #f2b544)}
+.tri-v text{fill:#f2b544;font:700 11px var(--sans);letter-spacing:.24em;text-anchor:middle}
+.tri-ev{fill:#fff;font:300 40px var(--sans);text-anchor:middle}
+.tri-evs{fill:hsl(var(--th),85%,62%);font:600 9px var(--sans);letter-spacing:.24em;text-anchor:middle;text-transform:uppercase}
+.tri-photo{position:relative;overflow:hidden;background:#000;aspect-ratio:3/2;box-shadow:0 0 0 1px #222,0 0 60px hsla(var(--th),80%,45%,.18)}
+.tri-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.tri-tag{position:absolute;left:12px;top:12px;font:600 .56rem/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:#111;background:#f2b544;padding:6px 8px}
+.tri-ref-l{position:absolute;left:12px;bottom:10px;font:500 .66rem/1.2 ui-monospace,Menlo,monospace;color:rgba(255,255,255,.8);text-shadow:0 1px 6px #000}
+.tri-knobs{margin-top:40px}
+.tri-chips{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:24px auto 0;max-width:760px}
+.tri-chips span{width:100%;text-align:center;font:600 .58rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#777;margin-bottom:4px}
+.tri-c{background:transparent;border:1px solid #333;color:#ccc;padding:11px 16px;font:600 .62rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:all .2s}
+.tri-c:hover{border-color:#f2b544;color:#f2b544}
+.tri-c.on{background:#f2b544;border-color:#f2b544;color:#111;box-shadow:0 0 18px rgba(242,181,68,.4)}
+.tri-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:60px auto 0;max-width:1100px}
+.tri-card{position:relative;border:1px solid #222;background:linear-gradient(180deg,#121212,#0b0b0b);padding:26px 22px 24px}
+.tri-card h3{margin:0 0 18px;font:400 1.05rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#fff}
+.tri-card p{color:#999;font-size:.88rem;line-height:1.7;margin:12px 0 0}
+.tri-card .tc-cap{color:#f2b544;font:500 .78rem/1.5 ui-monospace,Menlo,monospace;min-height:2.4em}
+.tc-n{position:absolute;right:20px;top:22px;font:600 .62rem/1 ui-monospace,Menlo,monospace;color:#444}
+.iris{width:120px;height:120px;display:block;margin:0 auto 10px;filter:drop-shadow(0 0 14px rgba(242,181,68,.25))}
+.iris-o{fill:none;stroke:#f2b544;stroke-width:2}
+.iris-b{fill:#1b1b1b}
+.iris-h{fill:#f2b544;opacity:.92}
+.iris-l{stroke:#3c3c3c;stroke-width:1.4;fill:none}
+.dof{width:100%;height:auto;display:block;margin-top:6px;background:linear-gradient(#20242a,#121212)}
+.d-m{fill:#3c4a56}.d-s{fill:#f2b544;opacity:.8}.d-p{fill:#f2b544}
+.mot{width:100%;height:auto;display:block;background:linear-gradient(#16181b,#0e0e0e)}
+.m-l{stroke:#333;stroke-width:1}
+.m-g circle{fill:#f2b544}
+.isodemo{position:relative;height:120px;background:linear-gradient(135deg,#3a2a12,#b07a2a 45%,#f2d39a 70%,#4a5f73);overflow:hidden}
+#isoNoise{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:overlay;opacity:.05}
+.tri-rule{max-width:720px;margin:70px auto 0;text-align:center}
+.tri-rule p{color:#bbb;line-height:1.8;margin:0 0 30px}
+@media (max-width:820px){.tri-stage{grid-template-columns:1fr}.tri-cards{grid-template-columns:1fr}.tri-svg{max-width:440px;margin:0 auto}}
 .local{text-align:center}
 .loc-text{max-width:680px;margin:18px auto 0;color:#444;line-height:1.8}
 .loc-list{list-style:none;padding:0;margin:34px auto 38px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:760px}
@@ -711,7 +809,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 <!-- ================= DATENSCHUTZ ================= -->
 <section class="page quiz" data-page="quiz" hidden>
   <div class="wrap">
-    <div class="phead"><h2 class="cap">Was hätte Alberto eingestellt?</h2><p class="sub">Dreh an den Rädern für Blende, Belichtungszeit und ISO. Dann siehst du, wie nah du an meinen Einstellungen warst.</p></div>
+    <div class="phead"><h2 class="cap">Was hätte Alberto eingestellt?</h2><p class="sub">Dreh an den Rädern für Blende, Belichtungszeit und ISO. Grün heißt: du bist nah dran. Rot heißt: falsche Richtung.</p></div>
     <div class="qz">
       <div class="qz-top"><span id="qzNr">Foto 1 / 5</span><span id="qzPts">0 Punkte</span></div>
       <div class="qz-view">
@@ -719,15 +817,87 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
         <canvas id="qzNoise" aria-hidden="true"></canvas>
         <div class="qz-ort" id="qzOrt"></div>
       </div>
+      <div class="qz-cam" id="qzCam"></div>
       <div class="qz-meter" aria-hidden="true"><span>−3</span><span>−2</span><span>−1</span><span class="z">0</span><span>+1</span><span>+2</span><span>+3</span><i id="qzNeedle"></i></div>
-      <p class="qz-hint" id="qzHint">Die Helligkeit des Fotos und der Belichtungsmesser zeigen dir, ob deine Kombination passt.</p>
+      <p class="qz-hint" id="qzHint">Die Helligkeit des Fotos und der Belichtungsmesser zeigen dir, ob deine Kombination passt. Ton an für das Klicken der Regler.</p>
       <div class="qz-knobs">
-        <div class="qz-k"><div class="knob" data-k="f" role="slider" tabindex="0" aria-label="Blende"><div class="ring"></div><div class="dial"><i></i></div></div><b class="kv" id="kv-f"></b><span class="kl">Blende</span></div>
-        <div class="qz-k"><div class="knob" data-k="t" role="slider" tabindex="0" aria-label="Belichtungszeit"><div class="ring"></div><div class="dial"><i></i></div></div><b class="kv" id="kv-t"></b><span class="kl">Zeit</span></div>
-        <div class="qz-k"><div class="knob" data-k="iso" role="slider" tabindex="0" aria-label="ISO"><div class="ring"></div><div class="dial"><i></i></div></div><b class="kv" id="kv-iso"></b><span class="kl">ISO</span></div>
+        <div class="qz-k"><div class="knob" data-k="f" role="slider" tabindex="0" aria-label="Blende"></div><b class="kv" id="kv-f"></b><span class="kl">Blende</span></div>
+        <div class="qz-k"><div class="knob" data-k="t" role="slider" tabindex="0" aria-label="Belichtungszeit"></div><b class="kv" id="kv-t"></b><span class="kl">Zeit</span></div>
+        <div class="qz-k"><div class="knob" data-k="iso" role="slider" tabindex="0" aria-label="ISO"></div><b class="kv" id="kv-iso"></b><span class="kl">ISO</span></div>
       </div>
       <div class="qz-res" id="qzRes" hidden></div>
       <div class="qz-act"><button class="btn" type="button" id="qzGo">Auslösen</button></div>
+    </div>
+  </div>
+  <div style="height:90px"></div>
+</section>
+
+<section class="page tri" data-page="dreieck" hidden>
+  <div class="wrap">
+    <div class="phead"><h2 class="cap">Das Belichtungsdreieck</h2><p class="sub">Blende, Belichtungszeit und ISO bestimmen gemeinsam, wie hell dein Foto wird. Dreh an den Reglern und sieh zu, wie sich das Dreieck verändert.</p></div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="triMbF" x="-15%" y="0" width="130%" height="100%"><feGaussianBlur id="triMb" stdDeviation="0 0"/></filter></svg>
+    <div class="tri-stage">
+      <svg class="tri-svg" viewBox="0 0 400 330" role="img" aria-label="Belichtungsdreieck">
+        <defs>
+          <filter id="triGlowF" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+          <radialGradient id="triBg" cx="50%" cy="60%" r="60%"><stop offset="0" stop-color="#f2b544" stop-opacity=".09"/><stop offset="1" stop-color="#f2b544" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="200" cy="205" r="170" fill="url(#triBg)"/>
+        <polygon class="tri-ref" points="200,55 70.1,280 329.9,280"/>
+        <polygon class="tri-ref s" points="200,135.4 139.7,239.8 260.3,239.8"/>
+        <path class="tri-ax" d="M200 205V55M200 205L70.1 280M200 205L329.9 280"/>
+        <polygon id="triGlow" class="tri-glow" filter="url(#triGlowF)"/>
+        <polygon id="triPoly" class="tri-poly"/>
+        <g class="tri-v"><circle r="9"/><text y="-20">BLENDE</text></g>
+        <g class="tri-v"><circle r="9"/><text y="30">ZEIT</text></g>
+        <g class="tri-v"><circle r="9"/><text y="30">ISO</text></g>
+        <text id="triEv" class="tri-ev" x="200" y="214">±0</text>
+        <text id="triEvS" class="tri-evs" x="200" y="236">perfekt belichtet</text>
+      </svg>
+      <div class="tri-photo">
+        <img id="triImg" src="galerie/florida-DSC9992.jpg" alt="Foto von Alberto Janev: Straße in Florida" decoding="async">
+        <canvas id="triNoise" aria-hidden="true"></canvas>
+        <span class="tri-tag">Ergebnis</span>
+        <span class="tri-ref-l">Albertos Einstellung: f/8 · 1/125 · ISO 100</span>
+      </div>
+    </div>
+    <div class="qz-knobs tri-knobs">
+      <div class="qz-k"><div class="knob" data-k="f" role="slider" tabindex="0" aria-label="Blende"></div><span class="kl">Blende</span></div>
+      <div class="qz-k"><div class="knob" data-k="t" role="slider" tabindex="0" aria-label="Belichtungszeit"></div><span class="kl">Zeit</span></div>
+      <div class="qz-k"><div class="knob" data-k="iso" role="slider" tabindex="0" aria-label="ISO"></div><span class="kl">ISO</span></div>
+    </div>
+    <div class="tri-chips">
+      <span>Gleiche Helligkeit, andere Wirkung:</span>
+      <button class="tri-c" type="button" data-v='[2.8,"1/1000",100]'>Porträt</button>
+      <button class="tri-c" type="button" data-v='[4,"1/1000",200]'>Sport</button>
+      <button class="tri-c on" type="button" data-v='[8,"1/125",100]'>Landschaft</button>
+      <button class="tri-c" type="button" data-v='[22,"1/15",100]'>Wasserfall</button>
+    </div>
+    <div class="tri-cards">
+      <div class="tri-card">
+        <span class="tc-n">01</span><h3>Blende</h3>
+        <svg class="iris" viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="irisClip"><circle cx="60" cy="60" r="54"/></clipPath></defs><circle cx="60" cy="60" r="56" class="iris-o"/><g clip-path="url(#irisClip)"><circle cx="60" cy="60" r="54" class="iris-b"/><polygon id="irisHole" class="iris-h"/><path id="irisLines" class="iris-l"/></g></svg>
+        <svg class="dof" viewBox="0 0 200 80" aria-hidden="true"><defs><filter id="dofF" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur id="dofBlur" stdDeviation="0"/></filter></defs><g filter="url(#dofF)"><path d="M0 62L38 22L66 48L98 10L140 52L168 28L200 54V80H0Z" class="d-m"/><circle cx="160" cy="18" r="8" class="d-s"/></g><path d="M92 80V58a8 8 0 0 1 16 0V80Z M100 46a7 7 0 1 0 .1 0Z" class="d-p"/></svg>
+        <p class="tc-cap" id="capF"></p>
+        <p>Die Blende ist die Öffnung im Objektiv. Eine kleine Zahl wie f/2 bedeutet eine große Öffnung: viel Licht und ein weicher, unscharfer Hintergrund. Eine große Zahl wie f/16 lässt wenig Licht durch, dafür ist alles scharf.</p>
+      </div>
+      <div class="tri-card">
+        <span class="tc-n">02</span><h3>Belichtungszeit</h3>
+        <svg class="mot" viewBox="0 0 200 120" aria-hidden="true"><path d="M10 92H190" class="m-l"/><g id="ghosts" class="m-g"></g></svg>
+        <p class="tc-cap" id="capT"></p>
+        <p>Die Zeit bestimmt, wie lange der Sensor Licht sammelt. Kurze Zeiten wie 1/1000 Sekunde frieren Bewegung ein. Lange Zeiten bringen mehr Licht und lassen Bewegung verwischen, etwa bei Wasser oder Lichtspuren.</p>
+      </div>
+      <div class="tri-card">
+        <span class="tc-n">03</span><h3>ISO</h3>
+        <div class="isodemo"><canvas id="isoNoise" aria-hidden="true"></canvas></div>
+        <p class="tc-cap" id="capI"></p>
+        <p>ISO ist die Lichtempfindlichkeit des Sensors. Höhere Werte machen das Foto heller, ohne Blende oder Zeit zu ändern. Der Preis dafür ist Bildrauschen. Deshalb gilt: so niedrig wie möglich, so hoch wie nötig.</p>
+      </div>
+    </div>
+    <div class="tri-rule">
+      <span class="intro">Die goldene Regel</span>
+      <p>Änderst du einen Wert, musst du einen anderen ausgleichen. Eine Stufe mehr Licht durch die Blende, eine Stufe weniger durch die Zeit, und die Helligkeit bleibt gleich. Probier es oben mit den Beispielen aus: Porträt, Sport, Landschaft und Wasserfall ergeben fast dieselbe Helligkeit, aber ganz andere Bilder.</p>
+      <a class="btn" href="#quiz">Jetzt im Quiz testen</a>
     </div>
   </div>
   <div style="height:90px"></div>
@@ -1198,88 +1368,226 @@ document.getElementById('copy').addEventListener('click',function(){
 route();
 }
 
-/* Quiz: Was hätte Alberto eingestellt? */
+/* ===== Drehregler (gemeinsam für Quiz und Belichtungsdreieck) ===== */
+var STOPS={
+  F:[1.4,1.6,1.8,2,2.2,2.5,2.8,3.2,3.5,4,4.5,5,5.6,6.3,7.1,8,9,10,11,13,14,16,18,20,22],
+  T:['30"','15"','8"','4"','2"','1"','1/2','1/4','1/8','1/15','1/30','1/60','1/125','1/250','1/500','1/1000','1/2000','1/4000'],
+  TS:[30,15,8,4,2,1,1/2,1/4,1/8,1/15,1/30,1/60,1/125,1/250,1/500,1/1000,1/2000,1/4000],
+  ISO:[100,125,160,200,250,320,400,500,640,800,1000,1250,1600,2000,2500,3200,4000,5000,6400],
+  LAB:{f:[1.4,2.8,5.6,11,22],t:['30"','4"','1/2','1/15','1/125','1/1000'],iso:[100,200,400,800,1600,3200,6400]},
+  PER:{f:3,t:1,iso:3}
+};
+function EV(f,t,iso){return Math.log(f*f/t)/Math.LN2-Math.log(iso/100)/Math.LN2}
+var AC=null,lastTick=0;
+function tick(hi){
+  try{
+    if(!AC){var C=window.AudioContext||window.webkitAudioContext;if(!C)return;AC=new C()}
+    if(AC.state==='suspended')AC.resume();
+    var now=AC.currentTime;if(now-lastTick<.025)return;lastTick=now;
+    var len=Math.floor(AC.sampleRate*.03),buf=AC.createBuffer(1,len,AC.sampleRate),d=buf.getChannelData(0);
+    for(var i=0;i<len;i++){d[i]=(Math.random()*2-1)*Math.pow(1-i/len,6)}
+    var src=AC.createBufferSource();src.buffer=buf;
+    var bp=AC.createBiquadFilter();bp.type='bandpass';bp.frequency.value=hi?5200:3400;bp.Q.value=3.5;
+    var g=AC.createGain();g.gain.value=.9;
+    var o=AC.createOscillator();o.type='square';o.frequency.value=hi?1900:1400;
+    var og=AC.createGain();og.gain.setValueAtTime(.06,now);og.gain.exponentialRampToValueAtTime(.0001,now+.018);
+    src.connect(bp);bp.connect(g);g.connect(AC.destination);o.connect(og);og.connect(AC.destination);
+    src.start(now);o.start(now);o.stop(now+.02);
+  }catch(e){}
+}
+function makeKnob(el,k,i0,onChange){
+  var list=k==='f'?STOPS.F:k==='t'?STOPS.T:STOPS.ISO,n=list.length,st={i:i0,locked:false};
+  el.innerHTML='<div class="arc"></div><div class="ring"></div><div class="halo"></div><div class="dial"><div class="cap"></div><i></i></div>';
+  var ring=el.querySelector('.ring');
+  for(var j=0;j<n;j++){
+    var a=(-135+j/(n-1)*270)*Math.PI/180,big=STOPS.LAB[k].indexOf(list[j])>=0,m=document.createElement('b');
+    m.className=big?'big':'dot';m.dataset.i=j;if(big)m.textContent=list[j];
+    var r=big?42:33;m.style.left=(50+Math.sin(a)*r)+'%';m.style.top=(50-Math.cos(a)*r)+'%';ring.appendChild(m);
+  }
+  function draw(){
+    el.querySelector('.dial').style.transform='rotate('+(-135+st.i/(n-1)*270)+'deg)';
+    el.style.setProperty('--p',(st.i/(n-1)).toFixed(4));
+    el.setAttribute('aria-valuenow',st.i);el.setAttribute('aria-valuemin',0);el.setAttribute('aria-valuemax',n-1);
+    el.setAttribute('aria-valuetext',(k==='f'?'f/':k==='iso'?'ISO ':'')+list[st.i]);
+    [].forEach.call(ring.children,function(m){m.classList.toggle('on',+m.dataset.i===st.i)});
+  }
+  function set(i,quiet){i=Math.max(0,Math.min(n-1,i));if(i===st.i||st.locked)return;var old=st.i;st.i=i;draw();if(!quiet){tick(i>old);if(navigator.vibrate)navigator.vibrate(3)}onChange&&onChange(i,old)}
+  var drag=false,acc=0,lastA=null;
+  function ang(e){var r=el.getBoundingClientRect();return Math.atan2(e.clientX-r.left-r.width/2,-(e.clientY-r.top-r.height/2))*180/Math.PI}
+  el.addEventListener('pointerdown',function(e){drag=true;lastA=ang(e);acc=0;try{el.setPointerCapture(e.pointerId)}catch(_){}e.preventDefault();el.classList.add('grab')});
+  el.addEventListener('pointermove',function(e){
+    if(!drag)return;var a=ang(e),d=a-lastA;if(d>180)d-=360;if(d<-180)d+=360;lastA=a;acc+=d;
+    var stepDeg=Math.max(9,270/(n-1));
+    while(acc>=stepDeg){acc-=stepDeg;set(st.i+1)}while(acc<=-stepDeg){acc+=stepDeg;set(st.i-1)}
+  });
+  function up(){drag=false;el.classList.remove('grab')}
+  el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);
+  el.addEventListener('wheel',function(e){e.preventDefault();set(st.i+(e.deltaY<0?1:-1))},{passive:false});
+  el.addEventListener('keydown',function(e){var d={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1}[e.key];if(d){e.preventDefault();set(st.i+d)}});
+  draw();
+  return{get:function(){return st.i},val:function(){return list[st.i]},set:function(i){st.i=Math.max(0,Math.min(n-1,i));draw()},lock:function(b){st.locked=b},
+    glow:function(h,s){el.style.setProperty('--gh',h);el.style.setProperty('--gs',s==null?'90%':s)}};
+}
+
+/* ===== Klicki: kleine Kamera-Figur im Quiz ===== */
+var KLICKI=(function(){
+var w=document.createElement('div');w.className='klicki';w.hidden=true;w.setAttribute('aria-live','polite');
+w.innerHTML='<div class="kb" role="status"></div><button class="kf" type="button" aria-label="Moosi, der kleine Waldfotograf">'+
+'<svg viewBox="0 0 90 110" aria-hidden="true"><g class="lg l1"><path d="M36 84v12" class="leg"/><path d="M27 99q0-6 9-6t9 5q0 4-9 4t-9-3z" class="sh"/></g><g class="lg l2"><path d="M54 84v12" class="leg"/><path d="M45 98q0-5 9-5t9 6q0 3-9 3t-9-4z" class="sh"/></g><g class="bd"><g class="a2"><path class="ar" d="M63 66q9-2 12-12"/><path d="M73 55q-1-6 3-7 1 3 0 5 3-3 5-1-2 2-4 4 3 0 3 2-3 1-5 1q-1 0-2-4z" class="sk"/></g><ellipse cx="45" cy="72" rx="19" ry="17" class="fur"/><path d="M28 70q-2-8 4-12M62 70q2-8-4-12M33 86q-3-4-2-8M57 86q3-4 2-8" class="tuft"/><path d="M45 60q13 6 10 20-3 8-10 9-7-1-10-9-3-14 10-20z" class="leaf"/><path d="M45 61v27M45 70l-6-4M45 70l6-4M45 77l-6-4M45 77l6-4" class="vein"/><path d="M27 72q18 7 36 0" class="rope"/><path d="M50 75l3 9M50 75l-1 9" class="rope"/><path class="ar a1" d="M29 64q-8 6-9 15"/><rect x="11" y="77" width="15" height="11" rx="2.5" class="cam"/><circle cx="18.5" cy="82.5" r="3.2" class="caml"/><rect x="13" y="75" width="4" height="3" rx="1" class="cam"/><circle cx="21" cy="80" r="3.4" class="sk"/><path d="M27 37q-17-9-24-4 6 10 22 13z" class="ear"/><path d="M24 39q-10-4-15-2 5 6 14 8z" class="earin"/><path d="M63 37q17-9 24-4-6 10-22 13z" class="ear"/><path d="M66 39q10-4 15-2-5 6-14 8z" class="earin"/><path d="M3 33q-3-3-1-6M87 33q3-3 1-6" class="tuft"/><ellipse cx="45" cy="40" rx="19" ry="17" class="sk"/><circle cx="35" cy="47" r="4" class="ck"/><circle cx="55" cy="47" r="4" class="ck"/><ellipse cx="38" cy="39" rx="5" ry="5.6" fill="#fff"/><ellipse cx="52" cy="39" rx="5" ry="5.6" fill="#fff"/><g class="pu"><circle cx="38.6" cy="40" r="3" fill="#2b1d12"/><circle cx="52.6" cy="40" r="3" fill="#2b1d12"/><circle cx="39.6" cy="38.8" r="1.1" fill="#fff"/><circle cx="53.6" cy="38.8" r="1.1" fill="#fff"/></g><path d="M33 32q4-2 7 0M50 32q3-2 7 0" class="brow"/><ellipse cx="45" cy="45" rx="3" ry="2.4" class="nose"/><path d="M38 50q7 6 14 0" class="mo"/><rect x="43.6" y="51.6" width="2.6" height="2.6" rx=".6" fill="#fff"/><path d="M24 32q1-17 21-18 20 1 21 18q-21-6-42 0z" class="hat"/><path d="M20 33q25-9 50 0-4 4-8 2-17-5-34 0-4 2-8-2z" class="brim"/><path d="M28 21l-9-6M19 15l-1-4M19 15l-4 1M60 17l6-9M66 8l4-1M64 12l3 1" class="twig"/><path d="M33 22q6-4 12-3" class="hatl"/></g></svg>'+'</button>';
+document.body.appendChild(w);
+var bub=w.querySelector('.kb'),fig=w.querySelector('.kf'),timer=null,seen=false,lastWrong=0;
+function place(){if(w.hidden||!bub.classList.contains('on'))return;var r=fig.getBoundingClientRect(),bw=bub.offsetWidth,cx=r.left+r.width/2,x=Math.max(8,Math.min(innerWidth-8-bw,cx-bw*.6));bub.style.left=(x-r.left)+'px';bub.style.setProperty('--tx',(cx-x-8)+'px');requestAnimationFrame(place)}
+function say(t,ms){clearTimeout(timer);bub.textContent=t;var was=bub.classList.contains('on');bub.classList.add('on');if(!was)requestAnimationFrame(place);timer=setTimeout(function(){bub.classList.remove('on')},ms||4200)}
+function hop(){w.classList.remove('hop');void w.offsetWidth;w.classList.add('hop')}
+var FUN=['Hihi, das kitzelt!','Pssst… Blende 8 ist fast nie falsch.','Im Wald ist es dunkel. Ich brauche immer viel ISO!','Mein Hut ist ein Blatt. Schick, oder?','Ich hab meine Kamera unter einem Pilz gefunden!'];
+fig.addEventListener('click',function(){hop();say(FUN[Math.random()*FUN.length|0],3200)});
+function show(on){
+  if(!on){w.hidden=true;w.classList.remove('walk','park');clearTimeout(timer);bub.classList.remove('on');return}
+  w.hidden=false;
+  if(seen||RM){w.classList.add('park');if(!seen){seen=true;say('Hallo, ich bin Moosi aus dem Wald! Was hätte Alberto eingestellt?',5000)}return}
+  seen=true;w.classList.remove('park');w.classList.add('walk');
+  setTimeout(function(){say('Hallo, ich bin Moosi aus dem Wald!',2200)},1600);
+  setTimeout(function(){say('Wie würdest du dieses Foto einstellen?',2600)},3900);
+  setTimeout(function(){w.classList.remove('walk');w.classList.add('park');hop();say('Und was hätte Alberto eingestellt? Dreh an den Rädern!',5200)},6600);
+}
+function chk(){show((location.hash||'').slice(1)==='quiz')}
+addEventListener('hashchange',chk);setTimeout(chk,60);
+return{
+  say:function(t,ms){if(!w.hidden)say(t,ms)},hop:function(){if(!w.hidden)hop()},
+  wrong:function(){var n=Date.now();if(w.hidden||n-lastWrong<7000||!w.classList.contains('park'))return;lastWrong=n;say(['Hmm, falsche Richtung!','Kalt, kälter… eiskalt!','Andersrum drehen!'][Math.random()*3|0],2200)}
+};
+})();
+
+/* ===== Quiz: Was hätte Alberto eingestellt? ===== */
 (function(){
 var sec=document.querySelector('[data-page="quiz"]');if(!sec)return;
-var F=[1.4,1.6,1.8,2,2.2,2.5,2.8,3.2,3.5,4,4.5,5,5.6,6.3,7.1,8,9,10,11,13,14,16,18,20,22],
-    T=['30"','15"','8"','4"','2"','1"','1/2','1/4','1/8','1/15','1/30','1/60','1/125','1/250','1/500','1/1000','1/2000','1/4000'],
-    TS=[30,15,8,4,2,1,1/2,1/4,1/8,1/15,1/30,1/60,1/125,1/250,1/500,1/1000,1/2000,1/4000],
-    ISO=[100,125,160,200,250,320,400,500,640,800,1000,1250,1600,2000,2500,3200,4000,5000,6400],
-    LAB={f:[1.4,2.8,5.6,11,22],t:['30"','4"','1/2','1/15','1/125','1/1000'],iso:[100,200,400,800,1600,3200,6400]},
-    PER={f:3,t:1,iso:3};
+var F=STOPS.F,T=STOPS.T,TS=STOPS.TS,ISO=STOPS.ISO;
 var Q=[
- {bild:'galerie/austria-DSC4676HDR.jpg',ort:'Bergsee · Österreich',f:8,t:'1/250',iso:100,tipp:'Für Landschaften ist Blende 8 der Klassiker: von vorne bis hinten scharf. Bei so viel Licht reicht ISO 100 für die beste Bildqualität, und 1/250 Sekunde geht locker aus der Hand.'},
- {bild:'galerie/austria-DSC4682.jpg',ort:'Waldsee · Österreich',f:3.5,t:'1/500',iso:100,tipp:'Das Foto wirkt dunkel und ruhig, aber draußen war es hell. Mit offener Blende und 1/500 Sekunde bleibt ISO 100 möglich und die Schatten im Wald bleiben schön tief.'},
- {bild:'galerie/florida-DSC0022.jpg',ort:'Wandbild · Florida',f:2,t:'1/60',iso:3200,tipp:'Abends gibt es kaum Licht. Blende 2 holt so viel Licht wie möglich herein, ISO 3200 hilft nach, und 1/60 Sekunde ist gerade noch kurz genug, um aus der Hand nicht zu verwackeln.'},
- {bild:'galerie/new-york-DSC0514.jpg',ort:'Manhattan von oben · New York',f:11,t:'1/250',iso:125,tipp:'Von oben soll die ganze Stadt scharf sein, deshalb Blende 11. Das helle Tageslicht erlaubt trotzdem eine kurze Zeit und eine niedrige ISO.'},
- {bild:'galerie/florida-DSC9992.jpg',ort:'Straße · Florida',f:8,t:'1/125',iso:100,tipp:'Pralle Sonne in Florida: Blende 8, 1/125 Sekunde und ISO 100 sind fast schon das Lehrbuch. Die Zeit reicht, um den Skater scharf einzufangen.'}
+ {bild:'galerie/austria-DSC4676HDR.jpg',ort:'Bergsee · Österreich',cam:'Sony a6000',obj:'Sony FE 85 mm F1.8',mm:'85 mm',f:8,t:'1/250',iso:100,tipp:'Für Landschaften ist Blende 8 der Klassiker: von vorne bis hinten scharf. Bei so viel Licht reicht ISO 100 für die beste Bildqualität, und 1/250 Sekunde geht locker aus der Hand.'},
+ {bild:'galerie/austria-DSC4682.jpg',ort:'Waldsee · Österreich',cam:'Sony a6000',obj:'Sony FE 85 mm F1.8',mm:'85 mm',f:3.5,t:'1/500',iso:100,tipp:'Das Foto wirkt dunkel und ruhig, aber draußen war es hell. Mit offener Blende und 1/500 Sekunde bleibt ISO 100 möglich und die Schatten im Wald bleiben schön tief.'},
+ {bild:'galerie/florida-DSC0022.jpg',ort:'Wandbild · Florida',cam:'Sony a6000',obj:'Sony FE 50 mm F1.8',mm:'50 mm',f:2,t:'1/60',iso:3200,tipp:'Abends gibt es kaum Licht. Blende 2 holt so viel Licht wie möglich herein, ISO 3200 hilft nach, und 1/60 Sekunde ist gerade noch kurz genug, um aus der Hand nicht zu verwackeln.'},
+ {bild:'galerie/new-york-DSC0514.jpg',ort:'Manhattan von oben · New York',cam:'Sony a6000',obj:'Sony E PZ 16–50 mm F3.5–5.6 OSS',mm:'50 mm',f:11,t:'1/250',iso:125,tipp:'Von oben soll die ganze Stadt scharf sein, deshalb Blende 11. Das helle Tageslicht erlaubt trotzdem eine kurze Zeit und eine niedrige ISO.'},
+ {bild:'galerie/florida-DSC9992.jpg',ort:'Straße · Florida',cam:'Sony a6000',obj:'Sony E PZ 16–50 mm F3.5–5.6 OSS',mm:'16 mm',f:8,t:'1/125',iso:100,tipp:'Pralle Sonne in Florida: Blende 8, 1/125 Sekunde und ISO 100 sind fast schon das Lehrbuch. Die Zeit reicht, um den Skater scharf einzufangen.'}
 ];
-var img=document.getElementById('qzImg'),cv=document.getElementById('qzNoise'),ort=document.getElementById('qzOrt'),
+var img=document.getElementById('qzImg'),cv=document.getElementById('qzNoise'),ort=document.getElementById('qzOrt'),cam=document.getElementById('qzCam'),
     nr=document.getElementById('qzNr'),ptsEl=document.getElementById('qzPts'),needle=document.getElementById('qzNeedle'),
     res=document.getElementById('qzRes'),go=document.getElementById('qzGo'),hint=document.getElementById('qzHint');
-var K={f:{list:F,lab:function(v){return 'f/'+v},i:15},t:{list:T,lab:function(v){return v},i:12},iso:{list:ISO,lab:function(v){return 'ISO '+v},i:6}};
-var q=0,pts=0,done=false,finished=false;
-function ev(f,t,iso){return Math.log(f*f/t)/Math.LN2-Math.log(iso/100)/Math.LN2}
-function cur(){return{f:F[K.f.i],t:TS[K.t.i],iso:ISO[K.iso.i]}}
-function target(){var x=Q[q];return{f:x.f,t:TS[T.indexOf(x.t)],iso:x.iso}}
+var START={f:15,t:12,iso:6},q=0,pts=0,done=false,finished=false,touched={};
+function tgtIdx(k){var x=Q[q];return k==='f'?F.indexOf(x.f):k==='t'?T.indexOf(x.t):ISO.indexOf(x.iso)}
+function dist(k){return Math.abs(KN[k].get()-tgtIdx(k))/STOPS.PER[k]}
+var KN={};
+['f','t','iso'].forEach(function(k){
+  var el=sec.querySelector('.knob[data-k="'+k+'"]');
+  KN[k]=makeKnob(el,k,START[k],function(i,old){
+    if(done)return;touched[k]=true;
+    var before=Math.abs(old-tgtIdx(k)),after=Math.abs(i-tgtIdx(k));
+    if(after>before){el.classList.remove('wrong');void el.offsetWidth;el.classList.add('wrong');KLICKI.wrong()}else if(after===0){KLICKI.hop()}
+    update();
+  });
+});
 (function(){var c=cv.getContext('2d');cv.width=360;cv.height=240;var d=c.createImageData(360,240);for(var i=0;i<d.data.length;i+=4){var v=Math.random()*255|0;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}c.putImageData(d,0,0)})();
 function update(){
-  var c=cur(),g=target(),diff=ev(g.f,g.t,g.iso)-ev(c.f,c.t,c.iso);
+  var x=Q[q],c={f:F[KN.f.get()],t:TS[KN.t.get()],iso:ISO[KN.iso.get()]};
+  var diff=EV(x.f,TS[T.indexOf(x.t)],x.iso)-EV(c.f,c.t,c.iso);
   var b=Math.max(.06,Math.min(4,Math.pow(2,diff*.55)));
   img.style.filter='brightness('+b.toFixed(3)+')'+(diff>1.5?' contrast('+(1-Math.min(.35,(diff-1.5)*.12)).toFixed(2)+')':'');
   cv.style.opacity=Math.min(.55,Math.max(0,(Math.log(c.iso/100)/Math.LN2-1)*.09)).toFixed(2);
   var p=Math.max(-3,Math.min(3,diff));needle.style.left=(50+p/3*50)+'%';
+  needle.style.setProperty('--nh',Math.round(Math.max(0,1-Math.abs(diff)/3)*120));
   ['f','t','iso'].forEach(function(k){
-    var o=K[k],el=sec.querySelector('.knob[data-k="'+k+'"]'),n=o.list.length;
-    el.querySelector('.dial').style.transform='rotate('+(-135+o.i/(n-1)*270)+'deg)';
-    document.getElementById('kv-'+k).textContent=o.lab(o.list[o.i]);
-    el.setAttribute('aria-valuetext',o.lab(o.list[o.i]));
-    [].forEach.call(el.querySelectorAll('.ring b'),function(m){m.classList.toggle('on',+m.dataset.i===o.i)});
-  });
-}
-function build(){
-  ['f','t','iso'].forEach(function(k){
-    var o=K[k],el=sec.querySelector('.knob[data-k="'+k+'"]'),ring=el.querySelector('.ring'),n=o.list.length;
-    for(var i=0;i<n;i++){if(LAB[k].indexOf(o.list[i])<0)continue;var a=(-135+i/(n-1)*270)*Math.PI/180,m=document.createElement('b');m.dataset.i=i;m.textContent=o.list[i];m.style.left=(50+Math.sin(a)*40)+'%';m.style.top=(50-Math.cos(a)*40)+'%';ring.appendChild(m)}
-    function set(i){i=Math.max(0,Math.min(n-1,i));if(i!==o.i&&!done){o.i=i;if(navigator.vibrate)navigator.vibrate(3);update()}}
-    var drag=false;
-    function fromPt(e){var r=el.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2,a=Math.atan2(x,-y)*180/Math.PI;if(a<-160||a>160)return;a=Math.max(-135,Math.min(135,a));set(Math.round((a+135)/270*(n-1)))}
-    el.addEventListener('pointerdown',function(e){drag=true;try{el.setPointerCapture(e.pointerId)}catch(_){}fromPt(e);e.preventDefault()});
-    el.addEventListener('pointermove',function(e){if(drag)fromPt(e)});
-    el.addEventListener('pointerup',function(){drag=false});el.addEventListener('pointercancel',function(){drag=false});
-    el.addEventListener('wheel',function(e){e.preventDefault();set(o.i+(e.deltaY<0?1:-1))},{passive:false});
-    el.addEventListener('keydown',function(e){var d={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1}[e.key];if(d){e.preventDefault();set(o.i+d)}});
+    var lab=(k==='f'?'f/':k==='iso'?'ISO ':'')+KN[k].val(),v=document.getElementById('kv-'+k);v.textContent=lab;
+    if(done){KN[k].glow(120);v.style.color=''}
+    else if(!touched[k]){KN[k].glow(42);v.style.color=''}
+    else{var h=Math.round(Math.max(0,1-dist(k)/3)*120);KN[k].glow(h);v.style.color='hsl('+h+',85%,62%)'}
   });
 }
 function load(){
-  var x=Q[q];done=false;finished=false;img.src=x.bild;img.alt='Foto von Alberto Janev: '+x.ort;ort.textContent=x.ort;
+  var x=Q[q];done=false;finished=false;touched={};img.src=x.bild;img.alt='Foto von Alberto Janev: '+x.ort;ort.textContent=x.ort;
+  cam.innerHTML='<span><em>Kamera</em>'+x.cam+'</span><span><em>Objektiv</em>'+x.obj+'</span><span><em>Brennweite</em>'+x.mm+'</span>';
   nr.textContent='Foto '+(q+1)+' / '+Q.length;ptsEl.textContent=pts+' Punkte';
-  K.f.i=15;K.t.i=12;K.iso.i=6;res.hidden=true;res.className='qz-res';hint.hidden=false;go.textContent='Auslösen';update();
+  ['f','t','iso'].forEach(function(k){KN[k].lock(false);KN[k].set(START[k])});
+  res.hidden=true;res.className='qz-res';hint.hidden=false;go.textContent='Auslösen';update();
 }
 function score(){
-  var x=Q[q],dF=Math.abs(K.f.i-F.indexOf(x.f))/PER.f,dT=Math.abs(K.t.i-T.indexOf(x.t))/PER.t,dI=Math.abs(K.iso.i-ISO.indexOf(x.iso))/PER.iso;
-  var c=cur(),g=target(),dEv=Math.abs(ev(g.f,g.t,g.iso)-ev(c.f,c.t,c.iso));
+  var x=Q[q],c={f:F[KN.f.get()],t:TS[KN.t.get()],iso:ISO[KN.iso.get()]};
+  var dEv=Math.abs(EV(x.f,TS[T.indexOf(x.t)],x.iso)-EV(c.f,c.t,c.iso));
   function p(d){return Math.max(0,100-d*30)}
-  var s=Math.round(p(dF)*.25+p(dT)*.25+p(dI)*.2+Math.max(0,100-dEv*35)*.3);
+  var s=Math.round(p(dist('f'))*.25+p(dist('t'))*.25+p(dist('iso'))*.2+Math.max(0,100-dEv*35)*.3);
   pts+=s;ptsEl.textContent=pts+' Punkte';hint.hidden=true;
   var v=s>=90?'Volltreffer!':s>=70?'Sehr nah dran!':s>=45?'Gar nicht schlecht.':'Da geht noch was.';
   res.innerHTML='<div class="big">'+s+' / 100</div><p class="v">'+v+'</p><table><tr><th></th><th>Du</th><th>Alberto</th></tr>'+
-   '<tr><td>Blende</td><td>f/'+F[K.f.i]+'</td><td class="a">f/'+x.f+'</td></tr><tr><td>Zeit</td><td>'+T[K.t.i]+'</td><td class="a">'+x.t+'</td></tr><tr><td>ISO</td><td>'+ISO[K.iso.i]+'</td><td class="a">'+x.iso+'</td></tr></table><p>'+x.tipp+'</p>';
-  res.hidden=false;
-  K.f.i=F.indexOf(x.f);K.t.i=T.indexOf(x.t);K.iso.i=ISO.indexOf(x.iso);update();done=true;
+   '<tr><td>Blende</td><td>f/'+c.f+'</td><td class="a">f/'+x.f+'</td></tr><tr><td>Zeit</td><td>'+T[KN.t.get()]+'</td><td class="a">'+x.t+'</td></tr><tr><td>ISO</td><td>'+c.iso+'</td><td class="a">'+x.iso+'</td></tr></table><p>'+x.tipp+'</p>';
+  res.hidden=false;done=true;KLICKI.hop();KLICKI.say(s>=90?'Volltreffer! Du denkst wie Alberto!':s>=70?'Wow, richtig nah dran!':s>=45?'Nicht schlecht! Schau dir Albertos Werte an.':'Uff! Aber keine Sorge, Übung macht den Profi.',3800);
+  KN.f.set(F.indexOf(x.f));KN.t.set(T.indexOf(x.t));KN.iso.set(ISO.indexOf(x.iso));
+  ['f','t','iso'].forEach(function(k){KN[k].lock(true)});update();
   go.textContent=q<Q.length-1?'Nächstes Foto':'Ergebnis';
 }
 function end(){
   var max=Q.length*100,v=pts>=max*.85?'Du denkst wie ein Profi.':pts>=max*.6?'Starke Leistung, du hast ein gutes Gefühl für Licht.':'Jedes Foto ist eine Entscheidung. Übung macht den Unterschied.';
-  res.className='qz-res qz-end';res.innerHTML='<div class="big">'+pts+' / '+max+'</div><p class="v">'+v+'</p><p>Mehr über Fotografie und Bildbearbeitung zeige ich auf meinem <a href="#youtube">YouTube-Kanal</a>.</p>';
-  res.hidden=false;go.textContent='Nochmal spielen';finished=true;
+  res.className='qz-res qz-end';res.innerHTML='<div class="big">'+pts+' / '+max+'</div><p class="v">'+v+'</p><p>Wie Blende, Zeit und ISO zusammenhängen, siehst du beim <a href="#dreieck">Belichtungsdreieck</a>. Mehr zeige ich auf meinem <a href="#youtube">YouTube-Kanal</a>.</p>';
+  res.hidden=false;go.textContent='Nochmal spielen';finished=true;KLICKI.hop();KLICKI.say('Geschafft! '+pts+' Punkte. Nochmal?',5000);
 }
 go.addEventListener('click',function(){
   if(finished){q=0;pts=0;load();sec.querySelector('.qz').scrollIntoView({behavior:RM?'auto':'smooth'});return}
   if(!done){score();res.scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'});return}
-  if(q<Q.length-1){q++;load();sec.querySelector('.qz').scrollIntoView({behavior:RM?'auto':'smooth'})}else end();
+  if(q<Q.length-1){q++;load();KLICKI.say(['Und dieses hier? Wie würdest du es einstellen?','Neues Foto! Was hätte Alberto gewählt?','Schau aufs Licht. Hell oder dunkel?','Na, was meinst du diesmal?'][q%4],3400);sec.querySelector('.qz').scrollIntoView({behavior:RM?'auto':'smooth'})}else end();
 });
-build();load();
+load();
+})();
+
+/* ===== Belichtungsdreieck ===== */
+(function(){
+var sec=document.querySelector('[data-page="dreieck"]');if(!sec)return;
+var F=STOPS.F,TS=STOPS.TS,T=STOPS.T,ISO=STOPS.ISO,REF=EV(8,1/125,100);
+var poly=document.getElementById('triPoly'),polyG=document.getElementById('triGlow'),evT=document.getElementById('triEv'),evS=document.getElementById('triEvS'),
+    img=document.getElementById('triImg'),mb=document.getElementById('triMb'),nz=document.getElementById('triNoise'),
+    irisHole=document.getElementById('irisHole'),irisLines=document.getElementById('irisLines'),dof=document.getElementById('dofBlur'),ghosts=document.getElementById('ghosts'),
+    nzs=document.getElementById('isoNoise'),cF=document.getElementById('capF'),cT=document.getElementById('capT'),cI=document.getElementById('capI');
+var C={x:200,y:205},DIR=[[0,-1],[-.866,.5],[.866,.5]],VX=[].slice.call(sec.querySelectorAll('.tri-v')),cur=[0,0,0],goal=[0,0,0],raf=null;
+var KN={};
+function c01(k){var i=KN[k].get();return k==='f'?1-i/(F.length-1):k==='t'?1-i/(TS.length-1):i/(ISO.length-1)}
+function pts(arr){return arr.map(function(r,j){return(C.x+DIR[j][0]*r).toFixed(1)+','+(C.y+DIR[j][1]*r).toFixed(1)}).join(' ')}
+function anim(){
+  var moving=false;for(var j=0;j<3;j++){var d=goal[j]-cur[j];if(Math.abs(d)>.3){cur[j]+=d*.22;moving=true}else cur[j]=goal[j]}
+  var p=pts(cur);poly.setAttribute('points',p);polyG.setAttribute('points',p);
+  VX.forEach(function(v,j){v.setAttribute('transform','translate('+(C.x+DIR[j][0]*cur[j]).toFixed(1)+','+(C.y+DIR[j][1]*cur[j]).toFixed(1)+')')});
+  raf=moving?requestAnimationFrame(anim):null;
+}
+[].forEach.call(sec.querySelectorAll('.tri-c'),function(c){c.addEventListener('click',function(){
+  var v=JSON.parse(c.dataset.v);KN.f.set(F.indexOf(v[0]));KN.t.set(T.indexOf(v[1]));KN.iso.set(ISO.indexOf(v[2]));tick(true);update();
+  [].forEach.call(sec.querySelectorAll('.tri-c'),function(b){b.classList.toggle('on',b===c)});
+})});
+(function(){[nz,nzs].forEach(function(cv){var c=cv.getContext('2d');cv.width=300;cv.height=200;var d=c.createImageData(300,200);for(var i=0;i<d.data.length;i+=4){var v=Math.random()*255|0;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}c.putImageData(d,0,0)})})();
+function update(){
+  var f=F[KN.f.get()],t=TS[KN.t.get()],iso=ISO[KN.iso.get()],diff=REF-EV(f,t,iso);
+  goal=['f','t','iso'].map(function(k){return 46+104*c01(k)});if(!raf)raf=requestAnimationFrame(anim);
+  var h=Math.round(Math.max(0,1-Math.abs(diff)/3)*120);
+  sec.style.setProperty('--th',h);
+  evT.textContent=(diff>0?'+':diff<0?'−':'±')+Math.abs(diff).toFixed(1).replace('.',',');
+  evS.textContent=Math.abs(diff)<.4?'perfekt belichtet':diff>0?'zu hell':'zu dunkel';
+  img.style.filter='url(#triMbF) brightness('+Math.max(.05,Math.min(4,Math.pow(2,diff*.6))).toFixed(3)+')';
+  mb.setAttribute('stdDeviation',(t>1/60?Math.min(14,Math.log(t*60)/Math.LN2*2.6+1):0).toFixed(1)+' 0');
+  var no=Math.min(.6,Math.max(0,(Math.log(iso/100)/Math.LN2-.5)*.1));nz.style.opacity=no.toFixed(2);nzs.style.opacity=(no*1.4+.02).toFixed(2);
+  /* Blende: Irisblende und Schärfentiefe */
+  var open=1-KN.f.get()/(F.length-1);
+  var r=6+40*open,rot=open*40,hp=[],ln='';
+  for(var j=0;j<6;j++){var a=(rot+j*60)*Math.PI/180,x=60+Math.cos(a)*r,y=60+Math.sin(a)*r;hp.push(x.toFixed(1)+','+y.toFixed(1));
+    var a2=a+Math.PI/2,L=60;ln+='M'+x.toFixed(1)+' '+y.toFixed(1)+'L'+(x+Math.cos(a2)*L).toFixed(1)+' '+(y+Math.sin(a2)*L).toFixed(1)}
+  irisHole.setAttribute('points',hp.join(' '));irisLines.setAttribute('d',ln);
+  dof.setAttribute('stdDeviation',(open*open*6).toFixed(2));
+  cF.textContent='f/'+f+(f<=2.8?': viel Licht, Hintergrund weich und unscharf':f<=8?': ausgewogen, das Motiv bleibt scharf':': wenig Licht, alles von vorne bis hinten scharf');
+  /* Zeit: Bewegung */
+  var n=t>=1/15?9:t>=1/60?6:t>=1/250?3:1,sp=t>=1/15?16:t>=1/60?10:6;
+  ghosts.innerHTML='';for(var j=n-1;j>=0;j--){var c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',150-j*sp);c.setAttribute('cy',60);c.setAttribute('r',16);c.setAttribute('opacity',(j===0?1:.5*(1-j/n)).toFixed(2));ghosts.appendChild(c)}
+  cT.textContent=T[KN.t.get()]+(t<=1/500?': Bewegung eingefroren':t<=1/60?': aus der Hand scharf':t<1?': Bewegung verwischt, ruhige Hand nötig':': Stativ nötig, Wasser wird seidig');
+  cI.textContent='ISO '+iso+(iso<=200?': sauber und rauscharm':iso<=1600?': etwas Korn, meist kein Problem':': deutliches Bildrauschen');
+}
+['f','t','iso'].forEach(function(k){
+  var el=sec.querySelector('.knob[data-k="'+k+'"]');
+  KN[k]=makeKnob(el,k,k==='f'?15:k==='t'?12:0,function(){[].forEach.call(sec.querySelectorAll('.tri-c'),function(b){b.classList.remove('on')});update()});
+  KN[k].glow(42);
+});
+cur=['f','t','iso'].map(function(k){return 46+104*c01(k)});update();
 })();
 </script>
 </body></html>
