@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Vzi3XKWRHWmjHkwBe2vy+cwHN3Hxd8rwTckpkcqkU/4='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-A/kWTrumyWMGoRfHcAE23ASYcCIfLZPHhoEdwAJN+80='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Alberto Janev · Fotografie-Mentor, Skylum Partner und Luminar-Pädagoge</title>
@@ -316,18 +316,48 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 .tri-rule p{color:#bbb;line-height:1.8;margin:0 0 30px}
 @media (max-width:900px){.tri .cap{letter-spacing:.1em;font-size:1.35rem}.tri-chips{display:grid;grid-template-columns:1fr 1fr}.tri-chips>span{grid-column:1/-1}.tri-c{min-width:0}.qz-knobs{gap:8px}.tri-stage{grid-template-columns:1fr}.tri-svg{max-width:400px}.tri-cards{grid-template-columns:1fr}.tri-bucket{grid-template-columns:1fr;gap:20px}.tri-bucket .bk{max-width:200px;margin:0 auto}}
 @media (prefers-reduced-motion:reduce){.tri *{animation:none!important}}
-.astro{position:relative;min-height:calc(100vh - var(--hh));min-height:calc(100svh - var(--hh));background:radial-gradient(120% 90% at 70% 10%,#14203a 0%,#070b16 45%,#020308 100%);color:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}
+.astro{background:#010103;color:#fff}
+.ax-hero{position:relative;height:calc(100vh - var(--hh));height:calc(100svh - var(--hh));min-height:560px;overflow:hidden;background:#010103}
 #astroSky{position:absolute;inset:0;width:100%;height:100%;display:block}
-.astro-in{position:relative;z-index:1;max-width:640px;padding:80px 24px}
-.astro-k{font:600 .62rem/1 var(--sans);letter-spacing:.4em;text-transform:uppercase;color:#f2b544;margin:0 0 22px}
-.astro-t{font:300 clamp(1.6rem,7.4vw,4rem)/1.05 var(--sans);letter-spacing:clamp(.06em,1.4vw,.18em);margin-right:calc(-1*clamp(.06em,1.4vw,.18em))!important;text-transform:uppercase;margin:0;text-shadow:0 0 30px rgba(140,180,255,.35)}
-.astro-soon{display:inline-block;margin:26px 0 30px;padding:10px 18px;border:1px solid rgba(242,181,68,.7);color:#f2b544;font:600 .7rem/1 var(--sans);letter-spacing:.42em;text-transform:uppercase;box-shadow:0 0 24px rgba(242,181,68,.25);animation:asoon 3s ease-in-out infinite}
-@keyframes asoon{50%{box-shadow:0 0 40px rgba(242,181,68,.5)}}
-.astro-p{color:#b9c3d6;line-height:1.8;margin:0 0 26px}
-.astro-l{list-style:none;padding:0;margin:0 auto 38px;display:grid;gap:10px;max-width:440px;text-align:left}
-.astro-l li{padding:12px 14px 12px 38px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);color:#dfe6f3;font-size:.92rem;position:relative;backdrop-filter:blur(2px)}
-.astro-l li::before{content:"✦";position:absolute;left:14px;top:11px;color:#f2b544}
-.astro .btn{background:#f2b544;border-color:#f2b544;color:#111}.astro .btn:hover{background:transparent;color:#f2b544}
+.ax-vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,transparent 35%,rgba(0,0,0,.55) 75%,#000 100%),linear-gradient(transparent 55%,rgba(1,1,3,.92) 100%)}
+.ax-hud{position:absolute;top:22px;display:flex;flex-direction:column;gap:6px;font:600 .55rem/1 ui-monospace,Menlo,monospace;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.4);opacity:0;animation:axfade 1.2s 2.2s forwards}
+.ax-hud b{color:#f6c46d;font-weight:600}
+.ax-hud-l{left:24px}.ax-hud-r{right:24px;text-align:right}
+.ax-copy{position:absolute;left:0;right:0;bottom:clamp(64px,10vh,110px);text-align:center;padding:0 20px}
+.ax-k{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;font:600 .6rem/1 var(--sans);letter-spacing:.42em;text-transform:uppercase;color:#f6c46d;opacity:0;animation:axfade 1s 1.4s forwards}
+.ax-k i{width:7px;height:7px;border-radius:50%;background:#f6c46d;box-shadow:0 0 12px #f6c46d;animation:axbeacon 1.6s ease-in-out infinite}
+.ax-k.c{display:flex;justify-content:center;opacity:1;animation:none}
+.ax-t{margin:0;font:200 clamp(1.8rem,8.4vw,5.6rem)/1 var(--sans);letter-spacing:clamp(.08em,1.6vw,.32em);text-transform:uppercase;color:#fff;text-shadow:0 0 40px rgba(255,190,110,.35)}
+.ax-t{white-space:nowrap}.ax-t span{display:inline-block;opacity:0;filter:blur(12px);transform:translateY(14px);animation:axletter 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+.ax-sub{max-width:560px;margin:20px auto 0;color:rgba(255,255,255,.72);font-size:clamp(.9rem,2.4vw,1.05rem);line-height:1.7;opacity:0;animation:axfade 1.2s 2s forwards}
+.ax-soon{display:inline-flex;flex-direction:column;align-items:center;gap:10px;margin-top:28px;opacity:0;animation:axfade 1.2s 2.5s forwards}
+.ax-soon span{font:600 .7rem/1 var(--sans);letter-spacing:.6em;text-transform:uppercase;color:#fff;padding-left:.6em}
+.ax-bar{width:180px;height:2px;background:rgba(255,255,255,.12);overflow:hidden;border-radius:2px}
+.ax-bar i{display:block;width:40%;height:100%;background:linear-gradient(90deg,transparent,#f6c46d,transparent);animation:axbar 2.2s ease-in-out infinite}
+.ax-down{position:absolute;left:50%;bottom:18px;width:26px;height:40px;margin-left:-13px;border:1px solid rgba(255,255,255,.35);border-radius:14px;opacity:0;animation:axfade 1s 3s forwards}
+.ax-down i{position:absolute;left:50%;top:8px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:#fff;animation:axscroll 1.8s ease-in-out infinite}
+@keyframes axletter{to{opacity:1;filter:blur(0);transform:none}}
+@keyframes axfade{to{opacity:1}}
+@keyframes axbeacon{50%{opacity:.25;box-shadow:0 0 2px #f6c46d}}
+@keyframes axbar{from{transform:translateX(-120%)}to{transform:translateX(300%)}}
+@keyframes axscroll{0%{transform:translateY(0);opacity:1}100%{transform:translateY(14px);opacity:0}}
+.ax-body{position:relative;padding:110px 0 120px;background:radial-gradient(ellipse at 50% 0%,rgba(246,196,109,.08),transparent 60%),radial-gradient(1px 1px at 12% 20%,#fff,transparent),radial-gradient(1px 1px at 82% 34%,#fff,transparent),radial-gradient(1px 1px at 44% 70%,#cfe0ff,transparent),radial-gradient(1px 1px at 66% 12%,#fff,transparent),radial-gradient(1px 1px at 24% 88%,#ffe3b0,transparent),radial-gradient(1px 1px at 92% 78%,#fff,transparent),#010103}
+.ax-h{margin:0 auto 54px;max-width:720px;text-align:center;font:200 clamp(1.4rem,3.6vw,2.4rem)/1.25 var(--sans);letter-spacing:.08em;color:#fff}
+.ax-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:1160px;margin:0 auto}
+.ax-card{position:relative;padding:30px 22px 26px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border-radius:6px;overflow:hidden;transition:transform .4s,border-color .4s,box-shadow .4s}
+.ax-card::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,#f6c46d,transparent);transform:scaleX(.2);opacity:.5;transition:transform .5s,opacity .5s}
+.ax-card:hover{transform:translateY(-6px);border-color:rgba(246,196,109,.35);box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 40px rgba(246,196,109,.08)}
+.ax-card:hover::before{transform:scaleX(1);opacity:1}
+.ax-card .n{font:600 .62rem/1 ui-monospace,Menlo,monospace;color:#f6c46d;letter-spacing:.2em}
+.ax-card h4{margin:16px 0 12px;font:500 1rem/1.35 var(--sans);color:#fff;letter-spacing:.02em}
+.ax-card p{margin:0;color:rgba(255,255,255,.62);font-size:.9rem;line-height:1.7}
+.ax-q{max-width:760px;margin:90px auto 0;padding:0 20px;text-align:center;font:200 clamp(1.1rem,2.8vw,1.7rem)/1.6 var(--sans);color:#fff;font-style:normal}
+.ax-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:50px}
+.astro .btn{background:#f6c46d;border-color:#f6c46d;color:#111}.astro .btn:hover{background:transparent;color:#f6c46d}
+.astro .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}.astro .btn.ghost:hover{border-color:#f6c46d;color:#f6c46d}
+@media (max-width:1000px){.ax-cards{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.ax-cards{grid-template-columns:1fr}.ax-hud{display:none}.ax-t{font-size:7.4vw;letter-spacing:.1em}}
+@media (prefers-reduced-motion:reduce){.astro *{animation:none!important;opacity:1!important;filter:none!important;transform:none!important}}
 .local{text-align:center}
 .loc-text{max-width:680px;margin:18px auto 0;color:#444;line-height:1.8}
 .loc-list{list-style:none;padding:0;margin:34px auto 38px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:760px}
@@ -981,19 +1011,33 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 </section>
 
 <section class="page astro" data-page="astro" hidden>
-  <canvas id="astroSky" aria-hidden="true"></canvas>
-  <div class="astro-in">
-    <p class="astro-k">Bald hier</p>
-    <h2 class="astro-t">Astrofotografie</h2>
-    <p class="astro-soon">Coming soon</p>
-    <p class="astro-p">Diese Seite ist gerade in Arbeit. Hier erfährst du bald, was bei einem Foto vom Sternenhimmel wirklich passiert, vom Licht der Sterne bis zum fertigen Bild.</p>
-    <ul class="astro-l">
-      <li>Was bei einem Astrofoto passiert</li>
-      <li>Vom Photon zum Pixel: die Physik dahinter</li>
-      <li>Belichten bei Nacht mit Reglern zum Ausprobieren</li>
-      <li>Ausrüstung und Planung</li>
-    </ul>
-    <a class="btn" href="#youtube">Bis dahin auf YouTube</a>
+  <div class="ax-hero">
+    <canvas id="astroSky" aria-hidden="true"></canvas>
+    <div class="ax-vig" aria-hidden="true"></div>
+    <div class="ax-hud ax-hud-l" aria-hidden="true"><span>Signal</span><b id="axSig">empfangen</b></div>
+    <div class="ax-hud ax-hud-r" aria-hidden="true"><span>Ereignishorizont</span><b>stabil</b></div>
+    <div class="ax-copy">
+      <p class="ax-k"><i></i>Mission in Vorbereitung</p>
+      <h2 class="ax-t" id="axTitle">Astrofotografie</h2>
+      <p class="ax-sub">Vom Photon zum Pixel. Was wirklich passiert, wenn du die Sterne fotografierst.</p>
+      <div class="ax-soon"><span>Coming soon</span><div class="ax-bar"><i></i></div></div>
+    </div>
+    <a class="ax-down" href="#astro" aria-label="Nach unten scrollen" id="axDown"><i></i></a>
+  </div>
+
+  <div class="ax-body" id="axBody">
+    <div class="wrap">
+      <p class="ax-k c"><i></i>Was dich erwartet</p>
+      <h3 class="ax-h">Eine Reise vom Stern bis zu deinem Foto</h3>
+      <div class="ax-cards">
+        <div class="ax-card"><span class="n">01</span><h4>Was bei einem Astrofoto passiert</h4><p>Warum der Nachthimmel auf dem Foto heller ist als mit dem Auge, und was dabei in der Kamera geschieht.</p></div>
+        <div class="ax-card"><span class="n">02</span><h4>Vom Photon zum Pixel</h4><p>Die Physik dahinter, mit Animationen: Licht als Welle und Teilchen, und wie der Sensor daraus ein Bild macht.</p></div>
+        <div class="ax-card"><span class="n">03</span><h4>Belichten bei Nacht</h4><p>Regler zum Ausprobieren: Blende, Zeit und ISO unter dem Sternenhimmel, und warum Sterne zu Strichen werden.</p></div>
+        <div class="ax-card"><span class="n">04</span><h4>Ausrüstung und Planung</h4><p>Was du wirklich brauchst, wie du einen dunklen Ort findest und wann die Milchstraße am besten steht.</p></div>
+      </div>
+      <blockquote class="ax-q">„Viele der Lichtteilchen auf einem Foto der Milchstraße waren tausende Jahre unterwegs, bevor sie in deiner Kamera angekommen sind.“</blockquote>
+      <div class="ax-cta"><a class="btn" href="#youtube">Bis dahin auf YouTube</a><a class="btn ghost" href="#dreieck">Belichtungsdreieck ansehen</a></div>
+    </div>
   </div>
 </section>
 
@@ -1684,27 +1728,83 @@ function update(changed){
 update();cur=goal.slice();vis();
 })();
 
-/* ===== Astro: Sternenhimmel ===== */
+/* ===== Astro: Schwarzes Loch mit Akkretionsscheibe ===== */
 (function(){
 var sec=document.querySelector('[data-page="astro"]'),cv=document.getElementById('astroSky');if(!sec||!cv)return;
-var c=cv.getContext('2d'),S=[],W=0,H=0,dpr=1,on=false,shoot=null,nextShoot=0;
-function size(){dpr=Math.min(2,window.devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;c.setTransform(dpr,0,0,dpr,0,0);
-  S=[];var n=Math.round(W*H/2600);for(var i=0;i<n;i++){
-    var band=Math.random()<.45,x=Math.random()*W,y;
-    if(band){var u=Math.random();x=u*W;y=H*.95-u*H*.85+(Math.random()-.5)*H*.22}else y=Math.random()*H;
-    S.push({x:x,y:y,r:Math.random()<.06?1.6:Math.random()*1+.3,a:.3+Math.random()*.7,s:.5+Math.random()*2.5,p:Math.random()*6.28,h:Math.random()<.15?'255,215,170':Math.random()<.2?'170,200,255':'255,255,255'})}}
-function draw(ts){
-  if(!on)return;var t=ts/1000;c.clearRect(0,0,W,H);
-  var g=c.createLinearGradient(0,H,W,0);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.45,'rgba(120,140,200,.08)');g.addColorStop(.55,'rgba(230,200,160,.09)');g.addColorStop(1,'rgba(0,0,0,0)');
-  c.save();c.translate(W/2,H/2);c.rotate(-Math.atan2(H*.85,W));c.fillStyle=g;c.fillRect(-W,-H*.14,W*2,H*.28);c.restore();
-  for(var i=0;i<S.length;i++){var s=S[i],a=s.a*(.65+.35*Math.sin(t*s.s+s.p));c.fillStyle='rgba('+s.h+','+a.toFixed(3)+')';c.beginPath();c.arc(s.x,s.y,s.r,0,6.283);c.fill();
-    if(s.r>1.3){c.fillStyle='rgba('+s.h+','+(a*.15).toFixed(3)+')';c.beginPath();c.arc(s.x,s.y,s.r*4,0,6.283);c.fill()}}
-  if(!shoot&&t>nextShoot){shoot={x:Math.random()*W*.7+W*.2,y:Math.random()*H*.4,v:7+Math.random()*5,l:0};nextShoot=t+4+Math.random()*6}
-  if(shoot){shoot.l+=1;var x=shoot.x-shoot.l*shoot.v,y=shoot.y+shoot.l*shoot.v*.45,gr=c.createLinearGradient(x,y,x+90,y-40);gr.addColorStop(0,'rgba(255,255,255,.9)');gr.addColorStop(1,'rgba(255,255,255,0)');
-    c.strokeStyle=gr;c.lineWidth=1.4;c.beginPath();c.moveTo(x,y);c.lineTo(x+90,y-40);c.stroke();if(shoot.l>45)shoot=null}
-  requestAnimationFrame(draw);
+var RG=[],c=cv.getContext('2d'),W=0,H=0,dpr=1,on=false,t0=0,mx=0,my=0,tmx=0,tmy=0,ST=[],DK=[],neb=null,R=0;
+/* Titel in Buchstaben zerlegen */
+(function(){var h=document.getElementById('axTitle'),s=h.textContent,o='';for(var i=0;i<s.length;i++)o+='<span style="animation-delay:'+(.35+i*.07).toFixed(2)+'s">'+s[i]+'</span>';h.innerHTML=o;h.setAttribute('aria-label',s)})();
+document.getElementById('axDown').addEventListener('click',function(e){e.preventDefault();document.getElementById('axBody').scrollIntoView({behavior:RM?'auto':'smooth'})});
+function size(){
+  var mob=innerWidth<700;dpr=Math.min(mob?1.5:1.75,window.devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);c.setTransform(dpr,0,0,dpr,0,0);
+  R=Math.min(W,H)*(mob?.15:.105);
+  ST=[];var n=Math.round(W*H/(mob?1700:1300));for(var i=0;i<n;i++)ST.push({x:(Math.random()-.5)*2,y:(Math.random()-.5)*2,z:Math.random(),s:Math.random()*.8+.2,tw:Math.random()*6.28,col:Math.random()<.12?'255,214,160':Math.random()<.2?'180,205,255':'255,255,255'});
+  RG=[];var NR=mob?40:60;for(var q=0;q<NR;q++){var u=q/(NR-1);RG.push({u:u,d1:30+Math.random()*90,d2:2+Math.random()*9,sp:(.9/Math.pow(1.5+u*3.2,1.5))*(60+Math.random()*20),w:.03+Math.random()*.045})}
+  DK=[];var m=mob?500:900;for(i=0;i<m;i++){var u=Math.pow(Math.random(),1.6),r=R*(1.55+u*3.3);DK.push({r:r,a:Math.random()*6.283,w:.9/Math.pow(r/R,1.5),s:Math.random()*1.3+.5,b:Math.random()})}
+  /* Nebel einmal vorzeichnen */
+  neb=document.createElement('canvas');neb.width=Math.round(W*dpr);neb.height=Math.round(H*dpr);var n2=neb.getContext('2d');n2.scale(dpr,dpr);
+  [[.18,.25,.55,'60,90,180',.13],[.85,.7,.5,'150,70,40',.12],[.7,.15,.4,'90,60,150',.1],[.3,.85,.45,'40,80,140',.1]].forEach(function(q){var g=n2.createRadialGradient(W*q[0],H*q[1],0,W*q[0],H*q[1],Math.max(W,H)*q[2]);g.addColorStop(0,'rgba('+q[3]+','+q[4]+')');g.addColorStop(1,'rgba('+q[3]+',0)');n2.fillStyle=g;n2.fillRect(0,0,W,H)});
 }
-function vis(){var v=(location.hash||'').slice(1)==='astro';if(v&&!on){on=true;requestAnimationFrame(function(){size();if(RM){draw(0);on=false}else requestAnimationFrame(draw)})}else if(!v)on=false}
+function diskCol(k,al){/* k: 0 innen heiß … 1 außen */
+  var r=255,g=Math.round(235-k*150),b=Math.round(200-k*190);return 'rgba('+r+','+g+','+Math.max(0,b)+','+al.toFixed(3)+')'}
+function rings(cx,cy,Rr,tilt,t,e,part){
+  for(var q=0;q<RG.length;q++){var g=RG[q],u=g.u,r=Rr*(1.5+u*3.2),a=(.045+.2*Math.pow(1-u,1.6))*e;
+    var gr=c.createLinearGradient(cx-r,0,cx+r,0),col='255,'+Math.round(228-u*130)+','+Math.round(190-u*170);
+    gr.addColorStop(0,'rgba('+col+','+(a*.35).toFixed(3)+')');gr.addColorStop(.5,'rgba('+col+','+(a*.8).toFixed(3)+')');gr.addColorStop(1,'rgba('+col+','+a.toFixed(3)+')');
+    c.strokeStyle=gr;c.lineCap='round';c.lineWidth=Rr*g.w;c.setLineDash([g.d1*Rr/40,g.d2*Rr/40]);c.lineDashOffset=-t*g.sp*Rr/40;c.beginPath();
+    if(part==='back')c.ellipse(cx,cy,r,r*tilt,0,Math.PI,2*Math.PI);
+    else if(part==='front')c.ellipse(cx,cy,r,r*tilt,0,0,Math.PI);
+    else{var rl=Rr*1.1+(r-Rr*1.5)*.36;c.strokeStyle=gr;if(part==='top'){c.lineWidth=Rr*g.w*.8;c.ellipse(cx,cy,rl,rl*.96,0,Math.PI,2*Math.PI)}else{c.globalAlpha=.35;c.lineWidth=Rr*g.w*.6;c.ellipse(cx,cy,rl*.97,rl*.9,0,0,Math.PI)}}
+    c.stroke();c.globalAlpha=1}
+  c.setLineDash([]);c.lineCap='butt';
+}
+function frame(ts){
+  if(!on)return;if(!t0)t0=ts;var t=(ts-t0)/1000,intro=Math.min(1,t/3.2),e=1-Math.pow(1-intro,3);
+  mx+=(tmx-mx)*.04;my+=(tmy-my)*.04;
+  var cx=W/2+mx*18,cy=H*(W<700?.36:.4)+my*12,sc=.7+.3*e,Rr=R*sc,tilt=.16+my*.03;
+  c.globalCompositeOperation='source-over';c.fillStyle='#010103';c.fillRect(0,0,W,H);
+  c.globalAlpha=.9*e+.1;c.drawImage(neb,0,0,W,H);c.globalAlpha=1;
+  /* Sterne: langsamer Flug nach vorne */
+  c.globalCompositeOperation='lighter';
+  for(var i=0;i<ST.length;i++){var s=ST[i];s.z-=.0009+(1-e)*.006;if(s.z<=.02){s.z=1;s.x=(Math.random()-.5)*2;s.y=(Math.random()-.5)*2}
+    var p=1/s.z,x=W/2+s.x*W*.5*p*.35-mx*8*(1-s.z),y=H/2+s.y*H*.5*p*.35-my*6*(1-s.z);if(x<-5||x>W+5||y<-5||y>H+5)continue;
+    var dx=x-cx,dy=y-cy,d=Math.sqrt(dx*dx+dy*dy);if(d<Rr*1.05)continue;
+    var lens=Rr*Rr*1.6/d;x+=dx/d*lens*.35;y+=dy/d*lens*.35;/* leichte Lichtkrümmung */
+    var al=Math.min(1,(1-s.z)*1.4)*(.55+.45*Math.sin(t*2*s.s+s.tw)),sz=Math.max(.5,(1-s.z)*1.9*s.s);
+    c.fillStyle='rgba('+s.col+','+al.toFixed(3)+')';c.fillRect(x,y,sz,sz)}
+  /* Glühen hinter dem Loch */
+  var g=c.createRadialGradient(cx,cy,Rr*.9,cx,cy,Rr*6);g.addColorStop(0,'rgba(255,170,80,.28)');g.addColorStop(.35,'rgba(255,120,40,.08)');g.addColorStop(1,'rgba(255,100,30,0)');c.fillStyle=g;c.fillRect(0,0,W,H);
+  /* Scheibe: hintere Hälfte und gekrümmtes Bild oben/unten */
+  var rot=t*.9;rings(cx,cy,Rr,tilt,t,e,'back');rings(cx,cy,Rr,tilt,t,e,'top');rings(cx,cy,Rr,tilt,t,e,'bottom');
+  for(i=0;i<DK.length;i++){var d=DK[i],a=d.a+rot*d.w*1.8,r=d.r*sc,k=(d.r/R-1.55)/3.3,ca=Math.cos(a),sa=Math.sin(a);
+    var dop=.55+.45*ca;/* Doppler: eine Seite heller */
+    var al=(.18+.55*(1-k))*dop*(.6+.4*d.b)*e;
+    if(sa<0){c.fillStyle=diskCol(k,al);c.fillRect(cx+r*ca,cy+r*sa*tilt,d.s,d.s*.8)}
+    var rl=Rr*1.08+(r-Rr*1.55)*.42;/* Lichtkrümmung: Bild der Scheibe über und unter dem Loch */
+    if(sa<0){c.fillStyle=diskCol(k,al*.75);c.fillRect(cx+rl*ca*.98,cy-rl*Math.abs(sa)*.98-Rr*.02,d.s,d.s)}
+    else{c.fillStyle=diskCol(k,al*.28);c.fillRect(cx+rl*ca*.98,cy+rl*sa*.9,d.s*.8,d.s*.8)}
+  }
+  /* Ereignishorizont */
+  c.globalCompositeOperation='source-over';
+  var sh=c.createRadialGradient(cx,cy,Rr*.75,cx,cy,Rr*1.12);sh.addColorStop(0,'#000');sh.addColorStop(.82,'#000');sh.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=sh;c.beginPath();c.arc(cx,cy,Rr*1.12,0,6.283);c.fill();
+  c.globalCompositeOperation='lighter';
+  c.lineWidth=Math.max(1,Rr*.018);c.strokeStyle='rgba(255,220,170,'+(.4*e).toFixed(3)+')';c.shadowColor='rgba(255,180,90,.9)';c.shadowBlur=Rr*.35;
+  c.beginPath();c.arc(cx,cy,Rr*1.02,0,6.283);c.stroke();c.shadowBlur=0;
+  /* Scheibe: vordere Hälfte vor dem Loch */
+  rings(cx,cy,Rr,tilt,t,e,'front');
+  for(i=0;i<DK.length;i++){var d2=DK[i],a2=d2.a+rot*d2.w*1.8,sa2=Math.sin(a2);if(sa2<0)continue;var r2=d2.r*sc,k2=(d2.r/R-1.55)/3.3,ca2=Math.cos(a2),dop2=.55+.45*ca2;
+    c.fillStyle=diskCol(k2,(.22+.6*(1-k2))*dop2*(.6+.4*d2.b)*e);c.fillRect(cx+r2*ca2,cy+r2*sa2*tilt,d2.s,d2.s*.8)}
+  /* heller Kern der Scheibe als Band */
+  var bd=c.createLinearGradient(cx-Rr*5,cy,cx+Rr*5,cy);bd.addColorStop(0,'rgba(255,140,50,0)');bd.addColorStop(.3,'rgba(255,190,110,.10)');bd.addColorStop(.5,'rgba(255,235,200,.16)');bd.addColorStop(.7,'rgba(255,190,110,.10)');bd.addColorStop(1,'rgba(255,140,50,0)');
+  c.globalCompositeOperation='source-over';
+  if(!RM)requestAnimationFrame(frame);
+}
+addEventListener('pointermove',function(e){if(!on)return;tmx=(e.clientX/innerWidth-.5)*2;tmy=(e.clientY/innerHeight-.5)*2});
+var sig=document.getElementById('axSig'),sigT=null;
+function vis(){var v=(location.hash||'').slice(1)==='astro';
+  if(v&&!on){on=true;t0=0;sec.classList.remove('ax-go');void sec.offsetWidth;sec.classList.add('ax-go');requestAnimationFrame(function(){size();requestAnimationFrame(frame)});
+    var w=['empfangen','4,2 Lichtjahre','Milchstraße','empfangen'],k=0;clearInterval(sigT);sigT=setInterval(function(){sig.textContent=w[k++%w.length]},2600)}
+  else if(!v){on=false;clearInterval(sigT)}}
 addEventListener('resize',function(){if(on)size()});addEventListener('hashchange',vis);vis();
 })();
 </script>
