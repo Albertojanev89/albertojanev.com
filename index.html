@@ -68,6 +68,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 .drawer li a:hover{color:var(--gold)}
 ::selection{background:var(--gold);color:#111}
 </style>
+<link rel="stylesheet" href="css/vergleich.css?v=8488ba7b">
+<link rel="stylesheet" href="css/grafik.css?v=3d368218">
 </head><body>
 
 <!-- ================= KOPF ================= -->
@@ -138,6 +140,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <li><a href="#quiz">Quiz</a></li>
       <li><a href="#dreieck">Belichtung</a></li>
       <li><a href="#astro">Astrofotografie</a></li>
+      <li><a href="#vergleich">Smartphone vs. Kamera</a></li>
       <li><a href="#youtube">YouTube</a></li>
       
       <li><a href="#instagram">Instagram</a></li>
@@ -1847,6 +1850,319 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 
 
 
+<section class="page vg" id="vergleich" data-page="vergleich" hidden>
+
+  <div class="vg-progress" aria-hidden="true"><i id="vgBar"></i></div>
+
+  <nav class="vg-rail" id="vgRail" aria-label="Kapitel">
+    <button type="button" data-vg-go="vg-k1"><b>01</b><span>Sensor</span></button>
+    <button type="button" data-vg-go="vg-k2"><b>02</b><span>Licht</span></button>
+    <button type="button" data-vg-go="vg-k3"><b>03</b><span>Unschärfe</span></button>
+    <button type="button" data-vg-go="vg-k4"><b>04</b><span>Nacht</span></button>
+    <button type="button" data-vg-go="vg-k5"><b>05</b><span>Innenleben</span></button>
+    <button type="button" data-vg-go="vg-bilanz"><b>06</b><span>Bilanz</span></button>
+    <button type="button" data-vg-go="vg-praxis"><b>07</b><span>Praxis</span></button>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="vg-hero" id="vgHero">
+    <div class="vg-hero-bg" aria-hidden="true"><i class="vg-grid"></i><i class="vg-glow" data-vg-par="-0.12"></i></div>
+    <div class="wrap vg-hero-in">
+      <div class="vg-hero-copy">
+        <p class="vg-k" data-vg-r><i></i><span>Ein ehrlicher Vergleich</span></p>
+        <h2 class="vg-title" data-vg-r><span class="vg-t1">Smartphone</span> <span class="vg-t2">vs.</span> <span class="vg-t3">echte Kamera</span></h2>
+        <p class="vg-lead" data-vg-r>Beide machen Fotos. Doch nur eine fängt so viel Licht ein. Was den Unterschied wirklich ausmacht – und wann dein Handy völlig reicht.</p>
+        <div class="vg-hero-cta" data-vg-r>
+          <button type="button" class="btn-p vg-jsonly" data-vg-go="vg-k1">Vergleich starten</button>
+          <button type="button" class="btn-s vg-jsonly" data-vg-go="vg-bilanz">Direkt zur Bilanz</button>
+        </div>
+      </div>
+
+      <figure class="vg-vf" id="vgVf" data-vg-r>
+        <div class="vg-vf-box" data-f="13">
+          <img src="bilder/astro/p2-final.jpg" alt="Milchstraße über dunklem Horizont, fotografiert von Alberto Janev" decoding="async" fetchpriority="high">
+          <span class="vg-fr vg-fr-ff" data-k="ff"><em>Vollformat</em></span>
+          <span class="vg-fr vg-fr-apsc" data-k="apsc"><em>APS-C</em></span>
+          <span class="vg-fr vg-fr-1in" data-k="1in"><em>1″</em></span>
+          <span class="vg-fr vg-fr-13" data-k="13"><em>1/1,3″</em></span>
+          <i class="vg-cross" aria-hidden="true"></i>
+          <span class="vg-hud vg-hud-tl" aria-hidden="true">REC · RAW</span>
+          <span class="vg-hud vg-hud-tr" aria-hidden="true">20 mm · f/2</span>
+          <span class="vg-hud vg-hud-bl" aria-hidden="true">15 × 8 s</span>
+          <span class="vg-hud vg-hud-br" aria-hidden="true">ISO 3200</span>
+        </div>
+        <div class="vg-legend" role="group" aria-label="Sensorformat wählen">
+          <button type="button" data-vg-f="ff" aria-pressed="false"><b>Vollformat</b><small>35,9 × 24 mm</small><span>861 mm²</span></button>
+          <button type="button" data-vg-f="apsc" aria-pressed="false"><b>APS-C</b><small>23,5 × 15,6 mm</small><span>367 mm²</span></button>
+          <button type="button" data-vg-f="1in" aria-pressed="false"><b>1″-Typ</b><small>13,2 × 8,8 mm</small><span>116 mm²</span></button>
+          <button type="button" data-vg-f="13" aria-pressed="true"><b>1/1,3″-Typ</b><small>ca. 9,8 × 7,4 mm</small><span>73 mm²</span></button>
+        </div>
+        <figcaption>Maßstabsgetreu: So viel vom Bild erfasst jeder Sensor bei gleicher Brennweite. Foto: Alberto Janev · Sony α7R II · 20 mm · f/2 · 15 × 8 s gestackt</figcaption>
+      </figure>
+    </div>
+    <button type="button" class="vg-down vg-jsonly" data-vg-go="vg-zahlen" aria-label="Nach unten scrollen"><i></i></button>
+  </header>
+
+  <!-- ============ ZAHLEN ============ -->
+  <div class="vg-stats" id="vg-zahlen">
+    <div class="wrap vg-stats-in">
+      <div class="vg-stat" data-vg-r><b><span data-vg-count="861" data-noi18n>861</span><small>mm²</small></b><p>Sensorfläche Vollformat, z. B. Sony α7R II</p></div>
+      <div class="vg-stat" data-vg-r><b><span data-vg-count="367" data-noi18n>367</span><small>mm²</small></b><p>Sensorfläche APS-C, z. B. Sony α6000</p></div>
+      <div class="vg-stat" data-vg-r><b><span data-noi18n>73–116</span><small>mm²</small></b><p>Typischer Hauptsensor im Smartphone (1/1,3″ bis 1″)</p></div>
+      <div class="vg-stat vg-stat-gold" data-vg-r><b><span data-noi18n>7–12</span><small>×</small></b><p>so viel Fläche hat Vollformat gegenüber diesen Handy-Sensoren</p></div>
+    </div>
+  </div>
+
+  <!-- ============ KAPITEL 01 SENSOR ============ -->
+  <section class="vg-ch" id="vg-k1" aria-labelledby="vgH1">
+    <div class="wrap">
+      <header class="vg-ch-head" data-vg-r>
+        <span class="vg-num" aria-hidden="true">01</span>
+        <p class="vg-k"><i></i><span>Sensorgröße</span></p>
+        <h3 class="vg-h" id="vgH1">Größe, die man nicht wegrechnen kann</h3>
+        <p class="vg-p">Der Sensor ist die Fläche, die das Licht auffängt. Im Smartphone ist er etwa so groß wie ein Fingernagel, in einer Vollformatkamera wie eine Briefmarke. Bei gleicher Blende und Belichtungszeit fällt auf die größere Fläche entsprechend mehr Licht – bei Vollformat rund 7- bis 12-mal so viel wie auf einen typischen Smartphone-Hauptsensor.</p>
+      </header>
+      <div class="vg-stage" data-vg-r>
+        <div class="vg-mount" id="vg3dSensor" data-ph="3D · Sensorgrößen im Vergleich"></div>
+        <p class="vg-cap">Interaktiv: Smartphone-, APS-C- und Vollformatsensor maßstabsgetreu nebeneinander.</p>
+      </div>
+      <ul class="vg-facts">
+        <li data-vg-r><b>Vollformat</b><span>35,9 × 24 mm</span><em data-noi18n>861 mm²</em><small>Sony α7R II</small></li>
+        <li data-vg-r><b>APS-C</b><span>23,5 × 15,6 mm</span><em data-noi18n>367 mm²</em><small>Sony α6000</small></li>
+        <li data-vg-r><b>1″-Typ</b><span>13,2 × 8,8 mm</span><em data-noi18n>116 mm²</em><small>große Smartphone-Sensoren</small></li>
+        <li data-vg-r><b>1/1,3″-Typ</b><span>ca. 9,8 × 7,4 mm</span><em data-noi18n>73 mm²</em><small>typischer Smartphone-Hauptsensor</small></li>
+      </ul>
+      <aside class="vg-honest" data-vg-r>
+        <b>Gut zu wissen</b>
+        <p>Die Zoll-Angabe stammt noch aus der Zeit der Videoröhren. Ein „1-Zoll-Sensor“ misst in der Diagonale nur rund 16 mm – nicht 25,4 mm.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ KAPITEL 02 LICHT PRO PIXEL ============ -->
+  <section class="vg-ch vg-ch-split" id="vg-k2" aria-labelledby="vgH2">
+    <div class="wrap vg-split">
+      <header class="vg-ch-head vg-sticky" data-vg-r>
+        <span class="vg-num" aria-hidden="true">02</span>
+        <p class="vg-k"><i></i><span>Licht pro Pixel</span></p>
+        <h3 class="vg-h" id="vgH2">Photonen-Eimer im Regen</h3>
+        <p class="vg-p">Stell dir jeden Pixel als Eimer im Regen vor. Ein größerer Eimer fängt in derselben Zeit mehr Tropfen. Je mehr Licht ankommt, desto sauberer wird das Signal: Viermal so viel Licht ergibt ein doppelt so gutes Verhältnis von Signal zu Rauschen.</p>
+        <ul class="vg-mini">
+          <li><b>ca. 4,5 µm</b><span>Pixelabstand Sony α7R II (42 MP, Vollformat)</span></li>
+          <li><b>ca. 3,9 µm</b><span>Pixelabstand Sony α6000 (24 MP, APS-C)</span></li>
+          <li><b>ca. 1,2 µm</b><span>50-MP-Smartphone mit 1/1,3″-Sensor – mit Pixel-Binning (4 zu 1) ca. 2,4 µm</span></li>
+        </ul>
+      </header>
+      <div class="vg-split-r">
+        <div class="vg-stage" data-vg-r>
+          <div class="vg-mount vg-mount-tall" id="vgPixel" data-ph="Simulation · Licht pro Pixel"></div>
+          <p class="vg-cap">Simulation: gleiche Belichtung, unterschiedlich große Pixel.</p>
+        </div>
+        <aside class="vg-honest" data-vg-r>
+          <b>Ehrlich gesagt</b>
+          <p>Pixel-Binning fasst vier kleine Pixel zu einem großen zusammen. Das hilft wirklich – macht aus einem kleinen Sensor aber keinen großen. Am Ende zählt die gesamte Lichtmenge, die auf den Sensor fällt.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KAPITEL 03 UNSCHÄRFE ============ -->
+  <section class="vg-ch" id="vg-k3" aria-labelledby="vgH3">
+    <div class="wrap">
+      <header class="vg-ch-head" data-vg-r>
+        <span class="vg-num" aria-hidden="true">03</span>
+        <p class="vg-k"><i></i><span>Schärfentiefe</span></p>
+        <h3 class="vg-h" id="vgH3">Echte Unschärfe gegen berechnete</h3>
+        <p class="vg-p">Wie weich der Hintergrund verschwimmt, hängt von Brennweite, Blende und Abstand ab – und damit indirekt von der Sensorgröße. Für denselben Bildausschnitt braucht ein kleiner Sensor eine viel kürzere Brennweite, und dadurch wird mehr vom Bild scharf. Das Smartphone berechnet die Unschärfe im Porträtmodus deshalb aus einer Tiefenkarte.</p>
+      </header>
+      <div class="vg-stage" data-vg-r>
+        <div class="vg-mount vg-mount-wide" id="vgBokeh" data-ph="Simulation · Schärfentiefe"></div>
+        <p class="vg-cap">Simulation: Blende, Brennweite und Sensor verstellen und die Schärfentiefe vergleichen.</p>
+      </div>
+      <div class="vg-trio">
+        <div class="vg-tri" data-vg-r><b>ca. 6–7 mm</b><p>echte Brennweite einer Smartphone-Hauptkamera mit 1/1,3″-Sensor (entspricht etwa 24 mm Kleinbild)</p></div>
+        <div class="vg-tri" data-vg-r><b>f/1,8 ≈ f/6</b><p>So wirkt f/1,8 am 1/1,3″-Sensor bei der Schärfentiefe – umgerechnet auf Vollformat</p></div>
+        <div class="vg-tri" data-vg-r><b>Tiefenkarte</b><p>Der Porträtmodus rechnet die Unschärfe hinein. Typische Fehler: Haare, Brillen, Glas und feine Äste</p></div>
+      </div>
+      <aside class="vg-honest" data-vg-r>
+        <b>Ehrlich gesagt</b>
+        <p>Für Social Media ist der Porträtmodus oft gut genug. Bei feinen Kanten und Lichtern im Hintergrund sieht man den Unterschied – echte Unschärfe entsteht im Objektiv, nicht im Prozessor.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ ZWISCHENSPIEL ============ -->
+  <div class="vg-reel" aria-label="Fotos von Alberto Janev">
+    <div class="vg-reel-head wrap" data-vg-r>
+      <p class="vg-k"><i></i><span>Zwischenstopp</span></p>
+      <p class="vg-reel-t">Am Ende zählt nicht das Gerät, sondern das Bild.</p>
+    </div>
+    <div class="vg-reel-track" data-vg-drift="0.18">
+      <img src="galerie/tatra-DSC7671.jpg" alt="Nebel über einem Tal in der Tatra" loading="lazy" decoding="async">
+      <img src="galerie/new-york-DSC0551.jpg" alt="Empire State Building bei Nacht" loading="lazy" decoding="async">
+      <img src="galerie/austria-DSC46861.jpg" alt="Bergsee mit Felswand in Österreich" loading="lazy" decoding="async">
+      <img src="galerie/polignano-ALB1904.jpg" alt="Klippen von Polignano a Mare" loading="lazy" decoding="async">
+      <img src="galerie/new-york-DSC0494.jpg" alt="Manhattan von oben" loading="lazy" decoding="async">
+      <img src="galerie/austria-DSC6240.jpg" alt="Wasserfall in Langzeitbelichtung" loading="lazy" decoding="async">
+      <img src="galerie/florenz-ALB1059.jpg" alt="Dächer und Dom von Florenz von oben" loading="lazy" decoding="async">
+      <img src="galerie/matera-ALB1517.jpg" alt="Dächer von Matera" loading="lazy" decoding="async">
+    </div>
+  </div>
+
+  <!-- ============ KAPITEL 04 NACHT ============ -->
+  <section class="vg-ch vg-ch-split vg-rev" id="vg-k4" aria-labelledby="vgH4">
+    <div class="wrap vg-split">
+      <header class="vg-ch-head vg-sticky" data-vg-r>
+        <span class="vg-num" aria-hidden="true">04</span>
+        <p class="vg-k"><i></i><span>Wenig Licht</span></p>
+        <h3 class="vg-h" id="vgH4">Wenn das Licht ausgeht</h3>
+        <p class="vg-p">Bei wenig Licht wird jedes Photon kostbar. Die Kamera sammelt mit großem Sensor, lichtstarkem Objektiv und Stativ. Das Smartphone löst es clever: Der Nachtmodus nimmt viele kurze Bilder auf und verrechnet sie zu einem.</p>
+        <ul class="vg-mini">
+          <li><b>ISO</b><span>Höhere ISO macht das Bild heller, aber nicht lichtreicher. Das Rauschen der zu geringen Lichtmenge bleibt.</span></li>
+          <li><b>RAW</b><span>Mehr Reserve, um Schatten anzuheben, ohne dass das Bild zerfällt.</span></li>
+          <li><b>Stacking</b><span>Viele Aufnahmen übereinander: Das Signal addiert sich, das zufällige Rauschen mittelt sich heraus.</span></li>
+        </ul>
+      </header>
+      <div class="vg-split-r">
+        <div class="vg-stage" data-vg-r>
+          <div class="vg-mount vg-mount-tall" id="vgLowlight" data-ph="Simulation · Rauschen bei wenig Licht"></div>
+          <p class="vg-cap">Simulation: Licht herunterregeln und das Rauschen beider Sensoren vergleichen.</p>
+        </div>
+        <figure class="vg-pair" data-vg-r>
+          <div><img src="bilder/astro/p2-einzel.jpg" alt="Milchstraße als Einzelbild, sichtbar verrauscht" loading="lazy" decoding="async"><span>1 × 8 s</span></div>
+          <div><img src="bilder/astro/p2-stack.jpg" alt="Dieselbe Milchstraße aus 15 Aufnahmen gestackt, deutlich rauschärmer" loading="lazy" decoding="async"><span>15 × 8 s gestackt</span></div>
+          <figcaption>Echte Aufnahmen, keine Simulation: Einzelbild und Stack aus 15 Bildern. Sony α7R II · 20 mm · f/2 · ISO 3200</figcaption>
+        </figure>
+        <aside class="vg-honest" data-vg-r>
+          <b>Ehrlich gesagt</b>
+          <p>Der Nachtmodus ist echte Ingenieurskunst. Er arbeitet nach demselben Prinzip, das ich beim Stacking in der Astrofotografie nutze – nur automatisch und aus der Hand.</p>
+          <a class="vg-link" href="#astro">Zum Astro-Labor <span aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KAPITEL 05 INNENLEBEN ============ -->
+  <section class="vg-ch vg-ch-dark" id="vg-k5" aria-labelledby="vgH5">
+    <div class="wrap">
+      <header class="vg-ch-head vg-center" data-vg-r>
+        <span class="vg-num" aria-hidden="true">05</span>
+        <p class="vg-k"><i></i><span>Innenleben</span></p>
+        <h3 class="vg-h" id="vgH5">Was steckt drin?</h3>
+        <p class="vg-p">Öffnen wir beide Geräte. Im Smartphone sitzen winzige Linsenmodule, ein kleiner Sensor und ein Bildprozessor, der in Millisekunden rechnet. In der Systemkamera findest du ein Bajonett für Wechselobjektive, einen großen Sensor, Verschluss und Sucher – bei der Sony α7R II auch einen 5-Achsen-Bildstabilisator im Gehäuse.</p>
+      </header>
+      <div class="vg-stage" data-vg-r>
+        <div class="vg-mount vg-mount-xl" id="vgCamera3d" data-ph="3D · Explosionsansicht"></div>
+        <p class="vg-cap">3D-Explosionsansicht: Kamera und Smartphone in ihre Bauteile zerlegt.</p>
+      </div>
+      <div class="vg-vs" data-vg-r>
+        <div>
+          <p class="vg-vs-h">Smartphone</p>
+          <ul><li>Mehrere kleine Kameramodule mit festen Brennweiten</li><li>Kleiner Sensor, sehr kurze Brennweite</li><li>Starker Bildprozessor für Mehrfachbelichtung und HDR</li><li>Touchscreen als Sucher</li></ul>
+        </div>
+        <i class="vg-vs-x" aria-hidden="true">vs.</i>
+        <div>
+          <p class="vg-vs-h">Kamera</p>
+          <ul><li>Bajonett für Wechselobjektive</li><li>Großer Sensor, echte Brennweiten</li><li>Verschluss für lange Belichtungen</li><li>Sucher, Räder und Tasten zum Blindbedienen</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BILANZ ============ -->
+  <section class="vg-ch vg-score" id="vg-bilanz" aria-labelledby="vgH6">
+    <div class="wrap">
+      <header class="vg-ch-head vg-center" data-vg-r>
+        <span class="vg-num" aria-hidden="true">06</span>
+        <p class="vg-k"><i></i><span>Die faire Bilanz</span></p>
+        <h3 class="vg-h" id="vgH6">Wer gewinnt wo?</h3>
+        <p class="vg-p">Kein Gerät ist überall vorne. Hier ist mein ehrlicher Vergleich, Punkt für Punkt.</p>
+      </header>
+
+      <div class="vg-tally" data-vg-r>
+        <div class="vg-tally-s"><b data-vg-count="5" data-noi18n>5</b><span>Punkte Smartphone</span></div>
+        <div class="vg-tally-bar" aria-hidden="true"><i class="s"></i><i class="k"></i></div>
+        <div class="vg-tally-k"><b data-vg-count="7" data-noi18n>7</b><span>Punkte Kamera</span></div>
+      </div>
+
+      <div class="vg-filter vg-jsonly" role="group" aria-label="Filter">
+        <button type="button" data-vg-w="all" aria-pressed="true">Alle</button>
+        <button type="button" data-vg-w="s" aria-pressed="false">Smartphone vorne</button>
+        <button type="button" data-vg-w="k" aria-pressed="false">Kamera vorne</button>
+      </div>
+
+      <div class="vg-table" role="table" aria-label="Smartphone und Kamera im Vergleich">
+        <div class="vg-tr vg-th" role="row"><span role="columnheader">Kriterium</span><span role="columnheader">Smartphone</span><span role="columnheader">Kamera</span></div>
+        <div class="vg-tr" role="row" data-w="s" data-vg-r><span role="rowheader">Immer dabei</span><span role="cell" class="win">In der Hosentasche, sofort bereit</span><span role="cell">Muss bewusst mitgenommen werden</span></div>
+        <div class="vg-tr" role="row" data-w="s" data-vg-r><span role="rowheader">Teilen</span><span role="cell" class="win">Foto in Sekunden online</span><span role="cell">Übertragen, bearbeiten, exportieren</span></div>
+        <div class="vg-tr" role="row" data-w="s" data-vg-r><span role="rowheader">Automatik &amp; HDR</span><span role="cell" class="win">Computational Photography verrechnet mehrere Bilder</span><span role="cell">Macht, was du einstellst</span></div>
+        <div class="vg-tr" role="row" data-w="s" data-vg-r><span role="rowheader">Nacht aus der Hand</span><span role="cell" class="win">Nachtmodus durch Mehrfachbelichtung</span><span role="cell">Braucht oft Stativ oder hohe ISO</span></div>
+        <div class="vg-tr" role="row" data-w="s" data-vg-r><span role="rowheader">Gewicht &amp; Kosten</span><span role="cell" class="win">Hast du ohnehin dabei</span><span role="cell">Gehäuse, Objektive, Tasche</span></div>
+        <div class="vg-tr" role="row" data-w="k" data-vg-r><span role="rowheader">Sensor &amp; Lichtmenge</span><span role="cell">Klein, ca. 73–116 mm²</span><span role="cell" class="win">Vollformat: 7- bis 12-mal so viel Fläche</span></div>
+        <div class="vg-tr" role="row" data-w="k" data-vg-r><span role="rowheader">Unschärfe</span><span role="cell">Berechnet per Tiefenkarte</span><span role="cell" class="win">Optisch, mit weichen Übergängen</span></div>
+        <div class="vg-tr" role="row" data-w="k" data-vg-r><span role="rowheader">RAW-Spielraum</span><span role="cell">Möglich, aber oft schon stark verarbeitet</span><span role="cell" class="win">Viel Reserve für Lichter und Schatten</span></div>
+        <div class="vg-tr" role="row" data-w="k" data-vg-r><span role="rowheader">Dynamik in einem Bild</span><span role="cell">Gleicht per HDR aus mehreren Bildern aus</span><span role="cell" class="win">Mehr Reserve in einer einzigen Aufnahme</span></div>
+        <div class="vg-tr" role="row" data-w="k" data-vg-r><span role="rowheader">Zoom</span><span role="cell">Wenige feste Brennweiten, dazwischen digital</span><span role="cell" class="win">Echte Optik vom Weitwinkel bis zum Tele</span></div>
+        <div class="vg-tr" role="row" data-w="k" data-vg-r><span role="rowheader">Bedienung</span><span role="cell">Touchscreen</span><span role="cell" class="win">Räder, Tasten und Sucher</span></div>
+        <div class="vg-tr" role="row" data-w="k" data-vg-r><span role="rowheader">Sterne &amp; Langzeit</span><span role="cell">Begrenzt, je nach Modell mit Astromodus</span><span role="cell" class="win">Stativ, lange Belichtung, Stacking</span></div>
+      </div>
+      <div class="vg-verdict" data-vg-r><span>Das Smartphone gewinnt beim Alltag.</span><span>Die Kamera gewinnt beim Licht.</span></div>
+    </div>
+  </section>
+
+  <!-- ============ WANN REICHT DAS SMARTPHONE ============ -->
+  <section class="vg-ch vg-praxis" id="vg-praxis" aria-labelledby="vgH7">
+    <div class="wrap">
+      <header class="vg-ch-head vg-center" data-vg-r>
+        <span class="vg-num" aria-hidden="true">07</span>
+        <p class="vg-k"><i></i><span>Praxis</span></p>
+        <h3 class="vg-h" id="vgH7">Wann reicht das Smartphone?</h3>
+        <p class="vg-p">Öfter, als viele denken. Und manchmal eben nicht.</p>
+      </header>
+      <div class="vg-when">
+        <div class="vg-col vg-col-s" data-vg-r>
+          <p class="vg-col-h"><i aria-hidden="true"></i><span>Das Smartphone reicht völlig</span></p>
+          <ul>
+            <li><b>Alltag &amp; Familie</b><span>Der beste Moment ist der, den du nicht verpasst.</span></li>
+            <li><b>Reisen bei Tageslicht</b><span>Genug Licht gleicht den kleinen Sensor weitgehend aus.</span></li>
+            <li><b>Social Media</b><span>Auf dem Handybildschirm fallen die Unterschiede kaum auf.</span></li>
+            <li><b>Ideen &amp; Orte erkunden</b><span>Perspektive testen, Standort merken, später wiederkommen.</span></li>
+          </ul>
+        </div>
+        <div class="vg-col vg-col-k" data-vg-r>
+          <p class="vg-col-h"><i aria-hidden="true"></i><span>Hier lohnt sich die Kamera</span></p>
+          <ul>
+            <li><b>Milchstraße &amp; Sterne</b><span>Großer Sensor, lichtstarkes Objektiv, Stativ und Stacking.</span></li>
+            <li><b>Porträts mit echter Unschärfe</b><span>Weiche Übergänge, saubere Kanten, natürliche Lichter.</span></li>
+            <li><b>Tiere &amp; Sport</b><span>Echtes Tele und schneller Autofokus statt digitalem Zoom.</span></li>
+            <li><b>Große Drucke &amp; Bearbeitung</b><span>RAW-Reserven für Luminar und Ausbelichtung an der Wand.</span></li>
+          </ul>
+        </div>
+      </div>
+      <aside class="vg-advice" data-vg-r>
+        <b>Mein Rat</b>
+        <p>Fang mit dem an, was du hast. Wenn dich irgendwann das Licht begrenzt und nicht mehr deine Idee, dann ist es Zeit für eine Kamera.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ SCHLUSS ============ -->
+  <section class="vg-end" aria-labelledby="vgH8">
+    <div class="vg-end-bg" aria-hidden="true"><img src="bilder/me.jpg" alt="" loading="lazy" decoding="async" data-vg-par="0.08"></div>
+    <div class="wrap vg-end-in">
+      <p class="vg-k" data-vg-r><i></i><span>Meine Haltung</span></p>
+      <blockquote class="vg-quote" data-vg-r><p id="vgH8">Lieber 5 bewusste Fotos als 200 gedankenlose.</p></blockquote>
+      <p class="vg-end-p" data-vg-r>Die beste Kamera ist die, mit der du bewusst fotografierst. Ob Smartphone oder Vollformat: Schau hin, warte auf das Licht, und drück erst dann ab. Wie das geht, zeige ich dir in meinen Kursen und auf YouTube.</p>
+      <p class="vg-sign" data-vg-r>Alberto Janev · Fotografie-Mentor &amp; Luminar-Pädagoge</p>
+      <div class="vg-end-cta" data-vg-r>
+        <a class="btn-p" href="#produkte">Kurse und Presets</a>
+        <a class="btn-s" href="#youtube">Zu meinen Videos</a>
+      </div>
+    </div>
+  </section>
+
+</section>
+
 <!-- ================= KONTAKT ================= -->
 <style>
 .contact{background:var(--black);color:#fff;text-align:center}
@@ -1883,8 +2199,10 @@ footer .legalnote{flex-basis:100%;margin:0;max-width:none;font-size:.74rem;color
   </div>
 </footer>
 
-<script src="js/app.js?v=311f667a"></script>
+<script src="js/app.js?v=ee718f19"></script>
 <button type="button" class="snd-hint" id="sndHint" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><span>Ton aktivieren</span></button>
+<script src="js/vergleich.js?v=ec76fea1"></script>
+<script src="js/grafik.js?v=a7b7cb90"></script>
 <style id="konferenz">
 /* Konferenz-Beschluss 23.12.: Korrekturen Grafiker, Hero, Buttons, Fallbacks */
 .card .bd{border:0;border-top:1px solid #1f1f1f;font:inherit;letter-spacing:normal;text-transform:none;padding:20px 22px 22px}
