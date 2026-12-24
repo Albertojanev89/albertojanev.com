@@ -2418,6 +2418,11 @@ footer .legalnote{flex-basis:100%;margin:0;max-width:none;font-size:.74rem;color
 <script src="js/home.js?v=4043b4a2"></script>
 <script src="js/grafik.js?v=a7b7cb90"></script>
 <style id="konferenz">
+/* Menü am Handy scrollbar */
+.drawer .panel{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}
+.drawer .panel>*{flex-shrink:0}
+@media (max-height:560px){.drawer ul{margin-top:12px}.drawer li a{padding:14px 2px}}
+
 /* Kopfzeile: nichts überlappt das Logo (Tablet, Handy quer) */
 @media (max-width:1100px){.head .yt-out,.head .ig-out,.head .mail-ico{display:none}}
 @media (max-width:900px){.head .lang:not(.dl){display:none}}
