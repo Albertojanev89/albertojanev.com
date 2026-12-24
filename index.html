@@ -70,6 +70,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 </style>
 <link rel="stylesheet" href="css/vergleich.css?v=8488ba7b">
 <link rel="stylesheet" href="css/home.css?v=bc6327af">
+<link rel="stylesheet" href="css/hero3d.css?v=061ee83b">
 <link rel="stylesheet" href="css/grafik.css?v=3d368218">
 </head><body>
 
@@ -967,9 +968,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 .snd-hint svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
 </style>
 <section class="page" id="home" data-page="home">
-  <div class="hero">
-    <img src="bilder/me.jpg" alt="Alberto Janev im Profil, Schwarz-Weiß-Porträt" fetchpriority="high">
-    <div class="txt hero-id"><span class="hero-name">Alberto Janev</span><p>Fotografie-Mentor · Autor von Principium · Skylum Partner &amp; Ambassador</p><div class="hero-cta"><a class="btn-p" href="#hmBookSec" data-hm-go>Principium entdecken</a><a class="btn-s" href="#bilder">Fotos ansehen</a></div></div>
+  <div class="h3d" id="h3d" data-h3>
+    <div class="h3-l h3-sky" aria-hidden="true"><i class="h3-band"></i><i class="h3-dots"></i><canvas class="h3-stars"></canvas></div>
+    <div class="h3-l h3-arc" aria-hidden="true"><i></i><b></b></div>
+    <div class="h3-l h3-name"><span class="hero-name">Alberto Janev</span></div>
+    <div class="h3-l h3-me"><figure class="h3-fig"><img src="bilder/me-frei.webp" width="878" height="838" alt="Alberto Janev im Profil, Schwarz-Weiß-Porträt" fetchpriority="high" decoding="async"><i class="h3-rim" aria-hidden="true"></i></figure></div>
+    <div class="h3-l h3-ghost" aria-hidden="true"><span>Alberto Janev</span></div>
+    <i class="h3-vig" aria-hidden="true"></i><i class="h3-fade" aria-hidden="true"></i>
+    <div class="txt hero-id"><p>Fotografie-Mentor · Autor von Principium · Skylum Partner &amp; Ambassador</p><div class="hero-cta"><a class="btn-p" href="#hmBookSec" data-hm-go>Principium entdecken</a><a class="btn-s" href="#bilder">Fotos ansehen</a></div></div>
   </div>
 
   <div class="hm-block hm-book-sec" id="hmBookSec" aria-labelledby="hmBookH">
@@ -2417,6 +2423,7 @@ footer .legalnote{flex-basis:100%;margin:0;max-width:none;font-size:.74rem;color
 <script src="js/vergleich.js?v=ec76fea1"></script>
 <script src="js/home.js?v=4043b4a2"></script>
 <script src="js/grafik.js?v=a7b7cb90"></script>
+<script src="js/hero3d.js?v=a6e15904"></script>
 <style id="konferenz">
 /* Menü am Handy scrollbar */
 .drawer .panel{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}
@@ -2427,13 +2434,7 @@ footer .legalnote{flex-basis:100%;margin:0;max-width:none;font-size:.74rem;color
 @media (max-width:1100px){.head .yt-out,.head .ig-out,.head .mail-ico{display:none}}
 @media (max-width:900px){.head .lang:not(.dl){display:none}}
 /* Handy quer / niedrige Fenster: Hero-Text hat Platz */
-@media (max-height:560px) and (orientation:landscape){
-.logo img{height:40px}
-.hero img{height:auto!important;min-height:430px;max-height:none!important}
-.hero-name{font-size:2rem;margin-bottom:10px}
-.hero-id p{font-size:.6rem;line-height:1.7}
-.hero-cta{margin-top:14px}
-.btn-p,.btn-s{min-height:40px;padding:0 18px;font-size:.58rem}}
+@media (max-height:560px) and (orientation:landscape){.logo img{height:40px}}
 
 /* Konferenz-Beschluss 23.12.: Korrekturen Grafiker, Hero, Buttons, Fallbacks */
 .card .bd{border:0;border-top:1px solid #1f1f1f;font:inherit;letter-spacing:normal;text-transform:none;padding:20px 22px 22px}
