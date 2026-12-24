@@ -2418,6 +2418,18 @@ footer .legalnote{flex-basis:100%;margin:0;max-width:none;font-size:.74rem;color
 <script src="js/home.js?v=4043b4a2"></script>
 <script src="js/grafik.js?v=a7b7cb90"></script>
 <style id="konferenz">
+/* Kopfzeile: nichts überlappt das Logo (Tablet, Handy quer) */
+@media (max-width:1100px){.head .yt-out,.head .ig-out,.head .mail-ico{display:none}}
+@media (max-width:900px){.head .lang:not(.dl){display:none}}
+/* Handy quer / niedrige Fenster: Hero-Text hat Platz */
+@media (max-height:560px) and (orientation:landscape){
+.logo img{height:40px}
+.hero img{height:auto!important;min-height:430px;max-height:none!important}
+.hero-name{font-size:2rem;margin-bottom:10px}
+.hero-id p{font-size:.6rem;line-height:1.7}
+.hero-cta{margin-top:14px}
+.btn-p,.btn-s{min-height:40px;padding:0 18px;font-size:.58rem}}
+
 /* Konferenz-Beschluss 23.12.: Korrekturen Grafiker, Hero, Buttons, Fallbacks */
 .card .bd{border:0;border-top:1px solid #1f1f1f;font:inherit;letter-spacing:normal;text-transform:none;padding:20px 22px 22px}
 .card .bd li{font-size:.86rem;letter-spacing:.01em;text-transform:none;color:#bdbdbd}
