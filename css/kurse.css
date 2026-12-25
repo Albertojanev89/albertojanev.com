@@ -1,0 +1,70 @@
+/* ===== Seite „Kurse“ (#kurse) – Coming soon =====
+   Alles unter .ku / #kurse. Genutzte globale Klassen: .page, .wrap, .btn-p, .btn-s.
+   Bühne #kuAnim gehört dem Grafiker-Modul (kurse-anim.js/.css). */
+.ku{scroll-margin-top:var(--hh);position:relative;overflow:hidden;isolation:isolate;background:#050505;color:#fff;padding:clamp(48px,8vh,96px) 0 clamp(64px,10vh,120px)}
+.ku-sky{position:absolute;top:0;right:0;bottom:0;left:0;z-index:-1;pointer-events:none}
+.ku-grid{position:absolute;top:0;right:0;bottom:0;left:0;background-image:linear-gradient(rgba(242,181,68,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(242,181,68,.07) 1px,transparent 1px);background-size:56px 56px;background-position:center top;-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 30%,#000 30%,transparent 80%);mask-image:radial-gradient(ellipse 80% 60% at 50% 30%,#000 30%,transparent 80%)}
+.ku-glow{position:absolute;left:50%;top:-12%;width:min(1100px,140vw);height:min(700px,90vw);margin-left:calc(min(1100px,140vw) / -2);border-radius:50%;background:radial-gradient(closest-side,rgba(242,181,68,.16),rgba(242,181,68,.05) 55%,transparent);filter:blur(10px)}
+.ku-in{position:relative}
+
+/* Kopf */
+.ku-head{text-align:center;margin:0 auto clamp(28px,5vh,56px);max-width:900px}
+.ku-k{display:flex;max-width:none;align-items:center;justify-content:center;gap:14px;margin:0 0 20px;font:600 .62rem/1 var(--sans);letter-spacing:.42em;text-transform:uppercase;color:#f2b544}
+.ku-k span{padding-left:.42em}
+.ku-k i{display:block;width:clamp(28px,6vw,64px);height:1px;background:linear-gradient(90deg,transparent,#f2b544)}
+.ku-k i:last-child{background:linear-gradient(90deg,#f2b544,transparent)}
+.ku-t{margin:0;font:200 clamp(2.6rem,10vw,7.6rem)/.95 var(--sans);letter-spacing:clamp(.04em,1.2vw,.16em);text-transform:uppercase;color:#fff;text-shadow:0 0 50px rgba(242,181,68,.28);padding-left:clamp(.04em,1.2vw,.16em)}
+.ku-sub{margin:22px auto 0;max-width:34em;font:400 clamp(.95rem,1.6vw,1.12rem)/1.6 var(--sans);color:rgba(255,255,255,.72)}
+
+/* Bühne */
+.ku-stage{position:relative;margin:0 auto;max-width:1240px;padding:10px}
+.ku .ku-anim{position:relative;display:block;width:100%;aspect-ratio:16/9;max-height:calc(100svh - var(--hh) - 40px);min-height:300px;overflow:hidden;isolation:isolate;border-radius:18px;background:radial-gradient(ellipse 70% 60% at 50% 55%,#15110a,#070707 70%);border:1px solid rgba(242,181,68,.18);box-shadow:0 40px 120px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.03)}
+/* Leer (ohne JS oder bevor das Modul lädt): ruhiges Raster statt schwarzer Fläche */
+.ku .ku-anim:empty{background-image:linear-gradient(rgba(242,181,68,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(242,181,68,.06) 1px,transparent 1px),radial-gradient(ellipse 70% 60% at 50% 55%,#15110a,#070707 70%);background-size:32px 32px,32px 32px,auto;background-position:center}
+.ku .ku-anim:empty::after{content:"";position:absolute;left:50%;top:50%;width:min(34%,260px);aspect-ratio:3/2;transform:translate(-50%,-50%);border:1px dashed rgba(242,181,68,.45);border-radius:14px;box-shadow:0 0 0 10px rgba(242,181,68,.03)}
+/* Eckmarken */
+.ku-c{position:absolute;width:22px;height:22px;border:0 solid #f2b544;opacity:.75;pointer-events:none;z-index:1}
+.ku-c1{top:0;left:0;border-top-width:2px;border-left-width:2px;border-top-left-radius:6px}
+.ku-c2{top:0;right:0;border-top-width:2px;border-right-width:2px;border-top-right-radius:6px}
+.ku-c3{bottom:0;left:0;border-bottom-width:2px;border-left-width:2px;border-bottom-left-radius:6px}
+.ku-c4{bottom:0;right:0;border-bottom-width:2px;border-right-width:2px;border-bottom-right-radius:6px}
+/* Etikett „In Arbeit“ */
+.ku-tag{max-width:none;position:absolute;left:34px;top:10px;transform:translateY(-50%);z-index:2;display:inline-flex;align-items:center;gap:10px;margin:0;padding:8px 14px 8px 12px;border-radius:999px;background:#0a0805;border:1px solid rgba(242,181,68,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font:600 .56rem/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:#f2b544;pointer-events:none}
+.ku-tag b{display:block;width:7px;height:7px;border-radius:50%;background:#f2b544;box-shadow:0 0 10px #f2b544;animation:kuBeacon 1.6s ease-in-out infinite}
+@keyframes kuBeacon{0%,100%{opacity:1}50%{opacity:.25}}
+
+/* Fuß */
+.ku-foot{margin-top:clamp(32px,6vh,64px);text-align:center}
+.ku-until{max-width:none;margin:0 0 18px;font:600 .6rem/1 var(--sans);letter-spacing:.4em;text-transform:uppercase;color:rgba(255,255,255,.5);padding-left:.4em}
+.ku-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+
+/* Einblenden beim Öffnen der Seite */
+.ku-head>*{animation:kuUp .9s cubic-bezier(.2,.7,.2,1) both}
+.ku-head .ku-t{animation-delay:.08s}.ku-head .ku-sub{animation-delay:.18s}
+.ku-stage{animation:kuUp 1s .26s cubic-bezier(.2,.7,.2,1) both}
+.ku-foot{animation:kuUp 1s .4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes kuUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+/* Schmale Fenster hochkant (wie kurse-anim.css, ≤ 820 px): Bühne höher als breit */
+@media (max-width:820px) and (orientation:portrait){.ku .ku-anim{aspect-ratio:4/5;max-height:none}}
+@media (max-width:700px){
+  .ku{padding-top:40px}
+  .ku-k{gap:10px;letter-spacing:.34em}
+  .ku-t{font-size:clamp(2.6rem,15vw,4.6rem);letter-spacing:.08em;padding-left:.08em;line-height:1}
+  .ku-stage{padding:8px}
+  .ku .ku-anim{border-radius:14px}
+  .ku-tag{left:24px;top:8px}
+  .ku-c{width:18px;height:18px}
+}
+/* Handy quer / niedrige Fenster: Titel kompakter, Bühne füllt die Breite bis zur Fensterhöhe */
+@media (max-height:560px) and (orientation:landscape){
+  .ku{padding-top:28px}
+  .ku-head{margin-bottom:20px}
+  .ku-k{margin-bottom:12px}
+  .ku-t{font-size:clamp(2.2rem,8vw,3.6rem)}
+  .ku-sub{margin-top:12px;font-size:.92rem}
+  .ku .ku-anim{aspect-ratio:16/9;min-height:220px;max-height:calc(100svh - var(--hh) - 24px)}
+}
+@media (prefers-reduced-motion:reduce){
+  .ku-head>*,.ku-stage,.ku-foot,.ku-tag b{animation:none!important;opacity:1!important;transform:none!important}
+}

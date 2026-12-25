@@ -1,0 +1,5 @@
+/* Kurse – Zeichentrick-Animation „Die Werft“ */
+.ku-anim{position:relative;width:100%;aspect-ratio:16/9;max-height:88vh;max-height:88svh;background:#02040b;overflow:hidden;border-radius:10px;box-shadow:0 0 0 1px rgba(242,181,68,.18),0 30px 80px rgba(0,0,0,.55);contain:layout paint}
+.ku-anim-cv{position:absolute;inset:0;display:block;width:100%;height:100%}
+@media (max-width:820px){.ku-anim{aspect-ratio:4/5;border-radius:8px}}
+@media (max-width:820px) and (orientation:landscape){.ku-anim{aspect-ratio:16/9}}

@@ -71,6 +71,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 <link rel="stylesheet" href="css/vergleich.css?v=8488ba7b">
 <link rel="stylesheet" href="css/home.css?v=bc6327af">
 <link rel="stylesheet" href="css/geschenk.css?v=45a6bb94">
+<link rel="stylesheet" href="css/kurse.css?v=54c9249c">
+<link rel="stylesheet" href="css/kurse-anim.css?v=f27fc4d9">
 <link rel="stylesheet" href="css/grafik.css?v=3d368218">
 </head><body>
 
@@ -113,7 +115,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <ul class="nav" id="nav">
         <li><a href="#home">Home</a></li>
         <li><a href="#bilder">Bilder</a></li>
-        <li><a href="#produkte">Produkte</a></li>
+        <li><a href="#produkte">Produkte</a></li><li><a href="#kurse">Kurse</a></li>
         <li><a href="#luminar">Luminar</a></li>
         <li><a href="#youtube">YouTube</a></li>
         
@@ -136,7 +138,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
     <ul>
       <li><a href="#home">Home</a></li>
       <li><a href="#bilder">Bilder</a></li>
-      <li><a href="#produkte">Produkte</a></li>
+      <li><a href="#produkte">Produkte</a></li><li><a href="#kurse">Kurse</a></li>
         <li><a href="#luminar">Luminar</a></li>
       <li><a href="#marken">Für Marken</a></li>
       <li><a href="#quiz">Quiz</a></li>
@@ -2392,6 +2394,32 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 
 </section>
 
+<!-- ================= KURSE (Coming soon) ================= -->
+<section class="page ku" id="kurse" data-page="kurse" hidden>
+  <div class="ku-sky" aria-hidden="true"><i class="ku-grid"></i><i class="ku-glow"></i></div>
+  <div class="wrap ku-in">
+    <header class="ku-head">
+      <p class="ku-k"><i></i><span>Kurse</span><i></i></p>
+      <h2 class="ku-t">Coming soon</h2>
+      <p class="ku-sub">Meine Fotografie-Kurse sind in Arbeit.</p>
+    </header>
+
+    <div class="ku-stage">
+      <span class="ku-c ku-c1" aria-hidden="true"></span><span class="ku-c ku-c2" aria-hidden="true"></span><span class="ku-c ku-c3" aria-hidden="true"></span><span class="ku-c ku-c4" aria-hidden="true"></span>
+      <div id="kuAnim" class="ku-anim" aria-hidden="true"></div>
+      <p class="ku-tag" aria-hidden="true"><b></b><span>In Arbeit</span></p>
+    </div>
+
+    <div class="ku-foot">
+      <p class="ku-until">Bis dahin</p>
+      <div class="ku-cta">
+        <a class="btn-p" href="https://marketplace.skylum.com/classes/principium-bundle" target="_blank" rel="noopener noreferrer">Principium Bundle <span aria-hidden="true">↗</span></a>
+        <a class="btn-s" href="#youtube">Videos auf YouTube</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= KONTAKT ================= -->
 <style>
 .contact{background:var(--black);color:#fff;text-align:center}
@@ -2428,12 +2456,13 @@ footer .legalnote{flex-basis:100%;margin:0;max-width:none;font-size:.74rem;color
   </div>
 </footer>
 
-<script src="js/app.js?v=c276897d"></script>
+<script src="js/app.js?v=0e0ca329"></script>
 <button type="button" class="snd-hint" id="sndHint" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><span>Ton aktivieren</span></button>
 <script src="js/vergleich.js?v=ec76fea1"></script>
 <script src="js/home.js?v=4043b4a2"></script>
 <script src="js/geschenk.js?v=7853b630"></script>
 <script src="js/grafik.js?v=a7b7cb90"></script>
+<script src="js/kurse-anim.js?v=08c810b5"></script>
 <style id="konferenz">
 /* Menü am Handy scrollbar */
 .drawer .panel{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}
