@@ -66,10 +66,10 @@ function _t(s){try{return (typeof L==='function')?L(s):s}catch(e){return s}}
 
   /* Bilder (relativ zur Seite) */
   var IMG = {
-    bokeh: 'galerie/paris-SFT9498.jpg',
-    lowA: 'bilder/astro/p2-final.jpg',
-    lowB: 'galerie/paris-SFT9677.jpg',
-    lowAt: 'galerie/t/paris-SFT9498.jpg'
+    bokeh: '/galerie/paris-SFT9498.jpg',
+    lowA: '/bilder/astro/p2-final.jpg',
+    lowB: '/galerie/paris-SFT9677.jpg',
+    lowAt: '/galerie/t/paris-SFT9498.jpg'
   };
   var imgCache = {};
   function loadImg(src, cb) {
@@ -130,7 +130,7 @@ function _t(s){try{return (typeof L==='function')?L(s):s}catch(e){return s}}
   var evT = 0;
   function evalSoon() { clearTimeout(evT); evT = setTimeout(evalMods, 60); }
   on(D, 'visibilitychange', evalMods);
-  on(W, 'hashchange', evalSoon);
+  on(W, 'ajroute', evalSoon);
   on(W, 'popstate', evalSoon);
   on(W, 'resize', evalSoon);
   if (W.MutationObserver) {
@@ -1351,7 +1351,7 @@ function _t(s){try{return (typeof L==='function')?L(s):s}catch(e){return s}}
       var th = h('div', 'vgx-thumbs', F.ctrl); th.setAttribute('role', 'group'); th.setAttribute('aria-label', 'Motiv');
       var b1 = h('button', '', th), b2 = h('button', '', th);
       b1.type = b2.type = 'button'; b1.setAttribute('aria-label', 'Motiv: Milchstraße'); b2.setAttribute('aria-label', 'Motiv: Paris bei Nacht');
-      b1.style.backgroundImage = 'url("' + IMG.lowA + '")'; b2.style.backgroundImage = 'url("galerie/t/paris-SFT9677.jpg")';
+      b1.style.backgroundImage = 'url("' + IMG.lowA + '")'; b2.style.backgroundImage = 'url("/galerie/t/paris-SFT9677.jpg")';
       b1.setAttribute('aria-pressed', 'true'); b2.setAttribute('aria-pressed', 'false');
       on(b1, 'click', function () { b1.setAttribute('aria-pressed', 'true'); b2.setAttribute('aria-pressed', 'false'); pick(0); });
       on(b2, 'click', function () { b2.setAttribute('aria-pressed', 'true'); b1.setAttribute('aria-pressed', 'false'); pick(1); });

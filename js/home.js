@@ -117,12 +117,12 @@
     }
     if(HAS_IO){new IntersectionObserver(function(en){jvOn=en[0].isIntersecting;if(jvOn)startJ();else stopJ()},{threshold:0.35}).observe(jv)}
     document.addEventListener('visibilitychange',function(){if(document.hidden)stopJ();else startJ()});
-    window.addEventListener('hashchange',function(){setTimeout(function(){if(home.hidden)stopJ();else startJ()},0)});
+    window.addEventListener('ajroute',function(){setTimeout(function(){if(home.hidden)stopJ();else startJ()},0)});
   }
 
   /* ---------- Nur aktiv, wenn #home sichtbar ist ---------- */
   function check(){pageOn=!home.hidden;if(pageOn)kick()}
-  window.addEventListener('hashchange',function(){setTimeout(check,0)});
+  window.addEventListener('ajroute',function(){setTimeout(check,0)});
   check();
 })();
 ;(function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-hm-go]');if(!a)return;var t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;t.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'})})})();
