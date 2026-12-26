@@ -1,6 +1,14 @@
 {
   "site": "https://albertojanev.com",
   "langs": ["en", "sk", "it"],
+  "assets": {
+    "css/vergleich.css": ["vergleich"], "css/grafik.css": ["vergleich"],
+    "js/vergleich.js": ["vergleich"], "js/grafik.js": ["vergleich"],
+    "css/home.css": ["home"], "js/home.js": ["home"],
+    "css/geschenk.css": ["home"], "js/geschenk.js": ["home"],
+    "css/kurse.css": ["kurse"], "css/kurse-anim.css": ["kurse"], "js/kurse-anim.js": ["kurse"],
+    "js/aufrufe.js": ["youtube"]
+  },
   "pages": [
     {"page": "home", "slug": "", "name": "Start",
      "title": "Alberto Janev · Fotografie-Mentor und Autor von Principium",

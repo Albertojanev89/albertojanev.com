@@ -1,0 +1,20 @@
+name: Webseite prüfen
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sind alle Seiten frisch erzeugt?
+        run: python3 tools/build_pages.py --check
+      - name: Links, Bilder, Anker, Überschriften, Sitemap
+        run: python3 tools/pruefen.py
+      - name: JavaScript ohne Schreibfehler?
+        run: for f in js/*.js; do node --check "$f"; done

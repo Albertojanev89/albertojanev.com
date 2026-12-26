@@ -1,0 +1,33 @@
+name: Weihnachtsgeschenk entfernen
+on:
+  schedule:
+    - cron: '12 23 6 1 *'  # 7. Jänner, 0:12 Uhr in Österreich
+    - cron: '42 5 7 1 *'   # Sicherheitslauf am Morgen
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: webseite-aendern
+jobs:
+  aktualisieren:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/geschenk_entfernen.py
+      - run: python3 tools/build_pages.py
+      - run: python3 tools/pruefen.py
+      - name: Speichern und veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "Nichts zu tun"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Weihnachtsgeschenk 2026 entfernt"
+          git pull --rebase origin main
+          git push
+          # Änderungen durch diese Automatik lösen die Veröffentlichung nicht immer selbst aus
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Veröffentlichung nicht angestoßen"
