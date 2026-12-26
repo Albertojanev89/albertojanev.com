@@ -1,19 +1,16 @@
 #!/usr/bin/env python3
-"""Erzeugt aus index.html eine eigene Datei pro Seite (z. B. astro/index.html).
+"""Erzeugt alle Seiten der Webseite aus tools/vorlage.html.
 
 Aufruf (im Hauptordner der Webseite):   python3 tools/build_pages.py
 Prüfen ohne zu schreiben:               python3 tools/build_pages.py --check
 
-Was das Skript macht (jedes Mal gleich, mehrfaches Ausführen ist unschädlich):
-  1. index.html vereinheitlichen:
-     - Links wie href="#astro" werden zu href="/astro/" (Seitennamen aus tools/pages.json)
-     - relative Pfade (bilder/..., galerie/..., css/..., js/...) werden absolut (/bilder/...)
-     - jede <section data-page> bekommt data-slug und data-title
-     - ?v=... an CSS/JS wird auf den aktuellen Inhalt der Datei gesetzt (Cache)
-     - strukturierte Daten (JSON-LD) werden aus tools/pages.json neu geschrieben
-  2. dieselben Pfad-Korrekturen in js/*.js (nur Text in Anführungszeichen)
-  3. für jede Seite außer Home: NAME/index.html mit eigenem Titel, Beschreibung,
-     Canonical, og:url – und die richtige Section ist sichtbar
+Bearbeitet wird nur tools/vorlage.html (alle Seiten in einer Datei) und tools/pages.json.
+Was das Skript macht (mehrfaches Ausführen ist unschädlich):
+  1. css/seite.css: alle <style>-Blöcke aus dem <body> der Vorlage, in derselben Reihenfolge
+  2. für jede Seite NAME/index.html (Home: index.html) mit eigenem Titel, Beschreibung und
+     Canonical und NUR der eigenen Section; zusätzliche CSS-/JS-Dateien nur dort, wo sie
+     gebraucht werden ("assets" in tools/pages.json)
+  3. Pfade absolut machen, ?v=... an CSS/JS auf den aktuellen Dateiinhalt setzen (Cache)
   4. sitemap.xml und 404.html neu schreiben
 
 Nur Python 3 (ohne Zusatzpakete) wird gebraucht.
@@ -172,6 +169,33 @@ def set_head(s, p):
 SEC_RE = re.compile(r'<section class="page[^"]*"[^>]*\bdata-page="([\w-]+)"[^>]*>')
 
 
+def slim(s, show):
+    """Nur die eigene Section behalten, fremde CSS-/JS-Dateien weglassen."""
+    a = s.index('<section class="page')
+    e = s.index('<section class="band contact"')
+    mine = [t for t in re.split(r'(?=<section class="page)', s[a:e]) if SEC_RE.match(t) and SEC_RE.match(t).group(1) == show]
+    if len(mine) != 1:
+        sys.exit('FEHLER: Seite "%s" kommt %d-mal in der Vorlage vor' % (show, len(mine)))
+    sec = mine[0][:mine[0].rindex('</section>') + 10]
+    s = s[:a] + sec + '\n\n' + s[e:]
+    for f, pages in CFG.get('assets', {}).items():
+        if show not in pages:
+            s = re.sub(r'<link rel="stylesheet" href="/%s(?:\?[^"]*)?">\n|<script src="/%s(?:\?[^"]*)?"></script>\n' % (re.escape(f), re.escape(f)), '', s)
+    return re.sub(r'\n{3,}', '\n\n', s)
+
+
+def extract_css(s):
+    """<style>-Blöcke aus dem <body> nach css/seite.css auslagern."""
+    k = s.index('</head>')
+    head, body = s[:k], s[k:]
+    css = [c.strip('\n') for c in re.findall(r'<style[^>]*>(.*?)</style>', body, re.S)]
+    body = re.sub(r'<style[^>]*>.*?</style>\n?', '', body, flags=re.S)
+    wr('css/seite.css', '/* Automatisch erzeugt aus tools/vorlage.html – hier nicht bearbeiten. */\n' + '\n'.join(css) + '\n')
+    seiten = ' '.join(p['page'] + ':' + p['slug'] for p in PAGES)
+    body = body.replace('<body>', '<body data-seiten="%s">' % ESC(seiten), 1)
+    return head.rstrip('\n') + '\n<link rel="stylesheet" href="/css/seite.css">\n' + body
+
+
 def set_sections(s, show):
     def f(m):
         tag = m.group(0)
@@ -196,7 +220,7 @@ def set_sections(s, show):
     return ''.join(parts)
 
 
-GEN_NOTE = '<!-- Automatisch erzeugt aus /index.html mit tools/build_pages.py – hier nicht bearbeiten. -->\n'
+GEN_NOTE = '<!-- Automatisch erzeugt aus tools/vorlage.html mit tools/build_pages.py – hier nicht bearbeiten. -->\n'
 
 
 # ---------------------------------------------------------------- 404
@@ -255,34 +279,26 @@ def main():
         if fn.endswith('.js'):
             rel = 'js/' + fn
             wr(rel, fix_js(rd(rel)))
-    src = rd('index.html')
-    src = src.replace('\n' + GEN_NOTE.rstrip('\n'), '')
-    src = fix_links(src)
-    src = set_sections(src, 'home')
+    src = extract_css(fix_links(rd('tools/vorlage.html')))
     src = fix_versions(src)
-    src = set_head(src, BY['home'])
-    found = set(SEC_RE.findall(src))
-    for p in PAGES:
-        if p['page'] not in found:
-            print('WARNUNG: Seite "%s" aus tools/pages.json gibt es nicht in index.html' % p['page'])
-    rest = re.findall(r'href="#([A-Za-z][\w-]*)"', src)
+    src = src.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + GEN_NOTE.rstrip('\n'), 1)
+    for n in SEC_RE.findall(src):
+        if n not in BY:
+            print('WARNUNG: Section data-page="%s" fehlt in tools/pages.json' % n)
     lm = old_lastmods()
-    if wr('index.html', src) or SITE + '/' not in lm:
-        lm[SITE + '/'] = today
     for p in PAGES:
-        if p['page'] == 'home':
-            continue
-        out = set_sections(src, p['page'])
-        out = set_head(out, p)
-        out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + GEN_NOTE.rstrip('\n'), 1)
-        if wr(p['slug'] + '/index.html', out) or url_of(p) not in lm:
+        out = set_head(set_sections(slim(src, p['page']), p['page']), p)
+        # Nur geänderter Inhalt zählt als Änderung für Google, nicht eine neue ?v=-Nummer
+        rel = path_of(p).lstrip('/') + 'index.html'
+        try:
+            old = re.sub(r'\?v=[0-9a-f]+', '', rd(rel))
+        except IOError:
+            old = None
+        if (wr(rel, out) and old != re.sub(r'\?v=[0-9a-f]+', '', out)) or url_of(p) not in lm:
             lm[url_of(p)] = today
     wr('sitemap.xml', sitemap(lm))
     wr('404.html', page_404())
     print(('Würde ändern: ' if CHECK else 'Geändert: ') + (', '.join(CHANGED) if CHANGED else 'nichts'))
-    left = sorted(set(r for r in rest if r not in ('kontakt',)))
-    if left:
-        print('Hinweis: Anker-Links in index.html (keine eigene Seite, bleiben #):', ', '.join(left))
     if CHECK and CHANGED:
         sys.exit(1)
 

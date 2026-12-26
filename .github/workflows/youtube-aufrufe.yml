@@ -1,0 +1,32 @@
+name: YouTube-Aufrufzahlen
+on:
+  schedule:
+    - cron: '23 3 * * *'   # täglich gegen 4:23 Uhr (Winterzeit)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: webseite-aendern
+jobs:
+  aktualisieren:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/youtube_aufrufe.py
+      - run: python3 tools/build_pages.py
+      - run: python3 tools/pruefen.py
+      - name: Speichern und veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "Nichts zu tun"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "YouTube-Aufrufzahlen aktualisiert"
+          git pull --rebase origin main
+          git push
+          # Änderungen durch diese Automatik lösen die Veröffentlichung nicht immer selbst aus
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Veröffentlichung nicht angestoßen"
