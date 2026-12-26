@@ -9,6 +9,7 @@
   function jetzt() { return S.live ? Date.now() : S.ms; }
   var A = new H.Ansicht($('l-himmel'), { modus: g.z === 'bogen' ? 'bogen' : 'kuppel', ort: S.ort, karte: el.getAttribute('data-karte'), titel: 'Himmel über dem gewählten Ort: Milchstraße, Sterne, Sternbilder, Planeten und Mond', tipp: function (o) { tippen(o); } });
   A.an.mitte = true;
+  var lm = $('l-mond'), MB = lm && H.Mond ? new H.Mond(lm, { ort: S.ort, farbe: lm.getAttribute('data-farbe'), hoehe: lm.getAttribute('data-hoehe'), zeit: jetzt }) : null;
   function grad(x) { return z(x, 1) + '°'; }
   function wo(i, u) { t(i + '-h', grad(H.hoehe(u))); t(i + '-a', grad(H.azimut(u)) + ' ' + H.richtung(H.azimut(u))); }
   function him(h) { return h > -0.833 ? ['Tag', 'r'] : h > -6 ? ['Helle Dämmerung', 'r'] : h > -12 ? ['Dämmerung', 'g'] : h > -18 ? ['Fast dunkel', 'g'] : ['Ganz dunkel', 'ok']; }
@@ -68,7 +69,7 @@
   }
   $('w-knopf').addEventListener('click', wladen);
   /* ---------- Bedienung ---------- */
-  function bild() { A.ms = jetzt(); A.ort = S.ort; A.neu(); }
+  function bild() { A.ms = jetzt(); A.ort = S.ort; A.neu(); if (MB && MB.ort !== S.ort) { MB.ort = S.ort; MB.neu(); } }
   function alles() { langsam(); bild(); zeit(); }
   function zeit() { var b = $('l-live'); b.setAttribute('aria-pressed', String(S.live)); t('l-st', S.live ? 'Live' : 'Gewählte Zeit'); $('l-st').className = S.live ? 'ok' : 'g'; var r = $('l-regler'); if (S.live) { r.value = 0; S.anker = Date.now(); } t('l-zt', H.TAG[H.dort(jetzt(), S.ort.tz).getUTCDay()].slice(0, 2) + ', ' + H.tag(jetzt(), S.ort.tz) + ', ' + H.uhr(jetzt(), S.ort.tz) + ' Uhr'); $('l-datum').value = H.iso(jetzt(), S.ort.tz); }
   var trag = 0; function spaeter() { clearTimeout(trag); trag = setTimeout(langsam, 160); }

@@ -1110,7 +1110,7 @@
 .legal .stand{color:var(--mut);text-align:center;margin:14px auto 0}
 @media (max-width:480px){.legal .title{font-size:1.2rem;letter-spacing:.12em}}
 .legal h3{margin-top:40px;font:600 .82rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase}
-.legal p{color:#b5b5b5;margin:10px 0 0}
+.legal ul{margin:0 0 18px;padding-left:20px}.legal li{margin:0 0 10px;color:#b4b4b4;line-height:1.7}.legal p{color:#b5b5b5;margin:10px 0 0}
 .legal a{color:var(--ink)}
 .sel{user-select:all;font-weight:500}
 .back{display:inline-flex;align-items:center;gap:8px;margin:40px 0 30px;padding:0;background:none;border:0;cursor:pointer;font:500 .7rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mut);min-height:44px}

@@ -7,7 +7,7 @@
     "css/home.css": ["home"], "js/home.js": ["home"],
     "css/geschenk.css": ["home"], "js/geschenk.js": ["home"],
     "css/kurse.css": ["kurse"], "css/kurse-anim.css": ["kurse"], "js/kurse-anim.js": ["kurse"],
-    "css/astro.css": ["astro"], "js/astro.js": ["astro"], "js/katalog.js": ["astro"], "js/himmel.js": ["astro"],
+    "css/astro.css": ["astro"], "js/astro.js": ["astro"], "js/himmel.js": ["astro"], "js/instrument.js": ["astro"], "js/bewegung.js": ["astro"],
     "js/aufrufe.js": ["youtube"]
   },
   "pages": [

@@ -5,6 +5,16 @@ Repository stammen von Alberto Janev, soweit nicht anders angegeben, und sind
 nach dem österreichischen Urheberrechtsgesetz (UrhG) geschützt. Marken und
 Logos anderer Unternehmen (z. B. Luminar/Skylum) gehören deren Inhabern.
 
+Ausgenommen sind freie Quellen, für die ihre eigenen Lizenzen gelten
+(Übersicht: https://albertojanev.com/datenschutz/, Punkt 10; Texte: lizenzen/):
+- js/katalog.js, js/objekte.js, tools/observatorium/daten/objekte.json,
+  bilder/astro/himmelskarte.jpg, bilder/astro/band.webp: CC BY-SA 4.0
+  (Quellen: ATHYG/astronexus, OpenNGC/Mattia Verga; geändert)
+- Sternbilddaten in js/katalog.js: d3-celestial, (c) 2015 Olaf Frohn, BSD
+- js/orte.js: GeoNames, CC BY 4.0, gekürzt
+- bilder/astro/mond-farbe.jpg, mond-hoehe.jpg: NASA/GSFC/ASU, gemeinfrei
+- schrift/: Mulish, SIL Open Font License 1.1
+
 Dass dieses Repository öffentlich sichtbar ist, erlaubt keine Nutzung. Jede
 Vervielfältigung, Bearbeitung oder Veröffentlichung, auch auszugsweise,
 braucht die vorherige schriftliche Zustimmung. Die nach den GitHub-
