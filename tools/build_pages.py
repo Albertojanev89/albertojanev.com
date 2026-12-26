@@ -13,7 +13,7 @@ Was das Skript macht (jedes Mal gleich, mehrfaches Ausführen ist unschädlich):
      - strukturierte Daten (JSON-LD) werden aus tools/pages.json neu geschrieben
   2. dieselben Pfad-Korrekturen in js/*.js (nur Text in Anführungszeichen)
   3. für jede Seite außer Home: NAME/index.html mit eigenem Titel, Beschreibung,
-     Canonical, og:url, hreflang – und die richtige Section ist sichtbar
+     Canonical, og:url – und die richtige Section ist sichtbar
   4. sitemap.xml und 404.html neu schreiben
 
 Nur Python 3 (ohne Zusatzpakete) wird gebraucht.
@@ -119,13 +119,13 @@ def fix_versions(s):
 def build_graph(base_graph, p):
     graph = [n for n in base_graph if n.get('@type') not in ('Book', 'WebPage', 'BreadcrumbList')]
     b = CFG.get('book')
-    if b:
+    if b and p['page'] == 'home':
         graph.append({
             "@type": "Book", "@id": SITE + "/#principium",
             "name": b['name'], "alternativeHeadline": b['alternativeHeadline'],
             "author": {"@id": SITE + "/#person"}, "inLanguage": b['inLanguage'],
             "bookFormat": b['bookFormat'], "numberOfPages": b['numberOfPages'],
-            "datePublished": b['datePublished'], "url": b['url'],
+            "datePublished": b['datePublished'], "url": SITE + '/principium/',
             "offers": {"@type": "Offer", "url": b['url'], "price": b['price'],
                        "priceCurrency": b['priceCurrency']}})
     page = {"@type": "WebPage", "@id": url_of(p) + "#webpage", "url": url_of(p),
@@ -158,11 +158,8 @@ def set_head(s, p):
     s = re.sub(r'<meta property="og:description" content="[^"]*">',
                '<meta property="og:description" content="' + ESC(p.get('og_description', d)) + '">', s, count=1)
     s = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="' + u + '">', s, count=1)
-    alt = ['<link rel="alternate" hreflang="de" href="' + u + '">']
-    alt += ['<link rel="alternate" hreflang="%s" href="%s?lang=%s">' % (l, u, l) for l in CFG['langs']]
-    alt += ['<link rel="alternate" hreflang="x-default" href="' + u + '">']
     s = re.sub(r'(?:<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?)+', '', s)
-    s = re.sub(r'<link rel="canonical" href="[^"]*">', '\n'.join(alt) + '\n<link rel="canonical" href="' + u + '">', s, count=1)
+    s = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="' + u + '">', s, count=1)
     m = LD_RE.search(s)
     if m:
         base = json.loads(m.group(1))
@@ -188,7 +185,15 @@ def set_sections(s, show):
         extra = ' data-slug="%s" data-title="%s"' % (ESC(p['slug']), ESC(p['title']))
         tag = tag[:-1] + extra + (' hidden' if name != show else '') + '>'
         return tag
-    return SEC_RE.sub(f, s)
+    s = SEC_RE.sub(f, s)
+    # Genau eine H1 pro Datei: die mit data-h1 markierte Überschrift der sichtbaren Seite
+    parts = re.split(r'(?=<section class="page)', s)
+    for i, part in enumerate(parts):
+        m = SEC_RE.match(part)
+        lvl = 'h1' if m and m.group(1) == show else 'h2'
+        parts[i] = re.sub(r'<h[12]([^>]*\bdata-h1\b[^>]*)>(.*?)</h[12]>',
+                          lambda k: '<%s%s>%s</%s>' % (lvl, k.group(1), k.group(2), lvl), part, flags=re.S)
+    return ''.join(parts)
 
 
 GEN_NOTE = '<!-- Automatisch erzeugt aus /index.html mit tools/build_pages.py – hier nicht bearbeiten. -->\n'

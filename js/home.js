@@ -93,8 +93,8 @@
   /* ---------- JAVM: drei Haltepunkte, Kompass und Uhr ---------- */
   var jv=document.getElementById('hmJavm');
   if(jv){
-    /* Richtung in Grad (N=0) und Uhrzeit in Minuten nach Mitternacht – exakt nach Principium, Seite 95 */
-    var PH={jan:{n:135,t:20*60+6},jun:{n:180,t:43},nov:{n:225,t:18*60+31}};
+    /* Richtung in Grad (N=0) und Uhrzeit in Minuten nach Mitternacht – nach Principium, Seite 95; Ende Januar für Schärding neu berechnet (Buch: 20:06) */
+    var PH={jan:{n:135,t:6*60+5},jun:{n:180,t:43},nov:{n:225,t:18*60+31}};
     var ORD=['jan','jun','nov'];
     var needle=jv.querySelector('.hm-needle'),hh=jv.querySelector('.hm-hh'),mh=jv.querySelector('.hm-mh');
     var pbtn=qsa('.hm-ph-b',jv);
