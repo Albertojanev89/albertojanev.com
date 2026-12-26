@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de-AT"><head><meta charset="utf-8">
+<!-- Automatisch erzeugt mit tools/build_extra.py – hier nicht bearbeiten. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deep-Sky-Objekte: 335 Nebel, Haufen und Galaxien · Alberto Janev</title>
+<meta name="description" content="Datenbank mit 335 Nebeln, Sternhaufen und Galaxien: alle Messier- und Caldwell-Objekte mit Höhe heute Nacht, bester Zeit und passender Brennweite.">
+<meta name="author" content="Alberto Janev">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="canonical" href="https://albertojanev.com/astro/objekte/">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Alberto Janev">
+<meta property="og:locale" content="de_AT">
+<meta property="og:title" content="Deep-Sky-Objekte: 335 Nebel, Haufen und Galaxien · Alberto Janev">
+<meta property="og:description" content="Datenbank mit 335 Nebeln, Sternhaufen und Galaxien: alle Messier- und Caldwell-Objekte mit Höhe heute Nacht, bester Zeit und passender Brennweite.">
+<meta property="og:url" content="https://albertojanev.com/astro/objekte/">
+<meta property="og:image" content="https://albertojanev.com/bilder/astro/p2-final.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Deep-Sky-Objekte", "url": "https://albertojanev.com/astro/objekte/", "inLanguage": "de-AT", "applicationCategory": "EducationalApplication", "operatingSystem": "Browser", "isAccessibleForFree": true, "author": {"@id": "https://albertojanev.com/#person"}}, {"@type": "Person", "@id": "https://albertojanev.com/#person", "name": "Alberto Janev", "url": "https://albertojanev.com/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://albertojanev.com/"}, {"@type": "ListItem", "position": 2, "name": "Astrofotografie", "item": "https://albertojanev.com/astro/"}, {"@type": "ListItem", "position": 3, "name": "Deep-Sky-Objekte", "item": "https://albertojanev.com/astro/objekte/"}]}]}</script>
+<link rel="stylesheet" href="/css/artikel.css?v=ac46bfae">
+<link rel="stylesheet" href="/css/astro.css?v=a81e1316">
+<link rel="stylesheet" href="/css/observatorium.css?v=6f26ead7">
+<script src="/js/katalog.js?v=6568dc6a" defer></script>
+<script src="/js/objekte.js?v=552614de" defer></script>
+<script src="/js/himmel.js?v=8f63cf22" defer></script>
+<script src="/js/objektliste.js?v=3e880518" defer></script>
+</head><body class="as">
+<header class="top"><div class="w wide"><a href="/"><img src="/logo.png" width="184" height="240" alt="Alberto Janev"></a><nav aria-label="Menü"><a href="/">Start</a><a href="/bilder/">Bilder</a><a href="/principium/">Principium</a><a href="/astro/" aria-current="page">Astrofotografie</a><a href="/youtube/">YouTube</a></nav></div></header>
+<nav class="as-nav" aria-label="Astrofotografie"><a href="/astro/">Übersicht</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/milchstrassen-planer/">Milchstraßen-Planer</a><a href="/astro/atlas/">Atlas</a><a href="/astro/objekte/" aria-current="page">Objekte</a><a href="/astro/ereignisse/">Ereignisse</a><a href="/astro/rechner/">Rechner</a><a href="/astro/arten/">Alle Arten</a><a href="/astro/wissen/">Wissen</a><a href="/milchstrassen-kalender-2027/">Kalender 2027</a><a href="/astro/#labor">Astro-Labor</a></nav>
+<main>
+
+<div class="w ob ob-kopf"><h1>Deep-Sky-Objekte</h1><p class="lead">335 Ziele für deine Kamera, darunter alle Messier- und Caldwell-Objekte. Die Höhe gilt für deinen Ort und dein Datum.</p></div><noscript><div class="w ob"><p>Diese Seite rechnet in deinem Browser und braucht dafür JavaScript.</p></div></noscript>
+<div class="w ob" id="objekte" data-karte="/bilder/astro/himmelskarte.jpg?v=eecfb785" data-orte="/js/orte.js?v=a67a5a2f" hidden>
+<div class="ob-ort"><label for="o-ort">Ort oder Koordinaten</label><input id="o-ort" type="text" role="combobox" aria-expanded="false" aria-controls="o-liste" aria-autocomplete="list" autocomplete="off" spellcheck="false"><button type="button" id="o-gps">Mein Standort</button><ul id="o-liste" role="listbox" aria-label="Gefundene Orte" hidden></ul></div><p id="o-info" role="status"></p>
+<div class="ob-filter"><div><label for="d-suche">Suchen</label><input id="d-suche" type="search" autocomplete="off" spellcheck="false" placeholder="Name, Nummer oder Sternbild"></div>
+<div><label for="d-datum">Datum des Abends</label><input id="d-datum" type="date" min="1950-01-01" max="2099-12-31"></div>
+<div><label for="d-typ">Art</label><select id="d-typ"><option value="">Alle</option><option value="HII">Emissionsnebel</option><option value="RN">Reflexionsnebel</option><option value="DN">Dunkelnebel</option><option value="PN">Planetarische Nebel</option><option value="SNR">Supernova-Überreste</option><option value="OC">Offene Sternhaufen</option><option value="GC">Kugelsternhaufen</option><option value="GX">Galaxien</option><option value="GCL">Galaxienhaufen</option><option value="AST">Sternmuster</option><option value="DS">Doppelsterne</option></select></div>
+<div><label for="d-hoch">Höhe in dieser Nacht</label><select id="d-hoch"><option value="0">Egal</option><option value="15">mindestens 15°</option><option value="30" selected>mindestens 30°</option><option value="50">mindestens 50°</option></select></div>
+<div><label for="d-brenn">Deine Brennweite</label><select id="d-brenn"><option value="">Alle</option><option value="10-35">bis 35 mm</option><option value="35-100">35 bis 100 mm</option><option value="100-300">100 bis 300 mm</option><option value="300-800">300 bis 800 mm</option><option value="800-5000">über 800 mm</option></select></div>
+<div><label for="d-schwer">Schwierigkeit</label><select id="d-schwer"><option value="">Alle</option><option value="1">nur leichte</option><option value="2">leichte und mittlere</option></select></div>
+<div><label for="d-sort">Sortieren</label><select id="d-sort"><option value="">Bekannteste zuerst</option><option value="hoch">Höchster Stand</option><option value="hell">Hellste zuerst</option><option value="gross">Größte zuerst</option></select></div></div>
+<p class="ob-unter" id="d-info"></p><p id="d-zahl" role="status"></p><ul id="d-liste"></ul><p id="d-leer" hidden>Nichts gefunden. Ändere die Höhe oder die Art.</p><button type="button" id="d-mehr">Mehr anzeigen</button>
+</div><div class="w ob"><h2>Gut zu wissen</h2><p>Je höher ein Objekt steht, desto weniger Luft liegt dazwischen. Ab 30° wird es gut. Die Spalte „Beste Monate“ sagt dir, wann es um Mitternacht am höchsten steht.</p><p class="sm">Objekte: <a href="https://github.com/mattiaverga/OpenNGC" target="_blank" rel="noopener noreferrer">OpenNGC</a> von Mattia Verga, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, ergänzt. Entfernungen sind gerundet, besonders bei Nebeln schwanken die Angaben. Ortsdaten: <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, gekürzt.</p></div>
+</main>
+<footer class="foot"><div class="w wide"><span>© 2026 Alberto Janev</span><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a><a href="/#kontakt">Kontakt</a></div></footer>
+</body></html>

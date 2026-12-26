@@ -1,0 +1,7214 @@
+[
+ {
+  "t": "2027-01-03T17:58Z",
+  "art": "elongation",
+  "titel": "Venus: größte westliche Elongation",
+  "info": "Morgenhimmel, 47,0° neben der Sonne; in Schärding 22° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Venus",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 47.0,
+   "helligkeit_mag": -4.6,
+   "durchmesser_bogensek": 24.8,
+   "beleuchtet": 0.5,
+   "hoehe_schaerding_buergerliche_daemmerung": 22.5,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2027-01-03T06:21Z",
+   "deklination": -16.0
+  }
+ },
+ {
+  "t": "2027-01-04T03:26Z",
+  "art": "meteore",
+  "titel": "Quadrantiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 60° hoch; bis zu 80 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Quadrantiden",
+   "sonnenlaenge": 283.15,
+   "zhr": 80,
+   "radiant": {
+    "ra": 230,
+    "de": 49
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 11,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2027-01-04T04:28Z",
+   "radianthoehe_beste_zeit": 60.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2027-01-03T16:40Z",
+   "dunkel_bis": "2027-01-04T05:41Z",
+   "abstand_beste_zeit_zum_maximum_h": 1.0
+  }
+ },
+ {
+  "t": "2027-01-22T12:17Z",
+  "art": "supermond",
+  "titel": "Supermond",
+  "info": "Größter Vollmond des Jahres, 357.644 km entfernt; am besten beim Aufgang mit langer Brennweite.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 357644,
+   "durchmesser_bogenmin": 33.4
+  }
+ },
+ {
+  "t": "2027-02-03T06:15Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 18,3° neben der Sonne; in Schärding 10° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 18.3,
+   "helligkeit_mag": -0.6,
+   "durchmesser_bogensek": 7.0,
+   "beleuchtet": 0.54,
+   "hoehe_schaerding_buergerliche_daemmerung": 9.9,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2027-02-03T16:41Z",
+   "deklination": -10.2
+  }
+ },
+ {
+  "t": "2027-02-06T16:00Z",
+  "art": "sofi",
+  "titel": "Ringförmige Sonnenfinsternis",
+  "info": "Zentrallinie: Chile, Argentinien, Südatlantik; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "ringförmig",
+   "groesse": 0.928,
+   "gamma_erdradien": -0.2952,
+   "gebiet": "Chile, Argentinien, Südatlantik",
+   "ort_mitte": {
+    "breite": -31.3,
+    "laenge": -48.5
+   },
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2027-02-11T00:29Z",
+  "art": "opposition",
+  "titel": "Jupiter in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Löwe, bis 57° hoch: Wolkenbänder, Großer Roter Fleck und Monde per Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Jupiter",
+   "durchmesser_bogensek": 45.2,
+   "helligkeit_mag": -2.6,
+   "sternbild": "Löwe",
+   "deklination": 15.2,
+   "entfernung_ae": 4.361,
+   "hoechststand_schaerding": 57.0,
+   "erdnaehe": {
+    "t": "2027-02-10T15:36Z",
+    "entfernung_ae": 4.3611,
+    "durchmesser_bogensek": 45.2
+   }
+  }
+ },
+ {
+  "t": "2027-02-14T16:58Z",
+  "art": "konjunktion",
+  "titel": "Mond bei den Plejaden",
+  "info": "Mond (54 % beleuchtet) nur 0,8° neben der Mitte des Sternhaufens, 65° hoch im Süden.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Plejaden"
+   ],
+   "abstand_grad": 0.78,
+   "hoehe_grad": 65.5,
+   "richtung": "Süden",
+   "azimut": 170.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Stier",
+   "helligkeit_mag": {},
+   "mond_beleuchtet": 0.54
+  }
+ },
+ {
+  "t": "2027-02-19T15:51Z",
+  "art": "opposition",
+  "titel": "Mars in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Löwe, bis 57° hoch: Oberfläche und Polkappe mit langer Brennweite und Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Mars",
+   "durchmesser_bogensek": 13.8,
+   "helligkeit_mag": -1.3,
+   "sternbild": "Löwe",
+   "deklination": 15.4,
+   "entfernung_ae": 0.678,
+   "hoechststand_schaerding": 57.0,
+   "erdnaehe": {
+    "t": "2027-02-20T00:15Z",
+    "entfernung_ae": 0.6779,
+    "durchmesser_bogensek": 13.8
+   }
+  }
+ },
+ {
+  "t": "2027-02-20T23:13Z",
+  "art": "mofi",
+  "titel": "Halbschatten-Mondfinsternis",
+  "info": "Tiefer Halbschatten: nur ein zarter grauer Schleier am Mondrand, am besten im Vergleich zweier gleich belichteter Aufnahmen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "typ": "Halbschatten",
+   "groesse_kern": -0.059,
+   "groesse_halbschatten": 0.926,
+   "zeiten": {
+    "P1": "2027-02-20T21:12Z",
+    "U1": null,
+    "U2": null,
+    "Mitte": "2027-02-20T23:13Z",
+    "U3": null,
+    "U4": null,
+    "P4": "2027-02-21T01:13Z"
+   },
+   "mondhoehe_mitte_schaerding": 50.7,
+   "mondhoehen_schaerding": {
+    "P1": 43.5,
+    "Mitte": 50.7,
+    "P4": 43.6
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 1.0,
+    "Wien": 1.0,
+    "Bregenz": 1.0
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": null
+  }
+ },
+ {
+  "t": "2027-03-13T22:54Z",
+  "art": "konjunktion",
+  "titel": "Mond in den Plejaden",
+  "info": "Mond (31 % beleuchtet) nur 0,5° neben der Mitte des Sternhaufens, 5° hoch im Nordwesten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Plejaden"
+   ],
+   "abstand_grad": 0.47,
+   "hoehe_grad": 5.0,
+   "richtung": "Nordwesten",
+   "azimut": 301.0,
+   "sonnenhoehe": -44.0,
+   "sternbild": "Stier",
+   "helligkeit_mag": {},
+   "mond_beleuchtet": 0.31
+  }
+ },
+ {
+  "t": "2027-03-17T06:50Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 27,6° neben der Sonne; in Schärding 2° hoch zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 27.6,
+   "helligkeit_mag": 0.3,
+   "durchmesser_bogensek": 7.3,
+   "beleuchtet": 0.54,
+   "hoehe_schaerding_buergerliche_daemmerung": 2.0,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2027-03-17T04:45Z",
+   "deklination": -12.7
+  }
+ },
+ {
+  "t": "2027-03-20T20:25Z",
+  "art": "jahreszeit",
+  "titel": "Frühlings-Tagundnachtgleiche",
+  "info": "Tag und Nacht fast gleich lang; Sonne geht fast genau im Osten auf, Zeit der Milchstraße am Morgenhimmel beginnt.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 0
+  }
+ },
+ {
+  "t": "2027-04-23T01:41Z",
+  "art": "meteore",
+  "titel": "Lyriden Maximum",
+  "info": "Mondlicht stört den größten Teil der Nacht, Radiant dann 19° hoch; bis zu 18 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Lyriden",
+   "sonnenlaenge": 32.32,
+   "zhr": 18,
+   "radiant": {
+    "ra": 271,
+    "de": 34
+   },
+   "geschwindigkeit_kms": 49,
+   "mond_beleuchtet_prozent": 96,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2027-04-22T20:33Z",
+   "radianthoehe_beste_zeit": 19.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2027-04-22T19:23Z",
+   "dunkel_bis": "2027-04-23T02:45Z",
+   "abstand_beste_zeit_zum_maximum_h": -5.1
+  }
+ },
+ {
+  "t": "2027-05-06T15:12Z",
+  "art": "meteore",
+  "titel": "Eta-Aquariiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 15° hoch; bis zu 50 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Eta-Aquariiden",
+   "sonnenlaenge": 45.5,
+   "zhr": 50,
+   "radiant": {
+    "ra": 338,
+    "de": -1
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 1,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2027-05-07T02:16Z",
+   "radianthoehe_beste_zeit": 15.0,
+   "mondhoehe_beste_zeit": -10.0,
+   "dunkel_von": "2027-05-06T19:50Z",
+   "dunkel_bis": "2027-05-07T02:16Z",
+   "abstand_beste_zeit_zum_maximum_h": 11.1
+  }
+ },
+ {
+  "t": "2027-05-28T09:58Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 22,9° neben der Sonne; in Schärding 11° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 22.9,
+   "helligkeit_mag": 0.5,
+   "durchmesser_bogensek": 8.1,
+   "beleuchtet": 0.37,
+   "hoehe_schaerding_buergerliche_daemmerung": 10.6,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2027-05-28T19:35Z",
+   "deklination": 25.4
+  }
+ },
+ {
+  "t": "2027-06-21T14:11Z",
+  "art": "jahreszeit",
+  "titel": "Sommersonnenwende",
+  "info": "Kürzeste Nacht: in Schärding wird es kaum astronomisch dunkel, gute Zeit für leuchtende Nachtwolken.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 90
+  }
+ },
+ {
+  "t": "2027-07-15T19:25Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 20,7° neben der Sonne; in Schärding 6° hoch zu Beginn der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 20.7,
+   "helligkeit_mag": 0.4,
+   "durchmesser_bogensek": 7.9,
+   "beleuchtet": 0.37,
+   "hoehe_schaerding_buergerliche_daemmerung": 5.6,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2027-07-16T02:41Z",
+   "deklination": 20.7
+  }
+ },
+ {
+  "t": "2027-07-18T15:45Z",
+  "art": "minimond",
+  "titel": "Minimond",
+  "info": "Kleinster Vollmond des Jahres, 405.979 km entfernt; mit gleicher Brennweite ein schönes Vergleichsbild zum Supermond.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 405979,
+   "durchmesser_bogenmin": 29.4
+  }
+ },
+ {
+  "t": "2027-07-18T16:03Z",
+  "art": "mofi",
+  "titel": "Halbschatten-Mondfinsternis",
+  "info": "Der Mond steht in Österreich während der ganzen Finsternis unter dem Horizont.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "Halbschatten",
+   "groesse_kern": -1.068,
+   "groesse_halbschatten": 0.002,
+   "zeiten": {
+    "P1": "2027-07-18T15:58Z",
+    "U1": null,
+    "U2": null,
+    "Mitte": "2027-07-18T16:03Z",
+    "U3": null,
+    "U4": null,
+    "P4": "2027-07-18T16:08Z"
+   },
+   "mondhoehe_mitte_schaerding": -29.0,
+   "mondhoehen_schaerding": {
+    "P1": -29.8,
+    "Mitte": -29.0,
+    "P4": -28.1
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.0,
+    "Wien": 0.0,
+    "Bregenz": 0.0
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": null
+  }
+ },
+ {
+  "t": "2027-07-31T19:37Z",
+  "art": "meteore",
+  "titel": "Delta-Aquariiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 26° hoch; bis zu 25 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Delta-Aquariiden",
+   "sonnenlaenge": 128.0,
+   "zhr": 25,
+   "radiant": {
+    "ra": 340,
+    "de": -16
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 3,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2027-08-01T01:10Z",
+   "radianthoehe_beste_zeit": 26.0,
+   "mondhoehe_beste_zeit": -6.0,
+   "dunkel_von": "2027-07-31T20:10Z",
+   "dunkel_bis": "2027-08-01T02:14Z",
+   "abstand_beste_zeit_zum_maximum_h": 5.5
+  }
+ },
+ {
+  "t": "2027-08-02T10:07Z",
+  "art": "sofi",
+  "titel": "Totale Sonnenfinsternis",
+  "info": "In Österreich partiell, je nach Ort 47 bis 54 % der Sonnenfläche bedeckt; nur mit Sonnenfilter fotografieren.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "typ": "total",
+   "groesse": 1.08,
+   "gamma_erdradien": 0.1421,
+   "gebiet": "Südspanien, Nordafrika, Ägypten und Arabien",
+   "ort_mitte": {
+    "breite": 25.5,
+    "laenge": 33.2
+   },
+   "orte": {
+    "Schärding": {
+     "beginn": "2027-08-02T08:11Z",
+     "maximum": "2027-08-02T09:14Z",
+     "ende": "2027-08-02T10:19Z",
+     "groesse": 0.572,
+     "flaeche": 0.482,
+     "sonnenhoehe_beginn": 42.2,
+     "sonnenhoehe_maximum": 51.0,
+     "sonnenhoehe_ende": 57.4,
+     "anteil_ueber_horizont": 1.0,
+     "sichtbares_maximum": {
+      "t": "2027-08-02T09:14Z",
+      "groesse": 0.572,
+      "flaeche": 0.482,
+      "sonnenhoehe": 51.0
+     }
+    },
+    "Wien": {
+     "beginn": "2027-08-02T08:14Z",
+     "maximum": "2027-08-02T09:17Z",
+     "ende": "2027-08-02T10:22Z",
+     "groesse": 0.563,
+     "flaeche": 0.471,
+     "sonnenhoehe_beginn": 44.6,
+     "sonnenhoehe_maximum": 53.0,
+     "sonnenhoehe_ende": 58.6,
+     "anteil_ueber_horizont": 1.0,
+     "sichtbares_maximum": {
+      "t": "2027-08-02T09:17Z",
+      "groesse": 0.563,
+      "flaeche": 0.471,
+      "sonnenhoehe": 53.0
+     }
+    },
+    "Bregenz": {
+     "beginn": "2027-08-02T08:05Z",
+     "maximum": "2027-08-02T09:09Z",
+     "ende": "2027-08-02T10:16Z",
+     "groesse": 0.62,
+     "flaeche": 0.539,
+     "sonnenhoehe_beginn": 39.4,
+     "sonnenhoehe_maximum": 49.0,
+     "sonnenhoehe_ende": 56.8,
+     "anteil_ueber_horizont": 1.0,
+     "sichtbares_maximum": {
+      "t": "2027-08-02T09:09Z",
+      "groesse": 0.62,
+      "flaeche": 0.539,
+      "sonnenhoehe": 49.0
+     }
+    }
+   }
+  }
+ },
+ {
+  "t": "2027-08-13T08:11Z",
+  "art": "meteore",
+  "titel": "Perseiden Maximum",
+  "info": "Mond (85 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 68° hoch; bis zu 110 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Perseiden",
+   "sonnenlaenge": 140.0,
+   "zhr": 110,
+   "radiant": {
+    "ra": 48,
+    "de": 58
+   },
+   "geschwindigkeit_kms": 59,
+   "mond_beleuchtet_prozent": 85,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2027-08-13T02:37Z",
+   "radianthoehe_beste_zeit": 68.0,
+   "mondhoehe_beste_zeit": -26.0,
+   "dunkel_von": "2027-08-12T19:46Z",
+   "dunkel_bis": "2027-08-13T02:37Z",
+   "abstand_beste_zeit_zum_maximum_h": -5.6
+  }
+ },
+ {
+  "t": "2027-08-17T07:14Z",
+  "art": "mofi",
+  "titel": "Halbschatten-Mondfinsternis",
+  "info": "Der Mond steht in Österreich während der ganzen Finsternis unter dem Horizont.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "Halbschatten",
+   "groesse_kern": -0.527,
+   "groesse_halbschatten": 0.545,
+   "zeiten": {
+    "P1": "2027-08-17T05:25Z",
+    "U1": null,
+    "U2": null,
+    "Mitte": "2027-08-17T07:14Z",
+    "U3": null,
+    "U4": null,
+    "P4": "2027-08-17T09:03Z"
+   },
+   "mondhoehe_mitte_schaerding": -30.6,
+   "mondhoehen_schaerding": {
+    "P1": -13.6,
+    "Mitte": -30.6,
+    "P4": -45.5
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.0,
+    "Wien": 0.0,
+    "Bregenz": 0.0
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": null
+  }
+ },
+ {
+  "t": "2027-08-24T23:02Z",
+  "art": "konjunktion",
+  "titel": "Mond in den Plejaden",
+  "info": "Mond (51 % beleuchtet) nur 0,2° neben der Mitte des Sternhaufens, 21° hoch im Osten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Plejaden"
+   ],
+   "abstand_grad": 0.15,
+   "hoehe_grad": 21.0,
+   "richtung": "Osten",
+   "azimut": 77.0,
+   "sonnenhoehe": -30.6,
+   "sternbild": "Stier",
+   "helligkeit_mag": {},
+   "mond_beleuchtet": 0.51
+  }
+ },
+ {
+  "t": "2027-09-23T06:02Z",
+  "art": "jahreszeit",
+  "titel": "Herbst-Tagundnachtgleiche",
+  "info": "Die Nächte werden wieder länger als die Tage; Sommermilchstraße früh am Abend im Südwesten.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 180
+  }
+ },
+ {
+  "t": "2027-09-24T21:59Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 26,3° neben der Sonne; in Schärding am Horizont am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 26.3,
+   "helligkeit_mag": 0.2,
+   "durchmesser_bogensek": 6.9,
+   "beleuchtet": 0.59,
+   "hoehe_schaerding_buergerliche_daemmerung": -0.2,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2027-09-24T17:31Z",
+   "deklination": -13.3
+  }
+ },
+ {
+  "t": "2027-09-28T14:19Z",
+  "art": "opposition",
+  "titel": "Neptun in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Fische, bis 42° hoch: nur mit Tele oder Teleskop als bläulicher Punkt.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Neptun",
+   "durchmesser_bogensek": 2.4,
+   "helligkeit_mag": 7.7,
+   "sternbild": "Fische",
+   "deklination": 0.7,
+   "entfernung_ae": 28.868,
+   "hoechststand_schaerding": 42.0,
+   "erdnaehe": {
+    "t": "2027-09-27T17:26Z",
+    "entfernung_ae": 28.868,
+    "durchmesser_bogensek": 2.4
+   }
+  }
+ },
+ {
+  "t": "2027-10-18T00:36Z",
+  "art": "opposition",
+  "titel": "Saturn in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Fische, bis 48° hoch: Ringe mit langer Brennweite, rund um die Opposition besonders hell.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Saturn",
+   "durchmesser_bogensek": 20.0,
+   "helligkeit_mag": 0.1,
+   "sternbild": "Fische",
+   "deklination": 6.9,
+   "entfernung_ae": 8.326,
+   "hoechststand_schaerding": 48.0,
+   "erdnaehe": {
+    "t": "2027-10-18T00:50Z",
+    "entfernung_ae": 8.326,
+    "durchmesser_bogensek": 20.0
+   }
+  }
+ },
+ {
+  "t": "2027-10-22T00:37Z",
+  "art": "meteore",
+  "titel": "Orioniden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 58° hoch; bis zu 20 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Orioniden",
+   "sonnenlaenge": 208.0,
+   "zhr": 20,
+   "radiant": {
+    "ra": 95,
+    "de": 16
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 56,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2027-10-22T03:32Z",
+   "radianthoehe_beste_zeit": 58.0,
+   "mondhoehe_beste_zeit": 61.0,
+   "dunkel_von": "2027-10-21T17:15Z",
+   "dunkel_bis": "2027-10-22T04:27Z",
+   "abstand_beste_zeit_zum_maximum_h": 2.9
+  }
+ },
+ {
+  "t": "2027-11-04T08:55Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 18,8° neben der Sonne; in Schärding 11° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 18.8,
+   "helligkeit_mag": -0.5,
+   "durchmesser_bogensek": 6.8,
+   "beleuchtet": 0.58,
+   "hoehe_schaerding_buergerliche_daemmerung": 11.1,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2027-11-04T05:23Z",
+   "deklination": -6.9
+  }
+ },
+ {
+  "t": "2027-11-14T17:55Z",
+  "art": "konjunktion",
+  "titel": "Mond in den Plejaden",
+  "info": "Mond (99 % beleuchtet) nur 0,3° neben der Mitte des Sternhaufens, 23° hoch im Osten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Plejaden"
+   ],
+   "abstand_grad": 0.26,
+   "hoehe_grad": 23.3,
+   "richtung": "Osten",
+   "azimut": 79.0,
+   "sonnenhoehe": -24.2,
+   "sternbild": "Stier",
+   "helligkeit_mag": {},
+   "mond_beleuchtet": 0.99
+  }
+ },
+ {
+  "t": "2027-11-18T05:59Z",
+  "art": "meteore",
+  "titel": "Leoniden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 63° hoch; bis zu 15 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Leoniden",
+   "sonnenlaenge": 235.27,
+   "zhr": 15,
+   "radiant": {
+    "ra": 152,
+    "de": 22
+   },
+   "geschwindigkeit_kms": 71,
+   "mond_beleuchtet_prozent": 80,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2027-11-18T05:04Z",
+   "radianthoehe_beste_zeit": 63.0,
+   "mondhoehe_beste_zeit": 52.0,
+   "dunkel_von": "2027-11-17T16:38Z",
+   "dunkel_bis": "2027-11-18T05:04Z",
+   "abstand_beste_zeit_zum_maximum_h": -0.9
+  }
+ },
+ {
+  "t": "2027-11-24T16:01Z",
+  "art": "konjunktion",
+  "titel": "Venus trifft Mars",
+  "info": "Nur 0,36° Abstand, 5° hoch im Südwesten; beide passen in ein Teleskopbild.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Venus",
+    "Mars"
+   ],
+   "abstand_grad": 0.36,
+   "hoehe_grad": 5.0,
+   "richtung": "Südwesten",
+   "azimut": 223.0,
+   "sonnenhoehe": -7.2,
+   "sternbild": "Schütze",
+   "helligkeit_mag": {
+    "Venus": -3.9,
+    "Mars": 1.3
+   },
+   "naechte_unter_1_grad": 4
+  }
+ },
+ {
+  "t": "2027-11-30T09:22Z",
+  "art": "opposition",
+  "titel": "Uranus in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Stier, bis 63° hoch: im Tele ein grünlicher Lichtpunkt, im Teleskop ein Scheibchen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Uranus",
+   "durchmesser_bogensek": 3.8,
+   "helligkeit_mag": 5.6,
+   "sternbild": "Stier",
+   "deklination": 21.5,
+   "entfernung_ae": 18.377,
+   "hoechststand_schaerding": 63.0,
+   "erdnaehe": {
+    "t": "2027-11-30T10:20Z",
+    "entfernung_ae": 18.3768,
+    "durchmesser_bogensek": 3.8
+   }
+  }
+ },
+ {
+  "t": "2027-12-12T04:54Z",
+  "art": "konjunktion",
+  "titel": "Mond in den Plejaden",
+  "info": "Mond (97 % beleuchtet) nur 0,5° neben der Mitte des Sternhaufens, 5° hoch im Nordwesten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Plejaden"
+   ],
+   "abstand_grad": 0.48,
+   "hoehe_grad": 5.0,
+   "richtung": "Nordwesten",
+   "azimut": 301.0,
+   "sonnenhoehe": -17.9,
+   "sternbild": "Stier",
+   "helligkeit_mag": {},
+   "mond_beleuchtet": 0.97
+  }
+ },
+ {
+  "t": "2027-12-14T19:54Z",
+  "art": "meteore",
+  "titel": "Geminiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 74° hoch; bis zu 150 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Geminiden",
+   "sonnenlaenge": 262.2,
+   "zhr": 150,
+   "radiant": {
+    "ra": 112,
+    "de": 33
+   },
+   "geschwindigkeit_kms": 35,
+   "mond_beleuchtet_prozent": 97,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2027-12-15T01:08Z",
+   "radianthoehe_beste_zeit": 74.0,
+   "mondhoehe_beste_zeit": 64.0,
+   "dunkel_von": "2027-12-14T16:28Z",
+   "dunkel_bis": "2027-12-15T05:34Z",
+   "abstand_beste_zeit_zum_maximum_h": 5.2
+  }
+ },
+ {
+  "t": "2027-12-22T02:42Z",
+  "art": "jahreszeit",
+  "titel": "Wintersonnenwende",
+  "info": "Längste Nacht des Jahres, ideal für Orion und lange Belichtungsreihen.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 270
+  }
+ },
+ {
+  "t": "2027-12-23T04:22Z",
+  "art": "meteore",
+  "titel": "Ursiden Maximum",
+  "info": "Mondlicht verkürzt das dunkle Zeitfenster, Radiant dann 50° hoch; bis zu 10 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Ursiden",
+   "sonnenlaenge": 270.7,
+   "zhr": 10,
+   "radiant": {
+    "ra": 217,
+    "de": 76
+   },
+   "geschwindigkeit_kms": 33,
+   "mond_beleuchtet_prozent": 21,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2027-12-23T02:33Z",
+   "radianthoehe_beste_zeit": 50.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2027-12-22T16:32Z",
+   "dunkel_bis": "2027-12-23T05:39Z",
+   "abstand_beste_zeit_zum_maximum_h": -1.8
+  }
+ },
+ {
+  "t": "2027-12-29T15:55Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Mars",
+  "info": "Mond (3 % beleuchtet) nur 1,2° neben Mars, 6° hoch im Südwesten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Mars"
+   ],
+   "abstand_grad": 1.24,
+   "hoehe_grad": 5.7,
+   "richtung": "Südwesten",
+   "azimut": 227.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Schütze",
+   "helligkeit_mag": {
+    "Mars": 1.2
+   },
+   "mond_beleuchtet": 0.03
+  }
+ },
+ {
+  "t": "2028-01-04T09:31Z",
+  "art": "meteore",
+  "titel": "Quadrantiden Maximum",
+  "info": "Mond (42 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 72° hoch; bis zu 80 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Quadrantiden",
+   "sonnenlaenge": 283.15,
+   "zhr": 80,
+   "radiant": {
+    "ra": 230,
+    "de": 49
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 42,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2028-01-04T05:41Z",
+   "radianthoehe_beste_zeit": 72.0,
+   "mondhoehe_beste_zeit": -34.0,
+   "dunkel_von": "2028-01-03T16:40Z",
+   "dunkel_bis": "2028-01-04T05:41Z",
+   "abstand_beste_zeit_zum_maximum_h": -3.8
+  }
+ },
+ {
+  "t": "2028-01-12T04:13Z",
+  "art": "mofi",
+  "titel": "Partielle Mondfinsternis",
+  "info": "Kernschatten bedeckt 6,7 % des Monddurchmessers, Mond zur Mitte 26° hoch.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "typ": "partiell",
+   "groesse_kern": 0.067,
+   "groesse_halbschatten": 1.048,
+   "zeiten": {
+    "P1": "2028-01-12T02:08Z",
+    "U1": "2028-01-12T03:45Z",
+    "U2": null,
+    "Mitte": "2028-01-12T04:13Z",
+    "U3": null,
+    "U4": "2028-01-12T04:41Z",
+    "P4": "2028-01-12T06:18Z"
+   },
+   "mondhoehe_mitte_schaerding": 26.0,
+   "mondhoehen_schaerding": {
+    "P1": 46.1,
+    "U1": 30.5,
+    "Mitte": 26.0,
+    "U4": 21.5,
+    "P4": 6.5
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 1.0,
+    "Wien": 1.0,
+    "Bregenz": 1.0
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": 55.7
+  }
+ },
+ {
+  "t": "2028-01-17T17:17Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 18,8° neben der Sonne; in Schärding 9° hoch am Ende der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 18.8,
+   "helligkeit_mag": -0.6,
+   "durchmesser_bogensek": 6.9,
+   "beleuchtet": 0.57,
+   "hoehe_schaerding_buergerliche_daemmerung": 8.5,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2028-01-17T16:16Z",
+   "deklination": -16.5
+  }
+ },
+ {
+  "t": "2028-01-26T15:08Z",
+  "art": "sofi",
+  "titel": "Ringförmige Sonnenfinsternis",
+  "info": "Die Sonne geht verfinstert unter: am Horizont höchstens 27 % der Fläche bedeckt (Bregenz), Schärding 7 %; Sonnenfilter und freier Horizont nötig.",
+  "oesterreich": "teilweise",
+  "daten": {
+   "typ": "ringförmig",
+   "groesse": 0.921,
+   "gamma_erdradien": 0.3901,
+   "gebiet": "Ecuador, Peru, Brasilien und bei Sonnenuntergang Portugal und Spanien",
+   "ort_mitte": {
+    "breite": 3.0,
+    "laenge": -51.6
+   },
+   "orte": {
+    "Schärding": {
+     "beginn": "2028-01-26T15:42Z",
+     "maximum": "2028-01-26T16:52Z",
+     "ende": "2028-01-26T17:57Z",
+     "groesse": 0.84,
+     "flaeche": 0.761,
+     "sonnenhoehe_beginn": 1.0,
+     "sonnenhoehe_maximum": -9.7,
+     "sonnenhoehe_ende": -20.1,
+     "anteil_ueber_horizont": 0.09,
+     "sichtbares_maximum": {
+      "t": "2028-01-26T15:54Z",
+      "groesse": 0.162,
+      "flaeche": 0.074,
+      "sonnenhoehe": -0.8
+     }
+    },
+    "Wien": {
+     "beginn": "2028-01-26T15:43Z",
+     "maximum": "2028-01-26T16:52Z",
+     "ende": "2028-01-26T17:56Z",
+     "groesse": 0.864,
+     "flaeche": 0.787,
+     "sonnenhoehe_beginn": -0.7,
+     "sonnenhoehe_maximum": -11.4,
+     "sonnenhoehe_ende": -21.9,
+     "anteil_ueber_horizont": 0.01,
+     "sichtbares_maximum": {
+      "t": "2028-01-26T15:43Z",
+      "groesse": 0.01,
+      "flaeche": 0.001,
+      "sonnenhoehe": -0.8
+     }
+    },
+    "Bregenz": {
+     "beginn": "2028-01-26T15:41Z",
+     "maximum": "2028-01-26T16:53Z",
+     "ende": "2028-01-26T17:59Z",
+     "groesse": 0.839,
+     "flaeche": 0.761,
+     "sonnenhoehe_beginn": 3.7,
+     "sonnenhoehe_maximum": -7.2,
+     "sonnenhoehe_ende": -17.9,
+     "anteil_ueber_horizont": 0.23,
+     "sichtbares_maximum": {
+      "t": "2028-01-26T16:12Z",
+      "groesse": 0.391,
+      "flaeche": 0.267,
+      "sonnenhoehe": -0.8
+     }
+    }
+   }
+  }
+ },
+ {
+  "t": "2028-02-05T01:20Z",
+  "art": "konjunktion",
+  "titel": "Mond in den Plejaden",
+  "info": "Mond (62 % beleuchtet) nur 0,2° neben der Mitte des Sternhaufens, 5° hoch im Nordwesten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Plejaden"
+   ],
+   "abstand_grad": 0.17,
+   "hoehe_grad": 5.0,
+   "richtung": "Nordwesten",
+   "azimut": 301.0,
+   "sonnenhoehe": -49.4,
+   "sternbild": "Stier",
+   "helligkeit_mag": {},
+   "mond_beleuchtet": 0.62
+  }
+ },
+ {
+  "t": "2028-02-10T15:04Z",
+  "art": "supermond",
+  "titel": "Supermond",
+  "info": "Größter Vollmond des Jahres, 356.720 km entfernt; am besten beim Aufgang mit langer Brennweite.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 356720,
+   "durchmesser_bogenmin": 33.5
+  }
+ },
+ {
+  "t": "2028-02-27T16:36Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 26,9° neben der Sonne; in Schärding 3° hoch zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 26.9,
+   "helligkeit_mag": 0.1,
+   "durchmesser_bogensek": 7.0,
+   "beleuchtet": 0.58,
+   "hoehe_schaerding_buergerliche_daemmerung": 3.3,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2028-02-27T05:21Z",
+   "deklination": -17.4
+  }
+ },
+ {
+  "t": "2028-03-12T15:37Z",
+  "art": "opposition",
+  "titel": "Jupiter in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Löwe, bis 46° hoch: Wolkenbänder, Großer Roter Fleck und Monde per Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Jupiter",
+   "durchmesser_bogensek": 44.4,
+   "helligkeit_mag": -2.5,
+   "sternbild": "Löwe",
+   "deklination": 4.3,
+   "entfernung_ae": 4.44,
+   "hoechststand_schaerding": 46.0,
+   "erdnaehe": {
+    "t": "2028-03-13T01:42Z",
+    "entfernung_ae": 4.4403,
+    "durchmesser_bogensek": 44.4
+   }
+  }
+ },
+ {
+  "t": "2028-03-20T02:17Z",
+  "art": "jahreszeit",
+  "titel": "Frühlings-Tagundnachtgleiche",
+  "info": "Tag und Nacht fast gleich lang; Sonne geht fast genau im Osten auf, Zeit der Milchstraße am Morgenhimmel beginnt.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 0
+  }
+ },
+ {
+  "t": "2028-03-22T12:27Z",
+  "art": "elongation",
+  "titel": "Venus: größte östliche Elongation",
+  "info": "Abendhimmel, 46,1° neben der Sonne; in Schärding 37° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Venus",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 46.1,
+   "helligkeit_mag": -4.5,
+   "durchmesser_bogensek": 23.6,
+   "beleuchtet": 0.51,
+   "hoehe_schaerding_buergerliche_daemmerung": 36.5,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2028-03-22T17:54Z",
+   "deklination": 20.2
+  }
+ },
+ {
+  "t": "2028-04-22T07:53Z",
+  "art": "meteore",
+  "titel": "Lyriden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 75° hoch; bis zu 18 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Lyriden",
+   "sonnenlaenge": 32.32,
+   "zhr": 18,
+   "radiant": {
+    "ra": 271,
+    "de": 34
+   },
+   "geschwindigkeit_kms": 49,
+   "mond_beleuchtet_prozent": 7,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2028-04-22T02:41Z",
+   "radianthoehe_beste_zeit": 75.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2028-04-21T19:23Z",
+   "dunkel_bis": "2028-04-22T02:46Z",
+   "abstand_beste_zeit_zum_maximum_h": -5.2
+  }
+ },
+ {
+  "t": "2028-04-26T19:56Z",
+  "art": "konjunktion",
+  "titel": "Mond in den Plejaden",
+  "info": "Mond (4 % beleuchtet) nur 0,5° neben der Mitte des Sternhaufens, 5° hoch im Nordwesten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Plejaden"
+   ],
+   "abstand_grad": 0.55,
+   "hoehe_grad": 5.0,
+   "richtung": "Nordwesten",
+   "azimut": 301.0,
+   "sonnenhoehe": -15.0,
+   "sternbild": "Stier",
+   "helligkeit_mag": {},
+   "mond_beleuchtet": 0.04
+  }
+ },
+ {
+  "t": "2028-05-05T21:22Z",
+  "art": "meteore",
+  "titel": "Eta-Aquariiden Maximum",
+  "info": "Mond (90 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 15° hoch; bis zu 50 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Eta-Aquariiden",
+   "sonnenlaenge": 45.5,
+   "zhr": 50,
+   "radiant": {
+    "ra": 338,
+    "de": -1
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 90,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2028-05-06T02:16Z",
+   "radianthoehe_beste_zeit": 15.0,
+   "mondhoehe_beste_zeit": -4.0,
+   "dunkel_von": "2028-05-05T19:50Z",
+   "dunkel_bis": "2028-05-06T02:16Z",
+   "abstand_beste_zeit_zum_maximum_h": 4.9
+  }
+ },
+ {
+  "t": "2028-05-09T06:13Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 21,4° neben der Sonne; in Schärding 12° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 21.4,
+   "helligkeit_mag": 0.4,
+   "durchmesser_bogensek": 8.0,
+   "beleuchtet": 0.37,
+   "hoehe_schaerding_buergerliche_daemmerung": 12.1,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2028-05-08T19:07Z",
+   "deklination": 24.5
+  }
+ },
+ {
+  "t": "2028-06-20T20:02Z",
+  "art": "jahreszeit",
+  "titel": "Sommersonnenwende",
+  "info": "Kürzeste Nacht: in Schärding wird es kaum astronomisch dunkel, gute Zeit für leuchtende Nachtwolken.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 90
+  }
+ },
+ {
+  "t": "2028-06-25T02:19Z",
+  "art": "konjunktion",
+  "titel": "Mars trifft Uranus",
+  "info": "Nur 0,82° Abstand, 5° hoch im Nordosten; Uranus braucht Tele oder Fernglas.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mars",
+    "Uranus"
+   ],
+   "abstand_grad": 0.82,
+   "hoehe_grad": 5.0,
+   "richtung": "Nordosten",
+   "azimut": 62.0,
+   "sonnenhoehe": -6.6,
+   "sternbild": "Stier",
+   "helligkeit_mag": {
+    "Mars": 1.5,
+    "Uranus": 5.8
+   },
+   "naechte_unter_1_grad": 1
+  }
+ },
+ {
+  "t": "2028-06-26T19:34Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 22,2° neben der Sonne; in Schärding 3° hoch zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 22.2,
+   "helligkeit_mag": 0.5,
+   "durchmesser_bogensek": 8.1,
+   "beleuchtet": 0.37,
+   "hoehe_schaerding_buergerliche_daemmerung": 3.1,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2028-06-27T02:24Z",
+   "deklination": 19.2
+  }
+ },
+ {
+  "t": "2028-07-06T18:20Z",
+  "art": "mofi",
+  "titel": "Partielle Mondfinsternis",
+  "info": "Der Mond geht verfinstert auf: kurzes Fenster für ein Landschaftsbild bei freiem Horizont.",
+  "oesterreich": "teilweise",
+  "daten": {
+   "typ": "partiell",
+   "groesse_kern": 0.39,
+   "groesse_halbschatten": 1.428,
+   "zeiten": {
+    "P1": "2028-07-06T15:44Z",
+    "U1": "2028-07-06T17:09Z",
+    "U2": null,
+    "Mitte": "2028-07-06T18:20Z",
+    "U3": null,
+    "U4": "2028-07-06T19:30Z",
+    "P4": "2028-07-06T20:55Z"
+   },
+   "mondhoehe_mitte_schaerding": -7.7,
+   "mondhoehen_schaerding": {
+    "P1": -31.6,
+    "U1": -18.2,
+    "Mitte": -7.7,
+    "U4": 1.8,
+    "P4": 10.9
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.14,
+    "Wien": 0.24,
+    "Bregenz": 0.07
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": 141.4
+  }
+ },
+ {
+  "t": "2028-07-22T02:56Z",
+  "art": "sofi",
+  "titel": "Totale Sonnenfinsternis",
+  "info": "Zentrallinie: Australien mit Sydney und Neuseelands Süden; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "total",
+   "groesse": 1.057,
+   "gamma_erdradien": -0.6056,
+   "gebiet": "Australien mit Sydney und Neuseelands Süden",
+   "ort_mitte": {
+    "breite": -15.6,
+    "laenge": 126.7
+   },
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2028-07-31T01:48Z",
+  "art": "meteore",
+  "titel": "Delta-Aquariiden Maximum",
+  "info": "Mond (74 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 26° hoch; bis zu 25 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Delta-Aquariiden",
+   "sonnenlaenge": 128.0,
+   "zhr": 25,
+   "radiant": {
+    "ra": 340,
+    "de": -16
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 74,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2028-07-31T01:11Z",
+   "radianthoehe_beste_zeit": 26.0,
+   "mondhoehe_beste_zeit": -23.0,
+   "dunkel_von": "2028-07-30T20:11Z",
+   "dunkel_bis": "2028-07-31T02:15Z",
+   "abstand_beste_zeit_zum_maximum_h": -0.6
+  }
+ },
+ {
+  "t": "2028-08-10T16:03Z",
+  "art": "elongation",
+  "titel": "Venus: größte westliche Elongation",
+  "info": "Morgenhimmel, 45,8° neben der Sonne; in Schärding 28° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Venus",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 45.8,
+   "helligkeit_mag": -4.4,
+   "durchmesser_bogensek": 23.6,
+   "beleuchtet": 0.5,
+   "hoehe_schaerding_buergerliche_daemmerung": 27.9,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2028-08-11T03:19Z",
+   "deklination": 20.1
+  }
+ },
+ {
+  "t": "2028-08-12T14:29Z",
+  "art": "meteore",
+  "titel": "Perseiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 67° hoch; bis zu 110 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Perseiden",
+   "sonnenlaenge": 140.0,
+   "zhr": 110,
+   "radiant": {
+    "ra": 48,
+    "de": 58
+   },
+   "geschwindigkeit_kms": 59,
+   "mond_beleuchtet_prozent": 64,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2028-08-12T02:37Z",
+   "radianthoehe_beste_zeit": 67.0,
+   "mondhoehe_beste_zeit": 56.0,
+   "dunkel_von": "2028-08-11T19:47Z",
+   "dunkel_bis": "2028-08-12T02:37Z",
+   "abstand_beste_zeit_zum_maximum_h": -11.9
+  }
+ },
+ {
+  "t": "2028-08-14T03:24Z",
+  "art": "konjunktion",
+  "titel": "Mond bei den Plejaden",
+  "info": "Mond (43 % beleuchtet) nur 0,7° neben der Mitte des Sternhaufens, 56° hoch im Südosten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Plejaden"
+   ],
+   "abstand_grad": 0.71,
+   "hoehe_grad": 56.3,
+   "richtung": "Südosten",
+   "azimut": 126.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Stier",
+   "helligkeit_mag": {},
+   "mond_beleuchtet": 0.43
+  }
+ },
+ {
+  "t": "2028-09-03T23:48Z",
+  "art": "minimond",
+  "titel": "Minimond",
+  "info": "Kleinster Vollmond des Jahres, 406.158 km entfernt; mit gleicher Brennweite ein schönes Vergleichsbild zum Supermond.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 406158,
+   "durchmesser_bogenmin": 29.4
+  }
+ },
+ {
+  "t": "2028-09-06T10:20Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 27,1° neben der Sonne; in Schärding am Horizont am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 27.1,
+   "helligkeit_mag": 0.3,
+   "durchmesser_bogensek": 7.1,
+   "beleuchtet": 0.55,
+   "hoehe_schaerding_buergerliche_daemmerung": -0.1,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2028-09-06T18:08Z",
+   "deklination": -6.7
+  }
+ },
+ {
+  "t": "2028-09-22T11:45Z",
+  "art": "jahreszeit",
+  "titel": "Herbst-Tagundnachtgleiche",
+  "info": "Die Nächte werden wieder länger als die Tage; Sommermilchstraße früh am Abend im Südwesten.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 180
+  }
+ },
+ {
+  "t": "2028-09-30T02:48Z",
+  "art": "opposition",
+  "titel": "Neptun in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Walfisch, bis 43° hoch: nur mit Tele oder Teleskop als bläulicher Punkt.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Neptun",
+   "durchmesser_bogensek": 2.4,
+   "helligkeit_mag": 7.7,
+   "sternbild": "Walfisch",
+   "deklination": 1.6,
+   "entfernung_ae": 28.862,
+   "hoechststand_schaerding": 43.0,
+   "erdnaehe": {
+    "t": "2028-09-29T04:43Z",
+    "entfernung_ae": 28.8616,
+    "durchmesser_bogensek": 2.4
+   }
+  }
+ },
+ {
+  "t": "2028-10-17T23:04Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 18,2° neben der Sonne; in Schärding 11° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 18.2,
+   "helligkeit_mag": -0.5,
+   "durchmesser_bogensek": 6.9,
+   "beleuchtet": 0.54,
+   "hoehe_schaerding_buergerliche_daemmerung": 10.8,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2028-10-18T04:59Z",
+   "deklination": -1.1
+  }
+ },
+ {
+  "t": "2028-10-21T06:40Z",
+  "art": "meteore",
+  "titel": "Orioniden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 58° hoch; bis zu 20 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Orioniden",
+   "sonnenlaenge": 208.0,
+   "zhr": 20,
+   "radiant": {
+    "ra": 95,
+    "de": 16
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 13,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2028-10-21T03:28Z",
+   "radianthoehe_beste_zeit": 58.0,
+   "mondhoehe_beste_zeit": -58.0,
+   "dunkel_von": "2028-10-20T17:16Z",
+   "dunkel_bis": "2028-10-21T04:27Z",
+   "abstand_beste_zeit_zum_maximum_h": -3.2
+  }
+ },
+ {
+  "t": "2028-10-30T17:34Z",
+  "art": "opposition",
+  "titel": "Saturn in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Widder, bis 53° hoch: Ringe mit langer Brennweite, rund um die Opposition besonders hell.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Saturn",
+   "durchmesser_bogensek": 20.2,
+   "helligkeit_mag": -0.1,
+   "sternbild": "Widder",
+   "deklination": 11.6,
+   "entfernung_ae": 8.228,
+   "hoechststand_schaerding": 53.0,
+   "erdnaehe": {
+    "t": "2028-10-30T16:22Z",
+    "entfernung_ae": 8.2276,
+    "durchmesser_bogensek": 20.2
+   }
+  }
+ },
+ {
+  "t": "2028-11-03T23:37Z",
+  "art": "konjunktion",
+  "titel": "Mond bei den Plejaden",
+  "info": "Mond (97 % beleuchtet) nur 0,9° neben der Mitte des Sternhaufens, 64° hoch im Süden.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Plejaden"
+   ],
+   "abstand_grad": 0.87,
+   "hoehe_grad": 64.5,
+   "richtung": "Süden",
+   "azimut": 167.0,
+   "sonnenhoehe": -55.6,
+   "sternbild": "Stier",
+   "helligkeit_mag": {},
+   "mond_beleuchtet": 0.97
+  }
+ },
+ {
+  "t": "2028-11-10T03:45Z",
+  "art": "konjunktion",
+  "titel": "Venus trifft Jupiter",
+  "info": "Nur 0,62° Abstand, 5° hoch im Osten; beide passen in ein Teleskopbild.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Venus",
+    "Jupiter"
+   ],
+   "abstand_grad": 0.62,
+   "hoehe_grad": 5.0,
+   "richtung": "Osten",
+   "azimut": 104.0,
+   "sonnenhoehe": -23.6,
+   "sternbild": "Jungfrau",
+   "helligkeit_mag": {
+    "Venus": -4.0,
+    "Jupiter": -1.7
+   },
+   "naechte_unter_1_grad": 1
+  }
+ },
+ {
+  "t": "2028-11-17T12:01Z",
+  "art": "meteore",
+  "titel": "Leoniden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 63° hoch; bis zu 15 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Leoniden",
+   "sonnenlaenge": 235.27,
+   "zhr": 15,
+   "radiant": {
+    "ra": 152,
+    "de": 22
+   },
+   "geschwindigkeit_kms": 71,
+   "mond_beleuchtet_prozent": 1,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2028-11-17T05:04Z",
+   "radianthoehe_beste_zeit": 63.0,
+   "mondhoehe_beste_zeit": -22.0,
+   "dunkel_von": "2028-11-16T16:39Z",
+   "dunkel_bis": "2028-11-17T05:04Z",
+   "abstand_beste_zeit_zum_maximum_h": -7.0
+  }
+ },
+ {
+  "t": "2028-12-03T20:29Z",
+  "art": "opposition",
+  "titel": "Uranus in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Stier, bis 64° hoch: im Tele ein grünlicher Lichtpunkt, im Teleskop ein Scheibchen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Uranus",
+   "durchmesser_bogensek": 3.8,
+   "helligkeit_mag": 5.6,
+   "sternbild": "Stier",
+   "deklination": 22.2,
+   "entfernung_ae": 18.308,
+   "hoechststand_schaerding": 64.0,
+   "erdnaehe": {
+    "t": "2028-12-03T23:36Z",
+    "entfernung_ae": 18.3084,
+    "durchmesser_bogensek": 3.8
+   }
+  }
+ },
+ {
+  "t": "2028-12-14T01:58Z",
+  "art": "meteore",
+  "titel": "Geminiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 74° hoch; bis zu 150 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Geminiden",
+   "sonnenlaenge": 262.2,
+   "zhr": 150,
+   "radiant": {
+    "ra": 112,
+    "de": 33
+   },
+   "geschwindigkeit_kms": 35,
+   "mond_beleuchtet_prozent": 5,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2028-12-14T01:04Z",
+   "radianthoehe_beste_zeit": 74.0,
+   "mondhoehe_beste_zeit": -38.0,
+   "dunkel_von": "2028-12-13T16:29Z",
+   "dunkel_bis": "2028-12-14T05:34Z",
+   "abstand_beste_zeit_zum_maximum_h": -0.9
+  }
+ },
+ {
+  "t": "2028-12-21T08:20Z",
+  "art": "jahreszeit",
+  "titel": "Wintersonnenwende",
+  "info": "Längste Nacht des Jahres, ideal für Orion und lange Belichtungsreihen.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 270
+  }
+ },
+ {
+  "t": "2028-12-22T10:20Z",
+  "art": "meteore",
+  "titel": "Ursiden Maximum",
+  "info": "Mond (35 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 60° hoch; bis zu 10 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Ursiden",
+   "sonnenlaenge": 270.7,
+   "zhr": 10,
+   "radiant": {
+    "ra": 217,
+    "de": 76
+   },
+   "geschwindigkeit_kms": 33,
+   "mond_beleuchtet_prozent": 35,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2028-12-22T05:38Z",
+   "radianthoehe_beste_zeit": 60.0,
+   "mondhoehe_beste_zeit": -39.0,
+   "dunkel_von": "2028-12-21T16:31Z",
+   "dunkel_bis": "2028-12-22T05:38Z",
+   "abstand_beste_zeit_zum_maximum_h": -4.7
+  }
+ },
+ {
+  "t": "2028-12-31T00:43Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 19,6° neben der Sonne; in Schärding 7° hoch am Ende der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 19.6,
+   "helligkeit_mag": -0.5,
+   "durchmesser_bogensek": 6.8,
+   "beleuchtet": 0.6,
+   "hoehe_schaerding_buergerliche_daemmerung": 6.6,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2028-12-30T15:56Z",
+   "deklination": -21.5
+  }
+ },
+ {
+  "t": "2028-12-31T16:52Z",
+  "art": "mofi",
+  "titel": "Totale Mondfinsternis",
+  "info": "Der Mond geht während der Finsternis auf, die Totalität ist vollständig sichtbar: Chance auf ein Bild mit Landschaft.",
+  "oesterreich": "teilweise",
+  "daten": {
+   "typ": "total",
+   "groesse_kern": 1.247,
+   "groesse_halbschatten": 2.276,
+   "zeiten": {
+    "P1": "2028-12-31T14:04Z",
+    "U1": "2028-12-31T15:08Z",
+    "U2": "2028-12-31T16:16Z",
+    "Mitte": "2028-12-31T16:52Z",
+    "U3": "2028-12-31T17:28Z",
+    "U4": "2028-12-31T18:36Z",
+    "P4": "2028-12-31T19:40Z"
+   },
+   "mondhoehe_mitte_schaerding": 13.5,
+   "mondhoehen_schaerding": {
+    "P1": -8.4,
+    "U1": -1.0,
+    "U2": 8.3,
+    "Mitte": 13.5,
+    "U3": 18.9,
+    "U4": 29.8,
+    "P4": 39.9
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.99,
+    "Wien": 1.0,
+    "Bregenz": 0.9
+   },
+   "sichtbarer_anteil_totalitaet": {
+    "Schärding": 1.0,
+    "Wien": 1.0,
+    "Bregenz": 1.0
+   },
+   "dauer_total_min": 71.3,
+   "dauer_partiell_min": 208.8
+  }
+ },
+ {
+  "t": "2029-01-03T15:39Z",
+  "art": "meteore",
+  "titel": "Quadrantiden Maximum",
+  "info": "Mondlicht stört den größten Teil der Nacht, Radiant dann 15° hoch; bis zu 80 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Quadrantiden",
+   "sonnenlaenge": 283.15,
+   "zhr": 80,
+   "radiant": {
+    "ra": 230,
+    "de": 49
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 95,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2029-01-02T16:40Z",
+   "radianthoehe_beste_zeit": 15.0,
+   "mondhoehe_beste_zeit": -10.0,
+   "dunkel_von": "2029-01-02T16:40Z",
+   "dunkel_bis": "2029-01-03T05:41Z",
+   "abstand_beste_zeit_zum_maximum_h": -23.0
+  }
+ },
+ {
+  "t": "2029-01-14T17:13Z",
+  "art": "sofi",
+  "titel": "Partielle Sonnenfinsternis",
+  "info": "Partielle Zone: Nordamerika; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "partiell",
+   "groesse": 0.871,
+   "gamma_erdradien": 1.0553,
+   "gebiet": "Nordamerika",
+   "ort_mitte": null,
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2029-02-09T01:47Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 25,7° neben der Sonne; in Schärding 5° hoch zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 25.7,
+   "helligkeit_mag": 0.0,
+   "durchmesser_bogensek": 6.8,
+   "beleuchtet": 0.61,
+   "hoehe_schaerding_buergerliche_daemmerung": 4.6,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2029-02-09T05:50Z",
+   "deklination": -20.6
+  }
+ },
+ {
+  "t": "2029-03-20T08:02Z",
+  "art": "jahreszeit",
+  "titel": "Frühlings-Tagundnachtgleiche",
+  "info": "Tag und Nacht fast gleich lang; Sonne geht fast genau im Osten auf, Zeit der Milchstraße am Morgenhimmel beginnt.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 0
+  }
+ },
+ {
+  "t": "2029-03-25T07:49Z",
+  "art": "opposition",
+  "titel": "Mars in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Jungfrau, bis 43° hoch: Oberfläche und Polkappe mit langer Brennweite und Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Mars",
+   "durchmesser_bogensek": 14.4,
+   "helligkeit_mag": -1.4,
+   "sternbild": "Jungfrau",
+   "deklination": 1.1,
+   "entfernung_ae": 0.649,
+   "hoechststand_schaerding": 43.0,
+   "erdnaehe": {
+    "t": "2029-03-29T12:51Z",
+    "entfernung_ae": 0.6472,
+    "durchmesser_bogensek": 14.5
+   }
+  }
+ },
+ {
+  "t": "2029-03-30T02:26Z",
+  "art": "supermond",
+  "titel": "Supermond",
+  "info": "Größter Vollmond des Jahres, 356.681 km entfernt; am besten beim Aufgang mit langer Brennweite.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 356681,
+   "durchmesser_bogenmin": 33.5
+  }
+ },
+ {
+  "t": "2029-04-12T04:05Z",
+  "art": "opposition",
+  "titel": "Jupiter in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Jungfrau, bis 34° hoch: Wolkenbänder, Großer Roter Fleck und Monde per Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Jupiter",
+   "durchmesser_bogensek": 44.3,
+   "helligkeit_mag": -2.5,
+   "sternbild": "Jungfrau",
+   "deklination": -7.3,
+   "entfernung_ae": 4.449,
+   "hoechststand_schaerding": 34.0,
+   "erdnaehe": {
+    "t": "2029-04-13T06:00Z",
+    "entfernung_ae": 4.4489,
+    "durchmesser_bogensek": 44.3
+   }
+  }
+ },
+ {
+  "t": "2029-04-21T13:35Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 20,1° neben der Sonne; in Schärding 12° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 20.1,
+   "helligkeit_mag": 0.2,
+   "durchmesser_bogensek": 7.8,
+   "beleuchtet": 0.38,
+   "hoehe_schaerding_buergerliche_daemmerung": 12.5,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2029-04-21T18:39Z",
+   "deklination": 20.8
+  }
+ },
+ {
+  "t": "2029-04-22T14:01Z",
+  "art": "meteore",
+  "titel": "Lyriden Maximum",
+  "info": "Mond (53 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 75° hoch; bis zu 18 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Lyriden",
+   "sonnenlaenge": 32.32,
+   "zhr": 18,
+   "radiant": {
+    "ra": 271,
+    "de": 34
+   },
+   "geschwindigkeit_kms": 49,
+   "mond_beleuchtet_prozent": 53,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2029-04-22T02:46Z",
+   "radianthoehe_beste_zeit": 75.0,
+   "mondhoehe_beste_zeit": -16.0,
+   "dunkel_von": "2029-04-21T19:22Z",
+   "dunkel_bis": "2029-04-22T02:46Z",
+   "abstand_beste_zeit_zum_maximum_h": -11.3
+  }
+ },
+ {
+  "t": "2029-05-06T03:39Z",
+  "art": "meteore",
+  "titel": "Eta-Aquariiden Maximum",
+  "info": "Etwas Mondlicht hellt den Himmel auf, Radiant dann 15° hoch; bis zu 50 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Eta-Aquariiden",
+   "sonnenlaenge": 45.5,
+   "zhr": 50,
+   "radiant": {
+    "ra": 338,
+    "de": -1
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 43,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2029-05-06T02:16Z",
+   "radianthoehe_beste_zeit": 15.0,
+   "mondhoehe_beste_zeit": 14.0,
+   "dunkel_von": "2029-05-05T19:49Z",
+   "dunkel_bis": "2029-05-06T02:16Z",
+   "abstand_beste_zeit_zum_maximum_h": -1.4
+  }
+ },
+ {
+  "t": "2029-06-08T11:50Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 23,9° neben der Sonne; in Schärding 1° hoch zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 23.9,
+   "helligkeit_mag": 0.5,
+   "durchmesser_bogensek": 8.2,
+   "beleuchtet": 0.37,
+   "hoehe_schaerding_buergerliche_daemmerung": 0.9,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2029-06-08T02:23Z",
+   "deklination": 15.4
+  }
+ },
+ {
+  "t": "2029-06-12T04:05Z",
+  "art": "sofi",
+  "titel": "Partielle Sonnenfinsternis",
+  "info": "Die Sonne geht verfinstert auf: am Horizont höchstens 4 % der Fläche bedeckt (Wien), Schärding 4 %; Sonnenfilter und freier Horizont nötig.",
+  "oesterreich": "teilweise",
+  "daten": {
+   "typ": "partiell",
+   "groesse": 0.458,
+   "gamma_erdradien": 1.2943,
+   "gebiet": "Arktis, Nordeuropa, Alaska, Nordkanada",
+   "ort_mitte": null,
+   "orte": {
+    "Schärding": {
+     "beginn": "2029-06-12T02:27Z",
+     "maximum": "2029-06-12T02:53Z",
+     "ende": "2029-06-12T03:19Z",
+     "groesse": 0.123,
+     "flaeche": 0.05,
+     "sonnenhoehe_beginn": -5.5,
+     "sonnenhoehe_maximum": -2.3,
+     "sonnenhoehe_ende": 1.1,
+     "anteil_ueber_horizont": 0.29,
+     "sichtbares_maximum": {
+      "t": "2029-06-12T03:04Z",
+      "groesse": 0.098,
+      "flaeche": 0.036,
+      "sonnenhoehe": -0.8
+     }
+    },
+    "Wien": {
+     "beginn": "2029-06-12T02:27Z",
+     "maximum": "2029-06-12T02:51Z",
+     "ende": "2029-06-12T03:15Z",
+     "groesse": 0.102,
+     "flaeche": 0.038,
+     "sonnenhoehe_beginn": -4.2,
+     "sonnenhoehe_maximum": -1.2,
+     "sonnenhoehe_ende": 2.0,
+     "anteil_ueber_horizont": 0.44,
+     "sichtbares_maximum": {
+      "t": "2029-06-12T02:54Z",
+      "groesse": 0.1,
+      "flaeche": 0.037,
+      "sonnenhoehe": -0.8
+     }
+    },
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2029-06-21T01:48Z",
+  "art": "jahreszeit",
+  "titel": "Sommersonnenwende",
+  "info": "Kürzeste Nacht: in Schärding wird es kaum astronomisch dunkel, gute Zeit für leuchtende Nachtwolken.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 90
+  }
+ },
+ {
+  "t": "2029-06-26T03:22Z",
+  "art": "mofi",
+  "titel": "Totale Mondfinsternis",
+  "info": "Der Mond geht während der Finsternis unter, die Totalität ist nur zum Teil sichtbar: Chance auf ein Bild mit Landschaft.",
+  "oesterreich": "teilweise",
+  "daten": {
+   "typ": "total",
+   "groesse_kern": 1.841,
+   "groesse_halbschatten": 2.825,
+   "zeiten": {
+    "P1": "2029-06-26T00:35Z",
+    "U1": "2029-06-26T01:32Z",
+    "U2": "2029-06-26T02:31Z",
+    "Mitte": "2029-06-26T03:22Z",
+    "U3": "2029-06-26T04:13Z",
+    "U4": "2029-06-26T05:12Z",
+    "P4": "2029-06-26T06:10Z"
+   },
+   "mondhoehe_mitte_schaerding": -2.3,
+   "mondhoehen_schaerding": {
+    "P1": 14.2,
+    "U1": 9.9,
+    "U2": 3.9,
+    "Mitte": -2.3,
+    "U3": -9.2,
+    "U4": -17.8,
+    "P4": -26.8
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.45,
+    "Wien": 0.4,
+    "Bregenz": 0.54
+   },
+   "sichtbarer_anteil_totalitaet": {
+    "Schärding": 0.39,
+    "Wien": 0.28,
+    "Bregenz": 0.58
+   },
+   "dauer_total_min": 101.9,
+   "dauer_partiell_min": 219.5
+  }
+ },
+ {
+  "t": "2029-07-11T15:36Z",
+  "art": "sofi",
+  "titel": "Partielle Sonnenfinsternis",
+  "info": "Partielle Zone: Südchile, Südargentinien; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "partiell",
+   "groesse": 0.23,
+   "gamma_erdradien": -1.4191,
+   "gebiet": "Südchile, Südargentinien",
+   "ort_mitte": null,
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2029-07-31T08:04Z",
+  "art": "meteore",
+  "titel": "Delta-Aquariiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 26° hoch; bis zu 25 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Delta-Aquariiden",
+   "sonnenlaenge": 128.0,
+   "zhr": 25,
+   "radiant": {
+    "ra": 340,
+    "de": -16
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 72,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2029-07-31T01:15Z",
+   "radianthoehe_beste_zeit": 26.0,
+   "mondhoehe_beste_zeit": 44.0,
+   "dunkel_von": "2029-07-30T20:12Z",
+   "dunkel_bis": "2029-07-31T02:14Z",
+   "abstand_beste_zeit_zum_maximum_h": -6.8
+  }
+ },
+ {
+  "t": "2029-08-12T20:36Z",
+  "art": "meteore",
+  "titel": "Perseiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 68° hoch; bis zu 110 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Perseiden",
+   "sonnenlaenge": 140.0,
+   "zhr": 110,
+   "radiant": {
+    "ra": 48,
+    "de": 58
+   },
+   "geschwindigkeit_kms": 59,
+   "mond_beleuchtet_prozent": 13,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2029-08-13T02:38Z",
+   "radianthoehe_beste_zeit": 68.0,
+   "mondhoehe_beste_zeit": -45.0,
+   "dunkel_von": "2029-08-12T19:45Z",
+   "dunkel_bis": "2029-08-13T02:38Z",
+   "abstand_beste_zeit_zum_maximum_h": 6.0
+  }
+ },
+ {
+  "t": "2029-08-19T21:42Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 27,4° neben der Sonne; in Schärding 1° hoch am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 27.4,
+   "helligkeit_mag": 0.3,
+   "durchmesser_bogensek": 7.4,
+   "beleuchtet": 0.52,
+   "hoehe_schaerding_buergerliche_daemmerung": 0.8,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2029-08-19T18:46Z",
+   "deklination": 0.3
+  }
+ },
+ {
+  "t": "2029-09-22T17:39Z",
+  "art": "jahreszeit",
+  "titel": "Herbst-Tagundnachtgleiche",
+  "info": "Die Nächte werden wieder länger als die Tage; Sommermilchstraße früh am Abend im Südwesten.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 180
+  }
+ },
+ {
+  "t": "2029-10-01T15:12Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 17,9° neben der Sonne; in Schärding 11° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 17.9,
+   "helligkeit_mag": -0.4,
+   "durchmesser_bogensek": 7.0,
+   "beleuchtet": 0.51,
+   "hoehe_schaerding_buergerliche_daemmerung": 10.5,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2029-10-01T04:34Z",
+   "deklination": 4.7
+  }
+ },
+ {
+  "t": "2029-10-02T15:24Z",
+  "art": "opposition",
+  "titel": "Neptun in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Walfisch, bis 44° hoch: nur mit Tele oder Teleskop als bläulicher Punkt.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Neptun",
+   "durchmesser_bogensek": 2.4,
+   "helligkeit_mag": 7.7,
+   "sternbild": "Walfisch",
+   "deklination": 2.4,
+   "entfernung_ae": 28.857,
+   "hoechststand_schaerding": 44.0,
+   "erdnaehe": {
+    "t": "2029-10-01T18:03Z",
+    "entfernung_ae": 28.8565,
+    "durchmesser_bogensek": 2.4
+   }
+  }
+ },
+ {
+  "t": "2029-10-11T17:04Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Mars",
+  "info": "Mond (21 % beleuchtet) nur 1,0° neben Mars, 9° hoch im Südwesten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Mars"
+   ],
+   "abstand_grad": 0.97,
+   "hoehe_grad": 9.2,
+   "richtung": "Südwesten",
+   "azimut": 216.0,
+   "sonnenhoehe": -7.3,
+   "sternbild": "Schlangenträger",
+   "helligkeit_mag": {
+    "Mars": 1.0
+   },
+   "mond_beleuchtet": 0.21
+  }
+ },
+ {
+  "t": "2029-10-21T12:54Z",
+  "art": "meteore",
+  "titel": "Orioniden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 58° hoch; bis zu 20 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Orioniden",
+   "sonnenlaenge": 208.0,
+   "zhr": 20,
+   "radiant": {
+    "ra": 95,
+    "de": 16
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 98,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2029-10-21T03:25Z",
+   "radianthoehe_beste_zeit": 58.0,
+   "mondhoehe_beste_zeit": 11.0,
+   "dunkel_von": "2029-10-20T17:16Z",
+   "dunkel_bis": "2029-10-21T04:27Z",
+   "abstand_beste_zeit_zum_maximum_h": -9.5
+  }
+ },
+ {
+  "t": "2029-10-22T09:28Z",
+  "art": "minimond",
+  "titel": "Minimond",
+  "info": "Kleinster Vollmond des Jahres, 406.277 km entfernt; mit gleicher Brennweite ein schönes Vergleichsbild zum Supermond.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 406277,
+   "durchmesser_bogenmin": 29.4
+  }
+ },
+ {
+  "t": "2029-10-27T10:52Z",
+  "art": "elongation",
+  "titel": "Venus: größte östliche Elongation",
+  "info": "Abendhimmel, 47,0° neben der Sonne; in Schärding 8° hoch am Ende der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Venus",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 47.0,
+   "helligkeit_mag": -4.5,
+   "durchmesser_bogensek": 25.0,
+   "beleuchtet": 0.49,
+   "hoehe_schaerding_buergerliche_daemmerung": 8.0,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2029-10-27T16:27Z",
+   "deklination": -26.8
+  }
+ },
+ {
+  "t": "2029-11-13T15:00Z",
+  "art": "opposition",
+  "titel": "Saturn in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Widder, bis 57° hoch: Ringe mit langer Brennweite, rund um die Opposition besonders hell.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Saturn",
+   "durchmesser_bogensek": 20.4,
+   "helligkeit_mag": -0.3,
+   "sternbild": "Widder",
+   "deklination": 15.8,
+   "entfernung_ae": 8.144,
+   "hoechststand_schaerding": 57.0,
+   "erdnaehe": {
+    "t": "2029-11-13T12:36Z",
+    "entfernung_ae": 8.1444,
+    "durchmesser_bogensek": 20.4
+   }
+  }
+ },
+ {
+  "t": "2029-11-17T18:12Z",
+  "art": "meteore",
+  "titel": "Leoniden Maximum",
+  "info": "Mond (92 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 63° hoch; bis zu 15 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Leoniden",
+   "sonnenlaenge": 235.27,
+   "zhr": 15,
+   "radiant": {
+    "ra": 152,
+    "de": 22
+   },
+   "geschwindigkeit_kms": 71,
+   "mond_beleuchtet_prozent": 92,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2029-11-18T05:05Z",
+   "radianthoehe_beste_zeit": 63.0,
+   "mondhoehe_beste_zeit": -13.0,
+   "dunkel_von": "2029-11-17T16:38Z",
+   "dunkel_bis": "2029-11-18T05:05Z",
+   "abstand_beste_zeit_zum_maximum_h": 10.9
+  }
+ },
+ {
+  "t": "2029-12-05T15:03Z",
+  "art": "sofi",
+  "titel": "Partielle Sonnenfinsternis",
+  "info": "Partielle Zone: Antarktis und Südspitze Südamerikas; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "partiell",
+   "groesse": 0.891,
+   "gamma_erdradien": -1.0609,
+   "gebiet": "Antarktis und Südspitze Südamerikas",
+   "ort_mitte": null,
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2029-12-08T08:11Z",
+  "art": "opposition",
+  "titel": "Uranus in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Stier, bis 64° hoch: im Tele ein grünlicher Lichtpunkt, im Teleskop ein Scheibchen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Uranus",
+   "durchmesser_bogensek": 3.9,
+   "helligkeit_mag": 5.5,
+   "sternbild": "Stier",
+   "deklination": 22.8,
+   "entfernung_ae": 18.239,
+   "hoechststand_schaerding": 64.0,
+   "erdnaehe": {
+    "t": "2029-12-08T12:02Z",
+    "entfernung_ae": 18.2394,
+    "durchmesser_bogensek": 3.9
+   }
+  }
+ },
+ {
+  "t": "2029-12-14T02:58Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 20,6° neben der Sonne; in Schärding 5° hoch am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 20.6,
+   "helligkeit_mag": -0.4,
+   "durchmesser_bogensek": 6.7,
+   "beleuchtet": 0.62,
+   "hoehe_schaerding_buergerliche_daemmerung": 4.6,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2029-12-13T15:47Z",
+   "deklination": -24.7
+  }
+ },
+ {
+  "t": "2029-12-14T08:06Z",
+  "art": "meteore",
+  "titel": "Geminiden Maximum",
+  "info": "Mond (62 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 74° hoch; bis zu 150 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Geminiden",
+   "sonnenlaenge": 262.2,
+   "zhr": 150,
+   "radiant": {
+    "ra": 112,
+    "de": 33
+   },
+   "geschwindigkeit_kms": 35,
+   "mond_beleuchtet_prozent": 62,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2029-12-14T01:04Z",
+   "radianthoehe_beste_zeit": 74.0,
+   "mondhoehe_beste_zeit": -7.0,
+   "dunkel_von": "2029-12-13T16:29Z",
+   "dunkel_bis": "2029-12-14T05:34Z",
+   "abstand_beste_zeit_zum_maximum_h": -7.0
+  }
+ },
+ {
+  "t": "2029-12-20T22:42Z",
+  "art": "mofi",
+  "titel": "Totale Mondfinsternis",
+  "info": "Totalität komplett sichtbar, Mond zur Mitte 64° hoch: ideal für den kupferroten Mond mit Sternen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "typ": "total",
+   "groesse_kern": 1.116,
+   "groesse_halbschatten": 2.201,
+   "zeiten": {
+    "P1": "2029-12-20T19:43Z",
+    "U1": "2029-12-20T20:55Z",
+    "U2": "2029-12-20T22:15Z",
+    "Mitte": "2029-12-20T22:42Z",
+    "U3": "2029-12-20T23:09Z",
+    "U4": "2029-12-21T00:29Z",
+    "P4": "2029-12-21T01:41Z"
+   },
+   "mondhoehe_mitte_schaerding": 63.9,
+   "mondhoehen_schaerding": {
+    "P1": 43.5,
+    "U1": 54.1,
+    "U2": 62.5,
+    "Mitte": 63.9,
+    "U3": 64.2,
+    "U4": 59.4,
+    "P4": 50.2
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 1.0,
+    "Wien": 1.0,
+    "Bregenz": 1.0
+   },
+   "sichtbarer_anteil_totalitaet": {
+    "Schärding": 1.0,
+    "Wien": 1.0,
+    "Bregenz": 1.0
+   },
+   "dauer_total_min": 53.6,
+   "dauer_partiell_min": 213.2
+  }
+ },
+ {
+  "t": "2029-12-21T14:14Z",
+  "art": "jahreszeit",
+  "titel": "Wintersonnenwende",
+  "info": "Längste Nacht des Jahres, ideal für Orion und lange Belichtungsreihen.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 270
+  }
+ },
+ {
+  "t": "2029-12-22T16:35Z",
+  "art": "meteore",
+  "titel": "Ursiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 60° hoch; bis zu 10 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Ursiden",
+   "sonnenlaenge": 270.7,
+   "zhr": 10,
+   "radiant": {
+    "ra": 217,
+    "de": 76
+   },
+   "geschwindigkeit_kms": 33,
+   "mond_beleuchtet_prozent": 98,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2029-12-22T05:38Z",
+   "radianthoehe_beste_zeit": 60.0,
+   "mondhoehe_beste_zeit": 19.0,
+   "dunkel_von": "2029-12-21T16:31Z",
+   "dunkel_bis": "2029-12-22T05:38Z",
+   "abstand_beste_zeit_zum_maximum_h": -11.0
+  }
+ },
+ {
+  "t": "2030-01-03T21:49Z",
+  "art": "meteore",
+  "titel": "Quadrantiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 72° hoch; bis zu 80 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Quadrantiden",
+   "sonnenlaenge": 283.15,
+   "zhr": 80,
+   "radiant": {
+    "ra": 230,
+    "de": 49
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 0,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2030-01-04T05:41Z",
+   "radianthoehe_beste_zeit": 72.0,
+   "mondhoehe_beste_zeit": -13.0,
+   "dunkel_von": "2030-01-03T16:41Z",
+   "dunkel_bis": "2030-01-04T05:41Z",
+   "abstand_beste_zeit_zum_maximum_h": 7.9
+  }
+ },
+ {
+  "t": "2030-01-22T10:11Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 24,4° neben der Sonne; in Schärding 6° hoch zu Beginn der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 24.4,
+   "helligkeit_mag": -0.1,
+   "durchmesser_bogensek": 6.7,
+   "beleuchtet": 0.63,
+   "hoehe_schaerding_buergerliche_daemmerung": 6.4,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2030-01-22T06:12Z",
+   "deklination": -21.9
+  }
+ },
+ {
+  "t": "2030-03-12T18:06Z",
+  "art": "konjunktion",
+  "titel": "Mars trifft Neptun",
+  "info": "Nur 0,95° Abstand, 5° hoch im Westen; Neptun braucht Tele oder Fernglas.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mars",
+    "Neptun"
+   ],
+   "abstand_grad": 0.95,
+   "hoehe_grad": 5.0,
+   "richtung": "Westen",
+   "azimut": 268.0,
+   "sonnenhoehe": -10.6,
+   "sternbild": "Walfisch",
+   "helligkeit_mag": {
+    "Mars": 1.3,
+    "Neptun": 7.8
+   },
+   "naechte_unter_1_grad": 1
+  }
+ },
+ {
+  "t": "2030-03-17T23:55Z",
+  "art": "elongation",
+  "titel": "Venus: größte westliche Elongation",
+  "info": "Morgenhimmel, 46,6° neben der Sonne; in Schärding 11° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Venus",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 46.6,
+   "helligkeit_mag": -4.5,
+   "durchmesser_bogensek": 24.6,
+   "beleuchtet": 0.5,
+   "hoehe_schaerding_buergerliche_daemmerung": 10.7,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2030-03-18T04:42Z",
+   "deklination": -15.4
+  }
+ },
+ {
+  "t": "2030-03-20T13:52Z",
+  "art": "jahreszeit",
+  "titel": "Frühlings-Tagundnachtgleiche",
+  "info": "Tag und Nacht fast gleich lang; Sonne geht fast genau im Osten auf, Zeit der Milchstraße am Morgenhimmel beginnt.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 0
+  }
+ },
+ {
+  "t": "2030-04-04T08:20Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 19,1° neben der Sonne; in Schärding 12° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 19.1,
+   "helligkeit_mag": -0.0,
+   "durchmesser_bogensek": 7.6,
+   "beleuchtet": 0.41,
+   "hoehe_schaerding_buergerliche_daemmerung": 12.1,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2030-04-04T18:13Z",
+   "deklination": 15.2
+  }
+ },
+ {
+  "t": "2030-04-22T20:11Z",
+  "art": "meteore",
+  "titel": "Lyriden Maximum",
+  "info": "Mondlicht verkürzt das dunkle Zeitfenster, Radiant dann 47° hoch; bis zu 18 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Lyriden",
+   "sonnenlaenge": 32.32,
+   "zhr": 18,
+   "radiant": {
+    "ra": 271,
+    "de": 34
+   },
+   "geschwindigkeit_kms": 49,
+   "mond_beleuchtet_prozent": 69,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2030-04-22T23:28Z",
+   "radianthoehe_beste_zeit": 47.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2030-04-22T19:24Z",
+   "dunkel_bis": "2030-04-23T02:45Z",
+   "abstand_beste_zeit_zum_maximum_h": 3.3
+  }
+ },
+ {
+  "t": "2030-05-06T09:37Z",
+  "art": "meteore",
+  "titel": "Eta-Aquariiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 14° hoch; bis zu 50 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Eta-Aquariiden",
+   "sonnenlaenge": 45.5,
+   "zhr": 50,
+   "radiant": {
+    "ra": 338,
+    "de": -1
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 11,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2030-05-06T02:16Z",
+   "radianthoehe_beste_zeit": 14.0,
+   "mondhoehe_beste_zeit": -19.0,
+   "dunkel_von": "2030-05-05T19:48Z",
+   "dunkel_bis": "2030-05-06T02:16Z",
+   "abstand_beste_zeit_zum_maximum_h": -7.4
+  }
+ },
+ {
+  "t": "2030-05-13T02:47Z",
+  "art": "konjunktion",
+  "titel": "Venus trifft Neptun",
+  "info": "Nur 0,34° Abstand, 5° hoch im Osten; Neptun braucht Tele oder Fernglas.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Venus",
+    "Neptun"
+   ],
+   "abstand_grad": 0.34,
+   "hoehe_grad": 5.0,
+   "richtung": "Osten",
+   "azimut": 91.0,
+   "sonnenhoehe": -6.7,
+   "sternbild": "Fische",
+   "helligkeit_mag": {
+    "Venus": -4.0,
+    "Neptun": 7.8
+   },
+   "naechte_unter_1_grad": 1
+  }
+ },
+ {
+  "t": "2030-05-13T11:33Z",
+  "art": "opposition",
+  "titel": "Jupiter in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Waage, bis 24° hoch: Wolkenbänder, Großer Roter Fleck und Monde per Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Jupiter",
+   "durchmesser_bogensek": 45.0,
+   "helligkeit_mag": -2.5,
+   "sternbild": "Waage",
+   "deklination": -17.3,
+   "entfernung_ae": 4.385,
+   "hoechststand_schaerding": 24.0,
+   "erdnaehe": {
+    "t": "2030-05-14T22:36Z",
+    "entfernung_ae": 4.3851,
+    "durchmesser_bogensek": 45.0
+   }
+  }
+ },
+ {
+  "t": "2030-05-17T11:19Z",
+  "art": "supermond",
+  "titel": "Supermond",
+  "info": "Größter Vollmond des Jahres, 357.029 km entfernt; am besten beim Aufgang mit langer Brennweite.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 357029,
+   "durchmesser_bogenmin": 33.5
+  }
+ },
+ {
+  "t": "2030-05-21T02:20Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 25,6° neben der Sonne; in Schärding am Horizont zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 25.6,
+   "helligkeit_mag": 0.5,
+   "durchmesser_bogensek": 8.2,
+   "beleuchtet": 0.4,
+   "hoehe_schaerding_buergerliche_daemmerung": -0.0,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2030-05-21T02:40Z",
+   "deklination": 9.9
+  }
+ },
+ {
+  "t": "2030-06-01T06:28Z",
+  "art": "sofi",
+  "titel": "Ringförmige Sonnenfinsternis",
+  "info": "In Österreich partiell, je nach Ort 62 bis 67 % der Sonnenfläche bedeckt; nur mit Sonnenfilter fotografieren.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "typ": "ringförmig",
+   "groesse": 0.944,
+   "gamma_erdradien": 0.5627,
+   "gebiet": "Algerien, Tunesien, Griechenland, Türkei, Russland und Nordjapan",
+   "ort_mitte": {
+    "breite": 56.5,
+    "laenge": 80.0
+   },
+   "orte": {
+    "Schärding": {
+     "beginn": "2030-06-01T04:13Z",
+     "maximum": "2030-06-01T05:15Z",
+     "ende": "2030-06-01T06:23Z",
+     "groesse": 0.721,
+     "flaeche": 0.635,
+     "sonnenhoehe_beginn": 8.3,
+     "sonnenhoehe_maximum": 18.1,
+     "sonnenhoehe_ende": 29.3,
+     "anteil_ueber_horizont": 1.0,
+     "sichtbares_maximum": {
+      "t": "2030-06-01T05:15Z",
+      "groesse": 0.721,
+      "flaeche": 0.635,
+      "sonnenhoehe": 18.1
+     }
+    },
+    "Wien": {
+     "beginn": "2030-06-01T04:11Z",
+     "maximum": "2030-06-01T05:15Z",
+     "ende": "2030-06-01T06:25Z",
+     "groesse": 0.748,
+     "flaeche": 0.666,
+     "sonnenhoehe_beginn": 9.7,
+     "sonnenhoehe_maximum": 19.9,
+     "sonnenhoehe_ende": 31.5,
+     "anteil_ueber_horizont": 1.0,
+     "sichtbares_maximum": {
+      "t": "2030-06-01T05:15Z",
+      "groesse": 0.748,
+      "flaeche": 0.666,
+      "sonnenhoehe": 19.9
+     }
+    },
+    "Bregenz": {
+     "beginn": "2030-06-01T04:13Z",
+     "maximum": "2030-06-01T05:14Z",
+     "ende": "2030-06-01T06:20Z",
+     "groesse": 0.708,
+     "flaeche": 0.619,
+     "sonnenhoehe_beginn": 5.7,
+     "sonnenhoehe_maximum": 15.2,
+     "sonnenhoehe_ende": 26.2,
+     "anteil_ueber_horizont": 1.0,
+     "sichtbares_maximum": {
+      "t": "2030-06-01T05:14Z",
+      "groesse": 0.708,
+      "flaeche": 0.619,
+      "sonnenhoehe": 15.2
+     }
+    }
+   }
+  }
+ },
+ {
+  "t": "2030-06-15T18:33Z",
+  "art": "mofi",
+  "titel": "Partielle Mondfinsternis",
+  "info": "Der Mond geht verfinstert auf: kurzes Fenster für ein Landschaftsbild bei freiem Horizont.",
+  "oesterreich": "teilweise",
+  "daten": {
+   "typ": "partiell",
+   "groesse_kern": 0.501,
+   "groesse_halbschatten": 1.448,
+   "zeiten": {
+    "P1": "2030-06-15T16:14Z",
+    "U1": "2030-06-15T17:21Z",
+    "U2": null,
+    "Mitte": "2030-06-15T18:33Z",
+    "U3": null,
+    "U4": "2030-06-15T19:45Z",
+    "P4": "2030-06-15T20:53Z"
+   },
+   "mondhoehe_mitte_schaerding": -4.5,
+   "mondhoehen_schaerding": {
+    "P1": -25.2,
+    "U1": -14.9,
+    "Mitte": -4.5,
+    "U4": 4.6,
+    "P4": 11.5
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.31,
+    "Wien": 0.4,
+    "Bregenz": 0.23
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": 144.3
+  }
+ },
+ {
+  "t": "2030-06-21T07:31Z",
+  "art": "jahreszeit",
+  "titel": "Sommersonnenwende",
+  "info": "Kürzeste Nacht: in Schärding wird es kaum astronomisch dunkel, gute Zeit für leuchtende Nachtwolken.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 90
+  }
+ },
+ {
+  "t": "2030-06-25T02:01Z",
+  "art": "konjunktion",
+  "titel": "Venus trifft Saturn",
+  "info": "Nur 0,33° Abstand, 5° hoch im Nordosten; beide passen in ein Teleskopbild.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Venus",
+    "Saturn"
+   ],
+   "abstand_grad": 0.33,
+   "hoehe_grad": 5.0,
+   "richtung": "Nordosten",
+   "azimut": 67.0,
+   "sonnenhoehe": -8.5,
+   "sternbild": "Stier",
+   "helligkeit_mag": {
+    "Venus": -3.9,
+    "Saturn": 0.2
+   },
+   "naechte_unter_1_grad": 1
+  }
+ },
+ {
+  "t": "2030-07-31T14:01Z",
+  "art": "meteore",
+  "titel": "Delta-Aquariiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 26° hoch; bis zu 25 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Delta-Aquariiden",
+   "sonnenlaenge": 128.0,
+   "zhr": 25,
+   "radiant": {
+    "ra": 340,
+    "de": -16
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 3,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2030-08-01T01:10Z",
+   "radianthoehe_beste_zeit": 26.0,
+   "mondhoehe_beste_zeit": -34.0,
+   "dunkel_von": "2030-07-31T20:11Z",
+   "dunkel_bis": "2030-08-01T02:16Z",
+   "abstand_beste_zeit_zum_maximum_h": 11.1
+  }
+ },
+ {
+  "t": "2030-08-02T05:35Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 27,3° neben der Sonne; in Schärding 2° hoch am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 27.3,
+   "helligkeit_mag": 0.4,
+   "durchmesser_bogensek": 7.7,
+   "beleuchtet": 0.47,
+   "hoehe_schaerding_buergerliche_daemmerung": 2.0,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2030-08-01T19:20Z",
+   "deklination": 7.6
+  }
+ },
+ {
+  "t": "2030-08-06T02:39Z",
+  "art": "konjunktion",
+  "titel": "Venus trifft Mars",
+  "info": "Nur 0,72° Abstand, 5° hoch im Nordosten; beide passen in ein Teleskopbild.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Venus",
+    "Mars"
+   ],
+   "abstand_grad": 0.72,
+   "hoehe_grad": 5.0,
+   "richtung": "Nordosten",
+   "azimut": 62.0,
+   "sonnenhoehe": -10.2,
+   "sternbild": "Zwillinge",
+   "helligkeit_mag": {
+    "Venus": -3.9,
+    "Mars": 1.7
+   },
+   "naechte_unter_1_grad": 2
+  }
+ },
+ {
+  "t": "2030-08-13T02:38Z",
+  "art": "meteore",
+  "titel": "Perseiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 68° hoch; bis zu 110 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Perseiden",
+   "sonnenlaenge": 140.0,
+   "zhr": 110,
+   "radiant": {
+    "ra": 48,
+    "de": 58
+   },
+   "geschwindigkeit_kms": 59,
+   "mond_beleuchtet_prozent": 100,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2030-08-13T02:37Z",
+   "radianthoehe_beste_zeit": 68.0,
+   "mondhoehe_beste_zeit": 10.0,
+   "dunkel_von": "2030-08-12T19:45Z",
+   "dunkel_bis": "2030-08-13T02:37Z",
+   "abstand_beste_zeit_zum_maximum_h": -0.0
+  }
+ },
+ {
+  "t": "2030-09-15T06:26Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 17,9° neben der Sonne; in Schärding 10° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 17.9,
+   "helligkeit_mag": -0.3,
+   "durchmesser_bogensek": 7.2,
+   "beleuchtet": 0.47,
+   "hoehe_schaerding_buergerliche_daemmerung": 10.2,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2030-09-15T04:11Z",
+   "deklination": 10.3
+  }
+ },
+ {
+  "t": "2030-09-22T23:27Z",
+  "art": "jahreszeit",
+  "titel": "Herbst-Tagundnachtgleiche",
+  "info": "Die Nächte werden wieder länger als die Tage; Sommermilchstraße früh am Abend im Südwesten.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 180
+  }
+ },
+ {
+  "t": "2030-10-05T03:46Z",
+  "art": "opposition",
+  "titel": "Neptun in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Fische, bis 45° hoch: nur mit Tele oder Teleskop als bläulicher Punkt.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Neptun",
+   "durchmesser_bogensek": 2.4,
+   "helligkeit_mag": 7.7,
+   "sternbild": "Fische",
+   "deklination": 3.3,
+   "entfernung_ae": 28.853,
+   "hoechststand_schaerding": 45.0,
+   "erdnaehe": {
+    "t": "2030-10-04T04:58Z",
+    "entfernung_ae": 28.8526,
+    "durchmesser_bogensek": 2.4
+   }
+  }
+ },
+ {
+  "t": "2030-10-21T19:07Z",
+  "art": "meteore",
+  "titel": "Orioniden Maximum",
+  "info": "Etwas Mondlicht hellt den Himmel auf, Radiant dann 58° hoch; bis zu 20 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Orioniden",
+   "sonnenlaenge": 208.0,
+   "zhr": 20,
+   "radiant": {
+    "ra": 95,
+    "de": 16
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 25,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2030-10-22T03:29Z",
+   "radianthoehe_beste_zeit": 58.0,
+   "mondhoehe_beste_zeit": 29.0,
+   "dunkel_von": "2030-10-21T17:15Z",
+   "dunkel_bis": "2030-10-22T04:27Z",
+   "abstand_beste_zeit_zum_maximum_h": 8.4
+  }
+ },
+ {
+  "t": "2030-11-11T17:04Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Saturn",
+  "info": "Mond (98 % beleuchtet) nur 1,4° neben Saturn, 5° hoch im Nordosten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Saturn"
+   ],
+   "abstand_grad": 1.42,
+   "hoehe_grad": 5.0,
+   "richtung": "Nordosten",
+   "azimut": 66.0,
+   "sonnenhoehe": -15.3,
+   "sternbild": "Stier",
+   "helligkeit_mag": {
+    "Saturn": -0.3
+   },
+   "mond_beleuchtet": 0.98
+  }
+ },
+ {
+  "t": "2030-11-18T00:30Z",
+  "art": "meteore",
+  "titel": "Leoniden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 63° hoch; bis zu 15 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Leoniden",
+   "sonnenlaenge": 235.27,
+   "zhr": 15,
+   "radiant": {
+    "ra": 152,
+    "de": 22
+   },
+   "geschwindigkeit_kms": 71,
+   "mond_beleuchtet_prozent": 51,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2030-11-18T05:05Z",
+   "radianthoehe_beste_zeit": 63.0,
+   "mondhoehe_beste_zeit": 49.0,
+   "dunkel_von": "2030-11-17T16:38Z",
+   "dunkel_bis": "2030-11-18T05:05Z",
+   "abstand_beste_zeit_zum_maximum_h": 4.6
+  }
+ },
+ {
+  "t": "2030-11-25T06:50Z",
+  "art": "sofi",
+  "titel": "Totale Sonnenfinsternis",
+  "info": "Zentrallinie: Namibia, Botswana, Südafrika und Australien; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "total",
+   "groesse": 1.048,
+   "gamma_erdradien": -0.3867,
+   "gebiet": "Namibia, Botswana, Südafrika und Australien",
+   "ort_mitte": {
+    "breite": -43.6,
+    "laenge": 71.2
+   },
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2030-11-26T23:29Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 21,8° neben der Sonne; in Schärding 3° hoch am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 21.8,
+   "helligkeit_mag": -0.3,
+   "durchmesser_bogensek": 6.6,
+   "beleuchtet": 0.63,
+   "hoehe_schaerding_buergerliche_daemmerung": 2.7,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2030-11-26T15:52Z",
+   "deklination": -25.8
+  }
+ },
+ {
+  "t": "2030-11-27T15:56Z",
+  "art": "opposition",
+  "titel": "Saturn in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Stier, bis 61° hoch: Ringe mit langer Brennweite, rund um die Opposition besonders hell.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Saturn",
+   "durchmesser_bogensek": 20.6,
+   "helligkeit_mag": -0.5,
+   "sternbild": "Stier",
+   "deklination": 19.1,
+   "entfernung_ae": 8.082,
+   "hoechststand_schaerding": 61.0,
+   "erdnaehe": {
+    "t": "2030-11-27T12:48Z",
+    "entfernung_ae": 8.0815,
+    "durchmesser_bogensek": 20.6
+   }
+  }
+ },
+ {
+  "t": "2030-12-09T22:28Z",
+  "art": "mofi",
+  "titel": "Halbschatten-Mondfinsternis",
+  "info": "Tiefer Halbschatten: nur ein zarter grauer Schleier am Mondrand, am besten im Vergleich zweier gleich belichteter Aufnahmen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "typ": "Halbschatten",
+   "groesse_kern": -0.165,
+   "groesse_halbschatten": 0.941,
+   "zeiten": {
+    "P1": "2030-12-09T20:08Z",
+    "U1": null,
+    "U2": null,
+    "Mitte": "2030-12-09T22:28Z",
+    "U3": null,
+    "U4": null,
+    "P4": "2030-12-10T00:47Z"
+   },
+   "mondhoehe_mitte_schaerding": 62.3,
+   "mondhoehen_schaerding": {
+    "P1": 47.1,
+    "Mitte": 62.3,
+    "P4": 55.8
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 1.0,
+    "Wien": 1.0,
+    "Bregenz": 1.0
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": null
+  }
+ },
+ {
+  "t": "2030-12-09T22:40Z",
+  "art": "minimond",
+  "titel": "Minimond",
+  "info": "Kleinster Vollmond des Jahres, 406.297 km entfernt; mit gleicher Brennweite ein schönes Vergleichsbild zum Supermond.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 406297,
+   "durchmesser_bogenmin": 29.4
+  }
+ },
+ {
+  "t": "2030-12-12T20:36Z",
+  "art": "opposition",
+  "titel": "Uranus in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Stier, bis 65° hoch: im Tele ein grünlicher Lichtpunkt, im Teleskop ein Scheibchen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Uranus",
+   "durchmesser_bogensek": 3.9,
+   "helligkeit_mag": 5.5,
+   "sternbild": "Stier",
+   "deklination": 23.2,
+   "entfernung_ae": 18.171,
+   "hoechststand_schaerding": 65.0,
+   "erdnaehe": {
+    "t": "2030-12-13T02:21Z",
+    "entfernung_ae": 18.1707,
+    "durchmesser_bogensek": 3.9
+   }
+  }
+ },
+ {
+  "t": "2030-12-14T14:24Z",
+  "art": "meteore",
+  "titel": "Geminiden Maximum",
+  "info": "Mondlicht stört den größten Teil der Nacht, Radiant dann 31° hoch; bis zu 150 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Geminiden",
+   "sonnenlaenge": 262.2,
+   "zhr": 150,
+   "radiant": {
+    "ra": 112,
+    "de": 33
+   },
+   "geschwindigkeit_kms": 35,
+   "mond_beleuchtet_prozent": 79,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2030-12-14T19:48Z",
+   "radianthoehe_beste_zeit": 31.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2030-12-14T16:28Z",
+   "dunkel_bis": "2030-12-15T05:34Z",
+   "abstand_beste_zeit_zum_maximum_h": 5.4
+  }
+ },
+ {
+  "t": "2030-12-21T20:10Z",
+  "art": "jahreszeit",
+  "titel": "Wintersonnenwende",
+  "info": "Längste Nacht des Jahres, ideal für Orion und lange Belichtungsreihen.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 270
+  }
+ },
+ {
+  "t": "2030-12-22T22:49Z",
+  "art": "meteore",
+  "titel": "Ursiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 60° hoch; bis zu 10 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Ursiden",
+   "sonnenlaenge": 270.7,
+   "zhr": 10,
+   "radiant": {
+    "ra": 217,
+    "de": 76
+   },
+   "geschwindigkeit_kms": 33,
+   "mond_beleuchtet_prozent": 3,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2030-12-23T05:21Z",
+   "radianthoehe_beste_zeit": 60.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2030-12-22T16:32Z",
+   "dunkel_bis": "2030-12-23T05:39Z",
+   "abstand_beste_zeit_zum_maximum_h": 6.5
+  }
+ },
+ {
+  "t": "2031-01-04T03:59Z",
+  "art": "meteore",
+  "titel": "Quadrantiden Maximum",
+  "info": "Mond (83 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 72° hoch; bis zu 80 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Quadrantiden",
+   "sonnenlaenge": 283.15,
+   "zhr": 80,
+   "radiant": {
+    "ra": 230,
+    "de": 49
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 83,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2031-01-04T05:41Z",
+   "radianthoehe_beste_zeit": 72.0,
+   "mondhoehe_beste_zeit": -17.0,
+   "dunkel_von": "2031-01-03T16:40Z",
+   "dunkel_bis": "2031-01-04T05:41Z",
+   "abstand_beste_zeit_zum_maximum_h": 1.7
+  }
+ },
+ {
+  "t": "2031-01-04T19:56Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 22,9° neben der Sonne; in Schärding 8° hoch zu Beginn der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 22.9,
+   "helligkeit_mag": -0.2,
+   "durchmesser_bogensek": 6.6,
+   "beleuchtet": 0.64,
+   "hoehe_schaerding_buergerliche_daemmerung": 8.1,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2031-01-05T06:21Z",
+   "deklination": -21.3
+  }
+ },
+ {
+  "t": "2031-01-08T18:26Z",
+  "art": "minimond",
+  "titel": "Minimond",
+  "info": "Kleinster Vollmond des Jahres, 404.356 km entfernt; mit gleicher Brennweite ein schönes Vergleichsbild zum Supermond.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 404356,
+   "durchmesser_bogenmin": 29.5
+  }
+ },
+ {
+  "t": "2031-01-20T05:55Z",
+  "art": "konjunktion",
+  "titel": "Mond bedeckt Jupiter",
+  "info": "Der Mond (12 % beleuchtet) schiebt sich vor Jupiter, 12° hoch im Südosten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Jupiter"
+   ],
+   "abstand_grad": 0.27,
+   "hoehe_grad": 11.5,
+   "richtung": "Südosten",
+   "azimut": 145.0,
+   "sonnenhoehe": -9.0,
+   "sternbild": "Schlangenträger",
+   "helligkeit_mag": {
+    "Jupiter": -1.8
+   },
+   "mond_beleuchtet": 0.12,
+   "bedeckung": true,
+   "bedeckung_beginn": "2031-01-20T05:47Z",
+   "bedeckung_ende": "2031-01-20T06:03Z",
+   "hoehe_beginn": 11.0,
+   "hoehe_ende": 12.5,
+   "sonne_beginn": -10.3,
+   "sonne_ende": -7.7
+  }
+ },
+ {
+  "t": "2031-03-01T17:21Z",
+  "art": "konjunktion",
+  "titel": "Venus trifft Neptun",
+  "info": "Nur 0,94° Abstand, 21° hoch im Westen; Neptun braucht Tele oder Fernglas.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Venus",
+    "Neptun"
+   ],
+   "abstand_grad": 0.94,
+   "hoehe_grad": 21.0,
+   "richtung": "Westen",
+   "azimut": 250.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Fische",
+   "helligkeit_mag": {
+    "Venus": -3.9,
+    "Neptun": 7.8
+   },
+   "naechte_unter_1_grad": 1
+  }
+ },
+ {
+  "t": "2031-03-18T12:07Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 18,5° neben der Sonne; in Schärding 12° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 18.5,
+   "helligkeit_mag": -0.2,
+   "durchmesser_bogensek": 7.4,
+   "beleuchtet": 0.44,
+   "hoehe_schaerding_buergerliche_daemmerung": 11.6,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2031-03-18T17:47Z",
+   "deklination": 8.3
+  }
+ },
+ {
+  "t": "2031-03-20T19:41Z",
+  "art": "jahreszeit",
+  "titel": "Frühlings-Tagundnachtgleiche",
+  "info": "Tag und Nacht fast gleich lang; Sonne geht fast genau im Osten auf, Zeit der Milchstraße am Morgenhimmel beginnt.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 0
+  }
+ },
+ {
+  "t": "2031-04-23T02:15Z",
+  "art": "meteore",
+  "titel": "Lyriden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 75° hoch; bis zu 18 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Lyriden",
+   "sonnenlaenge": 32.32,
+   "zhr": 18,
+   "radiant": {
+    "ra": 271,
+    "de": 34
+   },
+   "geschwindigkeit_kms": 49,
+   "mond_beleuchtet_prozent": 2,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2031-04-23T02:45Z",
+   "radianthoehe_beste_zeit": 75.0,
+   "mondhoehe_beste_zeit": -15.0,
+   "dunkel_von": "2031-04-22T19:23Z",
+   "dunkel_bis": "2031-04-23T02:45Z",
+   "abstand_beste_zeit_zum_maximum_h": 0.5
+  }
+ },
+ {
+  "t": "2031-04-24T18:44Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Saturn",
+  "info": "Mond (9 % beleuchtet) nur 1,4° neben Saturn, 21° hoch im Westen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Saturn"
+   ],
+   "abstand_grad": 1.35,
+   "hoehe_grad": 20.6,
+   "richtung": "Westen",
+   "azimut": 277.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Stier",
+   "helligkeit_mag": {
+    "Saturn": 0.1
+   },
+   "mond_beleuchtet": 0.09
+  }
+ },
+ {
+  "t": "2031-05-02T20:32Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 26,9° neben der Sonne; in Schärding am Horizont zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 26.9,
+   "helligkeit_mag": 0.5,
+   "durchmesser_bogensek": 8.0,
+   "beleuchtet": 0.43,
+   "hoehe_schaerding_buergerliche_daemmerung": -0.3,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2031-05-03T03:08Z",
+   "deklination": 3.4
+  }
+ },
+ {
+  "t": "2031-05-04T12:04Z",
+  "art": "opposition",
+  "titel": "Mars in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Waage, bis 26° hoch: Oberfläche und Polkappe mit langer Brennweite und Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Mars",
+   "durchmesser_bogensek": 16.8,
+   "helligkeit_mag": -1.9,
+   "sternbild": "Waage",
+   "deklination": -15.5,
+   "entfernung_ae": 0.559,
+   "hoechststand_schaerding": 26.0,
+   "erdnaehe": {
+    "t": "2031-05-12T03:40Z",
+    "entfernung_ae": 0.5534,
+    "durchmesser_bogensek": 16.9
+   }
+  }
+ },
+ {
+  "t": "2031-05-06T15:47Z",
+  "art": "meteore",
+  "titel": "Eta-Aquariiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 15° hoch; bis zu 50 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Eta-Aquariiden",
+   "sonnenlaenge": 45.5,
+   "zhr": 50,
+   "radiant": {
+    "ra": 338,
+    "de": -1
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 100,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2031-05-07T02:15Z",
+   "radianthoehe_beste_zeit": 15.0,
+   "mondhoehe_beste_zeit": 10.0,
+   "dunkel_von": "2031-05-06T19:50Z",
+   "dunkel_bis": "2031-05-07T02:15Z",
+   "abstand_beste_zeit_zum_maximum_h": 10.5
+  }
+ },
+ {
+  "t": "2031-05-07T03:51Z",
+  "art": "mofi",
+  "titel": "Halbschatten-Mondfinsternis",
+  "info": "Tiefer Halbschatten: nur ein zarter grauer Schleier am Mondrand, am besten im Vergleich zweier gleich belichteter Aufnahmen; in Österreich nur teilweise über dem Horizont.",
+  "oesterreich": "teilweise",
+  "daten": {
+   "typ": "Halbschatten",
+   "groesse_kern": -0.09,
+   "groesse_halbschatten": 0.883,
+   "zeiten": {
+    "P1": "2031-05-07T01:52Z",
+    "U1": null,
+    "U2": null,
+    "Mitte": "2031-05-07T03:51Z",
+    "U3": null,
+    "U4": null,
+    "P4": "2031-05-07T05:50Z"
+   },
+   "mondhoehe_mitte_schaerding": -3.0,
+   "mondhoehen_schaerding": {
+    "P1": 12.4,
+    "Mitte": -3.0,
+    "P4": -21.4
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.43,
+    "Wien": 0.39,
+    "Bregenz": 0.51
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": null
+  }
+ },
+ {
+  "t": "2031-05-09T23:01Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Jupiter",
+  "info": "Mond (89 % beleuchtet) nur 1,2° neben Jupiter, 10° hoch im Südosten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Jupiter"
+   ],
+   "abstand_grad": 1.22,
+   "hoehe_grad": 9.5,
+   "richtung": "Südosten",
+   "azimut": 142.0,
+   "sonnenhoehe": -24.0,
+   "sternbild": "Schütze",
+   "helligkeit_mag": {
+    "Jupiter": -2.5
+   },
+   "mond_beleuchtet": 0.89
+  }
+ },
+ {
+  "t": "2031-05-21T07:15Z",
+  "art": "sofi",
+  "titel": "Ringförmige Sonnenfinsternis",
+  "info": "Zentrallinie: Angola, Sambia, Tansania, Südindien und Indonesien; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "ringförmig",
+   "groesse": 0.959,
+   "gamma_erdradien": -0.197,
+   "gebiet": "Angola, Sambia, Tansania, Südindien und Indonesien",
+   "ort_mitte": {
+    "breite": 8.9,
+    "laenge": 71.7
+   },
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2031-06-02T03:34Z",
+  "art": "elongation",
+  "titel": "Venus: größte östliche Elongation",
+  "info": "Abendhimmel, 45,4° neben der Sonne; in Schärding 24° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Venus",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 45.4,
+   "helligkeit_mag": -4.4,
+   "durchmesser_bogensek": 23.5,
+   "beleuchtet": 0.5,
+   "hoehe_schaerding_buergerliche_daemmerung": 24.2,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2031-06-01T19:40Z",
+   "deklination": 23.4
+  }
+ },
+ {
+  "t": "2031-06-05T11:44Z",
+  "art": "mofi",
+  "titel": "Halbschatten-Mondfinsternis",
+  "info": "Der Mond steht in Österreich während der ganzen Finsternis unter dem Horizont.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "Halbschatten",
+   "groesse_kern": -0.822,
+   "groesse_halbschatten": 0.128,
+   "zeiten": {
+    "P1": "2031-06-05T10:56Z",
+    "U1": null,
+    "U2": null,
+    "Mitte": "2031-06-05T11:44Z",
+    "U3": null,
+    "U4": null,
+    "P4": "2031-06-05T12:32Z"
+   },
+   "mondhoehe_mitte_schaerding": -62.0,
+   "mondhoehen_schaerding": {
+    "P1": -63.0,
+    "Mitte": -62.0,
+    "P4": -58.3
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.0,
+    "Wien": 0.0,
+    "Bregenz": 0.0
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": null
+  }
+ },
+ {
+  "t": "2031-06-15T09:20Z",
+  "art": "opposition",
+  "titel": "Jupiter in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Schlangenträger, bis 19° hoch: Wolkenbänder, Großer Roter Fleck und Monde per Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Jupiter",
+   "durchmesser_bogensek": 46.2,
+   "helligkeit_mag": -2.6,
+   "sternbild": "Schlangenträger",
+   "deklination": -22.8,
+   "entfernung_ae": 4.265,
+   "hoechststand_schaerding": 19.0,
+   "erdnaehe": {
+    "t": "2031-06-16T20:36Z",
+    "entfernung_ae": 4.2644,
+    "durchmesser_bogensek": 46.2
+   }
+  }
+ },
+ {
+  "t": "2031-06-21T13:17Z",
+  "art": "jahreszeit",
+  "titel": "Sommersonnenwende",
+  "info": "Kürzeste Nacht: in Schärding wird es kaum astronomisch dunkel, gute Zeit für leuchtende Nachtwolken.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 90
+  }
+ },
+ {
+  "t": "2031-07-04T19:01Z",
+  "art": "supermond",
+  "titel": "Supermond",
+  "info": "Größter Vollmond des Jahres, 357.018 km entfernt; am besten beim Aufgang mit langer Brennweite.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 357018,
+   "durchmesser_bogenmin": 33.5
+  }
+ },
+ {
+  "t": "2031-07-15T07:25Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 26,6° neben der Sonne; in Schärding 4° hoch am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 26.6,
+   "helligkeit_mag": 0.5,
+   "durchmesser_bogensek": 8.0,
+   "beleuchtet": 0.43,
+   "hoehe_schaerding_buergerliche_daemmerung": 4.0,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2031-07-14T19:44Z",
+   "deklination": 14.5
+  }
+ },
+ {
+  "t": "2031-07-31T20:10Z",
+  "art": "meteore",
+  "titel": "Delta-Aquariiden Maximum",
+  "info": "Mond (94 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 25° hoch; bis zu 25 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Delta-Aquariiden",
+   "sonnenlaenge": 128.0,
+   "zhr": 25,
+   "radiant": {
+    "ra": 340,
+    "de": -16
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 94,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2031-08-01T01:36Z",
+   "radianthoehe_beste_zeit": 25.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2031-07-31T20:10Z",
+   "dunkel_bis": "2031-08-01T02:15Z",
+   "abstand_beste_zeit_zum_maximum_h": 5.4
+  }
+ },
+ {
+  "t": "2031-08-13T08:52Z",
+  "art": "meteore",
+  "titel": "Perseiden Maximum",
+  "info": "Etwas Mondlicht hellt den Himmel auf, Radiant dann 67° hoch; bis zu 110 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Perseiden",
+   "sonnenlaenge": 140.0,
+   "zhr": 110,
+   "radiant": {
+    "ra": 48,
+    "de": 58
+   },
+   "geschwindigkeit_kms": 59,
+   "mond_beleuchtet_prozent": 22,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2031-08-13T02:37Z",
+   "radianthoehe_beste_zeit": 67.0,
+   "mondhoehe_beste_zeit": 28.0,
+   "dunkel_von": "2031-08-12T19:46Z",
+   "dunkel_bis": "2031-08-13T02:37Z",
+   "abstand_beste_zeit_zum_maximum_h": -6.3
+  }
+ },
+ {
+  "t": "2031-08-29T17:35Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 18,2° neben der Sonne; in Schärding 10° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 18.2,
+   "helligkeit_mag": -0.2,
+   "durchmesser_bogensek": 7.3,
+   "beleuchtet": 0.44,
+   "hoehe_schaerding_buergerliche_daemmerung": 9.7,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2031-08-30T03:47Z",
+   "deklination": 15.1
+  }
+ },
+ {
+  "t": "2031-09-23T05:15Z",
+  "art": "jahreszeit",
+  "titel": "Herbst-Tagundnachtgleiche",
+  "info": "Die Nächte werden wieder länger als die Tage; Sommermilchstraße früh am Abend im Südwesten.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 180
+  }
+ },
+ {
+  "t": "2031-10-07T16:21Z",
+  "art": "opposition",
+  "titel": "Neptun in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Fische, bis 46° hoch: nur mit Tele oder Teleskop als bläulicher Punkt.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Neptun",
+   "durchmesser_bogensek": 2.4,
+   "helligkeit_mag": 7.7,
+   "sternbild": "Fische",
+   "deklination": 4.1,
+   "entfernung_ae": 28.85,
+   "hoechststand_schaerding": 46.0,
+   "erdnaehe": {
+    "t": "2031-10-06T18:31Z",
+    "entfernung_ae": 28.8497,
+    "durchmesser_bogensek": 2.4
+   }
+  }
+ },
+ {
+  "t": "2031-10-21T14:12Z",
+  "art": "elongation",
+  "titel": "Venus: größte westliche Elongation",
+  "info": "Morgenhimmel, 46,4° neben der Sonne; in Schärding 34° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Venus",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 46.4,
+   "helligkeit_mag": -4.5,
+   "durchmesser_bogensek": 24.0,
+   "beleuchtet": 0.51,
+   "hoehe_schaerding_buergerliche_daemmerung": 34.4,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2031-10-21T05:02Z",
+   "deklination": 6.9
+  }
+ },
+ {
+  "t": "2031-10-22T01:15Z",
+  "art": "meteore",
+  "titel": "Orioniden Maximum",
+  "info": "Mond (37 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 58° hoch; bis zu 20 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Orioniden",
+   "sonnenlaenge": 208.0,
+   "zhr": 20,
+   "radiant": {
+    "ra": 95,
+    "de": 16
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 37,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2031-10-22T03:27Z",
+   "radianthoehe_beste_zeit": 58.0,
+   "mondhoehe_beste_zeit": -60.0,
+   "dunkel_von": "2031-10-21T17:15Z",
+   "dunkel_bis": "2031-10-22T04:27Z",
+   "abstand_beste_zeit_zum_maximum_h": 2.2
+  }
+ },
+ {
+  "t": "2031-10-30T07:46Z",
+  "art": "mofi",
+  "titel": "Halbschatten-Mondfinsternis",
+  "info": "In Österreich steht der Mond nur für einen unmerklichen Rest des Halbschattens über dem Horizont: praktisch nicht zu sehen.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "Halbschatten",
+   "groesse_kern": -0.32,
+   "groesse_halbschatten": 0.717,
+   "zeiten": {
+    "P1": "2031-10-30T05:50Z",
+    "U1": null,
+    "U2": null,
+    "Mitte": "2031-10-30T07:46Z",
+    "U3": null,
+    "U4": null,
+    "P4": "2031-10-30T09:41Z"
+   },
+   "mondhoehe_mitte_schaerding": -15.7,
+   "mondhoehen_schaerding": {
+    "P1": -0.4,
+    "Mitte": -15.7,
+    "P4": -25.4
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.01,
+    "Wien": 0.0,
+    "Bregenz": 0.07
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": null
+  }
+ },
+ {
+  "t": "2031-11-09T15:07Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 23,1° neben der Sonne; in Schärding 1° hoch am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 23.1,
+   "helligkeit_mag": -0.2,
+   "durchmesser_bogensek": 6.6,
+   "beleuchtet": 0.63,
+   "hoehe_schaerding_buergerliche_daemmerung": 1.3,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2031-11-09T16:09Z",
+   "deklination": -24.7
+  }
+ },
+ {
+  "t": "2031-11-14T21:06Z",
+  "art": "sofi",
+  "titel": "Hybride Sonnenfinsternis",
+  "info": "Zentrallinie: Pazifik bis Panama; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "hybrid",
+   "groesse": 1.011,
+   "gamma_erdradien": 0.3078,
+   "gebiet": "Pazifik bis Panama",
+   "ort_mitte": {
+    "breite": -0.6,
+    "laenge": -137.7
+   },
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2031-11-18T06:37Z",
+  "art": "meteore",
+  "titel": "Leoniden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 63° hoch; bis zu 15 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Leoniden",
+   "sonnenlaenge": 235.27,
+   "zhr": 15,
+   "radiant": {
+    "ra": 152,
+    "de": 22
+   },
+   "geschwindigkeit_kms": 71,
+   "mond_beleuchtet_prozent": 15,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2031-11-18T05:05Z",
+   "radianthoehe_beste_zeit": 63.0,
+   "mondhoehe_beste_zeit": -44.0,
+   "dunkel_von": "2031-11-17T16:39Z",
+   "dunkel_bis": "2031-11-18T05:05Z",
+   "abstand_beste_zeit_zum_maximum_h": -1.5
+  }
+ },
+ {
+  "t": "2031-12-11T19:00Z",
+  "art": "opposition",
+  "titel": "Saturn in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Stier, bis 63° hoch: Ringe mit langer Brennweite, rund um die Opposition besonders hell.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Saturn",
+   "durchmesser_bogensek": 20.7,
+   "helligkeit_mag": -0.5,
+   "sternbild": "Stier",
+   "deklination": 21.4,
+   "entfernung_ae": 8.043,
+   "hoechststand_schaerding": 63.0,
+   "erdnaehe": {
+    "t": "2031-12-11T15:38Z",
+    "entfernung_ae": 8.0431,
+    "durchmesser_bogensek": 20.7
+   }
+  }
+ },
+ {
+  "t": "2031-12-14T20:31Z",
+  "art": "meteore",
+  "titel": "Geminiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 74° hoch; bis zu 150 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Geminiden",
+   "sonnenlaenge": 262.2,
+   "zhr": 150,
+   "radiant": {
+    "ra": 112,
+    "de": 33
+   },
+   "geschwindigkeit_kms": 35,
+   "mond_beleuchtet_prozent": 1,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2031-12-15T01:02Z",
+   "radianthoehe_beste_zeit": 74.0,
+   "mondhoehe_beste_zeit": -58.0,
+   "dunkel_von": "2031-12-14T16:29Z",
+   "dunkel_bis": "2031-12-15T05:34Z",
+   "abstand_beste_zeit_zum_maximum_h": 4.5
+  }
+ },
+ {
+  "t": "2031-12-17T09:27Z",
+  "art": "opposition",
+  "titel": "Uranus in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Stier, bis 65° hoch: im Tele ein grünlicher Lichtpunkt, im Teleskop ein Scheibchen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Uranus",
+   "durchmesser_bogensek": 3.9,
+   "helligkeit_mag": 5.5,
+   "sternbild": "Stier",
+   "deklination": 23.5,
+   "entfernung_ae": 18.103,
+   "hoechststand_schaerding": 65.0,
+   "erdnaehe": {
+    "t": "2031-12-17T15:56Z",
+    "entfernung_ae": 18.1026,
+    "durchmesser_bogensek": 3.9
+   }
+  }
+ },
+ {
+  "t": "2031-12-18T10:25Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 21,5° neben der Sonne; in Schärding 10° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 21.5,
+   "helligkeit_mag": -0.3,
+   "durchmesser_bogensek": 6.6,
+   "beleuchtet": 0.63,
+   "hoehe_schaerding_buergerliche_daemmerung": 9.7,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2031-12-18T06:16Z",
+   "deklination": -18.9
+  }
+ },
+ {
+  "t": "2031-12-22T01:56Z",
+  "art": "jahreszeit",
+  "titel": "Wintersonnenwende",
+  "info": "Längste Nacht des Jahres, ideal für Orion und lange Belichtungsreihen.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 270
+  }
+ },
+ {
+  "t": "2031-12-23T04:54Z",
+  "art": "meteore",
+  "titel": "Ursiden Maximum",
+  "info": "Mond (73 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 60° hoch; bis zu 10 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Ursiden",
+   "sonnenlaenge": 270.7,
+   "zhr": 10,
+   "radiant": {
+    "ra": 217,
+    "de": 76
+   },
+   "geschwindigkeit_kms": 33,
+   "mond_beleuchtet_prozent": 73,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2031-12-23T05:39Z",
+   "radianthoehe_beste_zeit": 60.0,
+   "mondhoehe_beste_zeit": -28.0,
+   "dunkel_von": "2031-12-22T16:32Z",
+   "dunkel_bis": "2031-12-23T05:39Z",
+   "abstand_beste_zeit_zum_maximum_h": 0.7
+  }
+ },
+ {
+  "t": "2032-01-04T10:11Z",
+  "art": "meteore",
+  "titel": "Quadrantiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 72° hoch; bis zu 80 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Quadrantiden",
+   "sonnenlaenge": 283.15,
+   "zhr": 80,
+   "radiant": {
+    "ra": 230,
+    "de": 49
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 66,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2032-01-04T05:41Z",
+   "radianthoehe_beste_zeit": 72.0,
+   "mondhoehe_beste_zeit": 33.0,
+   "dunkel_von": "2032-01-03T16:40Z",
+   "dunkel_bis": "2032-01-04T05:41Z",
+   "abstand_beste_zeit_zum_maximum_h": -4.5
+  }
+ },
+ {
+  "t": "2032-01-10T06:20Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Venus",
+  "info": "Mond (9 % beleuchtet) nur 0,4° neben Venus, 14° hoch im Südosten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Venus"
+   ],
+   "abstand_grad": 0.42,
+   "hoehe_grad": 13.6,
+   "richtung": "Südosten",
+   "azimut": 146.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Schlangenträger",
+   "helligkeit_mag": {
+    "Venus": -4.0
+   },
+   "mond_beleuchtet": 0.09
+  }
+ },
+ {
+  "t": "2032-01-27T12:53Z",
+  "art": "minimond",
+  "titel": "Minimond",
+  "info": "Kleinster Vollmond des Jahres, 406.522 km entfernt; mit gleicher Brennweite ein schönes Vergleichsbild zum Supermond.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 406522,
+   "durchmesser_bogenmin": 29.4
+  }
+ },
+ {
+  "t": "2032-02-07T05:48Z",
+  "art": "konjunktion",
+  "titel": "Venus trifft Jupiter",
+  "info": "Nur 0,37° Abstand, 5° hoch im Südosten; beide passen in ein Teleskopbild.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Venus",
+    "Jupiter"
+   ],
+   "abstand_grad": 0.37,
+   "hoehe_grad": 5.0,
+   "richtung": "Südosten",
+   "azimut": 132.0,
+   "sonnenhoehe": -7.0,
+   "sternbild": "Schütze",
+   "helligkeit_mag": {
+    "Venus": -3.9,
+    "Jupiter": -1.9
+   },
+   "naechte_unter_1_grad": 2
+  }
+ },
+ {
+  "t": "2032-02-29T21:48Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 18,2° neben der Sonne; in Schärding 11° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 18.2,
+   "helligkeit_mag": -0.3,
+   "durchmesser_bogensek": 7.3,
+   "beleuchtet": 0.48,
+   "hoehe_schaerding_buergerliche_daemmerung": 11.0,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2032-02-29T17:20Z",
+   "deklination": 1.1
+  }
+ },
+ {
+  "t": "2032-03-20T01:22Z",
+  "art": "jahreszeit",
+  "titel": "Frühlings-Tagundnachtgleiche",
+  "info": "Tag und Nacht fast gleich lang; Sonne geht fast genau im Osten auf, Zeit der Milchstraße am Morgenhimmel beginnt.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 0
+  }
+ },
+ {
+  "t": "2032-04-13T20:46Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 27,6° neben der Sonne; in Schärding am Horizont zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 27.6,
+   "helligkeit_mag": 0.4,
+   "durchmesser_bogensek": 7.8,
+   "beleuchtet": 0.47,
+   "hoehe_schaerding_buergerliche_daemmerung": 0.4,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2032-04-14T03:44Z",
+   "deklination": -3.2
+  }
+ },
+ {
+  "t": "2032-04-22T08:20Z",
+  "art": "meteore",
+  "titel": "Lyriden Maximum",
+  "info": "Mond (88 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 75° hoch; bis zu 18 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Lyriden",
+   "sonnenlaenge": 32.32,
+   "zhr": 18,
+   "radiant": {
+    "ra": 271,
+    "de": 34
+   },
+   "geschwindigkeit_kms": 49,
+   "mond_beleuchtet_prozent": 88,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2032-04-22T02:46Z",
+   "radianthoehe_beste_zeit": 75.0,
+   "mondhoehe_beste_zeit": -4.0,
+   "dunkel_von": "2032-04-21T19:23Z",
+   "dunkel_bis": "2032-04-22T02:46Z",
+   "abstand_beste_zeit_zum_maximum_h": -5.6
+  }
+ },
+ {
+  "t": "2032-04-25T15:14Z",
+  "art": "mofi",
+  "titel": "Totale Mondfinsternis",
+  "info": "In Österreich steht der Mond nur für einen unmerklichen Rest des Halbschattens über dem Horizont: praktisch nicht zu sehen.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "total",
+   "groesse_kern": 1.192,
+   "groesse_halbschatten": 2.221,
+   "zeiten": {
+    "P1": "2032-04-25T12:22Z",
+    "U1": "2032-04-25T13:28Z",
+    "U2": "2032-04-25T14:41Z",
+    "Mitte": "2032-04-25T15:14Z",
+    "U3": "2032-04-25T15:46Z",
+    "U4": "2032-04-25T16:59Z",
+    "P4": "2032-04-25T18:05Z"
+   },
+   "mondhoehe_mitte_schaerding": -29.3,
+   "mondhoehen_schaerding": {
+    "P1": -51.5,
+    "U1": -44.4,
+    "U2": -34.3,
+    "Mitte": -29.3,
+    "U3": -24.2,
+    "U4": -12.7,
+    "P4": -2.7
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.0,
+    "Wien": 0.0,
+    "Bregenz": 0.0
+   },
+   "sichtbarer_anteil_totalitaet": {
+    "Schärding": 0.0,
+    "Wien": 0.0,
+    "Bregenz": 0.0
+   },
+   "dauer_total_min": 65.5,
+   "dauer_partiell_min": 211.1
+  }
+ },
+ {
+  "t": "2032-05-05T21:56Z",
+  "art": "meteore",
+  "titel": "Eta-Aquariiden Maximum",
+  "info": "Etwas Mondlicht hellt den Himmel auf, Radiant dann 15° hoch; bis zu 50 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Eta-Aquariiden",
+   "sonnenlaenge": 45.5,
+   "zhr": 50,
+   "radiant": {
+    "ra": 338,
+    "de": -1
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 14,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2032-05-06T02:15Z",
+   "radianthoehe_beste_zeit": 15.0,
+   "mondhoehe_beste_zeit": 3.0,
+   "dunkel_von": "2032-05-05T19:49Z",
+   "dunkel_bis": "2032-05-06T02:15Z",
+   "abstand_beste_zeit_zum_maximum_h": 4.3
+  }
+ },
+ {
+  "t": "2032-05-09T13:26Z",
+  "art": "sofi",
+  "titel": "Ringförmige Sonnenfinsternis",
+  "info": "Zentrallinie: Südatlantik; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "ringförmig",
+   "groesse": 0.996,
+   "gamma_erdradien": -0.9375,
+   "gebiet": "Südatlantik",
+   "ort_mitte": {
+    "breite": -51.3,
+    "laenge": -7.1
+   },
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2032-06-20T19:09Z",
+  "art": "jahreszeit",
+  "titel": "Sommersonnenwende",
+  "info": "Kürzeste Nacht: in Schärding wird es kaum astronomisch dunkel, gute Zeit für leuchtende Nachtwolken.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 90
+  }
+ },
+ {
+  "t": "2032-06-26T02:14Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 25,4° neben der Sonne; in Schärding 7° hoch am Ende der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 25.4,
+   "helligkeit_mag": 0.5,
+   "durchmesser_bogensek": 8.1,
+   "beleuchtet": 0.4,
+   "hoehe_schaerding_buergerliche_daemmerung": 6.6,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2032-06-25T19:53Z",
+   "deklination": 20.5
+  }
+ },
+ {
+  "t": "2032-07-19T08:34Z",
+  "art": "opposition",
+  "titel": "Jupiter in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Schütze, bis 20° hoch: Wolkenbänder, Großer Roter Fleck und Monde per Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Jupiter",
+   "durchmesser_bogensek": 47.8,
+   "helligkeit_mag": -2.8,
+   "sternbild": "Schütze",
+   "deklination": -21.2,
+   "entfernung_ae": 4.121,
+   "hoechststand_schaerding": 20.0,
+   "erdnaehe": {
+    "t": "2032-07-20T07:07Z",
+    "entfernung_ae": 4.1212,
+    "durchmesser_bogensek": 47.8
+   }
+  }
+ },
+ {
+  "t": "2032-07-31T02:26Z",
+  "art": "meteore",
+  "titel": "Delta-Aquariiden Maximum",
+  "info": "Etwas Mondlicht hellt den Himmel auf, Radiant dann 26° hoch; bis zu 25 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Delta-Aquariiden",
+   "sonnenlaenge": 128.0,
+   "zhr": 25,
+   "radiant": {
+    "ra": 340,
+    "de": -16
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 33,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2032-07-31T01:13Z",
+   "radianthoehe_beste_zeit": 26.0,
+   "mondhoehe_beste_zeit": 22.0,
+   "dunkel_von": "2032-07-30T20:11Z",
+   "dunkel_bis": "2032-07-31T02:14Z",
+   "abstand_beste_zeit_zum_maximum_h": -1.2
+  }
+ },
+ {
+  "t": "2032-08-11T21:26Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 18,9° neben der Sonne; in Schärding 9° hoch zu Beginn der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 18.9,
+   "helligkeit_mag": -0.0,
+   "durchmesser_bogensek": 7.5,
+   "beleuchtet": 0.41,
+   "hoehe_schaerding_buergerliche_daemmerung": 8.6,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2032-08-12T03:20Z",
+   "deklination": 18.7
+  }
+ },
+ {
+  "t": "2032-08-12T14:59Z",
+  "art": "meteore",
+  "titel": "Perseiden Maximum",
+  "info": "Mond (38 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 68° hoch; bis zu 110 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Perseiden",
+   "sonnenlaenge": 140.0,
+   "zhr": 110,
+   "radiant": {
+    "ra": 48,
+    "de": 58
+   },
+   "geschwindigkeit_kms": 59,
+   "mond_beleuchtet_prozent": 38,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2032-08-13T02:39Z",
+   "radianthoehe_beste_zeit": 68.0,
+   "mondhoehe_beste_zeit": -52.0,
+   "dunkel_von": "2032-08-12T19:45Z",
+   "dunkel_bis": "2032-08-13T02:39Z",
+   "abstand_beste_zeit_zum_maximum_h": 11.7
+  }
+ },
+ {
+  "t": "2032-08-21T01:47Z",
+  "art": "supermond",
+  "titel": "Supermond",
+  "info": "Größter Vollmond des Jahres, 356.887 km entfernt; am besten beim Aufgang mit langer Brennweite.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 356887,
+   "durchmesser_bogenmin": 33.5
+  }
+ },
+ {
+  "t": "2032-08-23T03:38Z",
+  "art": "konjunktion",
+  "titel": "Merkur trifft Mars",
+  "info": "Nur 0,04° Abstand, 6° hoch im Osten; beide passen in ein Teleskopbild.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Merkur",
+    "Mars"
+   ],
+   "abstand_grad": 0.04,
+   "hoehe_grad": 6.0,
+   "richtung": "Osten",
+   "azimut": 71.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Krebs",
+   "helligkeit_mag": {
+    "Merkur": -1.2,
+    "Mars": 1.7
+   },
+   "naechte_unter_1_grad": 1
+  }
+ },
+ {
+  "t": "2032-09-22T11:11Z",
+  "art": "jahreszeit",
+  "titel": "Herbst-Tagundnachtgleiche",
+  "info": "Die Nächte werden wieder länger als die Tage; Sommermilchstraße früh am Abend im Südwesten.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 180
+  }
+ },
+ {
+  "t": "2032-10-09T04:45Z",
+  "art": "opposition",
+  "titel": "Neptun in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Fische, bis 46° hoch: nur mit Tele oder Teleskop als bläulicher Punkt.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Neptun",
+   "durchmesser_bogensek": 2.4,
+   "helligkeit_mag": 7.7,
+   "sternbild": "Fische",
+   "deklination": 4.9,
+   "entfernung_ae": 28.847,
+   "hoechststand_schaerding": 46.0,
+   "erdnaehe": {
+    "t": "2032-10-08T05:57Z",
+    "entfernung_ae": 28.8472,
+    "durchmesser_bogensek": 2.4
+   }
+  }
+ },
+ {
+  "t": "2032-10-18T19:03Z",
+  "art": "mofi",
+  "titel": "Totale Mondfinsternis",
+  "info": "Totalität komplett sichtbar, Mond zur Mitte 28° hoch: ideal für den kupferroten Mond mit Sternen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "typ": "total",
+   "groesse_kern": 1.104,
+   "groesse_halbschatten": 2.085,
+   "zeiten": {
+    "P1": "2032-10-18T16:25Z",
+    "U1": "2032-10-18T17:25Z",
+    "U2": "2032-10-18T18:39Z",
+    "Mitte": "2032-10-18T19:03Z",
+    "U3": "2032-10-18T19:26Z",
+    "U4": "2032-10-18T20:40Z",
+    "P4": "2032-10-18T21:40Z"
+   },
+   "mondhoehe_mitte_schaerding": 28.5,
+   "mondhoehen_schaerding": {
+    "P1": 3.1,
+    "U1": 12.8,
+    "U2": 24.8,
+    "Mitte": 28.5,
+    "U3": 32.0,
+    "U4": 42.3,
+    "P4": 48.5
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 1.0,
+    "Wien": 1.0,
+    "Bregenz": 1.0
+   },
+   "sichtbarer_anteil_totalitaet": {
+    "Schärding": 1.0,
+    "Wien": 1.0,
+    "Bregenz": 1.0
+   },
+   "dauer_total_min": 47.1,
+   "dauer_partiell_min": 195.9
+  }
+ },
+ {
+  "t": "2032-10-21T07:29Z",
+  "art": "meteore",
+  "titel": "Orioniden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 57° hoch; bis zu 20 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Orioniden",
+   "sonnenlaenge": 208.0,
+   "zhr": 20,
+   "radiant": {
+    "ra": 95,
+    "de": 16
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 93,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2032-10-21T03:34Z",
+   "radianthoehe_beste_zeit": 57.0,
+   "mondhoehe_beste_zeit": 45.0,
+   "dunkel_von": "2032-10-20T17:16Z",
+   "dunkel_bis": "2032-10-21T04:27Z",
+   "abstand_beste_zeit_zum_maximum_h": -3.9
+  }
+ },
+ {
+  "t": "2032-10-22T03:56Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 24,4° neben der Sonne; in Schärding am Horizont am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 24.4,
+   "helligkeit_mag": -0.1,
+   "durchmesser_bogensek": 6.7,
+   "beleuchtet": 0.62,
+   "hoehe_schaerding_buergerliche_daemmerung": 0.3,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2032-10-21T16:36Z",
+   "deklination": -21.5
+  }
+ },
+ {
+  "t": "2032-11-03T05:33Z",
+  "art": "sofi",
+  "titel": "Partielle Sonnenfinsternis",
+  "info": "Partielle Zone: Asien; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "partiell",
+   "groesse": 0.855,
+   "gamma_erdradien": 1.0643,
+   "gebiet": "Asien",
+   "ort_mitte": null,
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2032-11-17T12:50Z",
+  "art": "meteore",
+  "titel": "Leoniden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 63° hoch; bis zu 15 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Leoniden",
+   "sonnenlaenge": 235.27,
+   "zhr": 15,
+   "radiant": {
+    "ra": 152,
+    "de": 22
+   },
+   "geschwindigkeit_kms": 71,
+   "mond_beleuchtet_prozent": 100,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2032-11-17T05:04Z",
+   "radianthoehe_beste_zeit": 63.0,
+   "mondhoehe_beste_zeit": 9.0,
+   "dunkel_von": "2032-11-16T16:38Z",
+   "dunkel_bis": "2032-11-17T05:04Z",
+   "abstand_beste_zeit_zum_maximum_h": -7.8
+  }
+ },
+ {
+  "t": "2032-11-30T08:11Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 20,2° neben der Sonne; in Schärding 11° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 20.2,
+   "helligkeit_mag": -0.4,
+   "durchmesser_bogensek": 6.7,
+   "beleuchtet": 0.62,
+   "hoehe_schaerding_buergerliche_daemmerung": 10.6,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2032-11-30T05:59Z",
+   "deklination": -15.1
+  }
+ },
+ {
+  "t": "2032-12-14T02:43Z",
+  "art": "meteore",
+  "titel": "Geminiden Maximum",
+  "info": "Mondlicht verkürzt das dunkle Zeitfenster, Radiant dann 54° hoch; bis zu 150 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Geminiden",
+   "sonnenlaenge": 262.2,
+   "zhr": 150,
+   "radiant": {
+    "ra": 112,
+    "de": 33
+   },
+   "geschwindigkeit_kms": 35,
+   "mond_beleuchtet_prozent": 91,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2032-12-14T03:55Z",
+   "radianthoehe_beste_zeit": 54.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2032-12-13T16:28Z",
+   "dunkel_bis": "2032-12-14T05:33Z",
+   "abstand_beste_zeit_zum_maximum_h": 1.2
+  }
+ },
+ {
+  "t": "2032-12-20T23:11Z",
+  "art": "opposition",
+  "titel": "Uranus in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Stier, bis 65° hoch: im Tele ein grünlicher Lichtpunkt, im Teleskop ein Scheibchen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Uranus",
+   "durchmesser_bogensek": 3.9,
+   "helligkeit_mag": 5.5,
+   "sternbild": "Stier",
+   "deklination": 23.6,
+   "entfernung_ae": 18.036,
+   "hoechststand_schaerding": 65.0,
+   "erdnaehe": {
+    "t": "2032-12-21T07:50Z",
+    "entfernung_ae": 18.0357,
+    "durchmesser_bogensek": 3.9
+   }
+  }
+ },
+ {
+  "t": "2032-12-21T07:56Z",
+  "art": "jahreszeit",
+  "titel": "Wintersonnenwende",
+  "info": "Längste Nacht des Jahres, ideal für Orion und lange Belichtungsreihen.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 270
+  }
+ },
+ {
+  "t": "2032-12-22T11:12Z",
+  "art": "meteore",
+  "titel": "Ursiden Maximum",
+  "info": "Mondlicht verkürzt das dunkle Zeitfenster, Radiant dann 38° hoch; bis zu 10 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Ursiden",
+   "sonnenlaenge": 270.7,
+   "zhr": 10,
+   "radiant": {
+    "ra": 217,
+    "de": 76
+   },
+   "geschwindigkeit_kms": 33,
+   "mond_beleuchtet_prozent": 78,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2032-12-21T16:31Z",
+   "radianthoehe_beste_zeit": 38.0,
+   "mondhoehe_beste_zeit": -29.0,
+   "dunkel_von": "2032-12-21T16:31Z",
+   "dunkel_bis": "2032-12-22T05:38Z",
+   "abstand_beste_zeit_zum_maximum_h": -18.7
+  }
+ },
+ {
+  "t": "2032-12-24T22:55Z",
+  "art": "opposition",
+  "titel": "Saturn in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Zwillinge, bis 64° hoch: Ringe mit langer Brennweite, rund um die Opposition besonders hell.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Saturn",
+   "durchmesser_bogensek": 20.7,
+   "helligkeit_mag": -0.6,
+   "sternbild": "Zwillinge",
+   "deklination": 22.4,
+   "entfernung_ae": 8.032,
+   "hoechststand_schaerding": 64.0,
+   "erdnaehe": {
+    "t": "2032-12-24T19:05Z",
+    "entfernung_ae": 8.0316,
+    "durchmesser_bogensek": 20.7
+   }
+  }
+ },
+ {
+  "t": "2033-01-03T16:22Z",
+  "art": "meteore",
+  "titel": "Quadrantiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 71° hoch; bis zu 80 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Quadrantiden",
+   "sonnenlaenge": 283.15,
+   "zhr": 80,
+   "radiant": {
+    "ra": 230,
+    "de": 49
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 5,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2033-01-03T05:41Z",
+   "radianthoehe_beste_zeit": 71.0,
+   "mondhoehe_beste_zeit": -22.0,
+   "dunkel_von": "2033-01-02T16:40Z",
+   "dunkel_bis": "2033-01-03T05:41Z",
+   "abstand_beste_zeit_zum_maximum_h": -10.7
+  }
+ },
+ {
+  "t": "2033-01-07T20:06Z",
+  "art": "elongation",
+  "titel": "Venus: größte östliche Elongation",
+  "info": "Abendhimmel, 47,2° neben der Sonne; in Schärding 27° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Venus",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 47.2,
+   "helligkeit_mag": -4.5,
+   "durchmesser_bogensek": 24.5,
+   "beleuchtet": 0.51,
+   "hoehe_schaerding_buergerliche_daemmerung": 27.0,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2033-01-07T16:05Z",
+   "deklination": -10.4
+  }
+ },
+ {
+  "t": "2033-01-25T06:06Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Mars",
+  "info": "Mond (35 % beleuchtet) nur 0,6° neben Mars, 24° hoch im Süden.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Mars"
+   ],
+   "abstand_grad": 0.56,
+   "hoehe_grad": 24.0,
+   "richtung": "Süden",
+   "azimut": 179.0,
+   "sonnenhoehe": -6.5,
+   "sternbild": "Waage",
+   "helligkeit_mag": {
+    "Mars": 1.1
+   },
+   "mond_beleuchtet": 0.35
+  }
+ },
+ {
+  "t": "2033-02-12T10:10Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 18,2° neben der Sonne; in Schärding 10° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 18.2,
+   "helligkeit_mag": -0.5,
+   "durchmesser_bogensek": 7.1,
+   "beleuchtet": 0.51,
+   "hoehe_schaerding_buergerliche_daemmerung": 10.4,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2033-02-12T16:55Z",
+   "deklination": -6.2
+  }
+ },
+ {
+  "t": "2033-03-16T01:37Z",
+  "art": "minimond",
+  "titel": "Minimond",
+  "info": "Kleinster Vollmond des Jahres, 406.358 km entfernt; mit gleicher Brennweite ein schönes Vergleichsbild zum Supermond.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 406358,
+   "durchmesser_bogenmin": 29.4
+  }
+ },
+ {
+  "t": "2033-03-20T07:23Z",
+  "art": "jahreszeit",
+  "titel": "Frühlings-Tagundnachtgleiche",
+  "info": "Tag und Nacht fast gleich lang; Sonne geht fast genau im Osten auf, Zeit der Milchstraße am Morgenhimmel beginnt.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 0
+  }
+ },
+ {
+  "t": "2033-03-27T02:28Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 27,8° neben der Sonne; in Schärding 1° hoch zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 27.8,
+   "helligkeit_mag": 0.3,
+   "durchmesser_bogensek": 7.5,
+   "beleuchtet": 0.52,
+   "hoehe_schaerding_buergerliche_daemmerung": 1.2,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2033-03-27T04:22Z",
+   "deklination": -9.5
+  }
+ },
+ {
+  "t": "2033-03-30T18:01Z",
+  "art": "sofi",
+  "titel": "Totale Sonnenfinsternis",
+  "info": "Zentrallinie: Alaska, Beringstraße; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "total",
+   "groesse": 1.047,
+   "gamma_erdradien": 0.9778,
+   "gebiet": "Alaska, Beringstraße",
+   "ort_mitte": {
+    "breite": 71.3,
+    "laenge": -155.9
+   },
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2033-04-14T19:13Z",
+  "art": "mofi",
+  "titel": "Totale Mondfinsternis",
+  "info": "Der Mond geht während der Finsternis auf, die Totalität ist vollständig sichtbar: Chance auf ein Bild mit Landschaft.",
+  "oesterreich": "teilweise",
+  "daten": {
+   "typ": "total",
+   "groesse_kern": 1.093,
+   "groesse_halbschatten": 2.171,
+   "zeiten": {
+    "P1": "2033-04-14T16:12Z",
+    "U1": "2033-04-14T17:25Z",
+    "U2": "2033-04-14T18:48Z",
+    "Mitte": "2033-04-14T19:13Z",
+    "U3": "2033-04-14T19:37Z",
+    "U4": "2033-04-14T21:00Z",
+    "P4": "2033-04-14T22:13Z"
+   },
+   "mondhoehe_mitte_schaerding": 11.8,
+   "mondhoehen_schaerding": {
+    "P1": -15.7,
+    "U1": -4.2,
+    "U2": 8.3,
+    "Mitte": 11.8,
+    "U3": 15.1,
+    "U4": 24.4,
+    "P4": 29.5
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.9,
+    "Wien": 0.95,
+    "Bregenz": 0.83
+   },
+   "sichtbarer_anteil_totalitaet": {
+    "Schärding": 1.0,
+    "Wien": 1.0,
+    "Bregenz": 1.0
+   },
+   "dauer_total_min": 49.2,
+   "dauer_partiell_min": 214.9
+  }
+ },
+ {
+  "t": "2033-04-22T14:37Z",
+  "art": "meteore",
+  "titel": "Lyriden Maximum",
+  "info": "Mondlicht verkürzt das dunkle Zeitfenster, Radiant dann 53° hoch; bis zu 18 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Lyriden",
+   "sonnenlaenge": 32.32,
+   "zhr": 18,
+   "radiant": {
+    "ra": 271,
+    "de": 34
+   },
+   "geschwindigkeit_kms": 49,
+   "mond_beleuchtet_prozent": 55,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2033-04-22T00:08Z",
+   "radianthoehe_beste_zeit": 53.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2033-04-21T19:23Z",
+   "dunkel_bis": "2033-04-22T02:46Z",
+   "abstand_beste_zeit_zum_maximum_h": -14.5
+  }
+ },
+ {
+  "t": "2033-04-26T03:21Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Venus",
+  "info": "Mond (12 % beleuchtet) nur 1,5° neben Venus, 8° hoch im Osten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Venus"
+   ],
+   "abstand_grad": 1.46,
+   "hoehe_grad": 8.0,
+   "richtung": "Osten",
+   "azimut": 99.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Fische",
+   "helligkeit_mag": {
+    "Venus": -4.7
+   },
+   "mond_beleuchtet": 0.12
+  }
+ },
+ {
+  "t": "2033-05-06T04:03Z",
+  "art": "meteore",
+  "titel": "Eta-Aquariiden Maximum",
+  "info": "Mond (48 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 15° hoch; bis zu 50 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Eta-Aquariiden",
+   "sonnenlaenge": 45.5,
+   "zhr": 50,
+   "radiant": {
+    "ra": 338,
+    "de": -1
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 48,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2033-05-06T02:16Z",
+   "radianthoehe_beste_zeit": 15.0,
+   "mondhoehe_beste_zeit": -19.0,
+   "dunkel_von": "2033-05-05T19:49Z",
+   "dunkel_bis": "2033-05-06T02:16Z",
+   "abstand_beste_zeit_zum_maximum_h": -1.8
+  }
+ },
+ {
+  "t": "2033-05-25T02:10Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Venus",
+  "info": "Mond (15 % beleuchtet) nur 1,1° neben Venus, 5° hoch im Osten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Venus"
+   ],
+   "abstand_grad": 1.08,
+   "hoehe_grad": 5.0,
+   "richtung": "Osten",
+   "azimut": 87.0,
+   "sonnenhoehe": -9.0,
+   "sternbild": "Fische",
+   "helligkeit_mag": {
+    "Venus": -4.5
+   },
+   "mond_beleuchtet": 0.15
+  }
+ },
+ {
+  "t": "2033-05-26T02:08Z",
+  "art": "konjunktion",
+  "titel": "Venus trifft Neptun",
+  "info": "Nur 0,27° Abstand, 5° hoch im Osten; Neptun braucht Tele oder Fernglas.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Venus",
+    "Neptun"
+   ],
+   "abstand_grad": 0.27,
+   "hoehe_grad": 5.0,
+   "richtung": "Osten",
+   "azimut": 87.0,
+   "sonnenhoehe": -9.1,
+   "sternbild": "Fische",
+   "helligkeit_mag": {
+    "Venus": -4.4,
+    "Neptun": 7.8
+   },
+   "naechte_unter_1_grad": 2
+  }
+ },
+ {
+  "t": "2033-05-29T17:32Z",
+  "art": "elongation",
+  "titel": "Venus: größte westliche Elongation",
+  "info": "Morgenhimmel, 45,9° neben der Sonne; in Schärding 10° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Venus",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 45.9,
+   "helligkeit_mag": -4.4,
+   "durchmesser_bogensek": 23.9,
+   "beleuchtet": 0.5,
+   "hoehe_schaerding_buergerliche_daemmerung": 9.7,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2033-05-30T02:30Z",
+   "deklination": 7.0
+  }
+ },
+ {
+  "t": "2033-06-07T16:25Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 23,8° neben der Sonne; in Schärding 9° hoch am Ende der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 23.8,
+   "helligkeit_mag": 0.5,
+   "durchmesser_bogensek": 8.2,
+   "beleuchtet": 0.37,
+   "hoehe_schaerding_buergerliche_daemmerung": 9.3,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2033-06-07T19:46Z",
+   "deklination": 24.4
+  }
+ },
+ {
+  "t": "2033-06-21T01:01Z",
+  "art": "jahreszeit",
+  "titel": "Sommersonnenwende",
+  "info": "Kürzeste Nacht: in Schärding wird es kaum astronomisch dunkel, gute Zeit für leuchtende Nachtwolken.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 90
+  }
+ },
+ {
+  "t": "2033-06-28T01:30Z",
+  "art": "opposition",
+  "titel": "Mars in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Schütze, bis 14° hoch: Oberfläche und Polkappe mit langer Brennweite und Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Mars",
+   "durchmesser_bogensek": 21.9,
+   "helligkeit_mag": -2.6,
+   "sternbild": "Schütze",
+   "deklination": -27.8,
+   "entfernung_ae": 0.427,
+   "hoechststand_schaerding": 14.0,
+   "erdnaehe": {
+    "t": "2033-07-05T11:20Z",
+    "entfernung_ae": 0.423,
+    "durchmesser_bogensek": 22.1
+   }
+  }
+ },
+ {
+  "t": "2033-07-25T15:12Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 19,9° neben der Sonne; in Schärding 7° hoch zu Beginn der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 19.9,
+   "helligkeit_mag": 0.2,
+   "durchmesser_bogensek": 7.7,
+   "beleuchtet": 0.38,
+   "hoehe_schaerding_buergerliche_daemmerung": 7.0,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2033-07-26T02:55Z",
+   "deklination": 20.6
+  }
+ },
+ {
+  "t": "2033-07-31T08:25Z",
+  "art": "meteore",
+  "titel": "Delta-Aquariiden Maximum",
+  "info": "Mond (20 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 26° hoch; bis zu 25 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Delta-Aquariiden",
+   "sonnenlaenge": 128.0,
+   "zhr": 25,
+   "radiant": {
+    "ra": 340,
+    "de": -16
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 20,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2033-07-31T01:12Z",
+   "radianthoehe_beste_zeit": 26.0,
+   "mondhoehe_beste_zeit": -41.0,
+   "dunkel_von": "2033-07-30T20:11Z",
+   "dunkel_bis": "2033-07-31T02:14Z",
+   "abstand_beste_zeit_zum_maximum_h": -7.2
+  }
+ },
+ {
+  "t": "2033-08-12T21:05Z",
+  "art": "meteore",
+  "titel": "Perseiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 68° hoch; bis zu 110 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Perseiden",
+   "sonnenlaenge": 140.0,
+   "zhr": 110,
+   "radiant": {
+    "ra": 48,
+    "de": 58
+   },
+   "geschwindigkeit_kms": 59,
+   "mond_beleuchtet_prozent": 92,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2033-08-13T02:38Z",
+   "radianthoehe_beste_zeit": 68.0,
+   "mondhoehe_beste_zeit": 36.0,
+   "dunkel_von": "2033-08-12T19:45Z",
+   "dunkel_bis": "2033-08-13T02:38Z",
+   "abstand_beste_zeit_zum_maximum_h": 5.5
+  }
+ },
+ {
+  "t": "2033-08-13T03:22Z",
+  "art": "konjunktion",
+  "titel": "Venus trifft Saturn",
+  "info": "Nur 0,46° Abstand, 22° hoch im Osten; beide passen in ein Teleskopbild.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Venus",
+    "Saturn"
+   ],
+   "abstand_grad": 0.46,
+   "hoehe_grad": 21.9,
+   "richtung": "Osten",
+   "azimut": 81.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Zwillinge",
+   "helligkeit_mag": {
+    "Venus": -4.0,
+    "Saturn": 0.2
+   },
+   "naechte_unter_1_grad": 2
+  }
+ },
+ {
+  "t": "2033-08-25T05:40Z",
+  "art": "opposition",
+  "titel": "Jupiter in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Wassermann, bis 30° hoch: Wolkenbänder, Großer Roter Fleck und Monde per Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Jupiter",
+   "durchmesser_bogensek": 49.3,
+   "helligkeit_mag": -2.9,
+   "sternbild": "Wassermann",
+   "deklination": -11.8,
+   "entfernung_ae": 4.002,
+   "hoechststand_schaerding": 30.0,
+   "erdnaehe": {
+    "t": "2033-08-25T07:35Z",
+    "entfernung_ae": 4.0022,
+    "durchmesser_bogensek": 49.3
+   }
+  }
+ },
+ {
+  "t": "2033-09-22T16:52Z",
+  "art": "jahreszeit",
+  "titel": "Herbst-Tagundnachtgleiche",
+  "info": "Die Nächte werden wieder länger als die Tage; Sommermilchstraße früh am Abend im Südwesten.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 180
+  }
+ },
+ {
+  "t": "2033-09-23T13:53Z",
+  "art": "sofi",
+  "titel": "Partielle Sonnenfinsternis",
+  "info": "Partielle Zone: südliches Südamerika, Antarktis; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "partiell",
+   "groesse": 0.689,
+   "gamma_erdradien": -1.1583,
+   "gebiet": "südliches Südamerika, Antarktis",
+   "ort_mitte": null,
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2033-10-04T16:04Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 25,7° neben der Sonne; in Schärding am Horizont am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 25.7,
+   "helligkeit_mag": 0.1,
+   "durchmesser_bogensek": 6.8,
+   "beleuchtet": 0.6,
+   "hoehe_schaerding_buergerliche_daemmerung": -0.1,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2033-10-04T17:09Z",
+   "deklination": -16.6
+  }
+ },
+ {
+  "t": "2033-10-08T10:55Z",
+  "art": "mofi",
+  "titel": "Totale Mondfinsternis",
+  "info": "Der Mond steht in Österreich während der ganzen Finsternis unter dem Horizont.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "total",
+   "groesse_kern": 1.349,
+   "groesse_halbschatten": 2.306,
+   "zeiten": {
+    "P1": "2033-10-08T08:19Z",
+    "U1": "2033-10-08T09:14Z",
+    "U2": "2033-10-08T10:16Z",
+    "Mitte": "2033-10-08T10:55Z",
+    "U3": "2033-10-08T11:35Z",
+    "U4": "2033-10-08T12:36Z",
+    "P4": "2033-10-08T13:32Z"
+   },
+   "mondhoehe_mitte_schaerding": -36.6,
+   "mondhoehen_schaerding": {
+    "P1": -28.0,
+    "U1": -32.9,
+    "U2": -36.1,
+    "Mitte": -36.6,
+    "U3": -35.8,
+    "U4": -32.2,
+    "P4": -26.9
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.0,
+    "Wien": 0.0,
+    "Bregenz": 0.0
+   },
+   "sichtbarer_anteil_totalitaet": {
+    "Schärding": 0.0,
+    "Wien": 0.0,
+    "Bregenz": 0.0
+   },
+   "dauer_total_min": 78.8,
+   "dauer_partiell_min": 202.4
+  }
+ },
+ {
+  "t": "2033-10-08T10:58Z",
+  "art": "supermond",
+  "titel": "Supermond",
+  "info": "Größter Vollmond des Jahres, 356.829 km entfernt; am besten beim Aufgang mit langer Brennweite.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 356829,
+   "durchmesser_bogenmin": 33.5
+  }
+ },
+ {
+  "t": "2033-10-11T17:07Z",
+  "art": "opposition",
+  "titel": "Neptun in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Fische, bis 47° hoch: nur mit Tele oder Teleskop als bläulicher Punkt.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Neptun",
+   "durchmesser_bogensek": 2.4,
+   "helligkeit_mag": 7.7,
+   "sternbild": "Fische",
+   "deklination": 5.8,
+   "entfernung_ae": 28.845,
+   "hoechststand_schaerding": 47.0,
+   "erdnaehe": {
+    "t": "2033-10-10T19:16Z",
+    "entfernung_ae": 28.8448,
+    "durchmesser_bogensek": 2.4
+   }
+  }
+ },
+ {
+  "t": "2033-10-21T13:30Z",
+  "art": "meteore",
+  "titel": "Orioniden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 58° hoch; bis zu 20 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Orioniden",
+   "sonnenlaenge": 208.0,
+   "zhr": 20,
+   "radiant": {
+    "ra": 95,
+    "de": 16
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 4,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2033-10-21T03:29Z",
+   "radianthoehe_beste_zeit": 58.0,
+   "mondhoehe_beste_zeit": -2.0,
+   "dunkel_von": "2033-10-20T17:16Z",
+   "dunkel_bis": "2033-10-21T04:27Z",
+   "abstand_beste_zeit_zum_maximum_h": -10.0
+  }
+ },
+ {
+  "t": "2033-11-05T05:25Z",
+  "art": "konjunktion",
+  "titel": "Merkur trifft Venus",
+  "info": "Nur 0,17° Abstand, 7° hoch im Südosten; beide passen in ein Teleskopbild.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Merkur",
+    "Venus"
+   ],
+   "abstand_grad": 0.17,
+   "hoehe_grad": 7.2,
+   "richtung": "Südosten",
+   "azimut": 113.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Jungfrau",
+   "helligkeit_mag": {
+    "Merkur": 0.7,
+    "Venus": -3.9
+   },
+   "naechte_unter_1_grad": 1
+  }
+ },
+ {
+  "t": "2033-11-13T13:45Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 19,2° neben der Sonne; in Schärding 11° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 19.2,
+   "helligkeit_mag": -0.5,
+   "durchmesser_bogensek": 6.8,
+   "beleuchtet": 0.59,
+   "hoehe_schaerding_buergerliche_daemmerung": 11.0,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2033-11-13T05:36Z",
+   "deklination": -10.1
+  }
+ },
+ {
+  "t": "2033-11-17T18:56Z",
+  "art": "meteore",
+  "titel": "Leoniden Maximum",
+  "info": "Etwas Mondlicht hellt den Himmel auf, Radiant dann 63° hoch; bis zu 15 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Leoniden",
+   "sonnenlaenge": 235.27,
+   "zhr": 15,
+   "radiant": {
+    "ra": 152,
+    "de": 22
+   },
+   "geschwindigkeit_kms": 71,
+   "mond_beleuchtet_prozent": 13,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2033-11-18T05:05Z",
+   "radianthoehe_beste_zeit": 63.0,
+   "mondhoehe_beste_zeit": 22.0,
+   "dunkel_von": "2033-11-17T16:38Z",
+   "dunkel_bis": "2033-11-18T05:05Z",
+   "abstand_beste_zeit_zum_maximum_h": 10.1
+  }
+ },
+ {
+  "t": "2033-12-01T15:49Z",
+  "art": "konjunktion",
+  "titel": "Mars trifft Jupiter",
+  "info": "Nur 0,23° Abstand, 28° hoch im Süden; beide passen in ein Teleskopbild.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mars",
+    "Jupiter"
+   ],
+   "abstand_grad": 0.23,
+   "hoehe_grad": 28.1,
+   "richtung": "Süden",
+   "azimut": 168.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Wassermann",
+   "helligkeit_mag": {
+    "Mars": 0.2,
+    "Jupiter": -2.3
+   },
+   "naechte_unter_1_grad": 4
+  }
+ },
+ {
+  "t": "2033-12-14T08:56Z",
+  "art": "meteore",
+  "titel": "Geminiden Maximum",
+  "info": "Mond (46 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 64° hoch; bis zu 150 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Geminiden",
+   "sonnenlaenge": 262.2,
+   "zhr": 150,
+   "radiant": {
+    "ra": 112,
+    "de": 33
+   },
+   "geschwindigkeit_kms": 35,
+   "mond_beleuchtet_prozent": 46,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2033-12-13T23:15Z",
+   "radianthoehe_beste_zeit": 64.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2033-12-13T16:29Z",
+   "dunkel_bis": "2033-12-14T05:34Z",
+   "abstand_beste_zeit_zum_maximum_h": -9.7
+  }
+ },
+ {
+  "t": "2033-12-21T13:46Z",
+  "art": "jahreszeit",
+  "titel": "Wintersonnenwende",
+  "info": "Längste Nacht des Jahres, ideal für Orion und lange Belichtungsreihen.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 270
+  }
+ },
+ {
+  "t": "2033-12-22T17:19Z",
+  "art": "meteore",
+  "titel": "Ursiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 60° hoch; bis zu 10 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Ursiden",
+   "sonnenlaenge": 270.7,
+   "zhr": 10,
+   "radiant": {
+    "ra": 217,
+    "de": 76
+   },
+   "geschwindigkeit_kms": 33,
+   "mond_beleuchtet_prozent": 0,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2033-12-22T05:38Z",
+   "radianthoehe_beste_zeit": 60.0,
+   "mondhoehe_beste_zeit": -13.0,
+   "dunkel_von": "2033-12-21T16:31Z",
+   "dunkel_bis": "2033-12-22T05:38Z",
+   "abstand_beste_zeit_zum_maximum_h": -11.7
+  }
+ },
+ {
+  "t": "2033-12-25T13:28Z",
+  "art": "opposition",
+  "titel": "Uranus in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Zwillinge, bis 65° hoch: im Tele ein grünlicher Lichtpunkt, im Teleskop ein Scheibchen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Uranus",
+   "durchmesser_bogensek": 3.9,
+   "helligkeit_mag": 5.5,
+   "sternbild": "Zwillinge",
+   "deklination": 23.6,
+   "entfernung_ae": 17.97,
+   "hoechststand_schaerding": 65.0,
+   "erdnaehe": {
+    "t": "2033-12-25T22:36Z",
+    "entfernung_ae": 17.9699,
+    "durchmesser_bogensek": 3.9
+   }
+  }
+ },
+ {
+  "t": "2034-01-03T22:34Z",
+  "art": "meteore",
+  "titel": "Quadrantiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 72° hoch; bis zu 80 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Quadrantiden",
+   "sonnenlaenge": 283.15,
+   "zhr": 80,
+   "radiant": {
+    "ra": 230,
+    "de": 49
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 99,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2034-01-04T05:41Z",
+   "radianthoehe_beste_zeit": 72.0,
+   "mondhoehe_beste_zeit": 2.0,
+   "dunkel_von": "2034-01-03T16:40Z",
+   "dunkel_bis": "2034-01-04T05:41Z",
+   "abstand_beste_zeit_zum_maximum_h": 7.1
+  }
+ },
+ {
+  "t": "2034-01-08T02:12Z",
+  "art": "opposition",
+  "titel": "Saturn in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Zwillinge, bis 63° hoch: Ringe mit langer Brennweite, rund um die Opposition besonders hell.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Saturn",
+   "durchmesser_bogensek": 20.7,
+   "helligkeit_mag": -0.5,
+   "sternbild": "Zwillinge",
+   "deklination": 21.9,
+   "entfernung_ae": 8.048,
+   "hoechststand_schaerding": 63.0,
+   "erdnaehe": {
+    "t": "2034-01-07T21:38Z",
+    "entfernung_ae": 8.0481,
+    "durchmesser_bogensek": 20.7
+   }
+  }
+ },
+ {
+  "t": "2034-01-26T22:24Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 18,5° neben der Sonne; in Schärding 9° hoch am Ende der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 18.5,
+   "helligkeit_mag": -0.6,
+   "durchmesser_bogensek": 7.0,
+   "beleuchtet": 0.55,
+   "hoehe_schaerding_buergerliche_daemmerung": 9.3,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2034-01-26T16:29Z",
+   "deklination": -13.0
+  }
+ },
+ {
+  "t": "2034-03-09T11:36Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 27,4° neben der Sonne; in Schärding 2° hoch zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 27.4,
+   "helligkeit_mag": 0.2,
+   "durchmesser_bogensek": 7.2,
+   "beleuchtet": 0.56,
+   "hoehe_schaerding_buergerliche_daemmerung": 2.4,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2034-03-09T05:00Z",
+   "deklination": -14.9
+  }
+ },
+ {
+  "t": "2034-03-20T10:18Z",
+  "art": "sofi",
+  "titel": "Totale Sonnenfinsternis",
+  "info": "In Österreich partiell, je nach Ort 6 bis 9 % der Sonnenfläche bedeckt; nur mit Sonnenfilter fotografieren.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "typ": "total",
+   "groesse": 1.047,
+   "gamma_erdradien": 0.2894,
+   "gebiet": "Nigeria, Tschad, Ägypten, Arabien, Iran, Indien und China",
+   "ort_mitte": {
+    "breite": 16.1,
+    "laenge": 22.2
+   },
+   "orte": {
+    "Schärding": {
+     "beginn": "2034-03-20T09:56Z",
+     "maximum": "2034-03-20T10:37Z",
+     "ende": "2034-03-20T11:17Z",
+     "groesse": 0.15,
+     "flaeche": 0.069,
+     "sonnenhoehe_beginn": 38.7,
+     "sonnenhoehe_maximum": 40.8,
+     "sonnenhoehe_ende": 41.5,
+     "anteil_ueber_horizont": 1.0,
+     "sichtbares_maximum": {
+      "t": "2034-03-20T10:37Z",
+      "groesse": 0.15,
+      "flaeche": 0.069,
+      "sonnenhoehe": 40.8
+     }
+    },
+    "Wien": {
+     "beginn": "2034-03-20T09:57Z",
+     "maximum": "2034-03-20T10:41Z",
+     "ende": "2034-03-20T11:25Z",
+     "groesse": 0.182,
+     "flaeche": 0.092,
+     "sonnenhoehe_beginn": 39.7,
+     "sonnenhoehe_maximum": 41.5,
+     "sonnenhoehe_ende": 41.5,
+     "anteil_ueber_horizont": 1.0,
+     "sichtbares_maximum": {
+      "t": "2034-03-20T10:41Z",
+      "groesse": 0.182,
+      "flaeche": 0.092,
+      "sonnenhoehe": 41.5
+     }
+    },
+    "Bregenz": {
+     "beginn": "2034-03-20T09:52Z",
+     "maximum": "2034-03-20T10:30Z",
+     "ende": "2034-03-20T11:09Z",
+     "groesse": 0.133,
+     "flaeche": 0.058,
+     "sonnenhoehe_beginn": 38.0,
+     "sonnenhoehe_maximum": 40.8,
+     "sonnenhoehe_ende": 42.3,
+     "anteil_ueber_horizont": 1.0,
+     "sichtbares_maximum": {
+      "t": "2034-03-20T10:30Z",
+      "groesse": 0.133,
+      "flaeche": 0.058,
+      "sonnenhoehe": 40.8
+     }
+    }
+   }
+  }
+ },
+ {
+  "t": "2034-03-20T13:18Z",
+  "art": "jahreszeit",
+  "titel": "Frühlings-Tagundnachtgleiche",
+  "info": "Tag und Nacht fast gleich lang; Sonne geht fast genau im Osten auf, Zeit der Milchstraße am Morgenhimmel beginnt.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 0
+  }
+ },
+ {
+  "t": "2034-03-21T17:52Z",
+  "art": "konjunktion",
+  "titel": "Venus trifft Neptun",
+  "info": "Nur 0,96° Abstand, 9° hoch im Westen; Neptun braucht Tele oder Fernglas.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Venus",
+    "Neptun"
+   ],
+   "abstand_grad": 0.96,
+   "hoehe_grad": 9.5,
+   "richtung": "Westen",
+   "azimut": 268.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Fische",
+   "helligkeit_mag": {
+    "Venus": -3.9,
+    "Neptun": 7.8
+   },
+   "naechte_unter_1_grad": 2
+  }
+ },
+ {
+  "t": "2034-03-21T18:16Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Venus",
+  "info": "Mond (2 % beleuchtet) nur 1,4° neben Venus, 5° hoch im Westen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Venus"
+   ],
+   "abstand_grad": 1.39,
+   "hoehe_grad": 5.0,
+   "richtung": "Westen",
+   "azimut": 273.0,
+   "sonnenhoehe": -10.0,
+   "sternbild": "Fische",
+   "helligkeit_mag": {
+    "Venus": -3.9
+   },
+   "mond_beleuchtet": 0.02
+  }
+ },
+ {
+  "t": "2034-04-03T19:06Z",
+  "art": "mofi",
+  "titel": "Halbschatten-Mondfinsternis",
+  "info": "Tiefer Halbschatten: nur ein zarter grauer Schleier am Mondrand, am besten im Vergleich zweier gleich belichteter Aufnahmen; in Österreich nur teilweise über dem Horizont.",
+  "oesterreich": "teilweise",
+  "daten": {
+   "typ": "Halbschatten",
+   "groesse_kern": -0.229,
+   "groesse_halbschatten": 0.854,
+   "zeiten": {
+    "P1": "2034-04-03T16:53Z",
+    "U1": null,
+    "U2": null,
+    "Mitte": "2034-04-03T19:06Z",
+    "U3": null,
+    "U4": null,
+    "P4": "2034-04-03T21:19Z"
+   },
+   "mondhoehe_mitte_schaerding": 14.1,
+   "mondhoehen_schaerding": {
+    "P1": -6.4,
+    "Mitte": 14.1,
+    "P4": 30.1
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.86,
+    "Wien": 0.92,
+    "Bregenz": 0.81
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": null
+  }
+ },
+ {
+  "t": "2034-04-22T20:44Z",
+  "art": "meteore",
+  "titel": "Lyriden Maximum",
+  "info": "Mond (25 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 75° hoch; bis zu 18 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Lyriden",
+   "sonnenlaenge": 32.32,
+   "zhr": 18,
+   "radiant": {
+    "ra": 271,
+    "de": 34
+   },
+   "geschwindigkeit_kms": 49,
+   "mond_beleuchtet_prozent": 25,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2034-04-23T02:45Z",
+   "radianthoehe_beste_zeit": 75.0,
+   "mondhoehe_beste_zeit": -24.0,
+   "dunkel_von": "2034-04-22T19:24Z",
+   "dunkel_bis": "2034-04-23T02:45Z",
+   "abstand_beste_zeit_zum_maximum_h": 6.0
+  }
+ },
+ {
+  "t": "2034-05-03T12:16Z",
+  "art": "minimond",
+  "titel": "Minimond",
+  "info": "Kleinster Vollmond des Jahres, 406.328 km entfernt; mit gleicher Brennweite ein schönes Vergleichsbild zum Supermond.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 406328,
+   "durchmesser_bogenmin": 29.4
+  }
+ },
+ {
+  "t": "2034-05-06T10:17Z",
+  "art": "meteore",
+  "titel": "Eta-Aquariiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 15° hoch; bis zu 50 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Eta-Aquariiden",
+   "sonnenlaenge": 45.5,
+   "zhr": 50,
+   "radiant": {
+    "ra": 338,
+    "de": -1
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 94,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2034-05-06T02:17Z",
+   "radianthoehe_beste_zeit": 15.0,
+   "mondhoehe_beste_zeit": 21.0,
+   "dunkel_von": "2034-05-05T19:48Z",
+   "dunkel_bis": "2034-05-06T02:17Z",
+   "abstand_beste_zeit_zum_maximum_h": -8.0
+  }
+ },
+ {
+  "t": "2034-05-11T20:38Z",
+  "art": "konjunktion",
+  "titel": "Venus trifft Mars",
+  "info": "Nur 0,50° Abstand, 5° hoch im Nordwesten; beide passen in ein Teleskopbild.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Venus",
+    "Mars"
+   ],
+   "abstand_grad": 0.5,
+   "hoehe_grad": 5.0,
+   "richtung": "Nordwesten",
+   "azimut": 301.0,
+   "sonnenhoehe": -16.1,
+   "sternbild": "Stier",
+   "helligkeit_mag": {
+    "Venus": -3.9,
+    "Mars": 1.7
+   },
+   "naechte_unter_1_grad": 4
+  }
+ },
+ {
+  "t": "2034-05-20T08:13Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 22,2° neben der Sonne; in Schärding 11° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 22.2,
+   "helligkeit_mag": 0.5,
+   "durchmesser_bogensek": 8.1,
+   "beleuchtet": 0.37,
+   "hoehe_schaerding_buergerliche_daemmerung": 11.3,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2034-05-20T19:25Z",
+   "deklination": 25.4
+  }
+ },
+ {
+  "t": "2034-05-30T19:38Z",
+  "art": "konjunktion",
+  "titel": "Mars trifft Uranus",
+  "info": "Nur 0,78° Abstand, 10° hoch im Nordwesten; Uranus braucht Tele oder Fernglas.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mars",
+    "Uranus"
+   ],
+   "abstand_grad": 0.78,
+   "hoehe_grad": 10.4,
+   "richtung": "Nordwesten",
+   "azimut": 294.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Zwillinge",
+   "helligkeit_mag": {
+    "Mars": 1.7,
+    "Uranus": 5.7
+   },
+   "naechte_unter_1_grad": 2
+  }
+ },
+ {
+  "t": "2034-06-21T06:44Z",
+  "art": "jahreszeit",
+  "titel": "Sommersonnenwende",
+  "info": "Kürzeste Nacht: in Schärding wird es kaum astronomisch dunkel, gute Zeit für leuchtende Nachtwolken.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 90
+  }
+ },
+ {
+  "t": "2034-07-07T21:30Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 21,3° neben der Sonne; in Schärding 5° hoch zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 21.3,
+   "helligkeit_mag": 0.4,
+   "durchmesser_bogensek": 8.0,
+   "beleuchtet": 0.37,
+   "hoehe_schaerding_buergerliche_daemmerung": 4.6,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2034-07-08T02:33Z",
+   "deklination": 20.3
+  }
+ },
+ {
+  "t": "2034-07-31T14:35Z",
+  "art": "meteore",
+  "titel": "Delta-Aquariiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 26° hoch; bis zu 25 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Delta-Aquariiden",
+   "sonnenlaenge": 128.0,
+   "zhr": 25,
+   "radiant": {
+    "ra": 340,
+    "de": -16
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 99,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2034-08-01T01:10Z",
+   "radianthoehe_beste_zeit": 26.0,
+   "mondhoehe_beste_zeit": 26.0,
+   "dunkel_von": "2034-07-31T20:10Z",
+   "dunkel_bis": "2034-08-01T02:16Z",
+   "abstand_beste_zeit_zum_maximum_h": 10.6
+  }
+ },
+ {
+  "t": "2034-08-05T02:31Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Jupiter",
+  "info": "Mond (74 % beleuchtet) nur 1,0° neben Jupiter, 44° hoch im Süden.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Jupiter"
+   ],
+   "abstand_grad": 0.95,
+   "hoehe_grad": 44.2,
+   "richtung": "Süden",
+   "azimut": 168.0,
+   "sonnenhoehe": -11.0,
+   "sternbild": "Fische",
+   "helligkeit_mag": {
+    "Jupiter": -2.6
+   },
+   "mond_beleuchtet": 0.74
+  }
+ },
+ {
+  "t": "2034-08-12T19:00Z",
+  "art": "elongation",
+  "titel": "Venus: größte östliche Elongation",
+  "info": "Abendhimmel, 45,9° neben der Sonne; in Schärding 7° hoch am Ende der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Venus",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 45.9,
+   "helligkeit_mag": -4.4,
+   "durchmesser_bogensek": 24.3,
+   "beleuchtet": 0.49,
+   "hoehe_schaerding_buergerliche_daemmerung": 7.3,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2034-08-12T19:00Z",
+   "deklination": -3.5
+  }
+ },
+ {
+  "t": "2034-08-13T03:12Z",
+  "art": "meteore",
+  "titel": "Perseiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 68° hoch; bis zu 110 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Perseiden",
+   "sonnenlaenge": 140.0,
+   "zhr": 110,
+   "radiant": {
+    "ra": 48,
+    "de": 58
+   },
+   "geschwindigkeit_kms": 59,
+   "mond_beleuchtet_prozent": 1,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2034-08-13T02:37Z",
+   "radianthoehe_beste_zeit": 68.0,
+   "mondhoehe_beste_zeit": -5.0,
+   "dunkel_von": "2034-08-12T19:45Z",
+   "dunkel_bis": "2034-08-13T02:37Z",
+   "abstand_beste_zeit_zum_maximum_h": -0.6
+  }
+ },
+ {
+  "t": "2034-09-12T16:18Z",
+  "art": "sofi",
+  "titel": "Ringförmige Sonnenfinsternis",
+  "info": "Zentrallinie: Chile, Bolivien, Argentinien und Brasilien; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "ringförmig",
+   "groesse": 0.974,
+   "gamma_erdradien": -0.3936,
+   "gebiet": "Chile, Bolivien, Argentinien und Brasilien",
+   "ort_mitte": {
+    "breite": -18.2,
+    "laenge": -72.7
+   },
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2034-09-17T04:16Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 26,6° neben der Sonne; in Schärding am Horizont am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 26.6,
+   "helligkeit_mag": 0.2,
+   "durchmesser_bogensek": 7.0,
+   "beleuchtet": 0.58,
+   "hoehe_schaerding_buergerliche_daemmerung": -0.2,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2034-09-16T17:48Z",
+   "deklination": -10.6
+  }
+ },
+ {
+  "t": "2034-09-22T22:40Z",
+  "art": "jahreszeit",
+  "titel": "Herbst-Tagundnachtgleiche",
+  "info": "Die Nächte werden wieder länger als die Tage; Sommermilchstraße früh am Abend im Südwesten.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 180
+  }
+ },
+ {
+  "t": "2034-09-28T02:46Z",
+  "art": "mofi",
+  "titel": "Partielle Mondfinsternis",
+  "info": "Kernschatten bedeckt 1,3 % des Monddurchmessers, Mond zur Mitte 21° hoch.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "typ": "partiell",
+   "groesse_kern": 0.013,
+   "groesse_halbschatten": 0.99,
+   "zeiten": {
+    "P1": "2034-09-28T00:42Z",
+    "U1": "2034-09-28T02:33Z",
+    "U2": null,
+    "Mitte": "2034-09-28T02:46Z",
+    "U3": null,
+    "U4": "2034-09-28T03:00Z",
+    "P4": "2034-09-28T04:51Z"
+   },
+   "mondhoehe_mitte_schaerding": 21.1,
+   "mondhoehen_schaerding": {
+    "P1": 36.0,
+    "U1": 22.9,
+    "Mitte": 21.1,
+    "U4": 19.2,
+    "P4": 2.1
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 1.0,
+    "Wien": 1.0,
+    "Bregenz": 1.0
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": 26.1
+  }
+ },
+ {
+  "t": "2034-10-02T00:58Z",
+  "art": "opposition",
+  "titel": "Jupiter in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Walfisch, bis 44° hoch: Wolkenbänder, Großer Roter Fleck und Monde per Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Jupiter",
+   "durchmesser_bogensek": 49.9,
+   "helligkeit_mag": -2.9,
+   "sternbild": "Walfisch",
+   "deklination": 2.0,
+   "entfernung_ae": 3.953,
+   "hoechststand_schaerding": 44.0,
+   "erdnaehe": {
+    "t": "2034-10-01T05:32Z",
+    "entfernung_ae": 3.953,
+    "durchmesser_bogensek": 49.9
+   }
+  }
+ },
+ {
+  "t": "2034-10-14T05:30Z",
+  "art": "opposition",
+  "titel": "Neptun in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Fische, bis 48° hoch: nur mit Tele oder Teleskop als bläulicher Punkt.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Neptun",
+   "durchmesser_bogensek": 2.4,
+   "helligkeit_mag": 7.7,
+   "sternbild": "Fische",
+   "deklination": 6.6,
+   "entfernung_ae": 28.842,
+   "hoechststand_schaerding": 48.0,
+   "erdnaehe": {
+    "t": "2034-10-13T07:39Z",
+    "entfernung_ae": 28.8417,
+    "durchmesser_bogensek": 2.4
+   }
+  }
+ },
+ {
+  "t": "2034-10-21T19:35Z",
+  "art": "meteore",
+  "titel": "Orioniden Maximum",
+  "info": "Mond (66 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 58° hoch; bis zu 20 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Orioniden",
+   "sonnenlaenge": 208.0,
+   "zhr": 20,
+   "radiant": {
+    "ra": 95,
+    "de": 16
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 66,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2034-10-22T03:25Z",
+   "radianthoehe_beste_zeit": 58.0,
+   "mondhoehe_beste_zeit": -40.0,
+   "dunkel_von": "2034-10-21T17:14Z",
+   "dunkel_bis": "2034-10-22T04:27Z",
+   "abstand_beste_zeit_zum_maximum_h": 7.8
+  }
+ },
+ {
+  "t": "2034-10-25T16:31Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Jupiter",
+  "info": "Mond (95 % beleuchtet) nur 1,2° neben Jupiter, 12° hoch im Osten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Jupiter"
+   ],
+   "abstand_grad": 1.21,
+   "hoehe_grad": 12.5,
+   "richtung": "Osten",
+   "azimut": 104.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Fische",
+   "helligkeit_mag": {
+    "Jupiter": -2.9
+   },
+   "mond_beleuchtet": 0.95
+  }
+ },
+ {
+  "t": "2034-10-28T01:32Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 18,5° neben der Sonne; in Schärding 11° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 18.5,
+   "helligkeit_mag": -0.6,
+   "durchmesser_bogensek": 6.9,
+   "beleuchtet": 0.56,
+   "hoehe_schaerding_buergerliche_daemmerung": 11.1,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2034-10-28T05:13Z",
+   "deklination": -4.5
+  }
+ },
+ {
+  "t": "2034-11-18T01:00Z",
+  "art": "meteore",
+  "titel": "Leoniden Maximum",
+  "info": "Mond (40 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 63° hoch; bis zu 15 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Leoniden",
+   "sonnenlaenge": 235.27,
+   "zhr": 15,
+   "radiant": {
+    "ra": 152,
+    "de": 22
+   },
+   "geschwindigkeit_kms": 71,
+   "mond_beleuchtet_prozent": 40,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2034-11-18T05:05Z",
+   "radianthoehe_beste_zeit": 63.0,
+   "mondhoehe_beste_zeit": -54.0,
+   "dunkel_von": "2034-11-17T16:38Z",
+   "dunkel_bis": "2034-11-18T05:05Z",
+   "abstand_beste_zeit_zum_maximum_h": 4.1
+  }
+ },
+ {
+  "t": "2034-11-21T23:56Z",
+  "art": "konjunktion",
+  "titel": "Mond bedeckt Jupiter",
+  "info": "Der Mond (78 % beleuchtet) schiebt sich vor Jupiter, 14° hoch im Westen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Jupiter"
+   ],
+   "abstand_grad": 0.13,
+   "hoehe_grad": 13.8,
+   "richtung": "Westen",
+   "azimut": 254.0,
+   "sonnenhoehe": -58.9,
+   "sternbild": "Fische",
+   "helligkeit_mag": {
+    "Jupiter": -2.7
+   },
+   "mond_beleuchtet": 0.78,
+   "bedeckung": true,
+   "bedeckung_beginn": "2034-11-21T23:29Z",
+   "bedeckung_ende": "2034-11-22T00:22Z",
+   "hoehe_beginn": 18.1,
+   "hoehe_ende": 9.6,
+   "sonne_beginn": -60.7,
+   "sonne_ende": -56.4
+  }
+ },
+ {
+  "t": "2034-11-25T22:32Z",
+  "art": "supermond",
+  "titel": "Supermond",
+  "info": "Größter Vollmond des Jahres, 356.446 km entfernt; am besten beim Aufgang mit langer Brennweite.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 356446,
+   "durchmesser_bogenmin": 33.5
+  }
+ },
+ {
+  "t": "2034-12-14T14:59Z",
+  "art": "meteore",
+  "titel": "Geminiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 74° hoch; bis zu 150 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Geminiden",
+   "sonnenlaenge": 262.2,
+   "zhr": 150,
+   "radiant": {
+    "ra": 112,
+    "de": 33
+   },
+   "geschwindigkeit_kms": 35,
+   "mond_beleuchtet_prozent": 15,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2034-12-15T01:02Z",
+   "radianthoehe_beste_zeit": 74.0,
+   "mondhoehe_beste_zeit": -54.0,
+   "dunkel_von": "2034-12-14T16:29Z",
+   "dunkel_bis": "2034-12-15T05:34Z",
+   "abstand_beste_zeit_zum_maximum_h": 10.0
+  }
+ },
+ {
+  "t": "2034-12-21T19:34Z",
+  "art": "jahreszeit",
+  "titel": "Wintersonnenwende",
+  "info": "Längste Nacht des Jahres, ideal für Orion und lange Belichtungsreihen.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 270
+  }
+ },
+ {
+  "t": "2034-12-22T23:26Z",
+  "art": "meteore",
+  "titel": "Ursiden Maximum",
+  "info": "Mond (93 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 60° hoch; bis zu 10 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Ursiden",
+   "sonnenlaenge": 270.7,
+   "zhr": 10,
+   "radiant": {
+    "ra": 217,
+    "de": 76
+   },
+   "geschwindigkeit_kms": 33,
+   "mond_beleuchtet_prozent": 93,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2034-12-23T05:39Z",
+   "radianthoehe_beste_zeit": 60.0,
+   "mondhoehe_beste_zeit": -13.0,
+   "dunkel_von": "2034-12-22T16:32Z",
+   "dunkel_bis": "2034-12-23T05:39Z",
+   "abstand_beste_zeit_zum_maximum_h": 6.2
+  }
+ },
+ {
+  "t": "2034-12-30T04:38Z",
+  "art": "opposition",
+  "titel": "Uranus in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Zwillinge, bis 65° hoch: im Tele ein grünlicher Lichtpunkt, im Teleskop ein Scheibchen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Uranus",
+   "durchmesser_bogensek": 3.9,
+   "helligkeit_mag": 5.5,
+   "sternbild": "Zwillinge",
+   "deklination": 23.5,
+   "entfernung_ae": 17.906,
+   "hoechststand_schaerding": 65.0,
+   "erdnaehe": {
+    "t": "2034-12-30T15:55Z",
+    "entfernung_ae": 17.9057,
+    "durchmesser_bogensek": 3.9
+   }
+  }
+ },
+ {
+  "t": "2035-01-01T07:27Z",
+  "art": "elongation",
+  "titel": "Venus: größte westliche Elongation",
+  "info": "Morgenhimmel, 46,9° neben der Sonne; in Schärding 23° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Venus",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 46.9,
+   "helligkeit_mag": -4.5,
+   "durchmesser_bogensek": 24.7,
+   "beleuchtet": 0.5,
+   "hoehe_schaerding_buergerliche_daemmerung": 22.9,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2035-01-01T06:20Z",
+   "deklination": -15.5
+  }
+ },
+ {
+  "t": "2035-01-04T04:44Z",
+  "art": "meteore",
+  "titel": "Quadrantiden Maximum",
+  "info": "Etwas Mondlicht hellt den Himmel auf, Radiant dann 72° hoch; bis zu 80 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Quadrantiden",
+   "sonnenlaenge": 283.15,
+   "zhr": 80,
+   "radiant": {
+    "ra": 230,
+    "de": 49
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 24,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2035-01-04T05:41Z",
+   "radianthoehe_beste_zeit": 72.0,
+   "mondhoehe_beste_zeit": 26.0,
+   "dunkel_von": "2035-01-03T16:40Z",
+   "dunkel_bis": "2035-01-04T05:41Z",
+   "abstand_beste_zeit_zum_maximum_h": 0.9
+  }
+ },
+ {
+  "t": "2035-01-05T06:21Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Venus",
+  "info": "Mond (16 % beleuchtet) nur 0,9° neben Venus, 22° hoch im Südosten.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Venus"
+   ],
+   "abstand_grad": 0.94,
+   "hoehe_grad": 21.9,
+   "richtung": "Südosten",
+   "azimut": 156.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Waage",
+   "helligkeit_mag": {
+    "Venus": -4.5
+   },
+   "mond_beleuchtet": 0.16
+  }
+ },
+ {
+  "t": "2035-01-10T08:04Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 19,1° neben der Sonne; in Schärding 8° hoch am Ende der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 19.1,
+   "helligkeit_mag": -0.6,
+   "durchmesser_bogensek": 6.8,
+   "beleuchtet": 0.58,
+   "hoehe_schaerding_buergerliche_daemmerung": 7.9,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2035-01-10T16:07Z",
+   "deklination": -18.7
+  }
+ },
+ {
+  "t": "2035-01-15T20:20Z",
+  "art": "konjunktion",
+  "titel": "Mond bei Jupiter",
+  "info": "Mond (35 % beleuchtet) nur 1,2° neben Jupiter, 16° hoch im Westen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Mond",
+    "Jupiter"
+   ],
+   "abstand_grad": 1.18,
+   "hoehe_grad": 16.5,
+   "richtung": "Westen",
+   "azimut": 253.0,
+   "sonnenhoehe": -45.7,
+   "sternbild": "Walfisch",
+   "helligkeit_mag": {
+    "Jupiter": -2.3
+   },
+   "mond_beleuchtet": 0.35
+  }
+ },
+ {
+  "t": "2035-01-22T03:25Z",
+  "art": "opposition",
+  "titel": "Saturn in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Krebs, bis 62° hoch: Ringe mit langer Brennweite, rund um die Opposition besonders hell.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Saturn",
+   "durchmesser_bogensek": 20.5,
+   "helligkeit_mag": -0.3,
+   "sternbild": "Krebs",
+   "deklination": 20.1,
+   "entfernung_ae": 8.092,
+   "hoechststand_schaerding": 62.0,
+   "erdnaehe": {
+    "t": "2035-01-21T22:23Z",
+    "entfernung_ae": 8.0916,
+    "durchmesser_bogensek": 20.5
+   }
+  }
+ },
+ {
+  "t": "2035-02-19T21:32Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 26,4° neben der Sonne; in Schärding 4° hoch zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 26.4,
+   "helligkeit_mag": 0.1,
+   "durchmesser_bogensek": 6.9,
+   "beleuchtet": 0.6,
+   "hoehe_schaerding_buergerliche_daemmerung": 3.7,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2035-02-20T05:33Z",
+   "deklination": -18.9
+  }
+ },
+ {
+  "t": "2035-02-22T09:05Z",
+  "art": "mofi",
+  "titel": "Halbschatten-Mondfinsternis",
+  "info": "Der Mond steht in Österreich während der ganzen Finsternis unter dem Horizont.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "Halbschatten",
+   "groesse_kern": -0.053,
+   "groesse_halbschatten": 0.966,
+   "zeiten": {
+    "P1": "2035-02-22T06:57Z",
+    "U1": null,
+    "U2": null,
+    "Mitte": "2035-02-22T09:05Z",
+    "U3": null,
+    "U4": null,
+    "P4": "2035-02-22T11:13Z"
+   },
+   "mondhoehe_mitte_schaerding": -26.1,
+   "mondhoehen_schaerding": {
+    "P1": -10.1,
+    "Mitte": -26.1,
+    "P4": -33.4
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 0.0,
+    "Wien": 0.0,
+    "Bregenz": 0.0
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": null
+  }
+ },
+ {
+  "t": "2035-03-09T23:05Z",
+  "art": "sofi",
+  "titel": "Ringförmige Sonnenfinsternis",
+  "info": "Zentrallinie: Neuseeland, Pazifik; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "ringförmig",
+   "groesse": 0.992,
+   "gamma_erdradien": -0.4368,
+   "gebiet": "Neuseeland, Pazifik",
+   "ort_mitte": {
+    "breite": -29.0,
+    "laenge": -155.0
+   },
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2035-03-20T19:03Z",
+  "art": "jahreszeit",
+  "titel": "Frühlings-Tagundnachtgleiche",
+  "info": "Tag und Nacht fast gleich lang; Sonne geht fast genau im Osten auf, Zeit der Milchstraße am Morgenhimmel beginnt.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 0
+  }
+ },
+ {
+  "t": "2035-03-24T17:56Z",
+  "art": "konjunktion",
+  "titel": "Jupiter trifft Neptun",
+  "info": "Nur 0,54° Abstand, 9° hoch im Westen; Neptun braucht Tele oder Fernglas.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "objekte": [
+    "Jupiter",
+    "Neptun"
+   ],
+   "abstand_grad": 0.54,
+   "hoehe_grad": 9.0,
+   "richtung": "Westen",
+   "azimut": 270.0,
+   "sonnenhoehe": -6.0,
+   "sternbild": "Fische",
+   "helligkeit_mag": {
+    "Jupiter": -2.1,
+    "Neptun": 7.8
+   },
+   "naechte_unter_1_grad": 9
+  }
+ },
+ {
+  "t": "2035-04-23T02:50Z",
+  "art": "meteore",
+  "titel": "Lyriden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 75° hoch; bis zu 18 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Lyriden",
+   "sonnenlaenge": 32.32,
+   "zhr": 18,
+   "radiant": {
+    "ra": 271,
+    "de": 34
+   },
+   "geschwindigkeit_kms": 49,
+   "mond_beleuchtet_prozent": 100,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2035-04-23T02:45Z",
+   "radianthoehe_beste_zeit": 75.0,
+   "mondhoehe_beste_zeit": 17.0,
+   "dunkel_von": "2035-04-22T19:24Z",
+   "dunkel_bis": "2035-04-23T02:45Z",
+   "abstand_beste_zeit_zum_maximum_h": -0.1
+  }
+ },
+ {
+  "t": "2035-05-02T08:45Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 20,8° neben der Sonne; in Schärding 12° hoch am Ende der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 20.8,
+   "helligkeit_mag": 0.3,
+   "durchmesser_bogensek": 7.9,
+   "beleuchtet": 0.37,
+   "hoehe_schaerding_buergerliche_daemmerung": 12.3,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2035-05-02T18:57Z",
+   "deklination": 23.3
+  }
+ },
+ {
+  "t": "2035-05-06T16:20Z",
+  "art": "meteore",
+  "titel": "Eta-Aquariiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 15° hoch; bis zu 50 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Eta-Aquariiden",
+   "sonnenlaenge": 45.5,
+   "zhr": 50,
+   "radiant": {
+    "ra": 338,
+    "de": -1
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 1,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2035-05-07T02:15Z",
+   "radianthoehe_beste_zeit": 15.0,
+   "mondhoehe_beste_zeit": -14.0,
+   "dunkel_von": "2035-05-06T19:50Z",
+   "dunkel_bis": "2035-05-07T02:15Z",
+   "abstand_beste_zeit_zum_maximum_h": 9.9
+  }
+ },
+ {
+  "t": "2035-06-19T17:52Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 22,9° neben der Sonne; in Schärding 2° hoch zu Beginn der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 22.9,
+   "helligkeit_mag": 0.5,
+   "durchmesser_bogensek": 8.1,
+   "beleuchtet": 0.37,
+   "hoehe_schaerding_buergerliche_daemmerung": 2.2,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2035-06-20T02:21Z",
+   "deklination": 17.8
+  }
+ },
+ {
+  "t": "2035-06-20T19:38Z",
+  "art": "minimond",
+  "titel": "Minimond",
+  "info": "Kleinster Vollmond des Jahres, 406.369 km entfernt; mit gleicher Brennweite ein schönes Vergleichsbild zum Supermond.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 406369,
+   "durchmesser_bogenmin": 29.4
+  }
+ },
+ {
+  "t": "2035-06-21T12:33Z",
+  "art": "jahreszeit",
+  "titel": "Sommersonnenwende",
+  "info": "Kürzeste Nacht: in Schärding wird es kaum astronomisch dunkel, gute Zeit für leuchtende Nachtwolken.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 90
+  }
+ },
+ {
+  "t": "2035-07-31T20:44Z",
+  "art": "meteore",
+  "titel": "Delta-Aquariiden Maximum",
+  "info": "Kein störendes Mondlicht zur besten Zeit, Radiant dann 26° hoch; bis zu 25 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Delta-Aquariiden",
+   "sonnenlaenge": 128.0,
+   "zhr": 25,
+   "radiant": {
+    "ra": 340,
+    "de": -16
+   },
+   "geschwindigkeit_kms": 41,
+   "mond_beleuchtet_prozent": 10,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2035-08-01T01:05Z",
+   "radianthoehe_beste_zeit": 26.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2035-07-31T20:11Z",
+   "dunkel_bis": "2035-08-01T02:15Z",
+   "abstand_beste_zeit_zum_maximum_h": 4.3
+  }
+ },
+ {
+  "t": "2035-08-13T09:18Z",
+  "art": "meteore",
+  "titel": "Perseiden Maximum",
+  "info": "Mond (70 % beleuchtet) steht zur besten Zeit unter dem Horizont, Radiant dann 68° hoch; bis zu 110 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Perseiden",
+   "sonnenlaenge": 140.0,
+   "zhr": 110,
+   "radiant": {
+    "ra": 48,
+    "de": 58
+   },
+   "geschwindigkeit_kms": 59,
+   "mond_beleuchtet_prozent": 70,
+   "urteil": "mondfrei",
+   "beste_zeit_utc": "2035-08-13T02:37Z",
+   "radianthoehe_beste_zeit": 68.0,
+   "mondhoehe_beste_zeit": -34.0,
+   "dunkel_von": "2035-08-12T19:46Z",
+   "dunkel_bis": "2035-08-13T02:37Z",
+   "abstand_beste_zeit_zum_maximum_h": -6.7
+  }
+ },
+ {
+  "t": "2035-08-19T01:11Z",
+  "art": "mofi",
+  "titel": "Partielle Mondfinsternis",
+  "info": "Kernschatten bedeckt 10 % des Monddurchmessers, Mond zur Mitte 23° hoch.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "typ": "partiell",
+   "groesse_kern": 0.104,
+   "groesse_halbschatten": 1.152,
+   "zeiten": {
+    "P1": "2035-08-18T22:46Z",
+    "U1": "2035-08-19T00:33Z",
+    "U2": null,
+    "Mitte": "2035-08-19T01:11Z",
+    "U3": null,
+    "U4": "2035-08-19T01:49Z",
+    "P4": "2035-08-19T03:36Z"
+   },
+   "mondhoehe_mitte_schaerding": 22.9,
+   "mondhoehen_schaerding": {
+    "P1": 28.3,
+    "U1": 25.7,
+    "Mitte": 22.9,
+    "U4": 19.3,
+    "P4": 5.8
+   },
+   "sichtbarer_anteil_hauptphase": {
+    "Schärding": 1.0,
+    "Wien": 1.0,
+    "Bregenz": 1.0
+   },
+   "sichtbarer_anteil_totalitaet": null,
+   "dauer_total_min": null,
+   "dauer_partiell_min": 76.3
+  }
+ },
+ {
+  "t": "2035-08-30T16:11Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 27,3° neben der Sonne; in Schärding am Horizont am Ende der bürgerlichen Dämmerung (ungünstig).",
+  "oesterreich": "teilweise",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 27.3,
+   "helligkeit_mag": 0.3,
+   "durchmesser_bogensek": 7.2,
+   "beleuchtet": 0.54,
+   "hoehe_schaerding_buergerliche_daemmerung": 0.2,
+   "beurteilung": "ungünstig",
+   "beobachtung_utc": "2035-08-30T18:25Z",
+   "deklination": -3.8
+  }
+ },
+ {
+  "t": "2035-09-02T01:56Z",
+  "art": "sofi",
+  "titel": "Totale Sonnenfinsternis",
+  "info": "Zentrallinie: China, Nordkorea und Japan; in Österreich nicht sichtbar.",
+  "oesterreich": "nicht sichtbar",
+  "daten": {
+   "typ": "total",
+   "groesse": 1.033,
+   "gamma_erdradien": 0.3727,
+   "gebiet": "China, Nordkorea und Japan",
+   "ort_mitte": {
+    "breite": 29.1,
+    "laenge": 158.0
+   },
+   "orte": {
+    "Schärding": null,
+    "Wien": null,
+    "Bregenz": null
+   }
+  }
+ },
+ {
+  "t": "2035-09-15T19:39Z",
+  "art": "opposition",
+  "titel": "Mars in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Wassermann, bis 34° hoch: Oberfläche und Polkappe mit langer Brennweite und Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Mars",
+   "durchmesser_bogensek": 24.5,
+   "helligkeit_mag": -2.9,
+   "sternbild": "Wassermann",
+   "deklination": -8.0,
+   "entfernung_ae": 0.382,
+   "hoechststand_schaerding": 34.0,
+   "erdnaehe": {
+    "t": "2035-09-11T14:08Z",
+    "entfernung_ae": 0.3804,
+    "durchmesser_bogensek": 24.6
+   }
+  }
+ },
+ {
+  "t": "2035-09-23T04:39Z",
+  "art": "jahreszeit",
+  "titel": "Herbst-Tagundnachtgleiche",
+  "info": "Die Nächte werden wieder länger als die Tage; Sommermilchstraße früh am Abend im Südwesten.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 180
+  }
+ },
+ {
+  "t": "2035-10-11T16:57Z",
+  "art": "elongation",
+  "titel": "Merkur: größte westliche Elongation",
+  "info": "Morgenhimmel, 18,0° neben der Sonne; in Schärding 11° hoch zu Beginn der bürgerlichen Dämmerung (günstig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "West",
+   "himmel": "Morgenhimmel",
+   "winkel": 18.0,
+   "helligkeit_mag": -0.5,
+   "durchmesser_bogensek": 7.0,
+   "beleuchtet": 0.53,
+   "hoehe_schaerding_buergerliche_daemmerung": 10.7,
+   "beurteilung": "günstig",
+   "beobachtung_utc": "2035-10-12T04:49Z",
+   "deklination": 1.3
+  }
+ },
+ {
+  "t": "2035-10-16T17:58Z",
+  "art": "opposition",
+  "titel": "Neptun in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Fische, bis 49° hoch: nur mit Tele oder Teleskop als bläulicher Punkt.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Neptun",
+   "durchmesser_bogensek": 2.4,
+   "helligkeit_mag": 7.7,
+   "sternbild": "Fische",
+   "deklination": 7.4,
+   "entfernung_ae": 28.838,
+   "hoechststand_schaerding": 49.0,
+   "erdnaehe": {
+    "t": "2035-10-15T20:22Z",
+    "entfernung_ae": 28.8378,
+    "durchmesser_bogensek": 2.4
+   }
+  }
+ },
+ {
+  "t": "2035-10-22T01:53Z",
+  "art": "meteore",
+  "titel": "Orioniden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 57° hoch; bis zu 20 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Orioniden",
+   "sonnenlaenge": 208.0,
+   "zhr": 20,
+   "radiant": {
+    "ra": 95,
+    "de": 16
+   },
+   "geschwindigkeit_kms": 66,
+   "mond_beleuchtet_prozent": 69,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2035-10-22T03:33Z",
+   "radianthoehe_beste_zeit": 57.0,
+   "mondhoehe_beste_zeit": 60.0,
+   "dunkel_von": "2035-10-21T17:15Z",
+   "dunkel_bis": "2035-10-22T04:27Z",
+   "abstand_beste_zeit_zum_maximum_h": 1.7
+  }
+ },
+ {
+  "t": "2035-11-08T05:43Z",
+  "art": "opposition",
+  "titel": "Jupiter in Opposition",
+  "info": "Die ganze Nacht sichtbar im Sternbild Widder, bis 57° hoch: Wolkenbänder, Großer Roter Fleck und Monde per Video-Stacking.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Jupiter",
+   "durchmesser_bogensek": 49.4,
+   "helligkeit_mag": -2.9,
+   "sternbild": "Widder",
+   "deklination": 15.2,
+   "entfernung_ae": 3.994,
+   "hoechststand_schaerding": 57.0,
+   "erdnaehe": {
+    "t": "2035-11-06T20:07Z",
+    "entfernung_ae": 3.9938,
+    "durchmesser_bogensek": 49.4
+   }
+  }
+ },
+ {
+  "t": "2035-11-18T07:16Z",
+  "art": "meteore",
+  "titel": "Leoniden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 63° hoch; bis zu 15 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Leoniden",
+   "sonnenlaenge": 235.27,
+   "zhr": 15,
+   "radiant": {
+    "ra": 152,
+    "de": 22
+   },
+   "geschwindigkeit_kms": 71,
+   "mond_beleuchtet_prozent": 90,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2035-11-18T05:04Z",
+   "radianthoehe_beste_zeit": 63.0,
+   "mondhoehe_beste_zeit": 37.0,
+   "dunkel_von": "2035-11-17T16:38Z",
+   "dunkel_bis": "2035-11-18T05:04Z",
+   "abstand_beste_zeit_zum_maximum_h": -2.2
+  }
+ },
+ {
+  "t": "2035-12-14T21:11Z",
+  "art": "meteore",
+  "titel": "Geminiden Maximum",
+  "info": "Helles Mondlicht überstrahlt schwache Meteore, Radiant dann 74° hoch; bis zu 150 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Geminiden",
+   "sonnenlaenge": 262.2,
+   "zhr": 150,
+   "radiant": {
+    "ra": 112,
+    "de": 33
+   },
+   "geschwindigkeit_kms": 35,
+   "mond_beleuchtet_prozent": 100,
+   "urteil": "Mond stört",
+   "beste_zeit_utc": "2035-12-15T01:03Z",
+   "radianthoehe_beste_zeit": 74.0,
+   "mondhoehe_beste_zeit": 51.0,
+   "dunkel_von": "2035-12-14T16:29Z",
+   "dunkel_bis": "2035-12-15T05:34Z",
+   "abstand_beste_zeit_zum_maximum_h": 3.9
+  }
+ },
+ {
+  "t": "2035-12-15T00:33Z",
+  "art": "supermond",
+  "titel": "Supermond",
+  "info": "Größter Vollmond des Jahres, 358.360 km entfernt; am besten beim Aufgang mit langer Brennweite.",
+  "oesterreich": null,
+  "daten": {
+   "entfernung_km": 358360,
+   "durchmesser_bogenmin": 33.3
+  }
+ },
+ {
+  "t": "2035-12-22T01:31Z",
+  "art": "jahreszeit",
+  "titel": "Wintersonnenwende",
+  "info": "Längste Nacht des Jahres, ideal für Orion und lange Belichtungsreihen.",
+  "oesterreich": null,
+  "daten": {
+   "sonnenlaenge": 270
+  }
+ },
+ {
+  "t": "2035-12-23T05:40Z",
+  "art": "meteore",
+  "titel": "Ursiden Maximum",
+  "info": "Mondlicht verkürzt das dunkle Zeitfenster, Radiant dann 43° hoch; bis zu 10 Meteore pro Stunde unter Idealbedingungen.",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "strom": "Ursiden",
+   "sonnenlaenge": 270.7,
+   "zhr": 10,
+   "radiant": {
+    "ra": 217,
+    "de": 76
+   },
+   "geschwindigkeit_kms": 33,
+   "mond_beleuchtet_prozent": 36,
+   "urteil": "etwas Mond",
+   "beste_zeit_utc": "2035-12-23T00:24Z",
+   "radianthoehe_beste_zeit": 43.0,
+   "mondhoehe_beste_zeit": -1.0,
+   "dunkel_von": "2035-12-22T16:32Z",
+   "dunkel_bis": "2035-12-23T05:39Z",
+   "abstand_beste_zeit_zum_maximum_h": -5.3
+  }
+ },
+ {
+  "t": "2035-12-24T13:18Z",
+  "art": "elongation",
+  "titel": "Merkur: größte östliche Elongation",
+  "info": "Abendhimmel, 20,0° neben der Sonne; in Schärding 6° hoch am Ende der bürgerlichen Dämmerung (mäßig).",
+  "oesterreich": "sichtbar",
+  "daten": {
+   "planet": "Merkur",
+   "richtung": "Ost",
+   "himmel": "Abendhimmel",
+   "winkel": 20.0,
+   "helligkeit_mag": -0.5,
+   "durchmesser_bogensek": 6.7,
+   "beleuchtet": 0.61,
+   "hoehe_schaerding_buergerliche_daemmerung": 5.9,
+   "beurteilung": "mäßig",
+   "beobachtung_utc": "2035-12-24T15:51Z",
+   "deklination": -23.1
+  }
+ }
+]

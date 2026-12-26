@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de-AT"><head><meta charset="utf-8">
+<!-- Automatisch erzeugt mit tools/build_extra.py – hier nicht bearbeiten. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Milchstraßen-Atlas: Sommer- und Winterseite mit Sternbildern · Alberto Janev</title>
+<meta name="description" content="Interaktive Karte der ganzen Milchstraße: Sommerseite, Winterseite, 88 Sternbilder, 8.892 Sterne und 335 Nebel, Sternhaufen und Galaxien.">
+<meta name="author" content="Alberto Janev">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="canonical" href="https://albertojanev.com/astro/atlas/">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Alberto Janev">
+<meta property="og:locale" content="de_AT">
+<meta property="og:title" content="Milchstraßen-Atlas: Sommer- und Winterseite mit Sternbildern · Alberto Janev">
+<meta property="og:description" content="Interaktive Karte der ganzen Milchstraße: Sommerseite, Winterseite, 88 Sternbilder, 8.892 Sterne und 335 Nebel, Sternhaufen und Galaxien.">
+<meta property="og:url" content="https://albertojanev.com/astro/atlas/">
+<meta property="og:image" content="https://albertojanev.com/bilder/astro/p2-final.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Milchstraßen-Atlas", "url": "https://albertojanev.com/astro/atlas/", "inLanguage": "de-AT", "applicationCategory": "EducationalApplication", "operatingSystem": "Browser", "isAccessibleForFree": true, "author": {"@id": "https://albertojanev.com/#person"}}, {"@type": "Person", "@id": "https://albertojanev.com/#person", "name": "Alberto Janev", "url": "https://albertojanev.com/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://albertojanev.com/"}, {"@type": "ListItem", "position": 2, "name": "Astrofotografie", "item": "https://albertojanev.com/astro/"}, {"@type": "ListItem", "position": 3, "name": "Milchstraßen-Atlas", "item": "https://albertojanev.com/astro/atlas/"}]}]}</script>
+<link rel="stylesheet" href="/css/artikel.css?v=ac46bfae">
+<link rel="stylesheet" href="/css/astro.css?v=a81e1316">
+<link rel="stylesheet" href="/css/observatorium.css?v=6f26ead7">
+<script src="/js/katalog.js?v=6568dc6a" defer></script>
+<script src="/js/objekte.js?v=552614de" defer></script>
+<script src="/js/himmel.js?v=8f63cf22" defer></script>
+<script src="/js/atlas.js?v=ec3cc1b3" defer></script>
+</head><body class="as">
+<header class="top"><div class="w wide"><a href="/"><img src="/logo.png" width="184" height="240" alt="Alberto Janev"></a><nav aria-label="Menü"><a href="/">Start</a><a href="/bilder/">Bilder</a><a href="/principium/">Principium</a><a href="/astro/" aria-current="page">Astrofotografie</a><a href="/youtube/">YouTube</a></nav></div></header>
+<nav class="as-nav" aria-label="Astrofotografie"><a href="/astro/">Übersicht</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/milchstrassen-planer/">Milchstraßen-Planer</a><a href="/astro/atlas/" aria-current="page">Atlas</a><a href="/astro/objekte/">Objekte</a><a href="/astro/ereignisse/">Ereignisse</a><a href="/astro/rechner/">Rechner</a><a href="/astro/arten/">Alle Arten</a><a href="/astro/wissen/">Wissen</a><a href="/milchstrassen-kalender-2027/">Kalender 2027</a><a href="/astro/#labor">Astro-Labor</a></nav>
+<main>
+
+<div class="w ob ob-kopf"><h1>Milchstraßen-Atlas</h1><p class="lead">Die ganze Milchstraße mit allen 88 Sternbildern, 8.892 Sternen und 335 Zielen für deine Kamera.</p></div><noscript><div class="w ob"><p>Diese Seite rechnet in deinem Browser und braucht dafür JavaScript.</p></div></noscript>
+<div class="w ob" id="atlas" data-karte="/bilder/astro/himmelskarte.jpg?v=eecfb785" data-orte="/js/orte.js?v=a67a5a2f" hidden>
+<div class="at-such"><label for="a-suche">Objekt, Stern oder Sternbild suchen</label><input id="a-suche" type="search" autocomplete="off" spellcheck="false" placeholder="M42, Orion, Wega"><ul id="a-treffer" hidden></ul><p id="a-leer" role="status"></p></div>
+<div class="ob-leiste"><button type="button" data-ans="sommer" aria-pressed="true">Sommerseite</button><button type="button" data-ans="winter" aria-pressed="false">Winterseite</button><button type="button" data-ans="sued" aria-pressed="false">Südseite</button><button type="button" data-ans="ganz" aria-pressed="false">Ganzer Himmel</button></div>
+<div class="hv" id="a-karte"><p id="a-lage"></p><div class="at-zoom"><button type="button" id="a-plus" aria-label="Näher heran">+</button><button type="button" id="a-minus" aria-label="Weiter weg">−</button></div></div>
+<div class="ob-leiste"><button type="button" data-an="linien" aria-pressed="true">Sternbilder</button><button type="button" data-an="namen" aria-pressed="true">Namen</button><button type="button" data-an="objekte" id="a-ob" aria-pressed="true">Objekte</button><button type="button" data-an="muster" id="a-mu" aria-pressed="false">Sternmuster</button><button type="button" data-an="mitte" aria-pressed="false">Mittellinie</button><button type="button" data-an="gitter" aria-pressed="false">Gradnetz</button></div>
+<p class="ob-unter" id="a-text"></p>
+<div class="at-b"><section class="fe" id="a-info" aria-live="polite"><h2 id="a-name">Daten zum Objekt</h2><p class="tx"><span id="a-art">Tippe in der Karte auf ein Zeichen oder such oben nach einem Namen.</span><br><span id="a-satz"></span></p><dl id="a-daten"></dl></section>
+<section class="fe"><h2>Karte einstellen</h2><div class="at-w"><div><label for="a-typ">Welche Objekte?</label><select id="a-typ"><option value="">Automatisch, mehr beim Hineinzoomen</option><option value="neb">Alle Nebel</option><option value="hau">Alle Sternhaufen</option><option value="gal">Alle Galaxien</option><option value="mes">Alle Messier-Objekte</option></select></div><div><label for="a-sensor">Deine Kamera</label><select id="a-sensor"><option value="36x24">Vollformat</option><option value="23.5x15.6">APS-C (Sony, Nikon, Fuji)</option><option value="22.3x14.9">APS-C (Canon)</option><option value="17.3x13">Micro Four Thirds</option><option value="11.2x6.3">1/1,2 Zoll</option></select></div><div><label for="a-brenn">Brennweite in mm</label><input id="a-brenn" type="number" inputmode="numeric" min="5" max="6000" placeholder="zum Beispiel 200"></div><p id="a-feld" role="status"></p></div></section></div>
+<ul class="leg2"><li><svg viewBox="0 0 24 24" stroke="#ff8c86" aria-hidden="true"><path d="M12 4l8 8-8 8-8-8z"/></svg>Emissionsnebel</li><li><svg viewBox="0 0 24 24" stroke="#8fc1ff" aria-hidden="true"><path d="M12 4l8 8-8 8-8-8z"/></svg>Reflexionsnebel</li><li><svg viewBox="0 0 24 24" stroke="#ffb071" aria-hidden="true"><path d="M12 4l8 8-8 8-8-8z"/></svg>Supernova-Überrest</li><li><svg viewBox="0 0 24 24" stroke="#7fe8d0" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/></svg>Planetarischer Nebel</li><li><svg viewBox="0 0 24 24" stroke="#a9b4c0" aria-hidden="true"><path stroke-dasharray="4 3" d="M4 4h16v16H4z"/></svg>Dunkelnebel</li><li><svg viewBox="0 0 24 24" stroke="#ffe37a" aria-hidden="true"><circle stroke-dasharray="2 3" cx="12" cy="12" r="8"/></svg>Offener Sternhaufen</li><li><svg viewBox="0 0 24 24" stroke="#ffc24d" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4v16"/></svg>Kugelsternhaufen</li><li><svg viewBox="0 0 24 24" stroke="#d9b3ff" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="4.5" transform="rotate(-28 12 12)"/></svg>Galaxie</li></ul>
+</div>
+<div class="w ob"><h2>So benutzt du die Karte</h2><ul class="l"><li>Am Handy: Mit einem Finger drehst du die Karte zur Seite. Mit zwei Fingern zoomst und verschiebst du sie. Am Computer ziehst du mit der Maus.</li><li>Tippe auf ein Zeichen, um die Daten zum Objekt zu sehen.</li><li>Gib deine Brennweite ein und wähle ein Objekt. Der grüne Rahmen zeigt, was auf dein Foto passt.</li></ul>
+<h2>Sommer- und Winterseite</h2><p>Wir sitzen mitten in der Scheibe der Milchstraße, rund 26.000 Lichtjahre vom Zentrum entfernt. Im Sommer schauen wir nachts nach innen, durch den dichtesten Teil der Scheibe. Im Winter schauen wir nach außen. Dort stehen weniger Sterne, darum ist das Band schwächer.</p>
+<h2>Woraus die Karte besteht</h2><p>Das Band ist kein Foto. Es ist aus der Lage, Helligkeit und Farbe von rund 2,5 Millionen Sternen berechnet. Das schwache Leuchten der unzähligen fernen Sterne ist nach den Umrissen der Milchstraße ergänzt, die Farben sind verstärkt.</p><p class="sm">Sterne: <a href="https://github.com/astronexus/ATHYG-Database" target="_blank" rel="noopener noreferrer">ATHYG-Katalog</a> (Gaia, Hipparcos, Tycho-2), <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Sternbilder: <a href="https://github.com/ofrohn/d3-celestial" target="_blank" rel="noopener noreferrer">d3-celestial</a> von Olaf Frohn, BSD-Lizenz. Objekte: <a href="https://github.com/mattiaverga/OpenNGC" target="_blank" rel="noopener noreferrer">OpenNGC</a> von Mattia Verga, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, ergänzt. Entfernungen sind gerundet, besonders bei Nebeln schwanken die Angaben.</p>
+<p class="as-mehr"><a href="/astro/objekte/" data-ort>Objekte suchen</a><a href="/astro/live/" data-ort>Himmel live</a></p></div>
+</main>
+<footer class="foot"><div class="w wide"><span>© 2026 Alberto Janev</span><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a><a href="/#kontakt">Kontakt</a></div></footer>
+</body></html>

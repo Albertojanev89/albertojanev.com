@@ -1,7 +1,7 @@
 # albertojanev.com
 
 Webseite von **Alberto Janev**: Fotografie-Mentor, Autor von *Principium*, Skylum Partner & Ambassador.
-Live unter <https://albertojanev.com>, gehostet mit GitHub Pages. Ohne Cookies, Tracking oder fremde Server.
+Live unter <https://albertojanev.com>, gehostet mit GitHub Pages. Ohne Cookies und Tracking. Fremde Server nur im Milchstraßen-Planer nach Tipp auf „Wetter laden“ (api.met.no, api.brightsky.dev).
 
 ## Etwas ändern
 
@@ -10,7 +10,10 @@ Live unter <https://albertojanev.com>, gehostet mit GitHub Pages. Ohne Cookies, 
 | Texte und Aufbau aller Seiten, Menü | `tools/vorlage.html` |
 | Seitentitel und Beschreibungen für Google | `tools/pages.json` |
 | Fotos, Videos, Produkte, Übersetzungen | `js/app.js` |
-| Principium-Seite und Milchstraßen-Kalender | `tools/build_extra.py` |
+| Principium-Seite, Milchstraßen-Kalender und Texte im Planer | `tools/build_extra.py` |
+| Milchstraßen-Planer: Rechnung und Animation | `js/planer.js`, `css/planer.css` |
+| Milchstraße im Planer (aus Albertos Fotos entzerrt) | `bilder/astro/milchstrasse-karte.jpg` |
+| Ortsliste im Planer (GeoNames, CC BY 4.0) | `tools/orte_bauen.py` erzeugt `js/orte.js` |
 
 Danach immer:
 
@@ -31,3 +34,10 @@ python3 tools/pruefen.py        # findet kaputte Links und fehlende Bilder
 ## Rechte
 
 © 2026 Alberto Janev. Alle Rechte vorbehalten, siehe [LICENSE](LICENSE).
+
+## Intergalaktisches Observatorium für Astrofotografen (/astro/)
+- Übersicht: `tools/vorlage.html` (Section `astro`). Unterseiten live, atlas, objekte, ereignisse, rechner, arten, wissen: `tools/build_extra.py`, Funktion `ob()`.
+- `js/himmel.js`: Rechnung (Sonne, Mond, Planeten), Ortswahl, Himmelsansicht (WebGL + Canvas), Wetterabruf. Darauf bauen `live.js`, `atlas.js`, `objektliste.js` auf. `ereignisliste.js` und `rechner.js` sind eigenständig.
+- Daten: `js/katalog.js` (`tools/observatorium/katalog.py`), `js/objekte.js` und `js/ereignisse.js` (`tools/observatorium/listen.py` aus `daten/*.json`), `bilder/astro/himmelskarte.jpg` (`tools/observatorium/karte_*.py`, aus dem ATHYG-Sternkatalog).
+- Lizenzen: ATHYG und OpenNGC CC BY-SA 4.0 (gilt auch für `katalog.js`, `objekte.js` und `himmelskarte.jpg`), d3-celestial BSD-3. Nennung auf den Seiten nicht entfernen.
+- Der gewählte Ort wandert in der Adresse mit (`#o=…`), es wird nichts gespeichert.

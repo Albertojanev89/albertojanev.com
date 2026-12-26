@@ -57,7 +57,7 @@ for p, s in sorted(seiten.items()):
             os.path.join(os.path.dirname(p), unquote(u.path)) if u.path else p)
         if not os.path.isfile(ziel):
             FEHLER.append('%s: %s gibt es nicht' % (rel, r))
-        elif u.fragment and ziel in seiten and unquote(u.fragment) not in seiten[ziel].ids:
+        elif u.fragment and ziel in seiten and unquote(u.fragment) not in seiten[ziel].ids and '=' not in r.split('#')[1]:  # #z=… sind Einstellungen, keine Anker
             FEHLER.append('%s: Anker %s gibt es nicht' % (rel, r))
 
 # Bilder und Dateien, die in CSS/JS genannt werden

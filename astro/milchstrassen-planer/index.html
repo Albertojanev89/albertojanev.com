@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de-AT"><head><meta charset="utf-8">
+<!-- Automatisch erzeugt mit tools/build_extra.py – hier nicht bearbeiten. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.met.no https://api.brightsky.dev; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Milchstraßen-Planer: Passt die Nacht? · Alberto Janev</title>
+<meta name="description" content="Ort und Datum wählen und sofort sehen, ob das Zentrum der Milchstraße zu fotografieren ist: mit Animation, Wetter und Mondkalender. Kostenlos.">
+<meta name="author" content="Alberto Janev">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="canonical" href="https://albertojanev.com/astro/milchstrassen-planer/">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Alberto Janev">
+<meta property="og:locale" content="de_AT">
+<meta property="og:title" content="Milchstraßen-Planer: Passt die Nacht? · Alberto Janev">
+<meta property="og:description" content="Ort und Datum wählen und sofort sehen, ob das Zentrum der Milchstraße zu fotografieren ist: mit Animation, Wetter und Mondkalender. Kostenlos.">
+<meta property="og:url" content="https://albertojanev.com/astro/milchstrassen-planer/">
+<meta property="og:image" content="https://albertojanev.com/bilder/astro/p2-final.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Milchstraßen-Planer", "url": "https://albertojanev.com/astro/milchstrassen-planer/", "inLanguage": "de-AT", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Browser", "isAccessibleForFree": true, "author": {"@id": "https://albertojanev.com/#person"}}, {"@type": "Person", "@id": "https://albertojanev.com/#person", "name": "Alberto Janev", "url": "https://albertojanev.com/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://albertojanev.com/"}, {"@type": "ListItem", "position": 2, "name": "Astrofotografie", "item": "https://albertojanev.com/astro/"}, {"@type": "ListItem", "position": 3, "name": "Milchstraßen-Planer", "item": "https://albertojanev.com/astro/milchstrassen-planer/"}]}]}</script>
+<link rel="stylesheet" href="/css/artikel.css?v=ac46bfae">
+<link rel="stylesheet" href="/css/planer.css?v=482b3b01">
+<link rel="stylesheet" href="/css/astro.css?v=a81e1316">
+<script src="/js/sterne.js?v=a659cb95" defer></script>
+<script src="/js/planer.js?v=7bbec598" defer></script>
+</head><body class="as">
+<header class="top"><div class="w wide"><a href="/"><img src="/logo.png" width="184" height="240" alt="Alberto Janev"></a><nav aria-label="Menü"><a href="/">Start</a><a href="/bilder/">Bilder</a><a href="/principium/">Principium</a><a href="/astro/" aria-current="page">Astrofotografie</a><a href="/youtube/">YouTube</a></nav></div></header>
+<nav class="as-nav" aria-label="Astrofotografie"><a href="/astro/">Übersicht</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/milchstrassen-planer/" aria-current="page">Milchstraßen-Planer</a><a href="/astro/atlas/">Atlas</a><a href="/astro/objekte/">Objekte</a><a href="/astro/ereignisse/">Ereignisse</a><a href="/astro/rechner/">Rechner</a><a href="/astro/arten/">Alle Arten</a><a href="/astro/wissen/">Wissen</a><a href="/milchstrassen-kalender-2027/">Kalender 2027</a><a href="/astro/#labor">Astro-Labor</a></nav>
+<main>
+
+<div class="w pl pl-kopf">
+<h1>Milchstraßen-Planer</h1>
+<p class="lead">Wähle Ort und Datum. Du siehst sofort, ob die Nacht für die Milchstraße passt.</p>
+</div>
+<noscript><div class="w"><p>Der Planer braucht JavaScript. Ohne geht es mit dem <a href="/milchstrassen-kalender-2027/">Milchstraßen-Kalender 2027</a>.</p></div></noscript>
+<div class="w pl" id="planer" data-szene="/bilder/astro/milchstrasse-karte.jpg?v=312d5c3a|/bilder/astro/land-farbe.jpg?v=67a9cbe7|/bilder/astro/land-form.jpg?v=8b406c92|/bilder/astro/land-maske.png?v=83c3a1ec" data-orte="/js/orte.js?v=a67a5a2f" hidden>
+<h2 id="wahl">Wo und wann?</h2>
+<div class="pl-wahl">
+<div><label for="p-ort">Ort oder Koordinaten</label><div class="pl-z"><input id="p-ort" type="text" role="combobox" aria-expanded="false" aria-controls="p-liste" aria-autocomplete="list" autocomplete="off" spellcheck="false" value="Schärding"><button type="button" id="p-gps">Mein Standort</button><ul id="p-liste" role="listbox" aria-label="Gefundene Orte" hidden></ul></div></div>
+<div><label for="p-datum">Datum des Abends</label><div class="pl-z"><button type="button" id="p-vor" aria-label="Ein Tag zurück">‹</button><input id="p-datum" type="date" min="1950-01-01" max="2099-12-31"><button type="button" id="p-nach" aria-label="Ein Tag vor">›</button><button type="button" id="p-heute">Heute</button></div></div>
+</div>
+<p id="p-info" role="status"></p>
+<h2 id="himmel">Dein Himmel in dieser Nacht</h2>
+<div class="pl-buehne"><canvas id="p-himmel" aria-hidden="true"></canvas><canvas id="p-bild" role="img" aria-label="Vereinfachte Ansicht des Himmels: Lauf der Milchstraße, Mond und Himmelsrichtungen zur gewählten Uhrzeit"></canvas>
+<div class="pl-u" id="p-urteil" tabindex="-1" aria-live="polite"><p id="p-nacht"></p><p id="p-wort"></p><p id="p-beste" hidden></p><p id="p-grund"></p><button type="button" id="p-weiter" hidden></button></div></div>
+<div class="pl-leiste">
+<div class="pl-jetzt"><button type="button" id="p-play" aria-pressed="false" aria-label="Nacht abspielen"><svg class="pp" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5v17L21 12z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg></button><div><p id="p-uhr"></p><p id="p-lage"></p></div></div>
+<div class="pl-gitter"><div class="pl-namen" aria-hidden="true"><span></span><span>Uhrzeit</span><span>Ganz dunkel</span><span>Zentrum hoch genug</span><span>Mond ist weg</span><span id="b-wolken-n" hidden>Wetter gut</span><b>Alles passt</b></div>
+<div class="pl-bars"><div class="pl-spur"><input type="range" id="p-zeit" aria-label="Uhrzeit in der Nacht" min="0" max="287" step="1"></div><div id="p-stunden" aria-hidden="true"></div>
+<div class="pl-b" id="b-dunkel" data-n="Ganz dunkel"></div><div class="pl-b" id="b-gc" data-n="Zentrum hoch genug"></div><div class="pl-b" id="b-mond" data-n="Mond ist weg"></div><div class="pl-b" id="b-wolken" data-n="Wetter gut" hidden></div><div class="pl-b gross" id="b-gut" data-n="Alles passt"></div><i id="p-strich"></i></div></div>
+<div class="pl-ende"><span id="p-auf"></span><span id="p-unter"></span></div>
+</div>
+<p class="pl-hilfe">Spiel die Nacht ab oder zieh den Regler. Die gepunktete Linie zeigt den Weg des Zentrums, Gold ist die beste Zeit.</p>
+<p class="as-mehr"><a id="p-bogen" href="/astro/live/#z=bogen">Ganzen Milchstraßenbogen ansehen</a></p>
+<h2 id="check">Was passt, was stört?</h2>
+<p class="pl-hilfe">Für ein gutes Foto müssen alle vier Punkte stimmen.</p>
+<ul id="p-checks"></ul>
+<h2 id="wetter">Wetter, Luft und Sichtweite</h2>
+<div class="pl-w"><p id="w-text" role="status"></p>
+<button type="button" id="w-knopf">Wetter laden</button>
+<p class="sm" id="w-hinweis">Beim Laden gehen deine IP-Adresse und der gerundete Ort an MET Norway und Bright Sky. Mehr dazu im <a href="/datenschutz/">Datenschutz</a>.</p>
+<dl id="w-werte"></dl><div id="w-tage"></div>
+<p class="sm" id="w-stand" hidden>Vorhersage, keine Garantie. Schau kurz vor der Abfahrt noch einmal nach. Wetterdaten: <a href="https://api.met.no/" target="_blank" rel="noopener noreferrer">MET Norway</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Sichtweite: Deutscher Wetterdienst über <a href="https://brightsky.dev/" target="_blank" rel="noopener noreferrer">Bright Sky</a>. Werte gemittelt.</p></div>
+<div class="pl-mk"><h2 id="mond">Mondkalender</h2><div><button type="button" id="k-vor" aria-label="Voriger Monat">‹</button><span id="k-titel" aria-live="polite"></span><button type="button" id="k-nach" aria-label="Nächster Monat">›</button></div></div>
+<p class="pl-hilfe">Gold heißt: Die Milchstraße passt in dieser Nacht. Tippe auf einen Tag. Das Wetter ist hier nicht enthalten.</p>
+<div class="pl-wt" aria-hidden="true"><span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span><span>So</span></div>
+<div id="k-tage"></div>
+<p class="pl-leg"><span class="a">passt</span><span class="b">passt mit Abstrichen</span><span class="c">passt nicht</span></p>
+</div>
+<div class="w">
+<h2>Wann eine Nacht passt</h2>
+<p>Drei Dinge müssen gleichzeitig stimmen: Das Zentrum der Milchstraße steht mindestens 5° über dem Horizont, die Sonne mindestens 18° darunter, und der Mond ist nicht am Himmel. Hast du das Wetter geladen, zählt es beim großen Urteil mit: Ab 60 % Wolken, bei Nebel oder Niederschlag passt die Nacht nicht, ab 26 % Wolken oder bei Dunst nur mit Abstrichen.</p>
+<ul class="l">
+<li><strong>Passt:</strong> Das Zeitfenster dauert mindestens eine Stunde.</li>
+<li><strong>Passt mit Abstrichen:</strong> Das Zeitfenster ist kürzer, aber mindestens 20 Minuten lang. Oder es scheint nur eine schmale Mondsichel, bis 25 % beleuchtet.</li>
+<li><strong>Passt nicht:</strong> Zu hell, zu tief oder zu kurz. Der Planer nennt dir den Grund.</li>
+</ul>
+<h2>Warum die Höhe so wichtig ist</h2>
+<p>Je tiefer das Zentrum steht, desto länger ist der Weg des Lichts durch die Luft. Bei 12° ist er fast fünfmal so lang wie senkrecht nach oben. Darum wirkt die Milchstraße über dem Horizont schwächer und wärmer, auch in der Animation. Nimm sie möglichst dann auf, wenn sie am höchsten steht.</p>
+<h2>Was der Planer nicht weiß</h2>
+<p>Berge, Bäume und das Licht der Städte kennt er nicht. Such dir einen dunklen Platz mit freier Sicht zum Zentrum. In Österreich heißt das: nach Süden.</p>
+<h2>Weiter planen</h2>
+<p class="as-mehr"><a href="/milchstrassen-kalender-2027/">Kalender 2027</a><a href="/astro/atlas/">Milchstraßen-Atlas</a><a href="/principium/">Buch Principium</a></p>
+<p class="sm">Der Himmel wird in deinem Browser berechnet, in Schritten von 5 Minuten. Uhrzeiten gelten für den gewählten Ort. Die Milchstraße in der Animation stammt aus meinen eigenen Aufnahmen und liegt an der richtigen Stelle zwischen den Sternen. Teile, die in Österreich nicht aufgehen, sind ergänzt. So hell wie auf dem Foto siehst du sie mit freiem Auge nicht. Sterne: Hipparcos-Katalog (ESA). Ortsdaten: <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, gekürzt.</p>
+</div>
+</main>
+<footer class="foot"><div class="w wide"><span>© 2026 Alberto Janev</span><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a><a href="/#kontakt">Kontakt</a></div></footer>
+</body></html>

@@ -66,6 +66,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 .hm-lk{margin:22px 0 0}.hm-javm .hm-lk{margin:22px auto 0;text-align:center}
 </style>
 <link rel="stylesheet" href="/css/vergleich.css?v=8488ba7b">
+<link rel="stylesheet" href="/css/astro.css?v=8488ba7b">
 <link rel="stylesheet" href="/css/home.css?v=88b08b42">
 <link rel="stylesheet" href="/css/geschenk.css?v=45a6bb94">
 <link rel="stylesheet" href="/css/kurse.css?v=54c9249c">
@@ -135,9 +136,20 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <li><details><summary>Lernen</summary><ul>
         <li><a href="/quiz/">Quiz</a></li>
         <li><a href="/belichtungsdreieck/">Belichtung</a></li>
-        <li><a href="/astro/">Astrofotografie</a></li>
-        <li><a href="/milchstrassen-kalender-2027/">Milchstraße 2027</a></li>
         <li><a href="/smartphone-vs-kamera/">Smartphone vs. Kamera</a></li>
+      </ul></details></li>
+      <li><details><summary>Astrofotografie</summary><ul>
+        <li><a href="/astro/">Übersicht</a></li>
+        <li><a href="/astro/live/">Live-Himmel</a></li>
+        <li><a href="/astro/milchstrassen-planer/">Milchstraßen-Planer</a></li>
+        <li><a href="/astro/atlas/">Milchstraßen-Atlas</a></li>
+        <li><a href="/astro/objekte/">Deep-Sky-Objekte</a></li>
+        <li><a href="/astro/ereignisse/">Himmelsereignisse</a></li>
+        <li><a href="/astro/rechner/">Rechner</a></li>
+        <li><a href="/astro/arten/">Alle Arten</a></li>
+        <li><a href="/astro/wissen/">Milchstraße verstehen</a></li>
+        <li><a href="/milchstrassen-kalender-2027/">Milchstraße 2027</a></li>
+        <li><a href="/astro/#labor">Astro-Labor</a></li>
       </ul></details></li>
       <li><details><summary>Principium &amp; Produkte</summary><ul>
         <li><a href="/principium/">Principium</a></li>
@@ -1111,7 +1123,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
         </div>
       </div>
       <p class="hm-javm-note">Nach Principium, Seite 95. Die Uhrzeiten gelten für Schärding, die Zeit für Ende Januar ist neu berechnet.</p>
-      <p class="hm-lk"><a class="btn-s" href="/milchstrassen-kalender-2027/">Milchstraßen-Kalender 2027</a></p>
+      <p class="hm-lk"><a class="btn-s" href="/astro/milchstrassen-planer/">Milchstraßen-Planer</a> <a class="btn-s" href="/milchstrassen-kalender-2027/">Milchstraßen-Kalender 2027</a></p>
     </div>
   </div>
 
@@ -1784,26 +1796,38 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
   <div style="height:90px"></div>
 </section>
 
-<section class="page astro" id="astro" data-page="astro" data-slug="astro" data-title="Astrofotografie: Vom Photon zum Pixel · Alberto Janev" hidden>
-  <div class="ax-hero">
-    <canvas id="astroSky" aria-hidden="true"></canvas>
-    <div class="ax-vig" aria-hidden="true"></div>
-    <div class="ax-hud ax-hud-l" aria-hidden="true"><span>Signal</span><b id="axSig">empfangen</b></div>
-    <div class="ax-hud ax-hud-r" aria-hidden="true"><span>Ereignishorizont</span><b>stabil</b></div>
-    <div class="ax-copy">
-      <p class="ax-k"><i></i>Mission in Vorbereitung</p>
-      <h2 class="ax-t" id="axTitle" data-h1>Astrofotografie</h2>
-      <p class="ax-sub">Vom Photon zum Pixel. Was wirklich passiert, wenn du die Sterne fotografierst.</p>
-      <div class="ax-soon"><span>Astro-Labor geöffnet</span><div class="ax-bar"><i></i></div></div>
+<section class="page astro" id="astro" data-page="astro" data-slug="astro" data-title="Intergalaktisches Observatorium für Astrofotografen · Alberto Janev" hidden>
+  <div class="as-hero">
+    <div class="hv" id="asKarte" data-karte="/bilder/astro/himmelskarte.jpg"></div>
+    <div class="as-copy">
+      <h2 class="as-t" id="axTitle" data-h1>Intergalaktisches Observatorium <span>für Astrofotografen</span></h2>
+      <p class="as-sub">Echte Daten zu Milchstraße, Sternen, Planeten und Nebeln. Für jeden Ort der Welt und für jede Art der Astrofotografie.</p>
+      <div class="as-btns"><a class="btn" href="/astro/live/">Live-Himmel öffnen</a><a class="btn ghost" href="/astro/milchstrassen-planer/">Nacht planen</a><a class="btn ghost" href="/astro/atlas/">Atlas öffnen</a></div>
     </div>
-    <a class="ax-down" href="/astro/" aria-label="Nach unten scrollen" id="axDown"><i></i></a>
+  </div>
+  <dl class="as-werte" aria-label="Live-Werte für Schärding"><div><dt>Ortszeit</dt><dd id="hT">–</dd></div><div><dt>Weltzeit UTC</dt><dd id="hU">–</dd></div><div><dt>Sternzeit</dt><dd id="hS">–</dd></div><div><dt>Sonne</dt><dd id="hA">–</dd></div><div><dt>Mond</dt><dd id="hM">–</dd></div><div><dt>Zentrum der Milchstraße</dt><dd id="hG">–</dd></div></dl>
+  <div class="as-tm" id="asTm" hidden><div><p id="tmN">Nächste Nacht mit mindestens 1 Stunde Milchstraße in Schärding</p><p id="tmJ" hidden>Jetzt läuft eine passende Nacht in Schärding.</p><div role="timer" id="tmR"><span><b id="tmT"></b><small>Tage</small></span><span><b id="tmS"></b><small>Std.</small></span><span><b id="tmM"></b><small>Min.</small></span><span><b id="tmX"></b><small>Sek.</small></span></div></div></div>
+  <nav class="as-nav" aria-label="Astrofotografie"><a href="/astro/" aria-current="page">Übersicht</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/milchstrassen-planer/">Milchstraßen-Planer</a><a href="/astro/atlas/">Atlas</a><a href="/astro/objekte/">Objekte</a><a href="/astro/ereignisse/">Ereignisse</a><a href="/astro/rechner/">Rechner</a><a href="/astro/arten/">Alle Arten</a><a href="/astro/wissen/">Wissen</a><a href="/milchstrassen-kalender-2027/">Kalender 2027</a><a href="#labor">Astro-Labor</a></nav>
+
+  <div class="as-plan wrap">
+    <h3 class="as-h">Planen und nachschlagen</h3>
+    <p class="as-p">Alles, was du vor einer Nacht draußen wissen willst.</p>
+    <div class="as-mods">
+      <div class="as-mod"><a class="as-auge" href="/astro/live/" tabindex="-1" aria-hidden="true"><img src="/bilder/astro/m-live.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></a><h4>Live-Himmel</h4><p>Alle Werte für deinen Ort im Sekundentakt: Sonne, Mond, Planeten, Milchstraße und Wetter.</p><a class="btn" href="/astro/live/">Live-Himmel öffnen</a></div>
+      <div class="as-mod"><a class="as-auge" href="/astro/milchstrassen-planer/" tabindex="-1" aria-hidden="true"><img src="/bilder/astro/m-planer.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></a><h4>Milchstraßen-Planer</h4><p>Ort und Datum wählen. Der Planer zeigt dir, ob Himmel, Mond und Wetter passen.</p><a class="btn" href="/astro/milchstrassen-planer/">Planer starten</a></div>
+      <div class="as-mod"><a class="as-auge" href="/astro/atlas/" tabindex="-1" aria-hidden="true"><img src="/bilder/astro/m-atlas.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></a><h4>Milchstraßen-Atlas</h4><p>Sommer- und Winterseite mit allen Sternbildern und 335 Zielen für deine Kamera.</p><a class="btn" href="/astro/atlas/">Atlas öffnen</a></div>
+      <div class="as-mod"><a class="as-auge" href="/astro/objekte/" tabindex="-1" aria-hidden="true"><img src="/bilder/astro/m-objekte.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></a><h4>Deep-Sky-Objekte</h4><p>Nebel, Sternhaufen und Galaxien, die heute Nacht über deinem Ort hoch stehen.</p><a class="btn" href="/astro/objekte/">Objekte suchen</a></div>
+      <div class="as-mod"><a class="as-auge" href="/astro/ereignisse/" tabindex="-1" aria-hidden="true"><img src="/bilder/astro/m-ereignisse.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></a><h4>Himmelsereignisse</h4><p>Finsternisse, Sternschnuppen und Planeten bis 2035.</p><a class="btn" href="/astro/ereignisse/">Ereignisse ansehen</a></div>
+      <div class="as-mod"><a class="as-auge" href="/milchstrassen-kalender-2027/" tabindex="-1" aria-hidden="true"><img src="/bilder/astro/m-kalender.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></a><h4>Kalender 2027</h4><p>Alle guten Nächte für Österreich auf einen Blick.</p><a class="btn" href="/milchstrassen-kalender-2027/">Kalender öffnen</a></div>
+      <div class="as-mod"><a class="as-auge" href="/astro/rechner/" tabindex="-1" aria-hidden="true"><img src="/bilder/astro/m-rechner.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></a><h4>Rechner</h4><p>Bildfeld, Belichtung, Sternspuren, Zeitraffer, Stacking und Teleskop.</p><a class="btn" href="/astro/rechner/">Rechner öffnen</a></div>
+      <div class="as-mod"><a class="as-auge" href="/astro/arten/" tabindex="-1" aria-hidden="true"><img src="/bilder/astro/m-arten.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></a><h4>Alle Arten</h4><p>Zehn Arten der Astrofotografie mit Ausrüstung und Startwerten.</p><a class="btn" href="/astro/arten/">Arten ansehen</a></div>
+    </div>
   </div>
 
   <div class="lab" id="axLab">
-    <div class="wrap ax-tiles-w"><p class="ax-k c"><i></i>Astro-Labor</p><h3 class="ax-h">Wähle ein Thema</h3><div class="ax-tiles" role="group" aria-label="Themen"><button type="button" class="ax-tile" data-p="stack" aria-expanded="false" aria-controls="axp-stack"><img src="/bilder/astro/p2-stack.jpg" alt="" loading="lazy" decoding="async"><span class="nr">01</span><b>Stacking</b><small>Vom Einzelbild zum Stack: echte Aufnahmen im Vergleich</small><i class="pl" aria-hidden="true"></i></button><button type="button" class="ax-tile" data-p="lum" aria-expanded="false" aria-controls="axp-lum"><img src="/bilder/astro/altaussee-luminar.jpg" alt="" loading="lazy" decoding="async"><span class="nr">02</span><b>Bearbeitung in Luminar</b><small>Meine komplette Bearbeitung im Zeitraffer</small><i class="pl" aria-hidden="true"></i></button><button type="button" class="ax-tile" data-p="sig" aria-expanded="false" aria-controls="axp-sig"><img src="/bilder/astro/p2-final.jpg" alt="" loading="lazy" decoding="async"><span class="nr">03</span><b>Signal und Rauschen</b><small>Warum mehr Bilder ein klareres Foto ergeben</small><i class="pl" aria-hidden="true"></i></button><button type="button" class="ax-tile" data-p="pho" aria-expanded="false" aria-controls="axp-pho"><span class="spec" aria-hidden="true"></span><span class="nr">04</span><b>Photonen und Wellenlängen</b><small>Licht als Welle und Teilchen, zum Ausprobieren</small><i class="pl" aria-hidden="true"></i></button><button type="button" class="ax-tile" data-p="cine" aria-expanded="false" aria-controls="axp-cine"><img src="/bilder/astro/pano-nachher.jpg" alt="" loading="lazy" decoding="async"><span class="nr">05</span><b>Astro-Kino</b><small>Drei Projekte als Präsentation</small><i class="pl" aria-hidden="true"></i></button></div></div>
+    <div class="wrap ax-tiles-w" id="labor"><h3 class="as-h">Technik verstehen</h3><p class="as-p">Fünf Themen zum Ausprobieren. Tippe auf eines, um es zu öffnen.</p><div class="ax-tiles" role="group" aria-label="Themen"><button type="button" class="ax-tile" data-p="stack" aria-expanded="false" aria-controls="axp-stack"><span class="as-auge"><img src="/bilder/astro/p2-stack.jpg" alt="" loading="lazy" decoding="async"></span><span class="nr">01</span><b>Stacking</b><small>Vom Einzelbild zum Stack: echte Aufnahmen im Vergleich</small><i class="pl" aria-hidden="true"></i></button><button type="button" class="ax-tile" data-p="lum" aria-expanded="false" aria-controls="axp-lum"><span class="as-auge"><img src="/bilder/astro/altaussee-luminar.jpg" alt="" loading="lazy" decoding="async"></span><span class="nr">02</span><b>Bearbeitung in Luminar</b><small>Meine komplette Bearbeitung im Zeitraffer</small><i class="pl" aria-hidden="true"></i></button><button type="button" class="ax-tile" data-p="sig" aria-expanded="false" aria-controls="axp-sig"><span class="as-auge"><img src="/bilder/astro/p2-final.jpg" alt="" loading="lazy" decoding="async"></span><span class="nr">03</span><b>Signal und Rauschen</b><small>Warum mehr Bilder ein klareres Foto ergeben</small><i class="pl" aria-hidden="true"></i></button><button type="button" class="ax-tile" data-p="pho" aria-expanded="false" aria-controls="axp-pho"><span class="as-auge"><span class="spec" aria-hidden="true"></span></span><span class="nr">04</span><b>Photonen und Wellenlängen</b><small>Licht als Welle und Teilchen, zum Ausprobieren</small><i class="pl" aria-hidden="true"></i></button><button type="button" class="ax-tile" data-p="cine" aria-expanded="false" aria-controls="axp-cine"><span class="as-auge"><img src="/bilder/astro/pano-nachher.jpg" alt="" loading="lazy" decoding="async"></span><span class="nr">05</span><b>Astro-Kino</b><small>Drei Projekte als Präsentation</small><i class="pl" aria-hidden="true"></i></button></div></div>
 <section class="ax-panel" id="axp-stack" hidden><button type="button" class="ax-close" aria-label="Schließen">Schließen ✕</button>
 <div class="wrap">
-      <p class="ax-k c"><i></i>Astro-Labor</p>
       <h3 class="ax-h">Stacking: vom Rauschen zur Klarheit</h3>
       <p class="lab-sub">Ein einzelnes Nachtfoto rauscht. Deshalb mache ich viele gleiche Aufnahmen hintereinander und lege sie mit dem Programm Starry Sky Stacker übereinander. Die Sterne bleiben, das Rauschen verschwindet. Das gestackte Bild bearbeite ich anschließend in Luminar. Tippe auf einen Schritt und sieh selbst.</p>
       <div class="lab-tog st-tog" role="group" aria-label="Projekt"><button type="button" data-set="0" aria-pressed="true">Milchstraße · 15 Aufnahmen</button><button type="button" data-set="1" aria-pressed="false">Bergsee · 8 Aufnahmen</button></div>
@@ -1830,7 +1854,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
     </section>
 <section class="ax-panel" id="axp-lum" hidden><button type="button" class="ax-close" aria-label="Schließen">Schließen ✕</button>
 <div class="wrap">
-      <p class="ax-k c lab-gap"><i></i>Bearbeitung in Luminar</p>
       <h3 class="ax-h">Ein Einzelbild wird zum Kunstwerk</h3>
       <p class="lab-sub">Nicht jedes Astrofoto braucht einen Stack. Hier siehst du meine komplette Bearbeitung eines einzelnen Fotos aus Altaussee in Luminar, im Zeitraffer: Himmel, Atmosphäre, Farben und Licht, Schritt für Schritt.</p>
       <div class="lm-wrap">
@@ -1847,7 +1870,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
     </section>
 <section class="ax-panel" id="axp-sig" hidden><button type="button" class="ax-close" aria-label="Schließen">Schließen ✕</button>
 <div class="wrap">
-      <p class="ax-k c lab-gap"><i></i>Signal und Rauschen</p>
       <h3 class="ax-h">Warum sich das Signal addiert</h3>
       <p class="lab-sub">Ein Stern sendet sein Licht in jeder Aufnahme an genau dieselbe Stelle. Das Rauschen dagegen ist Zufall und landet jedes Mal woanders. Legst du die Bilder übereinander, summiert sich das Signal Bild für Bild, das Rauschen aber nur langsam. Was echt ist, wird stärker. Was Zufall ist, mittelt sich weg.</p>
     </div>
@@ -1871,7 +1893,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
     </section>
 <section class="ax-panel" id="axp-pho" hidden><button type="button" class="ax-close" aria-label="Schließen">Schließen ✕</button>
 <div class="wrap">
-      <p class="ax-k c lab-gap"><i></i>Photonen</p>
       <h3 class="ax-h">Licht ist Welle und Teilchen</h3>
       <p class="lab-sub">Licht reist als Welle durchs All und kommt als einzelne Teilchen an, den Photonen. Die Wellenlänge bestimmt die Farbe und die Energie: kurze Wellen sind blau und energiereich, lange Wellen sind rot und schwächer. Dreh am Spektrum und sieh selbst.</p>
     </div>
@@ -1889,14 +1910,13 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
         <div><b>Wasserstoff-alpha · 656 nm</b><p>Das tiefe Rot der Gasnebel in der Milchstraße. Normale Kameras haben einen Filter vor dem Sensor, der einen Großteil davon schluckt. Astro-Kameras werden dafür umgebaut.</p></div>
         <div><b>Sauerstoff · 501 nm</b><p>Das Türkis in Planetarischen Nebeln. Leuchtender Sauerstoff, Tausende Lichtjahre entfernt.</p></div>
         <div><b>Der Sensor zählt Photonen</b><p>Jedes Pixel ist ein winziger Eimer. Trifft ein Photon, entsteht ein Elektron. Farbfilter in Rot, Grün und Blau machen daraus ein Farbbild.</p></div>
-        <div><b>Uralte Ankunft</b><p>Das Licht aus dem Zentrum der Milchstraße war rund 26.000 Jahre unterwegs. Deine Kamera fängt es in acht Sekunden ein.</p></div>
+        <div><b>Uralte Ankunft</b><p>Das Zentrum der Milchstraße ist rund 26.000 Lichtjahre entfernt. Sein sichtbares Licht verschluckt der Staub dazwischen. Auf deinem Foto leuchten die Sterne davor, und auch ihr Licht war oft tausende Jahre unterwegs.</p></div>
       </div>
     </div>
 
     </section>
 <section class="ax-panel" id="axp-cine" hidden><button type="button" class="ax-close" aria-label="Schließen">Schließen ✕</button>
 <div class="wrap">
-      <p class="ax-k c lab-gap"><i></i>Astro-Kino</p>
       <h3 class="ax-h">Vom Einzelbild zum Meisterwerk</h3>
       <p class="lab-sub">Drei echte Projekte, Schritt für Schritt: von der ersten Aufnahme über das Stacking mit Starry Sky Stacker bis zur fertigen Bearbeitung in Luminar.</p>
     </div>
@@ -1924,16 +1944,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 
   <div class="ax-body" id="axBody">
     <div class="wrap">
-      <p class="ax-k c"><i></i>Was dich erwartet</p>
-      <h3 class="ax-h">Eine Reise vom Stern bis zu deinem Foto</h3>
-      <div class="ax-cards">
-        <div class="ax-card"><span class="n">01</span><h4>Was bei einem Astrofoto passiert</h4><p>Warum der Nachthimmel auf dem Foto heller ist als mit dem Auge, und was dabei in der Kamera geschieht.</p></div>
-        <div class="ax-card"><span class="n">02</span><h4>Vom Photon zum Pixel</h4><p>Die Physik dahinter, mit Animationen: Licht als Welle und Teilchen, und wie der Sensor daraus ein Bild macht.</p></div>
-        <div class="ax-card"><span class="n">03</span><h4>Belichten bei Nacht</h4><p>Blende, Zeit und ISO unter dem Sternenhimmel, und warum Sterne zu Strichen werden.</p></div>
-        <div class="ax-card"><span class="n">04</span><h4>Ausrüstung und Planung</h4><p>Was du wirklich brauchst, wie du einen dunklen Ort findest und wann die Milchstraße am besten steht.</p></div>
-      </div>
       <blockquote class="ax-q">„Viele der Lichtteilchen auf einem Foto der Milchstraße waren tausende Jahre unterwegs, bevor sie in deiner Kamera angekommen sind.“</blockquote>
-      <div class="ax-cta"><a class="btn" href="/milchstrassen-kalender-2027/">Milchstraßen-Kalender 2027</a><a class="btn" href="/youtube/">Bis dahin auf YouTube</a><a class="btn ghost" href="/belichtungsdreieck/">Belichtungsdreieck ansehen</a></div>
+      <p class="as-mehr"><a href="/belichtungsdreieck/">Belichtungsdreieck</a><a href="/youtube/">Videos auf YouTube</a><a href="/principium/">Principium</a></p>
     </div>
   </div>
 </section>
@@ -2030,6 +2042,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <p><strong>Übermittlung in die USA:</strong> GitHub verarbeitet die Daten auch in den USA. Die Übermittlung stützt sich auf Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO). Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>
       <h3>4. Cookies und Speicherung auf deinem Gerät</h3>
       <p>Diese Webseite setzt keine Cookies und speichert auch sonst nichts auf deinem Gerät (zum Beispiel keinen Local Storage). Weil nichts gespeichert oder ausgelesen wird, ist nach § 165 Abs. 3 TKG 2021 keine Einwilligung nötig und es gibt kein Cookie-Banner.</p>
+      <p>Im Milchstraßen-Planer kannst du freiwillig deinen Standort verwenden. Erst wenn du auf „Mein Standort“ tippst, fragt dein Browser nach deiner Erlaubnis. Der Himmel wird nur in deinem Browser berechnet. Ich bekomme deinen Standort nicht, und auf dieser Webseite wird er nicht gespeichert.</p>
+      <p>Wolken, Luft und Sichtweite laden der Milchstraßen-Planer und der Live-Himmel erst, wenn du auf „Wetter laden“ oder „Wetter einschalten“ tippst. Dann ruft dein Browser die Vorhersage direkt bei zwei Diensten ab: beim Norwegischen Wetterdienst (MET Norway, api.met.no) und bei Bright Sky (api.brightsky.dev, Daten des Deutschen Wetterdienstes). Dabei gehen deine IP-Adresse und die auf zwei Nachkommastellen (rund 1 km) gerundeten Koordinaten des gewählten Orts an diese Dienste. Der Norwegische Wetterdienst speichert laut seinen Nutzungsbedingungen beides in seinen Protokollen. Wechselst du danach Ort oder Datum, wird das Wetter ohne neue Frage geladen, bis du die Seite verlässt. Der Live-Himmel ruft es außerdem alle 15 Minuten neu ab. Rechtsgrundlage ist deine Einwilligung durch den Tipp (Art. 6 Abs. 1 lit. a DSGVO).</p>
       <h3>5. Kontakt per E-Mail oder Instagram</h3>
       <p>Wenn du mir eine E-Mail oder eine Nachricht über Instagram schickst, verarbeite ich deine Angaben (zum Beispiel Name, E-Mail-Adresse oder Profilname und den Inhalt deiner Nachricht), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um ein Angebot oder einen Auftrag geht, sonst mein berechtigtes Interesse an der Beantwortung (Art. 6 Abs. 1 lit. f DSGVO).</p>
       <p>Für E-Mails nutze ich Gmail von Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Nachrichten über Instagram verarbeitet zusätzlich Meta Platforms Ireland Limited, Merrion Road, Dublin 4, Irland, nach der eigenen Datenschutzerklärung. Dabei können Daten auch in die USA übermittelt werden.</p>
@@ -2462,6 +2476,9 @@ footer .legalnote{flex-basis:100%;margin:0;max-width:none;font-size:.74rem;color
 <script src="/js/app.js?v=e0151c99"></script>
 <button type="button" class="snd-hint" id="sndHint" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><span>Ton aktivieren</span></button>
 <script src="/js/vergleich.js?v=291381e2"></script>
+<script src="/js/katalog.js?v=0"></script>
+<script src="/js/himmel.js?v=0"></script>
+<script src="/js/astro.js?v=291381e2"></script>
 <script src="/js/home.js?v=841edddd"></script>
 <script src="/js/geschenk.js?v=7853b630"></script>
 <script src="/js/grafik.js?v=56748f0c"></script>

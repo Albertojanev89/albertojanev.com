@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Erzeugt die eigenständigen Seiten /principium/, /en/principium/ und /milchstrassen-kalender-2027/.
+"""Erzeugt die eigenständigen Seiten /principium/, /en/principium/, /milchstrassen-kalender-2027/
+und /astro/milchstrassen-planer/ (Rechnung: js/planer.js, Orte: tools/orte_bauen.py).
 
 Aufruf:  python3 tools/build_extra.py  und danach  python3 tools/build_pages.py  (Sitemap)
 Kalenderdaten: tools/milchstrasse-2027.json (aus tools/milchstrassen_kalender.py)
@@ -10,28 +11,34 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://albertojanev.com'
 APPLE = 'https://books.apple.com/at/book/principium/id6777663924'
 SKY = 'https://marketplace.skylum.com/classes/principium-bundle'
-V = hashlib.sha1(open(os.path.join(ROOT, 'css/artikel.css'), 'rb').read()).hexdigest()[:8]
+VER = lambda f: hashlib.sha1(open(os.path.join(ROOT, f), 'rb').read()).hexdigest()[:8]
+V = VER('css/artikel.css')
 E = lambda s: html.escape(s, quote=True)
+ASNAV = (('/astro/', 'Übersicht'), ('/astro/live/', 'Live-Himmel'), ('/astro/milchstrassen-planer/', 'Milchstraßen-Planer'), ('/astro/atlas/', 'Atlas'), ('/astro/objekte/', 'Objekte'), ('/astro/ereignisse/', 'Ereignisse'), ('/astro/rechner/', 'Rechner'), ('/astro/arten/', 'Alle Arten'), ('/astro/wissen/', 'Wissen'), ('/milchstrassen-kalender-2027/', 'Kalender 2027'), ('/astro/#labor', 'Astro-Labor'))
 PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Alberto Janev", "url": SITE + "/"}
 
 
-def page(path, lang, title, desc, body, graph, img, alts=(), cur=''):
+def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js='', netz='', astro=''):
     de = lang == 'de'
-    nav = ([('/', 'Start'), ('/bilder/', 'Bilder'), ('/principium/', 'Principium'), ('/astro/', 'Astrofotografie'), ('/milchstrassen-kalender-2027/', 'Milchstraße 2027'), ('/youtube/', 'YouTube')] if de else
+    nav = ([('/', 'Start'), ('/bilder/', 'Bilder'), ('/principium/', 'Principium'), ('/astro/', 'Astrofotografie'), ('/youtube/', 'YouTube')] if de else
            [('/?lang=en', 'Home'), ('/bilder/?lang=en', 'Photos'), ('/en/principium/', 'Principium'), ('/astro/?lang=en', 'Astrophotography'), ('/youtube/?lang=en', 'YouTube'), ('/principium/', 'Deutsch')])
     foot = ([('/datenschutz/', 'Datenschutz'), ('/impressum/', 'Impressum'), ('/#kontakt', 'Kontakt')] if de else
             [('/datenschutz/?lang=en', 'Privacy'), ('/impressum/?lang=en', 'Legal notice'), ('/?lang=en#kontakt', 'Contact')])
     u = SITE + path
+    zus = ''.join(f'<link rel="stylesheet" href="/{x}?v={VER(x)}">\n' for x in css.split()) + ''.join(f'<script src="/{x}?v={VER(x)}" defer></script>\n' for x in js.split())
     a = ''.join('<link rel="alternate" hreflang="%s" href="%s">\n' % (l, SITE + p) for l, p in alts)
-    n = ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path else '', t) for h, t in nav)
+    n = ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (astro and h == '/astro/') else '', t) for h, t in nav)
     if de and alts:
         n += '<a href="/en/principium/" lang="en">English</a>'
-    crumb = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start" if de else "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": cur, "item": u}]}
+    unter = ''
+    if astro:
+        unter = '<nav class="as-nav" aria-label="Astrofotografie">' + ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path else '', t) for h, t in ASNAV) + '</nav>\n'
+    crumb = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start" if de else "Home", "item": SITE + "/"}, *([{"@type": "ListItem", "position": 2, "name": "Astrofotografie", "item": SITE + "/astro/"}] if astro else []), {"@type": "ListItem", "position": 3 if astro else 2, "name": cur, "item": u}]}
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph + [PERSON, crumb]}, ensure_ascii=False).replace('</', '<\\/')
     out = f'''<!DOCTYPE html>
 <html lang="{'de-AT' if de else 'en'}"><head><meta charset="utf-8">
 <!-- Automatisch erzeugt mit tools/build_extra.py – hier nicht bearbeiten. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self';{' connect-src ' + netz + ';' if netz else ''} base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title>
@@ -51,9 +58,9 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur=''):
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{ld}</script>
 <link rel="stylesheet" href="/css/artikel.css?v={V}">
-</head><body>
+{zus}</head><body{' class="as"' if astro else ''}>
 <header class="top"><div class="w wide"><a href="{nav[0][0]}"><img src="/logo.png" width="184" height="240" alt="Alberto Janev"></a><nav aria-label="{'Menü' if de else 'Menu'}">{n}</nav></div></header>
-<main>
+{unter}<main>
 {body}
 </main>
 <footer class="foot"><div class="w wide"><span>© {date.today().year} Alberto Janev</span>{''.join('<a href="%s">%s</a>' % x for x in foot)}</div></footer>
@@ -166,11 +173,13 @@ page('/milchstrassen-kalender-2027/', 'de', 'Milchstraßen-Kalender 2027 für Ö
 <p class="k">Astrofotografie planen</p>
 <h1>Milchstraßen-Kalender 2027 für Österreich</h1>
 <p class="lead">Das helle Zentrum der Milchstraße lässt sich 2027 in Österreich von März bis September fotografieren. Die längsten dunklen Zeitfenster haben die Nächte {bt[0]}, {bt[1]} und {bt[2]}.</p>
+<p><a class="b1" href="/astro/milchstrassen-planer/">Eigenen Ort prüfen</a></p>
 </div><div class="w wide">
 <div class="tbl"><table class="cal"><caption>Die beste Nacht rund um jeden Neumond, berechnet für Schärding. Ortszeit, Sommerzeit berücksichtigt. Gold: die drei längsten Zeitfenster.</caption>
 <thead><tr><th scope="col">Nacht 2027</th><th scope="col">Neumond</th><th scope="col">Uhrzeit</th><th scope="col">Richtung</th><th scope="col">Höhe</th><th scope="col">Gute Abende</th></tr></thead><tbody>
 {tr}</tbody></table></div>
 </div><div class="w">
+<p>Mitte März und Ende September ist das Zeitfenster kürzer als eine Stunde. Der Planer nennt das „Passt mit Abstrichen“.</p>
 <p class="sm">„Gute Abende“ nennt das Datum des Abends. Liegt die Uhrzeit nach Mitternacht, fotografierst du also am nächsten Kalendertag. Im Jänner, Februar, Oktober, November und Dezember gibt es kein dunkles Zeitfenster, in dem das Zentrum hoch genug steht.</p>
 <h2>So liest du die Tabelle</h2>
 <p>Ein Zeitfenster zählt nur, wenn drei Dinge gleichzeitig stimmen: Das Zentrum der Milchstraße steht mindestens 5° über dem Horizont, die Sonne mindestens 18° darunter, und der Mond ist nicht am Himmel. Bewölkung, Berge und Lichtverschmutzung kann keine Tabelle vorhersagen.</p>
@@ -191,8 +200,192 @@ page('/milchstrassen-kalender-2027/', 'de', 'Milchstraßen-Kalender 2027 für Ö
 <li>Schau am selben Tag auf Wolken und Hochnebel.</li>
 <li>Richte den Bildausschnitt noch in der Dämmerung ein.</li>
 </ul>
+<h2>Andere Orte und Tage</h2>
+<p>Der Planer rechnet dir jede Nacht für jeden Ort aus, mit Wetter, Mondkalender und Animation.</p>
+<p class="as-mehr"><a href="/astro/milchstrassen-planer/">Planer starten</a></p>
 <h2>Weiter üben</h2>
-<p>Im <a href="/astro/">Astro-Labor</a> siehst du, warum mehrere Aufnahmen weniger rauschen als eine. Das <a href="/belichtungsdreieck/">Belichtungsdreieck</a> erklärt Blende, Zeit und ISO. Ausführlich steht die Planung in meinem Buch <a href="/principium/">Principium</a>.</p>
+<p>Im Astro-Labor siehst du, warum mehrere Aufnahmen weniger rauschen als eine. Blende, Zeit und ISO erklärt das Belichtungsdreieck. Ausführlich steht die Planung in meinem Buch.</p>
+<p class="as-mehr"><a href="/astro/#labor">Astro-Labor</a><a href="/belichtungsdreieck/">Belichtungsdreieck</a><a href="/principium/">Buch Principium</a></p>
 <h2>Wie der Kalender berechnet ist</h2>
 <p class="sm">Berechnet mit der offenen Astronomie-Bibliothek Astropy in Schritten von 5 Minuten für Schärding (48,46° N, 13,43° O). Gezeigt wird je Neumond die Nacht mit langem Zeitfenster, die dem Neumond am nächsten liegt. „Gute Abende“ erreichen mindestens 80 % des längsten Zeitfensters. Stand: Dezember 2026.</p>
-</div>''', [{"@type": "Article", "headline": "Milchstraßen-Kalender 2027 für Österreich", "inLanguage": "de-AT", "author": {"@id": SITE + "/#person"}, "datePublished": "2026-12-26", "image": SITE + "/bilder/astro/p2-final.jpg", "mainEntityOfPage": SITE + "/milchstrassen-kalender-2027/"}], '/bilder/astro/p2-final.jpg', (), 'Milchstraßen-Kalender 2027')
+</div>''', [{"@type": "Article", "headline": "Milchstraßen-Kalender 2027 für Österreich", "inLanguage": "de-AT", "author": {"@id": SITE + "/#person"}, "datePublished": "2026-12-26", "image": SITE + "/bilder/astro/p2-final.jpg", "mainEntityOfPage": SITE + "/milchstrassen-kalender-2027/"}], '/bilder/astro/p2-final.jpg', (), 'Milchstraßen-Kalender 2027', 'css/astro.css', 'js/leiste.js', astro='kalender')
+
+# ------------------------------------------------------------------ Planer
+page('/astro/milchstrassen-planer/', 'de', 'Milchstraßen-Planer: Passt die Nacht? · Alberto Janev', 'Ort und Datum wählen und sofort sehen, ob das Zentrum der Milchstraße zu fotografieren ist: mit Animation, Wetter und Mondkalender. Kostenlos.', f'''
+<div class="w pl pl-kopf">
+<h1>Milchstraßen-Planer</h1>
+<p class="lead">Wähle Ort und Datum. Du siehst sofort, ob die Nacht für die Milchstraße passt.</p>
+</div>
+<noscript><div class="w"><p>Der Planer braucht JavaScript. Ohne geht es mit dem <a href="/milchstrassen-kalender-2027/">Milchstraßen-Kalender 2027</a>.</p></div></noscript>
+<div class="w pl" id="planer" data-szene="{'|'.join('/bilder/astro/%s?v=%s' % (x, VER('bilder/astro/' + x)) for x in ('milchstrasse-karte.jpg', 'land-farbe.jpg', 'land-form.jpg', 'land-maske.png'))}" data-orte="/js/orte.js?v={VER('js/orte.js')}" hidden>
+<h2 id="wahl">Wo und wann?</h2>
+<div class="pl-wahl">
+<div><label for="p-ort">Ort oder Koordinaten</label><div class="pl-z"><input id="p-ort" type="text" role="combobox" aria-expanded="false" aria-controls="p-liste" aria-autocomplete="list" autocomplete="off" spellcheck="false" value="Schärding"><button type="button" id="p-gps">Mein Standort</button><ul id="p-liste" role="listbox" aria-label="Gefundene Orte" hidden></ul></div></div>
+<div><label for="p-datum">Datum des Abends</label><div class="pl-z"><button type="button" id="p-vor" aria-label="Ein Tag zurück">‹</button><input id="p-datum" type="date" min="1950-01-01" max="2099-12-31"><button type="button" id="p-nach" aria-label="Ein Tag vor">›</button><button type="button" id="p-heute">Heute</button></div></div>
+</div>
+<p id="p-info" role="status"></p>
+<h2 id="himmel">Dein Himmel in dieser Nacht</h2>
+<div class="pl-buehne"><canvas id="p-himmel" aria-hidden="true"></canvas><canvas id="p-bild" role="img" aria-label="Vereinfachte Ansicht des Himmels: Lauf der Milchstraße, Mond und Himmelsrichtungen zur gewählten Uhrzeit"></canvas>
+<div class="pl-u" id="p-urteil" tabindex="-1" aria-live="polite"><p id="p-nacht"></p><p id="p-wort"></p><p id="p-beste" hidden></p><p id="p-grund"></p><button type="button" id="p-weiter" hidden></button></div></div>
+<div class="pl-leiste">
+<div class="pl-jetzt"><button type="button" id="p-play" aria-pressed="false" aria-label="Nacht abspielen"><svg class="pp" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5v17L21 12z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg></button><div><p id="p-uhr"></p><p id="p-lage"></p></div></div>
+<div class="pl-gitter"><div class="pl-namen" aria-hidden="true"><span></span><span>Uhrzeit</span><span>Ganz dunkel</span><span>Zentrum hoch genug</span><span>Mond ist weg</span><span id="b-wolken-n" hidden>Wetter gut</span><b>Alles passt</b></div>
+<div class="pl-bars"><div class="pl-spur"><input type="range" id="p-zeit" aria-label="Uhrzeit in der Nacht" min="0" max="287" step="1"></div><div id="p-stunden" aria-hidden="true"></div>
+<div class="pl-b" id="b-dunkel" data-n="Ganz dunkel"></div><div class="pl-b" id="b-gc" data-n="Zentrum hoch genug"></div><div class="pl-b" id="b-mond" data-n="Mond ist weg"></div><div class="pl-b" id="b-wolken" data-n="Wetter gut" hidden></div><div class="pl-b gross" id="b-gut" data-n="Alles passt"></div><i id="p-strich"></i></div></div>
+<div class="pl-ende"><span id="p-auf"></span><span id="p-unter"></span></div>
+</div>
+<p class="pl-hilfe">Spiel die Nacht ab oder zieh den Regler. Die gepunktete Linie zeigt den Weg des Zentrums, Gold ist die beste Zeit.</p>
+<p class="as-mehr"><a id="p-bogen" href="/astro/live/#z=bogen">Ganzen Milchstraßenbogen ansehen</a></p>
+<h2 id="check">Was passt, was stört?</h2>
+<p class="pl-hilfe">Für ein gutes Foto müssen alle vier Punkte stimmen.</p>
+<ul id="p-checks"></ul>
+<h2 id="wetter">Wetter, Luft und Sichtweite</h2>
+<div class="pl-w"><p id="w-text" role="status"></p>
+<button type="button" id="w-knopf">Wetter laden</button>
+<p class="sm" id="w-hinweis">Beim Laden gehen deine IP-Adresse und der gerundete Ort an MET Norway und Bright Sky. Mehr dazu im <a href="/datenschutz/">Datenschutz</a>.</p>
+<dl id="w-werte"></dl><div id="w-tage"></div>
+<p class="sm" id="w-stand" hidden>Vorhersage, keine Garantie. Schau kurz vor der Abfahrt noch einmal nach. Wetterdaten: <a href="https://api.met.no/" target="_blank" rel="noopener noreferrer">MET Norway</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Sichtweite: Deutscher Wetterdienst über <a href="https://brightsky.dev/" target="_blank" rel="noopener noreferrer">Bright Sky</a>. Werte gemittelt.</p></div>
+<div class="pl-mk"><h2 id="mond">Mondkalender</h2><div><button type="button" id="k-vor" aria-label="Voriger Monat">‹</button><span id="k-titel" aria-live="polite"></span><button type="button" id="k-nach" aria-label="Nächster Monat">›</button></div></div>
+<p class="pl-hilfe">Gold heißt: Die Milchstraße passt in dieser Nacht. Tippe auf einen Tag. Das Wetter ist hier nicht enthalten.</p>
+<div class="pl-wt" aria-hidden="true"><span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span><span>So</span></div>
+<div id="k-tage"></div>
+<p class="pl-leg"><span class="a">passt</span><span class="b">passt mit Abstrichen</span><span class="c">passt nicht</span></p>
+</div>
+<div class="w">
+<h2>Wann eine Nacht passt</h2>
+<p>Drei Dinge müssen gleichzeitig stimmen: Das Zentrum der Milchstraße steht mindestens 5° über dem Horizont, die Sonne mindestens 18° darunter, und der Mond ist nicht am Himmel. Hast du das Wetter geladen, zählt es beim großen Urteil mit: Ab 60 % Wolken, bei Nebel oder Niederschlag passt die Nacht nicht, ab 26 % Wolken oder bei Dunst nur mit Abstrichen.</p>
+<ul class="l">
+<li><strong>Passt:</strong> Das Zeitfenster dauert mindestens eine Stunde.</li>
+<li><strong>Passt mit Abstrichen:</strong> Das Zeitfenster ist kürzer, aber mindestens 20 Minuten lang. Oder es scheint nur eine schmale Mondsichel, bis 25 % beleuchtet.</li>
+<li><strong>Passt nicht:</strong> Zu hell, zu tief oder zu kurz. Der Planer nennt dir den Grund.</li>
+</ul>
+<h2>Warum die Höhe so wichtig ist</h2>
+<p>Je tiefer das Zentrum steht, desto länger ist der Weg des Lichts durch die Luft. Bei 12° ist er fast fünfmal so lang wie senkrecht nach oben. Darum wirkt die Milchstraße über dem Horizont schwächer und wärmer, auch in der Animation. Nimm sie möglichst dann auf, wenn sie am höchsten steht.</p>
+<h2>Was der Planer nicht weiß</h2>
+<p>Berge, Bäume und das Licht der Städte kennt er nicht. Such dir einen dunklen Platz mit freier Sicht zum Zentrum. In Österreich heißt das: nach Süden.</p>
+<h2>Weiter planen</h2>
+<p class="as-mehr"><a href="/milchstrassen-kalender-2027/">Kalender 2027</a><a href="/astro/atlas/">Milchstraßen-Atlas</a><a href="/principium/">Buch Principium</a></p>
+<p class="sm">Der Himmel wird in deinem Browser berechnet, in Schritten von 5 Minuten. Uhrzeiten gelten für den gewählten Ort. Die Milchstraße in der Animation stammt aus meinen eigenen Aufnahmen und liegt an der richtigen Stelle zwischen den Sternen. Teile, die in Österreich nicht aufgehen, sind ergänzt. So hell wie auf dem Foto siehst du sie mit freiem Auge nicht. Sterne: Hipparcos-Katalog (ESA). Ortsdaten: <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, gekürzt.</p>
+</div>''', [{"@type": "WebApplication", "name": "Milchstraßen-Planer", "url": SITE + "/astro/milchstrassen-planer/", "inLanguage": "de-AT", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Browser", "isAccessibleForFree": True, "author": {"@id": SITE + "/#person"}}], '/bilder/astro/p2-final.jpg', (), 'Milchstraßen-Planer', 'css/planer.css css/astro.css', 'js/sterne.js js/planer.js', 'https://api.met.no https://api.brightsky.dev', astro='planer')
+
+
+# ------------------------------------------------------------------ Observatorium
+def ob(slug, title, desc, body, name, js='', netz='', app=True):
+    u = f'/astro/{slug}/'
+    page(u, 'de', title, desc, body, [{"@type": "WebApplication", "name": name, "url": SITE + u, "inLanguage": "de-AT", "applicationCategory": "EducationalApplication", "operatingSystem": "Browser", "isAccessibleForFree": True, "author": {"@id": SITE + "/#person"}} if app else {"@type": "Article", "headline": title.split(' · ')[0], "inLanguage": "de-AT", "author": {"@id": SITE + "/#person"}, "datePublished": "2026-12-27", "mainEntityOfPage": SITE + u}], '/bilder/astro/p2-final.jpg', (), name, 'css/astro.css css/observatorium.css', js, netz, astro=slug)
+
+
+KARTE = f'data-karte="/bilder/astro/himmelskarte.jpg?v={VER("bilder/astro/himmelskarte.jpg")}" data-orte="/js/orte.js?v={VER("js/orte.js")}"'
+ORTW = '<div class="ob-ort"><label for="o-ort">Ort oder Koordinaten</label><input id="o-ort" type="text" role="combobox" aria-expanded="false" aria-controls="o-liste" aria-autocomplete="list" autocomplete="off" spellcheck="false"><button type="button" id="o-gps">Mein Standort</button><ul id="o-liste" role="listbox" aria-label="Gefundene Orte" hidden></ul></div><p id="o-info" role="status"></p>'
+NOJS = '<noscript><div class="w ob"><p>Diese Seite rechnet in deinem Browser und braucht dafür JavaScript.</p></div></noscript>'
+Q_ST = 'Sterne: <a href="https://github.com/astronexus/ATHYG-Database" target="_blank" rel="noopener noreferrer">ATHYG-Katalog</a> (Gaia, Hipparcos, Tycho-2), <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Sternbilder: <a href="https://github.com/ofrohn/d3-celestial" target="_blank" rel="noopener noreferrer">d3-celestial</a> von Olaf Frohn, BSD-Lizenz.'
+Q_OB = 'Objekte: <a href="https://github.com/mattiaverga/OpenNGC" target="_blank" rel="noopener noreferrer">OpenNGC</a> von Mattia Verga, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, ergänzt. Entfernungen sind gerundet, besonders bei Nebeln schwanken die Angaben.'
+Q_OR = 'Ortsdaten: <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, gekürzt.'
+kn = lambda an, t, on=True, i='': f'<button type="button" data-an="{an}"{" id=" + chr(34) + i + chr(34) if i else ""} aria-pressed="{str(on).lower()}">{t}</button>'
+dl = lambda *a: '<dl>' + ''.join(f'<div><dt>{t}</dt><dd id="{i}"></dd></div>' for i, t in a) + '</dl>'
+
+ob('live', 'Live-Himmel: Milchstraße, Mond und Planeten in Echtzeit · Alberto Janev', 'Der Himmel über deinem Ort in Echtzeit: Sonne, Mond, Planeten, Milchstraße, Sternzeit, Dämmerung und Wetter. Alle Werte laufen im Sekundentakt.', f'''
+<div class="w ob ob-kopf"><h1>Live-Himmel</h1><p class="lead">Wähle deinen Ort. Alle Werte laufen im Sekundentakt mit.</p></div>{NOJS}
+<div class="w ob" id="live" {KARTE} hidden>
+{ORTW}
+<dl class="ob-stat"><div><dt>Ortszeit (<span id="l-st" class="ok">Live</span>)</dt><dd id="l-ort"></dd><dd id="l-tag"></dd></div><div><dt>Weltzeit UTC</dt><dd id="l-utc"></dd></div><div><dt>Sternzeit am Ort</dt><dd id="l-lst"></dd></div><div><dt>Julianisches Datum</dt><dd id="l-jd"></dd></div><div><dt>Himmel</dt><dd id="l-him"></dd></div></dl>
+<h2>Himmel über dir</h2><p class="hi" id="l-hilfe"></p>
+<div class="ob-leiste"><button type="button" data-modus="kuppel" aria-pressed="true">Ganzer Himmel</button><button type="button" data-modus="bogen" aria-pressed="false">Milchstraßenbogen</button><span class="tr"></span>{kn('linien', 'Sternbilder')}{kn('namen', 'Namen')}{kn('objekte', 'Nebel und Galaxien')}{kn('gitter', 'Gradnetz', False)}</div>
+<div class="hv hv-kuppel" id="l-himmel"></div>
+<div class="ob-zeit"><button type="button" id="l-live" aria-pressed="true">Jetzt</button><button type="button" id="l-play" aria-pressed="false" aria-label="Zeitraffer abspielen"><svg class="pp" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5v17L21 12z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg></button><input type="range" id="l-regler" min="-720" max="720" step="5" value="0" aria-label="Zeit verschieben, bis zu 12 Stunden zurück oder vor"><input type="date" id="l-datum" min="1950-01-01" max="2050-12-31" aria-label="Datum"><p id="l-zt"></p></div>
+<p class="ob-unter" id="l-tipp" role="status"></p>
+<div class="ob-felder">
+<section class="fe"><h2>Sonne</h2>{dl(('so-h', 'Höhe'), ('so-a', 'Richtung'), ('so-u', 'Untergang'), ('so-n', 'Ganz dunkel ab'), ('so-m', 'Ganz dunkel bis'), ('so-o', 'Aufgang'))}</section>
+<section class="fe"><h2>Mond</h2>{dl(('mo-p', 'Phase'), ('mo-k', 'Beleuchtet'), ('mo-h', 'Höhe'), ('mo-a', 'Richtung'), ('mo-o', 'Aufgang'), ('mo-u', 'Untergang'), ('mo-r', 'Entfernung'), ('mo-d', 'Größe am Himmel'), ('mo-alt', 'Alter seit Neumond'), ('mo-n', 'Nächster Neumond'), ('mo-v', 'Nächster Vollmond'))}</section>
+<section class="fe"><h2>Zentrum der Milchstraße</h2><p class="st"><span id="gc-s"></span></p>{dl(('gc-h', 'Höhe'), ('gc-a', 'Richtung'), ('gc-l', 'Weg durch die Luft'), ('gc-o', 'Aufgang'), ('gc-u', 'Untergang'), ('gc-m', 'Höchster Stand'))}<p class="tx">Weg durch die Luft: 1 ist senkrecht nach oben. Je größer die Zahl, desto schwächer das Bild.</p><p class="as-mehr tx"><a href="/astro/milchstrassen-planer/" data-ort>Nacht planen</a></p></section>
+<section class="fe br"><h2>Höhe über 24 Stunden</h2><div id="l-kurve"></div><p class="leg"><span><i></i>Sonne</span><span><i class="m"></i>Mond</span><span><i class="z"></i>Zentrum der Milchstraße</span><span><i class="j"></i>gewählter Zeitpunkt</span></p></section>
+<section class="fe br"><h2>Planeten</h2><div class="tbl"><table class="pl-t"><thead><tr><th scope="col">Planet</th><th scope="col">Höhe</th><th scope="col">Richtung</th><th scope="col">Aufgang</th><th scope="col">Untergang</th><th scope="col">Helligkeit</th><th scope="col">Größe</th><th scope="col">Beleuchtet</th><th scope="col">Entfernung</th></tr></thead><tbody id="pl-b"></tbody></table></div><p class="tx">Weiß hervorgehoben: Der Planet steht über dem Horizont. Helligkeit in Größenklassen: je kleiner die Zahl, desto heller. Entfernung: 1 ist der Abstand von der Erde zur Sonne.</p></section>
+<section class="fe br"><h2>Wetter am Ort</h2><div class="wet"><p id="w-text" role="status">Wolken, Sichtweite, Tau und Wind. Danach aktualisiert sich das Wetter alle 15 Minuten von selbst.</p><button type="button" id="w-knopf" class="haupt">Wetter einschalten</button><div id="w-da" hidden><dl id="w-werte"></dl><p class="tx">Wolken in den nächsten Stunden</p><div id="w-std"></div></div><p class="sm">Dabei gehen deine IP-Adresse und der gerundete Ort an MET Norway und Bright Sky. Mehr dazu im <a href="/datenschutz/">Datenschutz</a>. Wetterdaten: <a href="https://api.met.no/" target="_blank" rel="noopener noreferrer">MET Norway</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Messwerte: Deutscher Wetterdienst über <a href="https://brightsky.dev/" target="_blank" rel="noopener noreferrer">Bright Sky</a>.</p></div></section>
+<section class="fe zw"><h2>Das lohnt sich heute</h2><p class="tx" id="ob-t"></p><div class="tbl"><table class="pl-t"><thead><tr><th scope="col">Objekt</th><th scope="col">Art</th><th scope="col">Höhe</th><th scope="col">Richtung</th><th scope="col">Brennweite</th></tr></thead><tbody id="ob-b"></tbody></table></div></section>
+<section class="fe"><h2>Polarstern einstellen</h2><div class="pol"><svg viewBox="-60 -60 120 120" role="img" aria-label="Lage des Polarsterns im Polsucher"><g fill="none" stroke="#7f9ab5"><circle r="44"/><path d="M-52 0H52M0-52V52" stroke-dasharray="3 4"/></g><circle r="2.5" fill="#58d68d"/><g id="po-z"><circle cy="-44" r="5" fill="#ffc45c"/></g></svg><p>Gelb: So steht der Polarstern mit freiem Auge zum Himmelspol (grün). Viele Polsucher drehen das Bild um 180 Grad.</p></div>{dl(('po-h', 'Höhe'), ('po-s', 'Stundenwinkel'))}</section>
+</div></div>
+<div class="w ob"><h2>Wie genau ist das?</h2><p>Sonne, Mond und Planeten rechnet dein Browser selbst. Gegen die Bahndaten der NASA (JPL DE421) geprüft, weichen Sonne und Mond höchstens 0,05° ab, die Planeten höchstens 0,14°. Die Höhe ist ohne die Lichtbrechung der Luft angegeben, die Objekte am Horizont um rund ein halbes Grad anhebt. Auf- und Untergänge berücksichtigen sie.</p><p>Die Planetenrechnung gilt für die Jahre 1950 bis 2050.</p><p class="sm">Die Milchstraße ist aus rund 2,5 Millionen Sternen berechnet. {Q_ST} {Q_OB} {Q_OR}</p></div>''', 'Live-Himmel', 'js/katalog.js js/objekte.js js/himmel.js js/live.js', 'https://api.met.no https://api.brightsky.dev')
+
+TYPS = [('HII', 'Emissionsnebel', '#ff8c86', '<path d="M12 4l8 8-8 8-8-8z"/>'), ('RN', 'Reflexionsnebel', '#8fc1ff', '<path d="M12 4l8 8-8 8-8-8z"/>'), ('SNR', 'Supernova-Überrest', '#ffb071', '<path d="M12 4l8 8-8 8-8-8z"/>'), ('PN', 'Planetarischer Nebel', '#7fe8d0', '<circle cx="12" cy="12" r="5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/>'), ('DN', 'Dunkelnebel', '#a9b4c0', '<path stroke-dasharray="4 3" d="M4 4h16v16H4z"/>'), ('OC', 'Offener Sternhaufen', '#ffe37a', '<circle stroke-dasharray="2 3" cx="12" cy="12" r="8"/>'), ('GC', 'Kugelsternhaufen', '#ffc24d', '<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4v16"/>'), ('GX', 'Galaxie', '#d9b3ff', '<ellipse cx="12" cy="12" rx="9" ry="4.5" transform="rotate(-28 12 12)"/>')]
+LEG = '<ul class="leg2">' + ''.join(f'<li><svg viewBox="0 0 24 24" stroke="{c}" aria-hidden="true">{p}</svg>{n}</li>' for _, n, c, p in TYPS) + '</ul>'
+SENS = '<option value="36x24">Vollformat</option><option value="23.5x15.6">APS-C (Sony, Nikon, Fuji)</option><option value="22.3x14.9">APS-C (Canon)</option><option value="17.3x13">Micro Four Thirds</option><option value="11.2x6.3">1/1,2 Zoll</option>'
+ob('atlas', 'Milchstraßen-Atlas: Sommer- und Winterseite mit Sternbildern · Alberto Janev', 'Interaktive Karte der ganzen Milchstraße: Sommerseite, Winterseite, 88 Sternbilder, 8.892 Sterne und 335 Nebel, Sternhaufen und Galaxien.', f'''
+<div class="w ob ob-kopf"><h1>Milchstraßen-Atlas</h1><p class="lead">Die ganze Milchstraße mit allen 88 Sternbildern, 8.892 Sternen und 335 Zielen für deine Kamera.</p></div>{NOJS}
+<div class="w ob" id="atlas" {KARTE} hidden>
+<div class="at-such"><label for="a-suche">Objekt, Stern oder Sternbild suchen</label><input id="a-suche" type="search" autocomplete="off" spellcheck="false" placeholder="M42, Orion, Wega"><ul id="a-treffer" hidden></ul><p id="a-leer" role="status"></p></div>
+<div class="ob-leiste"><button type="button" data-ans="sommer" aria-pressed="true">Sommerseite</button><button type="button" data-ans="winter" aria-pressed="false">Winterseite</button><button type="button" data-ans="sued" aria-pressed="false">Südseite</button><button type="button" data-ans="ganz" aria-pressed="false">Ganzer Himmel</button></div>
+<div class="hv" id="a-karte"><p id="a-lage"></p><div class="at-zoom"><button type="button" id="a-plus" aria-label="Näher heran">+</button><button type="button" id="a-minus" aria-label="Weiter weg">−</button></div></div>
+<div class="ob-leiste">{kn('linien', 'Sternbilder')}{kn('namen', 'Namen')}{kn('objekte', 'Objekte', True, 'a-ob')}{kn('muster', 'Sternmuster', False, 'a-mu')}{kn('mitte', 'Mittellinie', False)}{kn('gitter', 'Gradnetz', False)}</div>
+<p class="ob-unter" id="a-text"></p>
+<div class="at-b"><section class="fe" id="a-info" aria-live="polite"><h2 id="a-name">Daten zum Objekt</h2><p class="tx"><span id="a-art">Tippe in der Karte auf ein Zeichen oder such oben nach einem Namen.</span><br><span id="a-satz"></span></p><dl id="a-daten"></dl></section>
+<section class="fe"><h2>Karte einstellen</h2><div class="at-w"><div><label for="a-typ">Welche Objekte?</label><select id="a-typ"><option value="">Automatisch, mehr beim Hineinzoomen</option><option value="neb">Alle Nebel</option><option value="hau">Alle Sternhaufen</option><option value="gal">Alle Galaxien</option><option value="mes">Alle Messier-Objekte</option></select></div><div><label for="a-sensor">Deine Kamera</label><select id="a-sensor">{SENS}</select></div><div><label for="a-brenn">Brennweite in mm</label><input id="a-brenn" type="number" inputmode="numeric" min="5" max="6000" placeholder="zum Beispiel 200"></div><p id="a-feld" role="status"></p></div></section></div>
+{LEG}
+</div>
+<div class="w ob"><h2>So benutzt du die Karte</h2><ul class="l"><li>Am Handy: Mit einem Finger drehst du die Karte zur Seite. Mit zwei Fingern zoomst und verschiebst du sie. Am Computer ziehst du mit der Maus.</li><li>Tippe auf ein Zeichen, um die Daten zum Objekt zu sehen.</li><li>Gib deine Brennweite ein und wähle ein Objekt. Der grüne Rahmen zeigt, was auf dein Foto passt.</li></ul>
+<h2>Sommer- und Winterseite</h2><p>Wir sitzen mitten in der Scheibe der Milchstraße, rund 26.000 Lichtjahre vom Zentrum entfernt. Im Sommer schauen wir nachts nach innen, durch den dichtesten Teil der Scheibe. Im Winter schauen wir nach außen. Dort stehen weniger Sterne, darum ist das Band schwächer.</p>
+<h2>Woraus die Karte besteht</h2><p>Das Band ist kein Foto. Es ist aus der Lage, Helligkeit und Farbe von rund 2,5 Millionen Sternen berechnet. Das schwache Leuchten der unzähligen fernen Sterne ist nach den Umrissen der Milchstraße ergänzt, die Farben sind verstärkt.</p><p class="sm">{Q_ST} {Q_OB}</p>
+<p class="as-mehr"><a href="/astro/objekte/" data-ort>Objekte suchen</a><a href="/astro/live/" data-ort>Himmel live</a></p></div>''', 'Milchstraßen-Atlas', 'js/katalog.js js/objekte.js js/himmel.js js/atlas.js')
+
+ob('objekte', 'Deep-Sky-Objekte: 335 Nebel, Haufen und Galaxien · Alberto Janev', 'Datenbank mit 335 Nebeln, Sternhaufen und Galaxien: alle Messier- und Caldwell-Objekte mit Höhe heute Nacht, bester Zeit und passender Brennweite.', f'''
+<div class="w ob ob-kopf"><h1>Deep-Sky-Objekte</h1><p class="lead">335 Ziele für deine Kamera, darunter alle Messier- und Caldwell-Objekte. Die Höhe gilt für deinen Ort und dein Datum.</p></div>{NOJS}
+<div class="w ob" id="objekte" {KARTE} hidden>
+{ORTW}
+<div class="ob-filter"><div><label for="d-suche">Suchen</label><input id="d-suche" type="search" autocomplete="off" spellcheck="false" placeholder="Name, Nummer oder Sternbild"></div>
+<div><label for="d-datum">Datum des Abends</label><input id="d-datum" type="date" min="1950-01-01" max="2099-12-31"></div>
+<div><label for="d-typ">Art</label><select id="d-typ"><option value="">Alle</option><option value="HII">Emissionsnebel</option><option value="RN">Reflexionsnebel</option><option value="DN">Dunkelnebel</option><option value="PN">Planetarische Nebel</option><option value="SNR">Supernova-Überreste</option><option value="OC">Offene Sternhaufen</option><option value="GC">Kugelsternhaufen</option><option value="GX">Galaxien</option><option value="GCL">Galaxienhaufen</option><option value="AST">Sternmuster</option><option value="DS">Doppelsterne</option></select></div>
+<div><label for="d-hoch">Höhe in dieser Nacht</label><select id="d-hoch"><option value="0">Egal</option><option value="15">mindestens 15°</option><option value="30" selected>mindestens 30°</option><option value="50">mindestens 50°</option></select></div>
+<div><label for="d-brenn">Deine Brennweite</label><select id="d-brenn"><option value="">Alle</option><option value="10-35">bis 35 mm</option><option value="35-100">35 bis 100 mm</option><option value="100-300">100 bis 300 mm</option><option value="300-800">300 bis 800 mm</option><option value="800-5000">über 800 mm</option></select></div>
+<div><label for="d-schwer">Schwierigkeit</label><select id="d-schwer"><option value="">Alle</option><option value="1">nur leichte</option><option value="2">leichte und mittlere</option></select></div>
+<div><label for="d-sort">Sortieren</label><select id="d-sort"><option value="">Bekannteste zuerst</option><option value="hoch">Höchster Stand</option><option value="hell">Hellste zuerst</option><option value="gross">Größte zuerst</option></select></div></div>
+<p class="ob-unter" id="d-info"></p><p id="d-zahl" role="status"></p><ul id="d-liste"></ul><p id="d-leer" hidden>Nichts gefunden. Ändere die Höhe oder die Art.</p><button type="button" id="d-mehr">Mehr anzeigen</button>
+</div><div class="w ob"><h2>Gut zu wissen</h2><p>Je höher ein Objekt steht, desto weniger Luft liegt dazwischen. Ab 30° wird es gut. Die Spalte „Beste Monate“ sagt dir, wann es um Mitternacht am höchsten steht.</p><p class="sm">{Q_OB} {Q_OR}</p></div>''', 'Deep-Sky-Objekte', 'js/katalog.js js/objekte.js js/himmel.js js/objektliste.js')
+
+ob('ereignisse', 'Himmelsereignisse 2027 bis 2035: Finsternisse und Meteore · Alberto Janev', 'Alle Finsternisse, Sternschnuppen, Planeten und Supermonde bis 2035 mit Uhrzeit für Österreich. Berechnet mit den Bahndaten der NASA.', f'''
+<div class="w ob ob-kopf"><h1>Himmelsereignisse</h1><p class="lead">Finsternisse, Sternschnuppen und Planeten von 2027 bis 2035. Alle Zeiten gelten für Österreich.</p></div>{NOJS}
+<div class="w ob" id="ereignisse" hidden>
+<p id="e-next" hidden>Als Nächstes in Österreich zu sehen<b id="e-n"></b><span id="e-c" role="timer"></span></p>
+<div class="chips" role="group" aria-label="Art"><button type="button" data-art="" aria-pressed="true">Alle</button><button type="button" data-art="1" aria-pressed="false">Sonnenfinsternisse</button><button type="button" data-art="0" aria-pressed="false">Mondfinsternisse</button><button type="button" data-art="2" aria-pressed="false">Sternschnuppen</button><button type="button" data-art="3" aria-pressed="false">Planeten am besten zu sehen</button><button type="button" data-art="4" aria-pressed="false">Begegnungen</button><button type="button" data-art="5" aria-pressed="false">Merkur und Venus</button><button type="button" data-art="6" aria-pressed="false">Super- und Minimond</button></div>
+<div class="ev-w"><div><label for="e-jahr">Jahr</label><select id="e-jahr"></select></div><label class="ck"><input type="checkbox" id="e-nur" checked>Was in Österreich nicht zu sehen ist, ausblenden</label></div>
+<div id="e-liste"></div><p id="e-leer" hidden>In diesem Jahr gibt es dazu nichts mehr. Wähle ein anderes Jahr.</p>
+</div><div class="w ob"><p class="warn">Schau nie ohne geprüften Sonnenfilter in die Sonne, auch nicht durch den Sucher. Der Filter gehört vor das Objektiv.</p><h2>Woher die Zeiten kommen</h2><p>Die Zeiten sind mit den Bahndaten der NASA (JPL) gerechnet. Höhen und Sichtbarkeit gelten für Oberösterreich, im übrigen Österreich ist es fast gleich. Wie viele Sternschnuppen kommen, kann niemand genau vorhersagen.</p><p class="as-mehr"><a href="/astro/live/">Himmel live</a><a href="/astro/arten/">Alle Arten der Astrofotografie</a></p></div>''', 'Himmelsereignisse', 'js/leiste.js js/ereignisse.js js/ereignisliste.js')
+
+fld = lambda i, t, v, u='': f'<div><label for="{i}">{t}</label><input id="{i}" type="text" inputmode="decimal" value="{v}"></div>'
+ob('rechner', 'Astrofotografie-Rechner: Bildfeld, Belichtung, Startrails · Alberto Janev', 'Sechs Rechner für Astrofotografie: Bildfeld, längste Belichtung (NPF und 500er-Regel), Sternspuren, Zeitraffer, Stacking und Teleskop.', f'''
+<div class="w ob ob-kopf"><h1>Astrofotografie-Rechner</h1><p class="lead">Gib deine Kamera ein. Die Ergebnisse ändern sich sofort.</p></div>{NOJS}
+<div class="w ob" id="rechner" hidden><p id="r-fehler" role="status" hidden>Bitte überall eine Zahl eingeben, die größer als 0 ist.</p><div class="re">
+<section class="fe"><h2>Deine Kamera und dein Bildfeld</h2><div class="ein"><div><label for="r-sensor">Sensor</label><select id="r-sensor">{SENS}</select></div>{fld('r-mp', 'Megapixel', '24')}{fld('r-f', 'Brennweite in mm', '20')}{fld('r-n', 'Blende f/', '2')}</div><div id="b-bild"></div><p class="tx" id="b-was"></p>{dl(('b-feld', 'Bildfeld'), ('b-px', 'Pixelgröße'), ('b-sk', 'Bildmaßstab'), ('b-mond', 'Der Mond auf dem Sensor'))}</section>
+<section class="fe"><h2>Wie lange belichten ohne Striche?</h2><div class="ein"><div><label for="r-de">Himmelsgegend</label><select id="r-de"><option value="0">Himmelsäquator (Orion)</option><option value="29" selected>Zentrum der Milchstraße</option><option value="45">Schwan, Andromeda</option><option value="70">nahe am Polarstern</option></select></div>{fld('r-t', 'Deine Belichtung in Sekunden', '10')}</div>{dl(('n-npf', 'Scharfe Sterne (NPF-Regel)'), ('n-500', 'Grobe 500er-Regel'), ('n-spur', 'So weit wandern die Sterne'))}<p class="tx" id="n-2"></p><p class="tx">Die NPF-Regel rechnet mit Blende und Pixelgröße. Sie ist strenger und passt besser zu modernen Kameras. Sensor, Brennweite und Blende kommen aus dem ersten Feld.</p></section>
+<section class="fe"><h2>Sternspuren</h2><div class="ein">{fld('s-std', 'Dauer in Stunden', '2')}{fld('s-t', 'Belichtung je Bild in Sekunden', '30')}{fld('s-p', 'Pause zwischen den Bildern in Sekunden', '1')}</div>{dl(('s-w', 'Länge der Bögen'), ('s-n', 'Anzahl'), ('s-l', 'Lücke durch die Pause'))}<p class="tx">Die Erde dreht sich in einer Stunde um 15 Grad. Halte die Pause kurz, sonst siehst du Lücken in den Bögen.</p></section>
+<section class="fe"><h2>Zeitraffer</h2><div class="ein">{fld('z-s', 'Länge des Films in Sekunden', '10')}<div><label for="z-fps">Bilder je Sekunde</label><select id="z-fps"><option>24</option><option selected>25</option><option>30</option><option>60</option></select></div>{fld('z-i', 'Abstand zwischen zwei Bildern in Sekunden', '15')}{fld('z-mb', 'Größe einer Aufnahme in MB', '40')}</div>{dl(('z-n', 'Anzahl'), ('z-d', 'So lange stehst du draußen'), ('z-g', 'Speicherplatz'))}</section>
+<section class="fe"><h2>Stacking</h2><div class="ein">{fld('k-n', 'Anzahl der Aufnahmen', '15')}{fld('k-t', 'Belichtung je Bild in Sekunden', '8')}</div>{dl(('k-g', 'Gesamtbelichtung'), ('k-r', 'Rauschen sinkt'), ('k-m', 'Für halb so viel Rauschen'))}<p class="tx">Das Rauschen sinkt mit der Wurzel aus der Anzahl. Viermal so viele Bilder halbieren es.</p></section>
+<section class="fe"><h2>Teleskop</h2><div class="ein">{fld('t-d', 'Öffnung in mm', '80')}{fld('t-f', 'Brennweite in mm', '480')}{fld('t-p', 'Pixelgröße in µm', '3,76')}{fld('t-s', 'Luftunruhe in Bogensekunden', '3')}</div>{dl(('t-o', 'Öffnungsverhältnis'), ('t-r', 'Kleinstes Detail'), ('t-k', 'Bildmaßstab'), ('t-u', 'Pixel zur Luftunruhe'), ('t-l', 'Lichtsammlung'))}</section>
+</div></div><div class="w ob"><h2>So wird gerechnet</h2><ul class="l"><li>Bildfeld: 2 × arctan(Sensorseite ÷ 2 ÷ Brennweite), für Motive im Unendlichen.</li><li>NPF-Regel nach Frédéric Michaud, in der genauen Fassung mit Blende, Brennweite, Pixelgröße und Himmelsgegend.</li><li>Kleinstes Detail: Rayleigh-Grenze bei grünem Licht. In der Praxis begrenzt fast immer die Luftunruhe.</li><li>Vergleich mit dem Auge: Pupille mit 7 mm Durchmesser.</li></ul><p class="as-mehr"><a href="/astro/arten/">Alle Arten der Astrofotografie</a><a href="/belichtungsdreieck/">Belichtungsdreieck</a></p></div>''', 'Astrofotografie-Rechner', 'js/leiste.js js/rechner.js')
+
+ART = [
+ ('milchstrasse', 'Milchstraße mit Landschaft', 'Der beste Einstieg. Du brauchst nur Kamera, Stativ und einen dunklen Platz.', [('Ausrüstung', 'Weitwinkel mit großer Blende, Stativ'), ('Brennweite', '12 bis 35 mm'), ('Startwerte', 'f/2 bis f/2,8, 10 bis 20 s, ISO 1600 bis 6400'), ('Beste Zeit', 'Neumond, März bis September'), ('Wichtig', 'Für scharfe Sterne von Hand auf einen hellen Stern fokussieren')], '', [('/astro/milchstrassen-planer/', 'Nacht planen'), ('/astro/rechner/', 'Belichtung ausrechnen')]),
+ ('panorama', 'Milchstraßenbogen als Panorama', 'Der ganze Bogen passt auf kein einzelnes Bild. Du nimmst mehrere Bilder nebeneinander auf und setzt sie zusammen.', [('Ausrüstung', 'Panoramakopf oder gut gerades Stativ'), ('Brennweite', '14 bis 35 mm, hochkant'), ('Startwerte', 'wie bei der Milchstraße, überall gleich'), ('Beste Zeit', 'März bis Mai, solange der Bogen flach liegt'), ('Wichtig', 'Ein Drittel Überlappung zwischen den Bildern')], '', [('/astro/live/#z=bogen', 'Bogen live ansehen')]),
+ ('startrails', 'Sternspuren', 'Die Kamera bleibt stehen, die Erde dreht sich. So werden aus Sternen Bögen.', [('Ausrüstung', 'Stativ, Fernauslöser, voller Akku'), ('Brennweite', '14 bis 35 mm'), ('Startwerte', 'f/2,8 bis f/4, 30 s, ISO 400 bis 1600, viele Bilder ohne Pause'), ('Beste Zeit', 'jede klare Nacht, etwas Mond darf sein'), ('Wichtig', 'Richtung Polarstern entstehen Kreise')], '', [('/astro/rechner/', 'Bogenlänge ausrechnen')]),
+ ('nachfuehrung', 'Mit Nachführung', 'Eine kleine Montierung dreht die Kamera mit dem Himmel. Du belichtest Minuten statt Sekunden.', [('Ausrüstung', 'Reisemontierung, stabiles Stativ'), ('Brennweite', '20 bis 200 mm'), ('Startwerte', 'f/2,8 bis f/4, 1 bis 3 Min., ISO 400 bis 1600'), ('Beste Zeit', 'Neumond, das ganze Jahr'), ('Wichtig', 'Achse genau auf den Himmelspol ausrichten. Der Vordergrund braucht ein eigenes Bild ohne Nachführung')], '', [('/astro/live/', 'Polarstern einstellen')]),
+ ('deepsky', 'Nebel und Galaxien', 'Kleine, schwache Ziele mit viel Gesamtbelichtung. Hier zählt jede Stunde.', [('Ausrüstung', 'Tele oder kleines Teleskop, Montierung, Stacking'), ('Brennweite', '135 bis 1000 mm'), ('Startwerte', 'viele Bilder zu 1 bis 5 Min., zusammen mehrere Stunden'), ('Beste Zeit', 'Neumond, Ziel mindestens 30° hoch'), ('Wichtig', 'Dunkelbilder und Weißbilder mit aufnehmen')], '', [('/astro/objekte/', 'Ziel suchen'), ('/astro/atlas/', 'Im Atlas ansehen')]),
+ ('mond', 'Mond', 'Der Mond ist hell. Belichte ihn kurz, fast wie bei Tag.', [('Ausrüstung', 'Tele, Stativ, Fernauslöser'), ('Brennweite', 'ab 300 mm'), ('Startwerte', 'f/8, 1/125 bis 1/250 s, ISO 100 bis 200'), ('Beste Zeit', 'rund um Halbmond, dann werfen Krater Schatten'), ('Wichtig', 'Viele kurze Bilder stapeln macht Details schärfer')], '', [('/astro/live/', 'Mond jetzt')]),
+ ('planeten', 'Planeten', 'Planeten sind winzig. Du filmst sie und nimmst nur die schärfsten Bilder.', [('Ausrüstung', 'Teleskop mit viel Öffnung, Planetenkamera'), ('Brennweite', 'ab 2000 mm'), ('Startwerte', 'Video, 1 bis 3 Min., sehr kurze Einzelbilder'), ('Beste Zeit', 'Wenn der Planet der Sonne gegenübersteht (Opposition), hoch steht und die Luft ruhig ist'), ('Wichtig', 'Die ruhige Luft zählt mehr als die Dunkelheit')], '', [('/astro/ereignisse/#z=3', 'Beste Zeiten'), ('/astro/live/', 'Planeten jetzt')]),
+ ('sonne', 'Sonne und Sonnenfinsternis', 'Sonnenflecken gehen mit jedem Tele, aber nur mit Filter.', [('Ausrüstung', 'Tele und geprüfter Sonnenfilter vor dem Objektiv'), ('Brennweite', 'ab 400 mm'), ('Startwerte', 'f/8, ISO 100, Zeit je nach Filter testen'), ('Beste Zeit', 'vormittags, dann ist die Luft ruhiger'), ('Wichtig', 'Nur bei einer totalen Finsternis darf der Filter ab, und nur während der völligen Bedeckung')], 'Nie ohne Filter vor dem Objektiv in die Sonne zielen. Das Auge kann in Sekunden erblinden, der Sensor kann verbrennen. Ein Graufilter reicht nicht.', [('/astro/ereignisse/#z=1', 'Sonnenfinsternisse')]),
+ ('meteore', 'Sternschnuppen', 'Reine Geduld: Die Kamera macht Bild um Bild, bis eine durchs Feld zieht.', [('Ausrüstung', 'Weitwinkel mit großer Blende, Stativ, Intervallauslöser'), ('Brennweite', '14 bis 24 mm'), ('Startwerte', 'f/1,8 bis f/2,8, 10 bis 20 s, ISO 3200 bis 6400, ohne Pause'), ('Beste Zeit', 'nach Mitternacht in der Nacht des Maximums'), ('Wichtig', 'Rund 45° neben den Ausstrahlungspunkt zielen, dort sind die Spuren länger')], '', [('/astro/ereignisse/#z=2', 'Nächste Sternschnuppen')]),
+ ('zeitraffer', 'Zeitraffer der Nacht', 'Aus hunderten Bildern wird ein kurzer Film, in dem die Milchstraße wandert.', [('Ausrüstung', 'Stativ, Intervallauslöser, Strom für die ganze Nacht'), ('Brennweite', '12 bis 24 mm'), ('Startwerte', 'wie bei der Milchstraße, alle 15 bis 30 s ein Bild'), ('Beste Zeit', 'Neumond, keine Wolken über Stunden'), ('Wichtig', 'Alles von Hand einstellen, sonst flackert der Film')], '', [('/astro/rechner/', 'Zeitraffer ausrechnen')])]
+ob('arten', 'Alle Arten der Astrofotografie: Einstellungen und Ausrüstung · Alberto Janev', 'Zehn Arten der Astrofotografie mit Ausrüstung, Startwerten und bester Zeit: Milchstraße, Sternspuren, Deep-Sky, Mond, Planeten, Sonne und mehr.', '<div class="w ob ob-kopf"><h1>Alle Arten der Astrofotografie</h1><p class="lead">Zehn Wege zum Nachthimmel. Nimm die Werte als Start und passe sie an deine Kamera und deinen Himmel an.</p><div class="chips">' + ''.join(f'<a class="kn" href="#{i}">{t}</a>' for i, t, *_ in ART) + '</div><div class="ar-l">' + ''.join(f'<section class="fe" id="{i}"><h2>{t}</h2><p class="tx">{p}</p>{"<p class=warn>" + w + "</p>" if w else ""}<dl>{"".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in d)}</dl><p class="as-mehr">{"".join(f"<a href={chr(34)}{u}{chr(34)}>{n}</a>" for u, n in l)}</p></section>' for i, t, p, d, w, l in ART) + '</div></div>', 'Alle Arten', 'js/leiste.js', app=False)
+
+FARB = [('f1', 'O', 'über 30.000 K', 'Alnitak'), ('f2', 'B', '10.000 bis 30.000 K', 'Rigel'), ('f3', 'A', '7.500 bis 10.000 K', 'Wega'), ('f4', 'F', '6.000 bis 7.500 K', 'Prokyon'), ('f5', 'G', '5.300 bis 6.000 K', 'Sonne'), ('f6', 'K', '3.900 bis 5.300 K', 'Arktur'), ('f7', 'M', 'unter 3.900 K', 'Beteigeuze')]
+ob('wissen', 'Milchstraße verstehen: Aufbau, Farben und Nebel · Alberto Janev', 'Wie die Milchstraße aufgebaut ist, warum Nebel rot oder blau leuchten, was Sternfarben verraten und warum die Luft Licht schluckt. Einfach erklärt.', f'''
+<div class="w ob ob-kopf wi"><h1>Milchstraße verstehen</h1><p class="lead">Was du auf deinen Fotos siehst und warum es so aussieht.</p>
+<figure><img src="/bilder/astro/band.webp" width="2048" height="560" alt="Berechnete Karte der ganzen Milchstraße, in der Mitte das Zentrum, außen die Winterseite"><figcaption>Die ganze Milchstraße, berechnet aus rund 2,5 Millionen Sternen. In der Mitte liegt das Zentrum.</figcaption></figure>
+<h2>Der Aufbau</h2><p>Die Milchstraße ist eine flache Scheibe aus Sternen, Gas und Staub mit einem Balken in der Mitte und Spiralarmen.</p>
+<div class="tbl"><table><tbody><tr><th scope="row">Durchmesser</th><td>rund 100.000 Lichtjahre</td></tr><tr><th scope="row">Dicke der dünnen Scheibe</th><td>rund 1.000 Lichtjahre</td></tr><tr><th scope="row">Abstand der Sonne zum Zentrum</th><td>rund 26.000 Lichtjahre</td></tr><tr><th scope="row">Eine Runde der Sonne</th><td>220 bis 250 Millionen Jahre</td></tr><tr><th scope="row">Sterne</th><td>100 bis 400 Milliarden</td></tr><tr><th scope="row">Schwarzes Loch im Zentrum</th><td>rund 4 Millionen Sonnenmassen</td></tr></tbody></table></div>
+<p>Genaue Zahlen sind schwierig, weil wir selbst mitten in der Scheibe sitzen. Unsere Sonne liegt im Orion-Arm. Wie viele große Arme es gibt, darüber sind sich die Fachleute nicht einig.</p>
+<h2>Warum man das Zentrum selbst nicht sieht</h2><p>Zwischen uns und dem Zentrum liegt so viel Staub, dass sichtbares Licht fast völlig verschluckt wird. Was du fotografierst, sind die hellen Sternwolken davor. Der dunkle Streifen in der Mitte ist kein Loch, sondern Staub.</p>
+<h2>Warum Nebel verschiedene Farben haben</h2><ul class="l"><li><strong>Rot, Emissionsnebel:</strong> Sehr heiße junge Sterne bringen Wasserstoff zum Leuchten, vor allem bei 656 Nanometern. Normale Kameras filtern dieses Rot zum großen Teil weg.</li><li><strong>Blau, Reflexionsnebel:</strong> Staub wirft das Licht naher Sterne zurück, Blau stärker als Rot. Beispiel: die Plejaden.</li><li><strong>Grünblau, Planetarische Nebel:</strong> Hüllen sterbender Sterne. Sauerstoff leuchtet bei rund 500 Nanometern. Mit Planeten haben sie nichts zu tun, sie sehen im Teleskop nur so aus.</li><li><strong>Dunkel, Dunkelnebel:</strong> Kalter Staub, der die Sterne dahinter verdeckt.</li><li><strong>Fäden, Supernova-Überreste:</strong> Trümmer explodierter Sterne, die in den Raum hinausrasen.</li></ul>
+<h2>Was die Farbe eines Sterns verrät</h2><p>Blaue Sterne sind heiß, rote kühl. Fachleute ordnen sie mit Buchstaben.</p><div class="farb">{''.join(f'<div class="{c}"><i></i><b>{b}</b>{t}<br>{s}</div>' for c, b, t, s in FARB)}</div>
+<h2>Junge und alte Sternhaufen</h2><p>Offene Sternhaufen enthalten einige Dutzend bis einige tausend Sterne, liegen in der Scheibe und sind meist jung. Kugelsternhaufen enthalten hunderttausend und mehr, sind sehr alt und umgeben die Scheibe wie ein Schwarm. Die blauen Sterne sind darin längst verschwunden, darum wirken sie gelblich.</p>
+<h2>Was „mag“ bedeutet</h2><p>Die Helligkeit wird in Größenklassen angegeben. Je kleiner die Zahl, desto heller. Fünf Klassen Unterschied sind das Hundertfache an Licht. Unter einem dunklen Himmel siehst du mit freiem Auge Sterne bis etwa 6 mag.</p>
+<h2>Warum die Höhe zählt</h2><p>Steht ein Objekt tief, geht sein Licht durch mehr Luft. Senkrecht nach oben ist es eine Luftmasse, bei 30° Höhe sind es zwei, bei 12° fast fünf. Jede zusätzliche Luftmasse kostet bei klarem Himmel rund ein Sechstel des Lichts, Blau mehr als Rot.</p>
+<h2>Warum Sterne flimmern</h2><p>Warme und kalte Luft mischen sich und verzerren das Bild ständig. Das nennt man Seeing. Bei uns verschmiert es Sterne auf etwa 2 bis 4 Bogensekunden. Darum bringt mehr Vergrößerung irgendwann nichts mehr.</p>
+<p class="as-mehr"><a href="/astro/atlas/">Atlas öffnen</a><a href="/astro/objekte/">Objekte suchen</a><a href="/principium/">Buch Principium</a></p><p class="sm">{Q_ST}</p></div>''', 'Wissen', 'js/leiste.js', app=False)

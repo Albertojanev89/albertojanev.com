@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de-AT"><head><meta charset="utf-8">
+<!-- Automatisch erzeugt mit tools/build_extra.py – hier nicht bearbeiten. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Himmelsereignisse 2027 bis 2035: Finsternisse und Meteore · Alberto Janev</title>
+<meta name="description" content="Alle Finsternisse, Sternschnuppen, Planeten und Supermonde bis 2035 mit Uhrzeit für Österreich. Berechnet mit den Bahndaten der NASA.">
+<meta name="author" content="Alberto Janev">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="canonical" href="https://albertojanev.com/astro/ereignisse/">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Alberto Janev">
+<meta property="og:locale" content="de_AT">
+<meta property="og:title" content="Himmelsereignisse 2027 bis 2035: Finsternisse und Meteore · Alberto Janev">
+<meta property="og:description" content="Alle Finsternisse, Sternschnuppen, Planeten und Supermonde bis 2035 mit Uhrzeit für Österreich. Berechnet mit den Bahndaten der NASA.">
+<meta property="og:url" content="https://albertojanev.com/astro/ereignisse/">
+<meta property="og:image" content="https://albertojanev.com/bilder/astro/p2-final.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Himmelsereignisse", "url": "https://albertojanev.com/astro/ereignisse/", "inLanguage": "de-AT", "applicationCategory": "EducationalApplication", "operatingSystem": "Browser", "isAccessibleForFree": true, "author": {"@id": "https://albertojanev.com/#person"}}, {"@type": "Person", "@id": "https://albertojanev.com/#person", "name": "Alberto Janev", "url": "https://albertojanev.com/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://albertojanev.com/"}, {"@type": "ListItem", "position": 2, "name": "Astrofotografie", "item": "https://albertojanev.com/astro/"}, {"@type": "ListItem", "position": 3, "name": "Himmelsereignisse", "item": "https://albertojanev.com/astro/ereignisse/"}]}]}</script>
+<link rel="stylesheet" href="/css/artikel.css?v=ac46bfae">
+<link rel="stylesheet" href="/css/astro.css?v=a81e1316">
+<link rel="stylesheet" href="/css/observatorium.css?v=6f26ead7">
+<script src="/js/leiste.js?v=bc4147e7" defer></script>
+<script src="/js/ereignisse.js?v=8e19c772" defer></script>
+<script src="/js/ereignisliste.js?v=695c6a62" defer></script>
+</head><body class="as">
+<header class="top"><div class="w wide"><a href="/"><img src="/logo.png" width="184" height="240" alt="Alberto Janev"></a><nav aria-label="Menü"><a href="/">Start</a><a href="/bilder/">Bilder</a><a href="/principium/">Principium</a><a href="/astro/" aria-current="page">Astrofotografie</a><a href="/youtube/">YouTube</a></nav></div></header>
+<nav class="as-nav" aria-label="Astrofotografie"><a href="/astro/">Übersicht</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/milchstrassen-planer/">Milchstraßen-Planer</a><a href="/astro/atlas/">Atlas</a><a href="/astro/objekte/">Objekte</a><a href="/astro/ereignisse/" aria-current="page">Ereignisse</a><a href="/astro/rechner/">Rechner</a><a href="/astro/arten/">Alle Arten</a><a href="/astro/wissen/">Wissen</a><a href="/milchstrassen-kalender-2027/">Kalender 2027</a><a href="/astro/#labor">Astro-Labor</a></nav>
+<main>
+
+<div class="w ob ob-kopf"><h1>Himmelsereignisse</h1><p class="lead">Finsternisse, Sternschnuppen und Planeten von 2027 bis 2035. Alle Zeiten gelten für Österreich.</p></div><noscript><div class="w ob"><p>Diese Seite rechnet in deinem Browser und braucht dafür JavaScript.</p></div></noscript>
+<div class="w ob" id="ereignisse" hidden>
+<p id="e-next" hidden>Als Nächstes in Österreich zu sehen<b id="e-n"></b><span id="e-c" role="timer"></span></p>
+<div class="chips" role="group" aria-label="Art"><button type="button" data-art="" aria-pressed="true">Alle</button><button type="button" data-art="1" aria-pressed="false">Sonnenfinsternisse</button><button type="button" data-art="0" aria-pressed="false">Mondfinsternisse</button><button type="button" data-art="2" aria-pressed="false">Sternschnuppen</button><button type="button" data-art="3" aria-pressed="false">Planeten am besten zu sehen</button><button type="button" data-art="4" aria-pressed="false">Begegnungen</button><button type="button" data-art="5" aria-pressed="false">Merkur und Venus</button><button type="button" data-art="6" aria-pressed="false">Super- und Minimond</button></div>
+<div class="ev-w"><div><label for="e-jahr">Jahr</label><select id="e-jahr"></select></div><label class="ck"><input type="checkbox" id="e-nur" checked>Was in Österreich nicht zu sehen ist, ausblenden</label></div>
+<div id="e-liste"></div><p id="e-leer" hidden>In diesem Jahr gibt es dazu nichts mehr. Wähle ein anderes Jahr.</p>
+</div><div class="w ob"><p class="warn">Schau nie ohne geprüften Sonnenfilter in die Sonne, auch nicht durch den Sucher. Der Filter gehört vor das Objektiv.</p><h2>Woher die Zeiten kommen</h2><p>Die Zeiten sind mit den Bahndaten der NASA (JPL) gerechnet. Höhen und Sichtbarkeit gelten für Oberösterreich, im übrigen Österreich ist es fast gleich. Wie viele Sternschnuppen kommen, kann niemand genau vorhersagen.</p><p class="as-mehr"><a href="/astro/live/">Himmel live</a><a href="/astro/arten/">Alle Arten der Astrofotografie</a></p></div>
+</main>
+<footer class="foot"><div class="w wide"><span>© 2026 Alberto Janev</span><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a><a href="/#kontakt">Kontakt</a></div></footer>
+</body></html>

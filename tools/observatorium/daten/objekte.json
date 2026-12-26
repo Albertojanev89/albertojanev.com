@@ -1,0 +1,7834 @@
+[
+ {
+  "id": "M1",
+  "ngc": "NGC1952",
+  "name": "Krebsnebel",
+  "typ": "SNR",
+  "ra": 83.6332,
+  "de": 22.0145,
+  "gr": [
+   7.0,
+   5.0
+  ],
+  "pa": null,
+  "mag": 8.4,
+  "stb": "Tau",
+  "ly": 6500,
+  "text": "Überrest eines Sterns, dessen Explosion im Jahr 1054 beobachtet wurde. Fotos zeigen ein ovales Leuchten mit rötlichen Fäden.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M2",
+  "ngc": "NGC7089",
+  "name": "M2",
+  "typ": "GC",
+  "ra": 323.3625,
+  "de": -0.8233,
+  "gr": [
+   8.4,
+   8.4
+  ],
+  "pa": null,
+  "mag": 6.2,
+  "stb": "Aqr",
+  "ly": 38000,
+  "text": "Dichter, leicht ovaler Kugelsternhaufen. Am Rand lassen sich schon mit kurzen Belichtungen einzelne Sterne trennen.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M3",
+  "ngc": "NGC5272",
+  "name": "M3",
+  "typ": "GC",
+  "ra": 205.5468,
+  "de": 28.3754,
+  "gr": [
+   16.2,
+   16.2
+  ],
+  "pa": null,
+  "mag": 6.4,
+  "stb": "CVn",
+  "ly": 34000,
+  "text": "Kugelsternhaufen am Frühlingshimmel mit hellem Kern und weit auslaufendem Sternenrand.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M4",
+  "ngc": "NGC6121",
+  "name": "M4",
+  "typ": "GC",
+  "ra": 245.8975,
+  "de": -26.5255,
+  "gr": [
+   28.2,
+   28.2
+  ],
+  "pa": null,
+  "mag": 5.4,
+  "stb": "Sco",
+  "ly": 6000,
+  "text": "Naher, lockerer Kugelsternhaufen direkt neben Antares. Auffällig ist eine Kette aus Sternen quer durch die Mitte.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M5",
+  "ngc": "NGC5904",
+  "name": "M5",
+  "typ": "GC",
+  "ra": 229.6406,
+  "de": 2.0827,
+  "gr": [
+   15.0,
+   15.0
+  ],
+  "pa": null,
+  "mag": 5.7,
+  "stb": "Ser",
+  "ly": 24500,
+  "text": "Kugelsternhaufen in der Schlange mit kompaktem Kern. Gut geeignet, um mit unterschiedlich langen Belichtungen zu üben.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M6",
+  "ngc": "NGC6405",
+  "name": "Schmetterlingshaufen",
+  "typ": "OC",
+  "ra": 265.0865,
+  "de": -32.2542,
+  "gr": [
+   25.0,
+   25.0
+  ],
+  "pa": null,
+  "mag": 4.2,
+  "stb": "Sco",
+  "ly": 1600,
+  "text": "Offener Sternhaufen, dessen Sterne an einen Falter erinnern. Ein orangefarbener Stern hebt sich von den blauen ab.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M7",
+  "ngc": "NGC6475",
+  "name": "Ptolemäus-Haufen",
+  "typ": "OC",
+  "ra": 268.4632,
+  "de": -34.7928,
+  "gr": [
+   80.0,
+   80.0
+  ],
+  "pa": null,
+  "mag": 3.3,
+  "stb": "Sco",
+  "ly": 980,
+  "text": "Großer, heller Sternhaufen nahe dem Stachel des Skorpions, eingebettet in die dichte Milchstraße.",
+  "brenn": "200-500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M8",
+  "ngc": "NGC6523",
+  "name": "Lagunennebel",
+  "typ": "HII",
+  "ra": 270.922,
+  "de": -24.3802,
+  "gr": [
+   90.0,
+   40.0
+  ],
+  "pa": null,
+  "mag": 5.8,
+  "stb": "Sgr",
+  "ly": 4100,
+  "text": "Leuchtende Gaswolke, die von einem dunklen Staubband geteilt wird. Auf Fotos kräftig rosa bis rot, mit jungem Sternhaufen darin.",
+  "brenn": "200-600",
+  "schwer": 1,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M9",
+  "ngc": "NGC6333",
+  "name": "M9",
+  "typ": "GC",
+  "ra": 259.7991,
+  "de": -18.5162,
+  "gr": [
+   6.9,
+   6.9
+  ],
+  "pa": null,
+  "mag": 7.7,
+  "stb": "Oph",
+  "ly": 25800,
+  "text": "Kleiner Kugelsternhaufen, an dessen Rand dunkle Staubwolken das Sternenfeld ausdünnen.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M10",
+  "ngc": "NGC6254",
+  "name": "M10",
+  "typ": "GC",
+  "ra": 254.2875,
+  "de": -4.0993,
+  "gr": [
+   9.3,
+   9.3
+  ],
+  "pa": null,
+  "mag": 6.6,
+  "stb": "Oph",
+  "ly": 14300,
+  "text": "Kugelsternhaufen im Schlangenträger mit gut auflösbarem Rand. Zusammen mit M12 passt er in ein weites Bildfeld.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M11",
+  "ngc": "NGC6705",
+  "name": "Wildentenhaufen",
+  "typ": "OC",
+  "ra": 282.775,
+  "de": -6.27,
+  "gr": [
+   14.0,
+   14.0
+  ],
+  "pa": null,
+  "mag": 5.8,
+  "stb": "Sct",
+  "ly": 6200,
+  "text": "Sehr sternreicher offener Haufen vor der Schildwolke. Seine Form erinnert an einen Schwarm fliegender Enten.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M12",
+  "ngc": "NGC6218",
+  "name": "M12",
+  "typ": "GC",
+  "ra": 251.8105,
+  "de": -1.9478,
+  "gr": [
+   11.1,
+   11.1
+  ],
+  "pa": null,
+  "mag": 6.7,
+  "stb": "Oph",
+  "ly": 15700,
+  "text": "Locker aufgebauter Kugelsternhaufen und Nachbar von M10. Die Sterne sind bis nahe an die Mitte zu trennen.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M13",
+  "ngc": "NGC6205",
+  "name": "Herkuleshaufen",
+  "typ": "GC",
+  "ra": 250.4235,
+  "de": 36.4613,
+  "gr": [
+   16.5,
+   16.5
+  ],
+  "pa": null,
+  "mag": 5.8,
+  "stb": "Her",
+  "ly": 22200,
+  "text": "Prächtiger Kugelsternhaufen am Sommerhimmel. Fotos zeigen einen dichten Kern und geschwungene Sternketten am Rand.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M14",
+  "ngc": "NGC6402",
+  "name": "M14",
+  "typ": "GC",
+  "ra": 264.4007,
+  "de": -3.2459,
+  "gr": [
+   9.9,
+   9.9
+  ],
+  "pa": null,
+  "mag": 7.6,
+  "stb": "Oph",
+  "ly": 30300,
+  "text": "Gleichmäßig wirkender Kugelsternhaufen, durch Staub etwas gelblich gefärbt. Braucht mehr Brennweite als seine Nachbarn.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M15",
+  "ngc": "NGC7078",
+  "name": "Pegasushaufen",
+  "typ": "GC",
+  "ra": 322.4932,
+  "de": 12.1668,
+  "gr": [
+   11.1,
+   11.1
+  ],
+  "pa": null,
+  "mag": 6.3,
+  "stb": "Peg",
+  "ly": 35000,
+  "text": "Kugelsternhaufen mit außergewöhnlich dichtem Zentrum. Kurze Belichtungen verhindern, dass der Kern ausbrennt.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M16",
+  "ngc": "NGC6611",
+  "name": "Adlernebel",
+  "typ": "HII",
+  "ra": 274.7007,
+  "de": -13.8072,
+  "gr": [
+   35.0,
+   28.0
+  ],
+  "pa": null,
+  "mag": 6.0,
+  "stb": "Ser",
+  "ly": 5700,
+  "text": "Sternentstehungsgebiet mit den bekannten „Säulen der Schöpfung“. Die dunklen Staubsäulen sind schon mit mittlerer Brennweite zu sehen.",
+  "brenn": "300-700",
+  "schwer": 1,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M17",
+  "ngc": "NGC6618",
+  "name": "Omeganebel",
+  "typ": "HII",
+  "ra": 275.1963,
+  "de": -16.1715,
+  "gr": [
+   40.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": 7.0,
+  "stb": "Sgr",
+  "ly": 5500,
+  "text": "Heller Gasnebel, der auch Schwanennebel heißt. Der helle Balken mit dem gebogenen Hals ist auf Fotos gut zu erkennen.",
+  "brenn": "300-700",
+  "schwer": 1,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M18",
+  "ngc": "NGC6613",
+  "name": "M18",
+  "typ": "OC",
+  "ra": 274.9937,
+  "de": -17.102,
+  "gr": [
+   9.0,
+   9.0
+  ],
+  "pa": null,
+  "mag": 6.9,
+  "stb": "Sgr",
+  "ly": 4200,
+  "text": "Kleiner, sternarmer Haufen zwischen Omeganebel und Kleiner Sagittariuswolke. Reizvoll als Teil einer Weitfeldaufnahme.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M19",
+  "ngc": "NGC6273",
+  "name": "M19",
+  "typ": "GC",
+  "ra": 255.657,
+  "de": -26.2679,
+  "gr": [
+   7.5,
+   7.5
+  ],
+  "pa": null,
+  "mag": 6.8,
+  "stb": "Oph",
+  "ly": 28700,
+  "text": "Kugelsternhaufen nahe dem Zentrum der Milchstraße, der deutlich oval statt rund erscheint.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M20",
+  "ngc": "NGC6514",
+  "name": "Trifidnebel",
+  "typ": "HII",
+  "ra": 270.6755,
+  "de": -22.9719,
+  "gr": [
+   28.0,
+   28.0
+  ],
+  "pa": null,
+  "mag": 8.5,
+  "stb": "Sgr",
+  "ly": 4100,
+  "text": "Rosa leuchtendes Gas, durch dunkle Staubbahnen in drei Teile zerlegt. Daneben schimmert ein blauer Bereich, der Sternlicht zurückwirft.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M21",
+  "ngc": "NGC6531",
+  "name": "M21",
+  "typ": "OC",
+  "ra": 271.056,
+  "de": -22.4901,
+  "gr": [
+   13.0,
+   13.0
+  ],
+  "pa": null,
+  "mag": 5.9,
+  "stb": "Sgr",
+  "ly": 3900,
+  "text": "Junger, kompakter Sternhaufen, der bei Aufnahmen des Trifidnebels oft mit im Bild steht.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M22",
+  "ngc": "NGC6656",
+  "name": "Sagittariushaufen",
+  "typ": "GC",
+  "ra": 279.1008,
+  "de": -23.9034,
+  "gr": [
+   12.6,
+   12.6
+  ],
+  "pa": null,
+  "mag": 5.1,
+  "stb": "Sgr",
+  "ly": 10600,
+  "text": "Großer Kugelsternhaufen vor dichtem Sternenhintergrund. Schon ein kleines Teleobjektiv zeigt ihn als körnigen Lichtball.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M23",
+  "ngc": "NGC6494",
+  "name": "M23",
+  "typ": "OC",
+  "ra": 269.2699,
+  "de": -18.9853,
+  "gr": [
+   27.0,
+   27.0
+  ],
+  "pa": null,
+  "mag": 5.5,
+  "stb": "Sgr",
+  "ly": 2050,
+  "text": "Gleichmäßig verteilter Haufen vieler ähnlich heller Sterne, der sich gut vom Hintergrund abhebt.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M24",
+  "ngc": "IC4715",
+  "name": "Kleine Sagittariuswolke",
+  "typ": "AST",
+  "ra": 274.2338,
+  "de": -18.5146,
+  "gr": [
+   120.0,
+   60.0
+  ],
+  "pa": 90.0,
+  "mag": 4.5,
+  "stb": "Sgr",
+  "ly": 10000,
+  "text": "Kein Haufen, sondern ein Fenster durch den Staub auf einen fernen Teil der Milchstraße. Am Rand fallen kleine dunkle Wolken auf.",
+  "brenn": "200-400",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M25",
+  "ngc": "IC4725",
+  "name": "M25",
+  "typ": "OC",
+  "ra": 277.9449,
+  "de": -19.1149,
+  "gr": [
+   32.0,
+   32.0
+  ],
+  "pa": null,
+  "mag": 4.6,
+  "stb": "Sgr",
+  "ly": 2100,
+  "text": "Lockerer Sternhaufen mit einigen gelblichen Sternen in der Mitte, schön vor der Milchstraße des Schützen.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M26",
+  "ngc": "NGC6694",
+  "name": "M26",
+  "typ": "OC",
+  "ra": 281.3278,
+  "de": -9.3836,
+  "gr": [
+   15.0,
+   15.0
+  ],
+  "pa": null,
+  "mag": 8.0,
+  "stb": "Sct",
+  "ly": 5200,
+  "text": "Unauffälliger Haufen im Schild, dessen Sterne sich erst bei etwas mehr Brennweite vom Umfeld lösen.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "mag"
+  ]
+ },
+ {
+  "id": "M27",
+  "ngc": "NGC6853",
+  "name": "Hantelnebel",
+  "typ": "PN",
+  "ra": 299.9016,
+  "de": 22.721,
+  "gr": [
+   8.0,
+   5.6
+  ],
+  "pa": null,
+  "mag": 7.4,
+  "stb": "Vul",
+  "ly": 1360,
+  "text": "Abgestoßene Hülle eines sterbenden Sterns. Auf Fotos leuchtet die Mitte grünblau, der Rand rötlich, mit einer Form wie eine Sanduhr.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M28",
+  "ngc": "NGC6626",
+  "name": "M28",
+  "typ": "GC",
+  "ra": 276.137,
+  "de": -24.8698,
+  "gr": [
+   5.1,
+   5.1
+  ],
+  "pa": null,
+  "mag": 6.9,
+  "stb": "Sgr",
+  "ly": 17900,
+  "text": "Kompakter Kugelsternhaufen dicht am hellen Stern Kaus Borealis im Deckel der „Teekanne“.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M29",
+  "ngc": "NGC6913",
+  "name": "M29",
+  "typ": "OC",
+  "ra": 305.9907,
+  "de": 38.5077,
+  "gr": [
+   7.0,
+   7.0
+  ],
+  "pa": null,
+  "mag": 6.6,
+  "stb": "Cyg",
+  "ly": 5200,
+  "text": "Kleiner Haufen, dessen hellste Sterne wie ein winziger Topf angeordnet sind. Umgeben von schwachem rotem Nebel im Schwan.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M30",
+  "ngc": "NGC7099",
+  "name": "M30",
+  "typ": "GC",
+  "ra": 325.0918,
+  "de": -23.1791,
+  "gr": [
+   9.0,
+   9.0
+  ],
+  "pa": null,
+  "mag": 7.1,
+  "stb": "Cap",
+  "ly": 27100,
+  "text": "Kugelsternhaufen im Steinbock mit sehr dichtem Kern und kurzen Sternketten am Rand.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M31",
+  "ngc": "NGC224",
+  "name": "Andromedagalaxie",
+  "typ": "GX",
+  "ra": 10.6848,
+  "de": 41.2691,
+  "gr": [
+   177.83,
+   69.66
+  ],
+  "pa": 35.0,
+  "mag": 3.4,
+  "stb": "And",
+  "ly": 2500000,
+  "text": "Nächste große Nachbargalaxie. Schon ein Teleobjektiv zeigt das helle Zentrum, dunkle Staubbänder und zwei Begleiter.",
+  "brenn": "200-500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M32",
+  "ngc": "NGC221",
+  "name": "M32",
+  "typ": "GX",
+  "ra": 10.6743,
+  "de": 40.8653,
+  "gr": [
+   7.74,
+   4.86
+  ],
+  "pa": 170.0,
+  "mag": 8.1,
+  "stb": "And",
+  "ly": 2500000,
+  "text": "Kleine, runde Begleitgalaxie der Andromedagalaxie. Auf Fotos wirkt sie wie ein unscharfer Stern am Rand der großen Nachbarin.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M33",
+  "ngc": "NGC598",
+  "name": "Dreiecksgalaxie",
+  "typ": "GX",
+  "ra": 23.462,
+  "de": 30.6602,
+  "gr": [
+   62.09,
+   36.73
+  ],
+  "pa": 23.0,
+  "mag": 5.8,
+  "stb": "Tri",
+  "ly": 2700000,
+  "text": "Spiralgalaxie, auf die wir fast von oben blicken. Längere Belichtungen zeigen lockere Arme mit rosafarbenen Nebelflecken.",
+  "brenn": "300-700",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M34",
+  "ngc": "NGC1039",
+  "name": "M34",
+  "typ": "OC",
+  "ra": 40.5308,
+  "de": 42.7461,
+  "gr": [
+   35.0,
+   35.0
+  ],
+  "pa": null,
+  "mag": 5.2,
+  "stb": "Per",
+  "ly": 1500,
+  "text": "Lockerer Sternhaufen im Perseus mit mehreren engen Sternpaaren, gut mit kleinem Teleobjektiv.",
+  "brenn": "300-700",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M35",
+  "ngc": "NGC2168",
+  "name": "M35",
+  "typ": "OC",
+  "ra": 92.2711,
+  "de": 24.3386,
+  "gr": [
+   28.0,
+   28.0
+  ],
+  "pa": null,
+  "mag": 5.1,
+  "stb": "Gem",
+  "ly": 2800,
+  "text": "Reicher Sternhaufen an den Füßen der Zwillinge. Dicht daneben steht der viel weiter entfernte Haufen NGC 2158.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "mag"
+  ]
+ },
+ {
+  "id": "M36",
+  "ngc": "NGC1960",
+  "name": "M36",
+  "typ": "OC",
+  "ra": 84.0739,
+  "de": 34.1407,
+  "gr": [
+   12.0,
+   12.0
+  ],
+  "pa": null,
+  "mag": 6.0,
+  "stb": "Aur",
+  "ly": 4100,
+  "text": "Junger Haufen aus bläulichen Sternen im Fuhrmann, der kleinere Partner von M37 und M38.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M37",
+  "ngc": "NGC2099",
+  "name": "M37",
+  "typ": "OC",
+  "ra": 88.0765,
+  "de": 32.553,
+  "gr": [
+   24.0,
+   24.0
+  ],
+  "pa": null,
+  "mag": 5.6,
+  "stb": "Aur",
+  "ly": 4500,
+  "text": "Sternreicher Haufen im Fuhrmann mit einem orangefarbenen Stern in der Mitte.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M38",
+  "ngc": "NGC1912",
+  "name": "M38",
+  "typ": "OC",
+  "ra": 82.177,
+  "de": 35.8549,
+  "gr": [
+   21.0,
+   21.0
+  ],
+  "pa": null,
+  "mag": 6.4,
+  "stb": "Aur",
+  "ly": 3500,
+  "text": "Offener Haufen, dessen Sterne ein schiefes Kreuz andeuten. Der kleine Haufen NGC 1907 steht gleich daneben.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M39",
+  "ngc": "NGC7092",
+  "name": "M39",
+  "typ": "OC",
+  "ra": 322.9513,
+  "de": 48.4382,
+  "gr": [
+   32.0,
+   32.0
+  ],
+  "pa": null,
+  "mag": 4.6,
+  "stb": "Cyg",
+  "ly": 1000,
+  "text": "Weit verteilter Haufen weniger heller Sterne im Schwan, am besten mit viel Umgebung aufgenommen.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M40",
+  "ngc": "WNC4",
+  "name": "Winnecke 4",
+  "typ": "DS",
+  "ra": 185.5671,
+  "de": 58.0844,
+  "gr": [
+   0.9,
+   0.9
+  ],
+  "pa": null,
+  "mag": 9.1,
+  "stb": "UMa",
+  "ly": null,
+  "text": "Zwei Sterne, die nur zufällig nebeneinander stehen. Messier suchte hier einen Nebel und trug das Sternpaar in seine Liste ein.",
+  "brenn": "1500-3000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "mag"
+  ]
+ },
+ {
+  "id": "M41",
+  "ngc": "NGC2287",
+  "name": "M41",
+  "typ": "OC",
+  "ra": 101.4998,
+  "de": -20.7542,
+  "gr": [
+   38.0,
+   38.0
+  ],
+  "pa": null,
+  "mag": 4.5,
+  "stb": "CMa",
+  "ly": 2300,
+  "text": "Sternhaufen südlich von Sirius mit einigen rötlichen Sternen. Steht in Mitteleuropa tief, deshalb auf freie Südsicht achten.",
+  "brenn": "300-700",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M42",
+  "ngc": "NGC1976",
+  "name": "Orionnebel",
+  "typ": "HII",
+  "ra": 83.8187,
+  "de": -5.3897,
+  "gr": [
+   90.0,
+   60.0
+  ],
+  "pa": null,
+  "mag": 4.0,
+  "stb": "Ori",
+  "ly": 1350,
+  "text": "Helle Sternentstehungsregion im Schwert des Orion. Schon kurze Belichtungen zeigen rosa Gas und geschwungene Flügel, der Kern brennt leicht aus.",
+  "brenn": "200-800",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M43",
+  "ngc": "NGC1982",
+  "name": "De Mairans Nebel",
+  "typ": "HII",
+  "ra": 83.8807,
+  "de": -5.2675,
+  "gr": [
+   20.0,
+   15.0
+  ],
+  "pa": null,
+  "mag": 9.0,
+  "stb": "Ori",
+  "ly": 1350,
+  "text": "Nördlicher Teil des Orionnebels, durch ein dunkles Staubband abgetrennt. Er wird von einem einzelnen Stern zum Leuchten gebracht.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M44",
+  "ngc": "NGC2632",
+  "name": "Krippe (Praesepe)",
+  "typ": "OC",
+  "ra": 130.0925,
+  "de": 19.6721,
+  "gr": [
+   95.0,
+   95.0
+  ],
+  "pa": null,
+  "mag": 3.1,
+  "stb": "Cnc",
+  "ly": 610,
+  "text": "Großer, naher Sternhaufen im Krebs. Ein lohnendes Ziel für Teleobjektive, besonders wenn ein Planet vorbeizieht.",
+  "brenn": "200-400",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M45",
+  "ngc": "Mel22",
+  "name": "Plejaden (Siebengestirn)",
+  "typ": "OC",
+  "ra": 56.8692,
+  "de": 24.1053,
+  "gr": [
+   150.0,
+   150.0
+  ],
+  "pa": null,
+  "mag": 1.2,
+  "stb": "Tau",
+  "ly": 440,
+  "text": "Junger Sternhaufen, der mit bloßem Auge sichtbar ist. Längere Belichtungen zeigen blaue Staubschleier um die hellen Sterne.",
+  "brenn": "135-300",
+  "schwer": 1,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M46",
+  "ngc": "NGC2437",
+  "name": "M46",
+  "typ": "OC",
+  "ra": 115.4451,
+  "de": -14.81,
+  "gr": [
+   27.0,
+   27.0
+  ],
+  "pa": null,
+  "mag": 6.1,
+  "stb": "Pup",
+  "ly": 5000,
+  "text": "Dichter Haufen aus vielen schwachen Sternen. Davor steht der kleine Planetarische Nebel NGC 2438 als grünlicher Ring.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M47",
+  "ngc": "NGC2422",
+  "name": "M47",
+  "typ": "OC",
+  "ra": 114.1459,
+  "de": -14.4826,
+  "gr": [
+   30.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": 4.4,
+  "stb": "Pup",
+  "ly": 1600,
+  "text": "Heller, lockerer Sternhaufen gleich neben M46. Beide zusammen ergeben ein kontrastreiches Bild.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M48",
+  "ngc": "NGC2548",
+  "name": "M48",
+  "typ": "OC",
+  "ra": 123.4299,
+  "de": -5.7504,
+  "gr": [
+   54.0,
+   54.0
+  ],
+  "pa": null,
+  "mag": 5.8,
+  "stb": "Hya",
+  "ly": 2500,
+  "text": "Ausgedehnter Haufen in der Wasserschlange mit einer dreieckigen Verdichtung in der Mitte.",
+  "brenn": "300-700",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M49",
+  "ngc": "NGC4472",
+  "name": "M49",
+  "typ": "GX",
+  "ra": 187.4448,
+  "de": 8.0005,
+  "gr": [
+   10.21,
+   8.38
+  ],
+  "pa": 156.0,
+  "mag": 8.3,
+  "stb": "Vir",
+  "ly": 56000000,
+  "text": "Große elliptische Galaxie im Virgohaufen. Sie zeigt einen hellen Kern und einen gleichmäßig auslaufenden Lichthof ohne Spiralarme.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M50",
+  "ngc": "NGC2323",
+  "name": "M50",
+  "typ": "OC",
+  "ra": 105.6686,
+  "de": -8.364,
+  "gr": [
+   16.0,
+   16.0
+  ],
+  "pa": null,
+  "mag": 5.9,
+  "stb": "Mon",
+  "ly": 2900,
+  "text": "Sternhaufen im Einhorn mit überwiegend blauen Sternen und einem auffälligen roten am Rand.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M51",
+  "ngc": "NGC5194",
+  "name": "Whirlpool-Galaxie",
+  "typ": "GX",
+  "ra": 202.4696,
+  "de": 47.1952,
+  "gr": [
+   13.71,
+   11.67
+  ],
+  "pa": 163.0,
+  "mag": 8.4,
+  "stb": "CVn",
+  "ly": 28000000,
+  "text": "Spiralgalaxie, die mit einer kleineren Nachbarin durch Gezeitenkräfte verbunden ist. Die Arme sind schon mit mittlerer Brennweite sichtbar.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M52",
+  "ngc": "NGC7654",
+  "name": "M52",
+  "typ": "OC",
+  "ra": 351.2017,
+  "de": 61.5932,
+  "gr": [
+   13.0,
+   13.0
+  ],
+  "pa": null,
+  "mag": 6.9,
+  "stb": "Cas",
+  "ly": 4600,
+  "text": "Sternreicher Haufen in der Kassiopeia. Zusammen mit dem nahen Blasennebel ergibt er ein beliebtes Bildpaar.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M53",
+  "ngc": "NGC5024",
+  "name": "M53",
+  "typ": "GC",
+  "ra": 198.2301,
+  "de": 18.1691,
+  "gr": [
+   9.0,
+   9.0
+  ],
+  "pa": null,
+  "mag": 7.8,
+  "stb": "Com",
+  "ly": 58000,
+  "text": "Entfernter Kugelsternhaufen im Haar der Berenike. Der schwache Haufen NGC 5053 passt mit ins Bild.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M54",
+  "ngc": "NGC6715",
+  "name": "M54",
+  "typ": "GC",
+  "ra": 283.7636,
+  "de": -30.4785,
+  "gr": [
+   5.1,
+   5.1
+  ],
+  "pa": null,
+  "mag": 7.7,
+  "stb": "Sgr",
+  "ly": 87000,
+  "text": "Sehr ferner Kugelsternhaufen, der zu einer kleinen Nachbargalaxie der Milchstraße gehört. Auf Fotos bleibt er klein und kompakt.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M55",
+  "ngc": "NGC6809",
+  "name": "M55",
+  "typ": "GC",
+  "ra": 294.9975,
+  "de": -30.9621,
+  "gr": [
+   12.0,
+   12.0
+  ],
+  "pa": null,
+  "mag": 6.5,
+  "stb": "Sgr",
+  "ly": 17600,
+  "text": "Großer, lockerer Kugelsternhaufen, der bis in die Mitte in Sterne zerfällt. Steht bei uns tief im Süden.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M56",
+  "ngc": "NGC6779",
+  "name": "M56",
+  "typ": "GC",
+  "ra": 289.148,
+  "de": 30.1845,
+  "gr": [
+   5.8,
+   5.8
+  ],
+  "pa": null,
+  "mag": 8.4,
+  "stb": "Lyr",
+  "ly": 32900,
+  "text": "Kleiner Kugelsternhaufen in der Leier vor einem dichten Feld aus Milchstraßensternen.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M57",
+  "ngc": "NGC6720",
+  "name": "Ringnebel",
+  "typ": "PN",
+  "ra": 283.3959,
+  "de": 33.0286,
+  "gr": [
+   1.4,
+   1.0
+  ],
+  "pa": null,
+  "mag": 8.8,
+  "stb": "Lyr",
+  "ly": 2600,
+  "text": "Gashülle eines alten Sterns, von der Erde als farbiger Ring zu sehen. Klein, aber hell genug für kurze Belichtungen mit langer Brennweite.",
+  "brenn": "1200-2500",
+  "schwer": 1,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M58",
+  "ngc": "NGC4579",
+  "name": "M58",
+  "typ": "GX",
+  "ra": 189.4313,
+  "de": 11.8182,
+  "gr": [
+   5.01,
+   3.84
+  ],
+  "pa": 90.0,
+  "mag": 9.7,
+  "stb": "Vir",
+  "ly": 62000000,
+  "text": "Balkenspirale im Virgohaufen mit hellem Kern und zarten, eng anliegenden Armen.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M59",
+  "ngc": "NGC4621",
+  "name": "M59",
+  "typ": "GX",
+  "ra": 190.5093,
+  "de": 11.647,
+  "gr": [
+   4.55,
+   3.21
+  ],
+  "pa": 165.0,
+  "mag": 9.6,
+  "stb": "Vir",
+  "ly": 50000000,
+  "text": "Elliptische Galaxie im Virgohaufen, deutlich länglich. Mit M60 passt sie in ein gemeinsames Bildfeld.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M60",
+  "ngc": "NGC4649",
+  "name": "M60",
+  "typ": "GX",
+  "ra": 190.9166,
+  "de": 11.5527,
+  "gr": [
+   6.78,
+   5.45
+  ],
+  "pa": 105.0,
+  "mag": 8.8,
+  "stb": "Vir",
+  "ly": 55000000,
+  "text": "Große elliptische Galaxie, an deren Rand die Spirale NGC 4647 steht. Das ungleiche Paar ist auf Fotos gut zu trennen.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M61",
+  "ngc": "NGC4303",
+  "name": "M61",
+  "typ": "GX",
+  "ra": 185.4787,
+  "de": 4.4736,
+  "gr": [
+   6.89,
+   6.56
+  ],
+  "pa": 20.0,
+  "mag": 9.7,
+  "stb": "Vir",
+  "ly": 52000000,
+  "text": "Spiralgalaxie in Aufsicht mit geknickten Armen und vielen jungen Sterngebieten.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M62",
+  "ngc": "NGC6266",
+  "name": "M62",
+  "typ": "GC",
+  "ra": 255.3025,
+  "de": -30.1124,
+  "gr": [
+   7.8,
+   7.8
+  ],
+  "pa": null,
+  "mag": 6.5,
+  "stb": "Oph",
+  "ly": 22200,
+  "text": "Kugelsternhaufen mit leicht verschobenem Zentrum, wodurch er etwas unsymmetrisch aussieht.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M63",
+  "ngc": "NGC5055",
+  "name": "Sonnenblumengalaxie",
+  "typ": "GX",
+  "ra": 198.9555,
+  "de": 42.0293,
+  "gr": [
+   11.83,
+   7.16
+  ],
+  "pa": 103.0,
+  "mag": 8.6,
+  "stb": "CVn",
+  "ly": 29000000,
+  "text": "Spiralgalaxie mit vielen kurzen, flockigen Armstücken, die an die Blüte einer Sonnenblume erinnern.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M64",
+  "ngc": "NGC4826",
+  "name": "Black-Eye-Galaxie",
+  "typ": "GX",
+  "ra": 194.1818,
+  "de": 21.683,
+  "gr": [
+   10.52,
+   5.33
+  ],
+  "pa": 114.0,
+  "mag": 8.5,
+  "stb": "Com",
+  "ly": 17000000,
+  "text": "Galaxie mit einem breiten dunklen Staubband direkt vor dem hellen Kern, auf Fotos wie ein blaues Auge.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M65",
+  "ngc": "NGC3623",
+  "name": "M65",
+  "typ": "GX",
+  "ra": 169.733,
+  "de": 13.0924,
+  "gr": [
+   7.64,
+   1.97
+  ],
+  "pa": 173.0,
+  "mag": 9.3,
+  "stb": "Leo",
+  "ly": 35000000,
+  "text": "Schräg gesehene Spiralgalaxie im Löwen mit feinem Staubband. Sie bildet mit M66 und NGC 3628 das Leo-Triplett.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M66",
+  "ngc": "NGC3627",
+  "name": "M66",
+  "typ": "GX",
+  "ra": 170.0623,
+  "de": 12.9915,
+  "gr": [
+   10.28,
+   4.61
+  ],
+  "pa": 168.0,
+  "mag": 8.9,
+  "stb": "Leo",
+  "ly": 35000000,
+  "text": "Spiralgalaxie mit verzerrten Armen, geformt durch die Anziehung ihrer Nachbarinnen im Leo-Triplett.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M67",
+  "ngc": "NGC2682",
+  "name": "M67",
+  "typ": "OC",
+  "ra": 132.8339,
+  "de": 11.8119,
+  "gr": [
+   30.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": 6.9,
+  "stb": "Cnc",
+  "ly": 2800,
+  "text": "Für einen offenen Haufen sehr alt, daher viele gelbe und orangefarbene Sterne. Ein gutes Ziel für natürliche Sternfarben.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M68",
+  "ngc": "NGC4590",
+  "name": "M68",
+  "typ": "GC",
+  "ra": 189.8667,
+  "de": -26.743,
+  "gr": [
+   6.6,
+   6.6
+  ],
+  "pa": null,
+  "mag": 8.0,
+  "stb": "Hya",
+  "ly": 33600,
+  "text": "Kugelsternhaufen in der Wasserschlange, der bei uns nur niedrig über dem Horizont steht.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M69",
+  "ngc": "NGC6637",
+  "name": "M69",
+  "typ": "GC",
+  "ra": 277.8468,
+  "de": -32.348,
+  "gr": [
+   5.7,
+   5.7
+  ],
+  "pa": null,
+  "mag": 7.6,
+  "stb": "Sgr",
+  "ly": 28700,
+  "text": "Kleiner Kugelsternhaufen am Boden der „Teekanne“. In Mitteleuropa braucht er sehr klare Südsicht.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M70",
+  "ngc": "NGC6681",
+  "name": "M70",
+  "typ": "GC",
+  "ra": 280.8027,
+  "de": -32.2919,
+  "gr": [
+   6.6,
+   6.6
+  ],
+  "pa": null,
+  "mag": 7.9,
+  "stb": "Sgr",
+  "ly": 29300,
+  "text": "Kompakter Kugelsternhaufen neben M69 mit einem kleinen, hellen Zentrum.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M71",
+  "ngc": "NGC6838",
+  "name": "M71",
+  "typ": "GC",
+  "ra": 298.4421,
+  "de": 18.7784,
+  "gr": [
+   6.9,
+   6.9
+  ],
+  "pa": null,
+  "mag": 8.2,
+  "stb": "Sge",
+  "ly": 13000,
+  "text": "Sehr lockerer Kugelsternhaufen im Pfeil, der auf Fotos fast wie ein offener Haufen wirkt.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M72",
+  "ngc": "NGC6981",
+  "name": "M72",
+  "typ": "GC",
+  "ra": 313.3663,
+  "de": -12.5371,
+  "gr": [
+   4.5,
+   4.5
+  ],
+  "pa": null,
+  "mag": 9.0,
+  "stb": "Aqr",
+  "ly": 55000,
+  "text": "Schwacher, ferner Kugelsternhaufen im Wassermann, der erst mit längerer Brennweite körnig erscheint.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M73",
+  "ngc": "NGC6994",
+  "name": "M73",
+  "typ": "AST",
+  "ra": 314.7332,
+  "de": -12.6355,
+  "gr": [
+   2.8,
+   2.8
+  ],
+  "pa": null,
+  "mag": 8.9,
+  "stb": "Aqr",
+  "ly": null,
+  "text": "Vier Sterne in Form eines Y, die nicht zusammengehören. Ein kleines Sternmuster in der Nähe von M72.",
+  "brenn": "1000-2500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M74",
+  "ngc": "NGC628",
+  "name": "M74",
+  "typ": "GX",
+  "ra": 24.174,
+  "de": 15.7837,
+  "gr": [
+   9.89,
+   9.33
+  ],
+  "pa": 87.0,
+  "mag": 9.3,
+  "stb": "Psc",
+  "ly": 32000000,
+  "text": "Spiralgalaxie genau von oben mit gleichmäßigen Armen. Ihr Licht ist stark verteilt, deshalb helfen lange Gesamtbelichtungen.",
+  "brenn": "800-2000",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M75",
+  "ngc": "NGC6864",
+  "name": "M75",
+  "typ": "GC",
+  "ra": 301.5202,
+  "de": -21.9222,
+  "gr": [
+   3.6,
+   3.6
+  ],
+  "pa": null,
+  "mag": 8.3,
+  "stb": "Sgr",
+  "ly": 68000,
+  "text": "Weit entfernter, stark verdichteter Kugelsternhaufen. Auf Fotos ein kleiner heller Punkt mit weichem Rand.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M76",
+  "ngc": "NGC650",
+  "name": "Kleiner Hantelnebel",
+  "typ": "PN",
+  "ra": 25.582,
+  "de": 51.5755,
+  "gr": [
+   2.7,
+   1.8
+  ],
+  "pa": null,
+  "mag": 10.1,
+  "stb": "Per",
+  "ly": 2500,
+  "text": "Kleiner Planetarischer Nebel im Perseus. Er zeigt einen hellen Balken und schwache Bögen zu beiden Seiten.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M77",
+  "ngc": "NGC1068",
+  "name": "Cetus A",
+  "typ": "GX",
+  "ra": 40.6696,
+  "de": -0.0133,
+  "gr": [
+   6.11,
+   5.61
+  ],
+  "pa": 12.0,
+  "mag": 9.3,
+  "stb": "Cet",
+  "ly": 47000000,
+  "text": "Spiralgalaxie mit sehr hellem Kern, in dem ein aktives Schwarzes Loch sitzt. Das Zentrum brennt auf Fotos leicht aus.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M78",
+  "ngc": "NGC2068",
+  "name": "M78",
+  "typ": "RN",
+  "ra": 86.6909,
+  "de": 0.0793,
+  "gr": [
+   8.0,
+   6.0
+  ],
+  "pa": null,
+  "mag": 8.0,
+  "stb": "Ori",
+  "ly": 1350,
+  "text": "Staubwolke im Orion, die das Licht junger Sterne bläulich zurückwirft. Dunkle Bänder ziehen quer durch das Bild.",
+  "brenn": "300-800",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M79",
+  "ngc": "NGC1904",
+  "name": "M79",
+  "typ": "GC",
+  "ra": 81.0441,
+  "de": -24.5242,
+  "gr": [
+   7.2,
+   7.2
+  ],
+  "pa": null,
+  "mag": 8.2,
+  "stb": "Lep",
+  "ly": 41000,
+  "text": "Kugelsternhaufen am Winterhimmel, was selten ist. Er steht im Hasen unterhalb des Orion.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M80",
+  "ngc": "NGC6093",
+  "name": "M80",
+  "typ": "GC",
+  "ra": 244.2605,
+  "de": -22.9751,
+  "gr": [
+   5.7,
+   5.7
+  ],
+  "pa": null,
+  "mag": 7.3,
+  "stb": "Sco",
+  "ly": 32600,
+  "text": "Sehr dichter Kugelsternhaufen im Skorpion, der sich nur am Rand in Sterne auflösen lässt.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M81",
+  "ngc": "NGC3031",
+  "name": "Bodes Galaxie",
+  "typ": "GX",
+  "ra": 148.8882,
+  "de": 69.0653,
+  "gr": [
+   21.63,
+   11.25
+  ],
+  "pa": 157.0,
+  "mag": 6.9,
+  "stb": "UMa",
+  "ly": 11800000,
+  "text": "Große Spiralgalaxie im Großen Bären mit gelblichem Kern und feinen blauen Armen. M82 steht dicht daneben.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M82",
+  "ngc": "NGC3034",
+  "name": "Zigarrengalaxie",
+  "typ": "GX",
+  "ra": 148.9697,
+  "de": 69.6794,
+  "gr": [
+   10.99,
+   5.11
+  ],
+  "pa": 66.0,
+  "mag": 8.3,
+  "stb": "UMa",
+  "ly": 11800000,
+  "text": "Längliche Galaxie mit heftiger Sternentstehung. Aus der Mitte strömt rotes Gas, das mit Hα-Aufnahmen deutlich wird.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M83",
+  "ngc": "NGC5236",
+  "name": "Südliche Feuerradgalaxie",
+  "typ": "GX",
+  "ra": 204.254,
+  "de": -29.8654,
+  "gr": [
+   13.61,
+   13.21
+  ],
+  "pa": 45.0,
+  "mag": 7.2,
+  "stb": "Hya",
+  "ly": 15000000,
+  "text": "Balkenspirale mit kräftigen Armen und vielen rosa Nebeln. Aus Mitteleuropa steht sie sehr niedrig.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M84",
+  "ngc": "NGC4374",
+  "name": "M84",
+  "typ": "GX",
+  "ra": 186.2656,
+  "de": 12.887,
+  "gr": [
+   7.41,
+   6.44
+  ],
+  "pa": 133.0,
+  "mag": 9.1,
+  "stb": "Vir",
+  "ly": 60000000,
+  "text": "Fast runde Galaxie am Beginn der Markarjanschen Kette. Sie erscheint als heller, weicher Lichtfleck.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M85",
+  "ngc": "NGC4382",
+  "name": "M85",
+  "typ": "GX",
+  "ra": 186.3505,
+  "de": 18.1915,
+  "gr": [
+   6.95,
+   5.35
+  ],
+  "pa": 12.0,
+  "mag": 9.1,
+  "stb": "Com",
+  "ly": 58000000,
+  "text": "Linsenförmige Galaxie am Nordrand des Virgohaufens, daneben die kleinere NGC 4394.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M86",
+  "ngc": "NGC4406",
+  "name": "M86",
+  "typ": "GX",
+  "ra": 186.5489,
+  "de": 12.9462,
+  "gr": [
+   11.53,
+   8.43
+  ],
+  "pa": 128.0,
+  "mag": 8.9,
+  "stb": "Vir",
+  "ly": 55000000,
+  "text": "Große, längliche Galaxie in der Markarjanschen Kette. Lange Belichtungen zeigen einen weiten Lichthof.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M87",
+  "ngc": "NGC4486",
+  "name": "Virgo A",
+  "typ": "GX",
+  "ra": 187.7059,
+  "de": 12.3911,
+  "gr": [
+   7.11,
+   6.67
+  ],
+  "pa": 153.0,
+  "mag": 9.0,
+  "stb": "Vir",
+  "ly": 54000000,
+  "text": "Riesige elliptische Galaxie im Virgohaufen. Aus ihrem Kern schießt ein Materiestrahl, den lange Brennweiten zeigen können.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M88",
+  "ngc": "NGC4501",
+  "name": "M88",
+  "typ": "GX",
+  "ra": 187.9965,
+  "de": 14.4204,
+  "gr": [
+   8.65,
+   4.38
+  ],
+  "pa": 138.0,
+  "mag": 9.6,
+  "stb": "Com",
+  "ly": 54000000,
+  "text": "Schräg liegende Spiralgalaxie mit regelmäßigen Armen, ein wenig wie eine kleine Andromedagalaxie.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M89",
+  "ngc": "NGC4552",
+  "name": "M89",
+  "typ": "GX",
+  "ra": 188.9159,
+  "de": 12.5563,
+  "gr": [
+   8.13,
+   8.0
+  ],
+  "pa": 150.0,
+  "mag": 10.1,
+  "stb": "Vir",
+  "ly": 52000000,
+  "text": "Nahezu kreisrunde elliptische Galaxie. Lange Belichtungen zeigen zarte Bögen aus früheren Verschmelzungen.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M90",
+  "ngc": "NGC4569",
+  "name": "M90",
+  "typ": "GX",
+  "ra": 189.2075,
+  "de": 13.1629,
+  "gr": [
+   9.12,
+   3.82
+  ],
+  "pa": 22.0,
+  "mag": 9.5,
+  "stb": "Vir",
+  "ly": 55000000,
+  "text": "Schräg gesehene Spirale im Virgohaufen, die Gas verloren hat. Ihre Arme wirken glatt und blass.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M91",
+  "ngc": "NGC4548",
+  "name": "M91",
+  "typ": "GX",
+  "ra": 188.8602,
+  "de": 14.4963,
+  "gr": [
+   5.55,
+   4.52
+  ],
+  "pa": 150.0,
+  "mag": 10.2,
+  "stb": "Com",
+  "ly": 53000000,
+  "text": "Balkenspirale mit deutlich geradem Balken und zwei schwachen Armen.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M92",
+  "ngc": "NGC6341",
+  "name": "M92",
+  "typ": "GC",
+  "ra": 259.2803,
+  "de": 43.1365,
+  "gr": [
+   14.4,
+   14.4
+  ],
+  "pa": null,
+  "mag": 6.5,
+  "stb": "Her",
+  "ly": 26700,
+  "text": "Heller Kugelsternhaufen im Herkules, der oft im Schatten von M13 steht, sich aber ebenso leicht aufnehmen lässt.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M93",
+  "ngc": "NGC2447",
+  "name": "M93",
+  "typ": "OC",
+  "ra": 116.1218,
+  "de": -23.8531,
+  "gr": [
+   22.0,
+   22.0
+  ],
+  "pa": null,
+  "mag": 6.2,
+  "stb": "Pup",
+  "ly": 3400,
+  "text": "Sternhaufen im Achterdeck des Schiffs mit keilförmig angeordneten hellen Sternen.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M94",
+  "ngc": "NGC4736",
+  "name": "M94",
+  "typ": "GX",
+  "ra": 192.7211,
+  "de": 41.1204,
+  "gr": [
+   7.74,
+   6.68
+  ],
+  "pa": 105.0,
+  "mag": 8.2,
+  "stb": "CVn",
+  "ly": 16000000,
+  "text": "Galaxie mit hellem innerem Ring aus jungen Sternen. Lange Belichtungen zeigen einen zweiten, schwachen Ring außen.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M95",
+  "ngc": "NGC3351",
+  "name": "M95",
+  "typ": "GX",
+  "ra": 160.9904,
+  "de": 11.7038,
+  "gr": [
+   7.23,
+   4.45
+  ],
+  "pa": 11.0,
+  "mag": 9.8,
+  "stb": "Leo",
+  "ly": 33000000,
+  "text": "Balkenspirale im Löwen, deren Arme sich fast zu einem Kreis schließen.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M96",
+  "ngc": "NGC3368",
+  "name": "M96",
+  "typ": "GX",
+  "ra": 161.6906,
+  "de": 11.8199,
+  "gr": [
+   8.26,
+   5.51
+  ],
+  "pa": 5.0,
+  "mag": 9.2,
+  "stb": "Leo",
+  "ly": 35000000,
+  "text": "Leicht schiefe Spiralgalaxie mit ungleichen Armen. Mit M95 und M105 passt sie in ein Bildfeld.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M97",
+  "ngc": "NGC3587",
+  "name": "Eulennebel",
+  "typ": "PN",
+  "ra": 168.6988,
+  "de": 55.019,
+  "gr": [
+   3.58,
+   3.58
+  ],
+  "pa": null,
+  "mag": 9.9,
+  "stb": "UMa",
+  "ly": 2600,
+  "text": "Runde Gashülle mit zwei dunklen Flecken, die wie Eulenaugen aussehen. Die Galaxie M108 steht in der Nähe.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M98",
+  "ngc": "NGC4192",
+  "name": "M98",
+  "typ": "GX",
+  "ra": 183.4512,
+  "de": 14.9003,
+  "gr": [
+   11.04,
+   2.66
+  ],
+  "pa": 152.0,
+  "mag": 10.1,
+  "stb": "Com",
+  "ly": 44000000,
+  "text": "Fast von der Kante gesehene Spirale im Haar der Berenike mit fleckigen Staubbahnen.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M99",
+  "ngc": "NGC4254",
+  "name": "M99",
+  "typ": "GX",
+  "ra": 184.7067,
+  "de": 14.4165,
+  "gr": [
+   5.04,
+   4.74
+  ],
+  "pa": 23.0,
+  "mag": 9.8,
+  "stb": "Com",
+  "ly": 50000000,
+  "text": "Spiralgalaxie in Aufsicht mit einem Arm, der weiter hinausreicht als die anderen.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M100",
+  "ngc": "NGC4321",
+  "name": "M100",
+  "typ": "GX",
+  "ra": 185.7285,
+  "de": 15.8218,
+  "gr": [
+   6.1,
+   5.62
+  ],
+  "pa": 108.0,
+  "mag": 9.5,
+  "stb": "Com",
+  "ly": 55000000,
+  "text": "Spiralgalaxie im Virgohaufen mit zwei klaren Hauptarmen und mehreren kleinen Begleitern.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M101",
+  "ngc": "NGC5457",
+  "name": "Feuerradgalaxie",
+  "typ": "GX",
+  "ra": 210.8023,
+  "de": 54.3489,
+  "gr": [
+   23.99,
+   23.07
+  ],
+  "pa": 28.0,
+  "mag": 7.9,
+  "stb": "UMa",
+  "ly": 21000000,
+  "text": "Große Spiralgalaxie von oben mit weit geöffneten Armen. Sie leuchtet flächig schwach und profitiert von dunklem Himmel.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M102",
+  "ngc": "NGC5866",
+  "name": "Spindelgalaxie",
+  "typ": "GX",
+  "ra": 226.6229,
+  "de": 55.7632,
+  "gr": [
+   6.31,
+   2.72
+  ],
+  "pa": 126.0,
+  "mag": 9.9,
+  "stb": "Dra",
+  "ly": 50000000,
+  "text": "Galaxie genau von der Kante mit einer feinen, dunklen Staublinie. Die Zuordnung zu Messiers Eintrag ist nicht ganz gesichert.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M103",
+  "ngc": "NGC581",
+  "name": "M103",
+  "typ": "OC",
+  "ra": 23.3409,
+  "de": 60.658,
+  "gr": [
+   6.0,
+   6.0
+  ],
+  "pa": null,
+  "mag": 7.4,
+  "stb": "Cas",
+  "ly": 8500,
+  "text": "Kleiner Haufen in der Kassiopeia mit dreieckigem Umriss und einem rötlichen Stern in der Mitte.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "M104",
+  "ngc": "NGC4594",
+  "name": "Sombrerogalaxie",
+  "typ": "GX",
+  "ra": 189.9976,
+  "de": -11.6231,
+  "gr": [
+   8.45,
+   4.91
+  ],
+  "pa": 90.0,
+  "mag": 8.6,
+  "stb": "Vir",
+  "ly": 31000000,
+  "text": "Galaxie fast von der Seite, mit großem hellem Zentrum und dunklem Staubband wie die Krempe eines Huts.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M105",
+  "ngc": "NGC3379",
+  "name": "M105",
+  "typ": "GX",
+  "ra": 161.9566,
+  "de": 12.5816,
+  "gr": [
+   4.89,
+   4.25
+  ],
+  "pa": 71.0,
+  "mag": 9.3,
+  "stb": "Leo",
+  "ly": 36000000,
+  "text": "Elliptische Galaxie im Löwen, die mit NGC 3384 und NGC 3389 ein kleines Dreieck bildet.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M106",
+  "ngc": "NGC4258",
+  "name": "M106",
+  "typ": "GX",
+  "ra": 184.7396,
+  "de": 47.304,
+  "gr": [
+   16.98,
+   7.24
+  ],
+  "pa": 150.0,
+  "mag": 8.4,
+  "stb": "CVn",
+  "ly": 24000000,
+  "text": "Spiralgalaxie mit aktivem Kern. Hα-Aufnahmen zeigen zusätzliche, rötliche Gasarme.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "M107",
+  "ngc": "NGC6171",
+  "name": "M107",
+  "typ": "GC",
+  "ra": 248.133,
+  "de": -13.0536,
+  "gr": [
+   7.8,
+   7.8
+  ],
+  "pa": null,
+  "mag": 7.9,
+  "stb": "Oph",
+  "ly": 20000,
+  "text": "Lockerer Kugelsternhaufen im Schlangenträger mit ungleichmäßig verteilten Sternen.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M108",
+  "ngc": "NGC3556",
+  "name": "M108",
+  "typ": "GX",
+  "ra": 167.879,
+  "de": 55.6741,
+  "gr": [
+   3.98,
+   1.66
+  ],
+  "pa": 79.0,
+  "mag": 10.1,
+  "stb": "UMa",
+  "ly": 46000000,
+  "text": "Schmale, von der Seite gesehene Spiralgalaxie mit vielen Staubflecken, ein Nachbar des Eulennebels am Himmel.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M109",
+  "ngc": "NGC3992",
+  "name": "M109",
+  "typ": "GX",
+  "ra": 179.3999,
+  "de": 53.3745,
+  "gr": [
+   8.07,
+   5.64
+  ],
+  "pa": 78.0,
+  "mag": 9.9,
+  "stb": "UMa",
+  "ly": 75000000,
+  "text": "Balkenspirale beim Stern Phekda im Großen Wagen. Balken und Arme erinnern an den griechischen Buchstaben Theta.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "M110",
+  "ngc": "NGC205",
+  "name": "M110",
+  "typ": "GX",
+  "ra": 10.092,
+  "de": 41.6853,
+  "gr": [
+   16.22,
+   9.59
+  ],
+  "pa": 170.0,
+  "mag": 8.2,
+  "stb": "And",
+  "ly": 2700000,
+  "text": "Längliche Begleitgalaxie der Andromedagalaxie, blasser als M32 und mit weichem Rand.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C1",
+  "ngc": "NGC188",
+  "name": "NGC 188",
+  "typ": "OC",
+  "ra": 11.8647,
+  "de": 85.2696,
+  "gr": [
+   17.7,
+   17.7
+  ],
+  "pa": null,
+  "mag": 8.1,
+  "stb": "Cep",
+  "ly": 5400,
+  "text": "Sehr alter Sternhaufen nahe dem Himmelspol, bei uns das ganze Jahr sichtbar. Viele Sterne leuchten gelblich.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 1,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C2",
+  "ngc": "NGC40",
+  "name": "NGC 40",
+  "typ": "PN",
+  "ra": 3.2543,
+  "de": 72.5219,
+  "gr": [
+   0.8,
+   0.8
+  ],
+  "pa": null,
+  "mag": 11.4,
+  "stb": "Cep",
+  "ly": 3500,
+  "text": "Kleiner Planetarischer Nebel im Kepheus. Um den hellen Zentralstern liegt eine rötliche, seitlich offene Hülle.",
+  "brenn": "1500-3000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 2,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C3",
+  "ngc": "NGC4236",
+  "name": "NGC 4236",
+  "typ": "GX",
+  "ra": 184.1755,
+  "de": 69.4626,
+  "gr": [
+   23.5,
+   6.85
+  ],
+  "pa": 161.0,
+  "mag": 9.8,
+  "stb": "Dra",
+  "ly": 14000000,
+  "text": "Große, blasse Balkenspirale im Drachen, schräg von der Seite gesehen. Ihr schwaches Licht verlangt lange Gesamtbelichtung.",
+  "brenn": "400-1000",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "c": 3,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C4",
+  "ngc": "NGC7023",
+  "name": "Irisnebel",
+  "typ": "RN",
+  "ra": 315.3984,
+  "de": 68.1696,
+  "gr": [
+   18.0,
+   18.0
+  ],
+  "pa": null,
+  "mag": 6.8,
+  "stb": "Cep",
+  "ly": 1200,
+  "text": "Staubwolke, die das Licht eines jungen Sterns blau zurückwirft. Weite Aufnahmen zeigen ringsum braune Staubschleier.",
+  "brenn": "300-1000",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "c": 4,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "mag"
+  ]
+ },
+ {
+  "id": "C5",
+  "ngc": "IC342",
+  "name": "Versteckte Galaxie",
+  "typ": "GX",
+  "ra": 56.7021,
+  "de": 68.0964,
+  "gr": [
+   19.77,
+   18.79
+  ],
+  "pa": 0.0,
+  "mag": 8.4,
+  "stb": "Cam",
+  "ly": 11000000,
+  "text": "Spiralgalaxie in Aufsicht, die hinter dem Staub der Milchstraße liegt. Dadurch wirkt sie blass und rötlich.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "c": 5,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C6",
+  "ngc": "NGC6543",
+  "name": "Katzenaugennebel",
+  "typ": "PN",
+  "ra": 269.6391,
+  "de": 66.6332,
+  "gr": [
+   0.9,
+   0.9
+  ],
+  "pa": null,
+  "mag": 8.1,
+  "stb": "Dra",
+  "ly": 3300,
+  "text": "Kleiner, sehr heller Planetarischer Nebel. Lange Belichtungen machen Reste einer schwachen äußeren Hülle sichtbar.",
+  "brenn": "1500-3000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 6,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C7",
+  "ngc": "NGC2403",
+  "name": "NGC 2403",
+  "typ": "GX",
+  "ra": 114.2142,
+  "de": 65.6026,
+  "gr": [
+   19.95,
+   10.07
+  ],
+  "pa": 126.0,
+  "mag": 8.4,
+  "stb": "Cam",
+  "ly": 10000000,
+  "text": "Spiralgalaxie in der Giraffe mit lockeren Armen und mehreren rosa Nebelflecken, ähnlich wie M33.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 7,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C8",
+  "ngc": "NGC559",
+  "name": "NGC 559",
+  "typ": "OC",
+  "ra": 22.3882,
+  "de": 63.3014,
+  "gr": [
+   9.0,
+   9.0
+  ],
+  "pa": null,
+  "mag": 9.5,
+  "stb": "Cas",
+  "ly": 9400,
+  "text": "Kleiner, dichter Haufen in der Kassiopeia, der sich als körniger Fleck vom Hintergrund abhebt.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 8,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C9",
+  "ngc": "Sh2-155",
+  "name": "Höhlennebel",
+  "typ": "HII",
+  "ra": 344.475,
+  "de": 62.5183,
+  "gr": [
+   50.0,
+   30.0
+  ],
+  "pa": 90.0,
+  "mag": null,
+  "stb": "Cep",
+  "ly": 2700,
+  "text": "Schwacher roter Nebel im Kepheus mit einer dunklen Einbuchtung wie ein Höhleneingang.",
+  "brenn": "300-700",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 9,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C10",
+  "ngc": "NGC663",
+  "name": "NGC 663",
+  "typ": "OC",
+  "ra": 26.5669,
+  "de": 61.2182,
+  "gr": [
+   16.0,
+   16.0
+  ],
+  "pa": null,
+  "mag": 7.1,
+  "stb": "Cas",
+  "ly": 9000,
+  "text": "Reicher Sternhaufen in der Kassiopeia, heller als mancher Messier-Eintrag in der Nachbarschaft.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 10,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C11",
+  "ngc": "NGC7635",
+  "name": "Blasennebel",
+  "typ": "HII",
+  "ra": 350.19,
+  "de": 61.2124,
+  "gr": [
+   15.0,
+   8.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cas",
+  "ly": 9000,
+  "text": "Ein heißer Stern bläst mit seinem Teilchenwind eine runde Blase ins Gas. Auf Fotos steht sie in einer größeren roten Wolke.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 11,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C12",
+  "ngc": "NGC6946",
+  "name": "Feuerwerksgalaxie",
+  "typ": "GX",
+  "ra": 308.718,
+  "de": 60.1539,
+  "gr": [
+   11.4,
+   10.84
+  ],
+  "pa": 52.0,
+  "mag": 9.1,
+  "stb": "Cyg",
+  "ly": 25000000,
+  "text": "Spiralgalaxie in Aufsicht mit vielen Sternexplosionen in den letzten hundert Jahren. Der Haufen NGC 6939 passt mit ins Bild.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 12,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C13",
+  "ngc": "NGC457",
+  "name": "Eulenhaufen",
+  "typ": "OC",
+  "ra": 19.886,
+  "de": 58.2907,
+  "gr": [
+   13.0,
+   13.0
+  ],
+  "pa": null,
+  "mag": 6.4,
+  "stb": "Cas",
+  "ly": 9000,
+  "text": "Sternhaufen, dessen Muster an eine Eule mit ausgebreiteten Flügeln erinnert, die zwei hellsten Sterne sind die Augen.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 13,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C14",
+  "ngc": "NGC869/884",
+  "name": "Doppelhaufen h und Chi Persei",
+  "typ": "OC",
+  "ra": 35.175,
+  "de": 57.1375,
+  "gr": [
+   60.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": 3.7,
+  "stb": "Per",
+  "ly": 7500,
+  "text": "Zwei junge Sternhaufen nebeneinander, schon mit bloßem Auge als Lichtfleck sichtbar. Fotos zeigen blaue und einige orangefarbene Sterne.",
+  "brenn": "200-500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 14,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "mag"
+  ]
+ },
+ {
+  "id": "C15",
+  "ngc": "NGC6826",
+  "name": "Blinkender Planetarischer Nebel",
+  "typ": "PN",
+  "ra": 296.2005,
+  "de": 50.525,
+  "gr": [
+   0.42,
+   0.42
+  ],
+  "pa": null,
+  "mag": 8.8,
+  "stb": "Cyg",
+  "ly": 4000,
+  "text": "Kleiner runder Nebel im Schwan. Beim direkten Blick ins Okular scheint er zu verschwinden, auf Fotos leuchtet er grünblau.",
+  "brenn": "1500-3000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 15,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C16",
+  "ngc": "NGC7243",
+  "name": "NGC 7243",
+  "typ": "OC",
+  "ra": 333.7858,
+  "de": 49.8975,
+  "gr": [
+   21.0,
+   21.0
+  ],
+  "pa": null,
+  "mag": 6.4,
+  "stb": "Lac",
+  "ly": 2800,
+  "text": "Lockerer, etwas unregelmäßiger Sternhaufen in der Eidechse aus vorwiegend blauen Sternen.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 16,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C17",
+  "ngc": "NGC147",
+  "name": "NGC 147",
+  "typ": "GX",
+  "ra": 8.3005,
+  "de": 48.5087,
+  "gr": [
+   9.4,
+   5.41
+  ],
+  "pa": 26.0,
+  "mag": 9.7,
+  "stb": "Cas",
+  "ly": 2500000,
+  "text": "Blasse Zwerggalaxie, die zur Andromedagalaxie gehört. Lange Belichtungen lösen sie in einen feinen Sternennebel auf.",
+  "brenn": "800-2000",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "c": 17,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C18",
+  "ngc": "NGC185",
+  "name": "NGC 185",
+  "typ": "GX",
+  "ra": 9.7415,
+  "de": 48.3374,
+  "gr": [
+   12.94,
+   10.76
+  ],
+  "pa": 38.0,
+  "mag": 9.2,
+  "stb": "Cas",
+  "ly": 2100000,
+  "text": "Zwerggalaxie im Umfeld der Andromedagalaxie, etwas heller und kompakter als ihre Nachbarin NGC 147.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 18,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C19",
+  "ngc": "IC5146",
+  "name": "Kokonnebel",
+  "typ": "HII",
+  "ra": 328.3698,
+  "de": 47.2669,
+  "gr": [
+   12.0,
+   12.0
+  ],
+  "pa": null,
+  "mag": 7.2,
+  "stb": "Cyg",
+  "ly": 2500,
+  "text": "Runder roter Nebel am Ende einer langen dunklen Staubwolke. Im Weitfeld kommt der dunkle Schweif gut zur Geltung.",
+  "brenn": "300-1000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 19,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C20",
+  "ngc": "NGC7000",
+  "name": "Nordamerikanebel",
+  "typ": "HII",
+  "ra": 314.8214,
+  "de": 44.5288,
+  "gr": [
+   120.0,
+   100.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cyg",
+  "ly": 2600,
+  "text": "Großer roter Gasnebel bei Deneb mit dem Umriss Nordamerikas. Der „Golf von Mexiko“ ist eine dunkle Staubwolke davor.",
+  "brenn": "200-400",
+  "schwer": 1,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 20,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C21",
+  "ngc": "NGC4449",
+  "name": "NGC 4449",
+  "typ": "GX",
+  "ra": 187.0462,
+  "de": 44.0936,
+  "gr": [
+   4.66,
+   2.71
+  ],
+  "pa": 51.0,
+  "mag": 9.6,
+  "stb": "CVn",
+  "ly": 12500000,
+  "text": "Kleine, unregelmäßige Galaxie mit fast rechteckigem Umriss und zahlreichen rosa Sternentstehungsgebieten.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 21,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C22",
+  "ngc": "NGC7662",
+  "name": "Blauer Schneeball",
+  "typ": "PN",
+  "ra": 351.4746,
+  "de": 42.5349,
+  "gr": [
+   0.28,
+   0.28
+  ],
+  "pa": null,
+  "mag": 8.3,
+  "stb": "And",
+  "ly": 6000,
+  "text": "Winziger, heller Planetarischer Nebel in Andromeda. Auf Fotos zeigt er sich als blaugrünes Scheibchen.",
+  "brenn": "1500-3000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 22,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C23",
+  "ngc": "NGC891",
+  "name": "NGC 891",
+  "typ": "GX",
+  "ra": 35.6392,
+  "de": 42.3491,
+  "gr": [
+   13.03,
+   3.03
+  ],
+  "pa": 22.0,
+  "mag": 10.0,
+  "stb": "And",
+  "ly": 30000000,
+  "text": "Spiralgalaxie genau von der Kante, der Länge nach von einem dunklen Staubband durchzogen.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 23,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C24",
+  "ngc": "NGC1275",
+  "name": "Perseus A",
+  "typ": "GX",
+  "ra": 49.9507,
+  "de": 41.5117,
+  "gr": [
+   2.16,
+   1.45
+  ],
+  "pa": 110.0,
+  "mag": 12.2,
+  "stb": "Per",
+  "ly": 235000000,
+  "text": "Zentrale Galaxie des Perseushaufens. Schmalbandaufnahmen mit langer Brennweite zeigen feine rote Gasfäden.",
+  "brenn": "1000-2500",
+  "schwer": 3,
+  "filter": "keiner",
+  "c": 24,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C25",
+  "ngc": "NGC2419",
+  "name": "Intergalaktischer Wanderer",
+  "typ": "GC",
+  "ra": 114.5331,
+  "de": 38.88,
+  "gr": [
+   4.5,
+   4.5
+  ],
+  "pa": null,
+  "mag": 10.1,
+  "stb": "Lyn",
+  "ly": 275000,
+  "text": "Extrem ferner Kugelsternhaufen am Rand unserer Milchstraße. Er bleibt auf Fotos ein kleiner, matter Fleck.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 25,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C26",
+  "ngc": "NGC4244",
+  "name": "Silbernadelgalaxie",
+  "typ": "GX",
+  "ra": 184.3736,
+  "de": 37.8071,
+  "gr": [
+   16.22,
+   7.24
+  ],
+  "pa": 45.0,
+  "mag": 10.2,
+  "stb": "CVn",
+  "ly": 14000000,
+  "text": "Schmale Galaxie, die wir genau von der Seite sehen, mit kaum ausgeprägtem Zentrum.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 26,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C27",
+  "ngc": "NGC6888",
+  "name": "Halbmondnebel",
+  "typ": "HII",
+  "ra": 303.0273,
+  "de": 38.3549,
+  "gr": [
+   20.0,
+   10.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cyg",
+  "ly": 5500,
+  "text": "Gashülle, die ein heißer, massereicher Stern abgestoßen hat. Schmalbandfilter zeigen rote Fäden und einen feinen blaugrünen Saum.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 27,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C28",
+  "ngc": "NGC752",
+  "name": "NGC 752",
+  "typ": "OC",
+  "ra": 29.3951,
+  "de": 37.8334,
+  "gr": [
+   50.0,
+   50.0
+  ],
+  "pa": null,
+  "mag": 5.7,
+  "stb": "And",
+  "ly": 1450,
+  "text": "Großer, lockerer und alter Sternhaufen in Andromeda, ideal für Teleobjektive.",
+  "brenn": "300-700",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 28,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C29",
+  "ngc": "NGC5005",
+  "name": "NGC 5005",
+  "typ": "GX",
+  "ra": 197.7343,
+  "de": 37.0592,
+  "gr": [
+   4.82,
+   1.52
+  ],
+  "pa": 70.0,
+  "mag": 9.8,
+  "stb": "CVn",
+  "ly": 55000000,
+  "text": "Schräg gesehene Spirale in den Jagdhunden mit hellem Zentrum. Mit NGC 5033 bildet sie ein weites Paar.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 29,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C30",
+  "ngc": "NGC7331",
+  "name": "NGC 7331",
+  "typ": "GX",
+  "ra": 339.2667,
+  "de": 34.4155,
+  "gr": [
+   9.27,
+   3.76
+  ],
+  "pa": 170.0,
+  "mag": 9.4,
+  "stb": "Peg",
+  "ly": 45000000,
+  "text": "Schräge Spiralgalaxie im Pegasus, umgeben von mehreren kleinen Hintergrundgalaxien. Stephans Quintett steht in der Nähe.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 30,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C31",
+  "ngc": "IC405",
+  "name": "Flammensternnebel",
+  "typ": "HII",
+  "ra": 79.1228,
+  "de": 34.3562,
+  "gr": [
+   50.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Aur",
+  "ly": 1500,
+  "text": "Der schnelle Stern AE Aurigae bringt Gas rot zum Leuchten und färbt den Staub in seiner Nähe blau.",
+  "brenn": "300-700",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 31,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C32",
+  "ngc": "NGC4631",
+  "name": "Walgalaxie",
+  "typ": "GX",
+  "ra": 190.5334,
+  "de": 32.5415,
+  "gr": [
+   14.45,
+   2.2
+  ],
+  "pa": 86.0,
+  "mag": 9.2,
+  "stb": "CVn",
+  "ly": 24000000,
+  "text": "Seitlich gesehene Galaxie, deren Umriss einem Wal gleicht. Daneben schwimmt ein kleiner Begleiter.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 32,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C33",
+  "ngc": "NGC6992",
+  "name": "Östlicher Cirrusnebel",
+  "typ": "SNR",
+  "ra": 314.0795,
+  "de": 31.7428,
+  "gr": [
+   60.0,
+   8.0
+  ],
+  "pa": 155.0,
+  "mag": null,
+  "stb": "Cyg",
+  "ly": 2400,
+  "text": "Heller Ostbogen einer vor Jahrtausenden explodierten Sternhülle. Fotos zeigen verdrehte rote und blaugrüne Fäden.",
+  "brenn": "200-500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 33,
+  "quelle": "Wissen",
+  "wissen": [
+   "pa"
+  ]
+ },
+ {
+  "id": "C34",
+  "ngc": "NGC6960",
+  "name": "Westlicher Cirrusnebel (Sturmvogel)",
+  "typ": "SNR",
+  "ra": 311.4924,
+  "de": 30.5951,
+  "gr": [
+   70.0,
+   6.0
+  ],
+  "pa": 0.0,
+  "mag": null,
+  "stb": "Cyg",
+  "ly": 2400,
+  "text": "Westbogen des Cirrusnebels, der am hellen Stern 52 Cygni vorbeizieht. Ein Filter hält das Sternenlicht zurück.",
+  "brenn": "200-500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 34,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "pa"
+  ]
+ },
+ {
+  "id": "C35",
+  "ngc": "NGC4889",
+  "name": "NGC 4889",
+  "typ": "GX",
+  "ra": 195.0339,
+  "de": 27.977,
+  "gr": [
+   2.59,
+   1.68
+  ],
+  "pa": 80.0,
+  "mag": 11.4,
+  "stb": "Com",
+  "ly": 308000000,
+  "text": "Riesige elliptische Galaxie im Zentrum des Comahaufens, umgeben von unzähligen kleineren Galaxien.",
+  "brenn": "1000-2500",
+  "schwer": 3,
+  "filter": "keiner",
+  "c": 35,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C36",
+  "ngc": "NGC4559",
+  "name": "NGC 4559",
+  "typ": "GX",
+  "ra": 188.9902,
+  "de": 27.96,
+  "gr": [
+   10.57,
+   4.82
+  ],
+  "pa": 148.0,
+  "mag": 9.9,
+  "stb": "Com",
+  "ly": 29000000,
+  "text": "Schräge Spiralgalaxie im Haar der Berenike mit lockeren Armen und deutlichen Sternentstehungsgebieten.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 36,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C37",
+  "ngc": "NGC6885",
+  "name": "NGC 6885",
+  "typ": "OC",
+  "ra": 302.9828,
+  "de": 26.4888,
+  "gr": [
+   18.0,
+   18.0
+  ],
+  "pa": null,
+  "mag": 5.9,
+  "stb": "Vul",
+  "ly": 1950,
+  "text": "Lockerer Sternhaufen im Fuchs rund um einen helleren Stern, eingebettet in ein dichtes Sternenfeld.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 37,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "mag"
+  ]
+ },
+ {
+  "id": "C38",
+  "ngc": "NGC4565",
+  "name": "Nadelgalaxie",
+  "typ": "GX",
+  "ra": 189.0866,
+  "de": 25.9877,
+  "gr": [
+   16.75,
+   2.89
+  ],
+  "pa": 135.0,
+  "mag": 9.6,
+  "stb": "Com",
+  "ly": 40000000,
+  "text": "Spiralgalaxie genau von der Kante, schmal wie eine Nadel. Das Staubband teilt das helle Zentrum.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 38,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C39",
+  "ngc": "NGC2392",
+  "name": "Clownnebel",
+  "typ": "PN",
+  "ra": 112.2948,
+  "de": 20.9118,
+  "gr": [
+   0.86,
+   0.86
+  ],
+  "pa": null,
+  "mag": 9.6,
+  "stb": "Gem",
+  "ly": 5000,
+  "text": "Kleiner Planetarischer Nebel, früher Eskimonebel genannt. Um den hellen Kern liegt ein ausgefranster Ring.",
+  "brenn": "1500-3000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 39,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C40",
+  "ngc": "NGC3626",
+  "name": "NGC 3626",
+  "typ": "GX",
+  "ra": 170.0159,
+  "de": 18.3568,
+  "gr": [
+   2.94,
+   1.94
+  ],
+  "pa": 157.0,
+  "mag": 11.0,
+  "stb": "Leo",
+  "ly": 70000000,
+  "text": "Kompakte Galaxie im Löwen mit hellem Kern und eng gewickelten, zarten Armen.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 40,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C41",
+  "ngc": "Mel25",
+  "name": "Hyaden",
+  "typ": "OC",
+  "ra": 66.725,
+  "de": 15.8667,
+  "gr": [
+   330.0,
+   330.0
+  ],
+  "pa": null,
+  "mag": 0.5,
+  "stb": "Tau",
+  "ly": 153,
+  "text": "Sehr naher Sternhaufen in V-Form am Kopf des Stiers. Der orangefarbene Aldebaran steht nur zufällig davor.",
+  "brenn": "50-135",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 41,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "mag"
+  ]
+ },
+ {
+  "id": "C42",
+  "ngc": "NGC7006",
+  "name": "NGC 7006",
+  "typ": "GC",
+  "ra": 315.3719,
+  "de": 16.1875,
+  "gr": [
+   4.2,
+   4.2
+  ],
+  "pa": null,
+  "mag": 10.5,
+  "stb": "Del",
+  "ly": 135000,
+  "text": "Weit entfernter Kugelsternhaufen im Delphin, auf Fotos klein und dicht.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 42,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C43",
+  "ngc": "NGC7814",
+  "name": "NGC 7814",
+  "typ": "GX",
+  "ra": 0.812,
+  "de": 16.1454,
+  "gr": [
+   4.37,
+   1.88
+  ],
+  "pa": 135.0,
+  "mag": 10.6,
+  "stb": "Peg",
+  "ly": 47000000,
+  "text": "Galaxie von der Seite mit großem, rundem Zentrum und feinem Staubstreifen, eine Art kleiner Sombrero.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 43,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C44",
+  "ngc": "NGC7479",
+  "name": "NGC 7479",
+  "typ": "GX",
+  "ra": 346.236,
+  "de": 12.3229,
+  "gr": [
+   3.65,
+   2.72
+  ],
+  "pa": 26.0,
+  "mag": 11.1,
+  "stb": "Peg",
+  "ly": 105000000,
+  "text": "Balkenspirale im Pegasus mit einem kräftigen Arm, der ihr die Form eines geschwungenen S gibt.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 44,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C45",
+  "ngc": "NGC5248",
+  "name": "NGC 5248",
+  "typ": "GX",
+  "ra": 204.3834,
+  "de": 8.8852,
+  "gr": [
+   4.07,
+   2.38
+  ],
+  "pa": 120.0,
+  "mag": 10.0,
+  "stb": "Boo",
+  "ly": 55000000,
+  "text": "Spiralgalaxie im Bootes mit zwei deutlichen inneren Armen und einer schwachen Außenscheibe.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 45,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C46",
+  "ngc": "NGC2261",
+  "name": "Hubbles veränderlicher Nebel",
+  "typ": "RN",
+  "ra": 99.7896,
+  "de": 8.7443,
+  "gr": [
+   2.0,
+   1.0
+  ],
+  "pa": null,
+  "mag": 9.0,
+  "stb": "Mon",
+  "ly": 2500,
+  "text": "Kleiner fächerförmiger Nebel, dessen Helligkeit und Form sich binnen Wochen ändern. Ein schönes Ziel für Bildserien.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 46,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C47",
+  "ngc": "NGC6934",
+  "name": "NGC 6934",
+  "typ": "GC",
+  "ra": 308.5479,
+  "de": 7.4041,
+  "gr": [
+   5.4,
+   5.4
+  ],
+  "pa": null,
+  "mag": 8.8,
+  "stb": "Del",
+  "ly": 51000,
+  "text": "Kleiner Kugelsternhaufen im Delphin mit hellem Zentrum, dicht neben einem Vordergrundstern.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 47,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C48",
+  "ngc": "NGC2775",
+  "name": "NGC 2775",
+  "typ": "GX",
+  "ra": 137.5838,
+  "de": 7.0379,
+  "gr": [
+   4.25,
+   3.36
+  ],
+  "pa": 159.0,
+  "mag": 10.2,
+  "stb": "Cnc",
+  "ly": 55000000,
+  "text": "Spiralgalaxie im Krebs mit glattem, großem Zentrum und feinen, flockigen Armen außen.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 48,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C49",
+  "ngc": "NGC2237",
+  "name": "Rosettennebel",
+  "typ": "HII",
+  "ra": 97.7275,
+  "de": 5.0492,
+  "gr": [
+   80.0,
+   80.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Mon",
+  "ly": 5000,
+  "text": "Großer, blütenförmiger Gasnebel im Einhorn. In der Mitte haben junge Sterne ein Loch ins Gas geblasen.",
+  "brenn": "200-500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 49,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C50",
+  "ngc": "NGC2244",
+  "name": "NGC 2244",
+  "typ": "OC",
+  "ra": 97.9815,
+  "de": 4.9429,
+  "gr": [
+   24.0,
+   24.0
+  ],
+  "pa": null,
+  "mag": 4.8,
+  "stb": "Mon",
+  "ly": 5000,
+  "text": "Junger Sternhaufen im Herzen des Rosettennebels, dessen heiße Sterne den Nebel leuchten lassen.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 50,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C51",
+  "ngc": "IC1613",
+  "name": "IC 1613",
+  "typ": "GX",
+  "ra": 16.1991,
+  "de": 2.1178,
+  "gr": [
+   18.32,
+   17.14
+  ],
+  "pa": 50.0,
+  "mag": 9.5,
+  "stb": "Cet",
+  "ly": 2400000,
+  "text": "Lichtschwache, unregelmäßige Zwerggalaxie in unserer Nachbarschaft, die auf lang belichteten Bildern in Sterne zerfällt.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "c": 51,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C52",
+  "ngc": "NGC4697",
+  "name": "NGC 4697",
+  "typ": "GX",
+  "ra": 192.1495,
+  "de": -5.8007,
+  "gr": [
+   7.14,
+   4.16
+  ],
+  "pa": 83.0,
+  "mag": 9.4,
+  "stb": "Vir",
+  "ly": 37000000,
+  "text": "Elliptische Galaxie in der Jungfrau, hell in der Mitte und nach außen gleichmäßig schwächer.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 52,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C53",
+  "ngc": "NGC3115",
+  "name": "Spindelgalaxie",
+  "typ": "GX",
+  "ra": 151.3082,
+  "de": -7.7186,
+  "gr": [
+   7.1,
+   3.01
+  ],
+  "pa": 43.0,
+  "mag": 9.1,
+  "stb": "Sex",
+  "ly": 32000000,
+  "text": "Linsenförmige Galaxie von der Kante im Sextanten, ohne sichtbares Staubband. Auch bei kurzer Belichtung deutlich.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 53,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C54",
+  "ngc": "NGC2506",
+  "name": "NGC 2506",
+  "typ": "OC",
+  "ra": 120.0074,
+  "de": -10.7696,
+  "gr": [
+   10.8,
+   10.8
+  ],
+  "pa": null,
+  "mag": 7.6,
+  "stb": "Mon",
+  "ly": 10600,
+  "text": "Alter, sternreicher Haufen im Einhorn mit vielen schwachen, dicht stehenden Sternen.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 54,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C55",
+  "ngc": "NGC7009",
+  "name": "Saturnnebel",
+  "typ": "PN",
+  "ra": 316.045,
+  "de": -11.3632,
+  "gr": [
+   0.7,
+   0.52
+  ],
+  "pa": 70.0,
+  "mag": 8.0,
+  "stb": "Aqr",
+  "ly": 4000,
+  "text": "Kleiner Planetarischer Nebel mit zwei seitlichen Ansätzen, die an die Ringe des Saturn denken lassen.",
+  "brenn": "1500-3000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 55,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C56",
+  "ngc": "NGC246",
+  "name": "Totenkopfnebel",
+  "typ": "PN",
+  "ra": 11.764,
+  "de": -11.8719,
+  "gr": [
+   4.08,
+   4.08
+  ],
+  "pa": null,
+  "mag": 8.0,
+  "stb": "Cet",
+  "ly": 1800,
+  "text": "Ausgedehnte, dünne Gasblase im Walfisch. Dunkle Löcher darin lassen an einen Schädel denken.",
+  "brenn": "1000-2500",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 56,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C57",
+  "ngc": "NGC6822",
+  "name": "Barnards Galaxie",
+  "typ": "GX",
+  "ra": 296.2406,
+  "de": -14.8034,
+  "gr": [
+   17.38,
+   16.75
+  ],
+  "pa": 27.0,
+  "mag": 8.8,
+  "stb": "Sgr",
+  "ly": 1600000,
+  "text": "Nahe Zwerggalaxie im Schützen mit zwei kleinen rosa Nebelringen am Nordrand.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "c": 57,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C58",
+  "ngc": "NGC2360",
+  "name": "Carolines Haufen",
+  "typ": "OC",
+  "ra": 109.4297,
+  "de": -15.6413,
+  "gr": [
+   13.0,
+   13.0
+  ],
+  "pa": null,
+  "mag": 7.2,
+  "stb": "CMa",
+  "ly": 3600,
+  "text": "Von Caroline Herschel entdeckter Sternhaufen im Großen Hund mit vielen gleichmäßig hellen Sternen.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 58,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C59",
+  "ngc": "NGC3242",
+  "name": "Jupiters Geist",
+  "typ": "PN",
+  "ra": 156.192,
+  "de": -18.6422,
+  "gr": [
+   0.42,
+   0.42
+  ],
+  "pa": null,
+  "mag": 7.7,
+  "stb": "Hya",
+  "ly": 4500,
+  "text": "Heller Planetarischer Nebel in der Wasserschlange. Er erscheint etwa so groß wie Jupiter und zeigt eine ovale Innenhülle.",
+  "brenn": "1500-3000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 59,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C60",
+  "ngc": "NGC4038",
+  "name": "Antennengalaxien (Nordteil)",
+  "typ": "GX",
+  "ra": 180.4709,
+  "de": -18.8676,
+  "gr": [
+   5.42,
+   3.78
+  ],
+  "pa": 80.0,
+  "mag": 10.2,
+  "stb": "Crv",
+  "ly": 70000000,
+  "text": "Nördliche von zwei zusammenstoßenden Galaxien. Lange Belichtungen zeigen zwei gebogene Sternschweife wie Fühler.",
+  "brenn": "800-2000",
+  "schwer": 3,
+  "filter": "keiner",
+  "c": 60,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C61",
+  "ngc": "NGC4039",
+  "name": "Antennengalaxien (Südteil)",
+  "typ": "GX",
+  "ra": 180.473,
+  "de": -18.8862,
+  "gr": [
+   5.36,
+   2.73
+  ],
+  "pa": 50.0,
+  "mag": 10.3,
+  "stb": "Crv",
+  "ly": 70000000,
+  "text": "Südlicher Partner des Galaxienpaars im Raben. Beide sind bereits so verschmolzen, dass sie immer zusammen im Bild sind.",
+  "brenn": "800-2000",
+  "schwer": 3,
+  "filter": "keiner",
+  "c": 61,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C62",
+  "ngc": "NGC247",
+  "name": "NGC 247",
+  "typ": "GX",
+  "ra": 11.7856,
+  "de": -20.7604,
+  "gr": [
+   19.68,
+   5.55
+  ],
+  "pa": 167.0,
+  "mag": 9.2,
+  "stb": "Cet",
+  "ly": 11500000,
+  "text": "Lang gestreckte Spiralgalaxie im Walfisch, an deren Nordrand eine auffällige sternarme Lücke liegt.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "c": 62,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C63",
+  "ngc": "NGC7293",
+  "name": "Helixnebel",
+  "typ": "PN",
+  "ra": 337.4107,
+  "de": -20.8373,
+  "gr": [
+   25.0,
+   17.0
+  ],
+  "pa": null,
+  "mag": 7.3,
+  "stb": "Aqr",
+  "ly": 650,
+  "text": "Naher Planetarischer Nebel, der wie ein großes Auge aussieht. Steht im Wassermann tief, daher horizontnahen Dunst meiden.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 63,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C64",
+  "ngc": "NGC2362",
+  "name": "Tau-Canis-Majoris-Haufen",
+  "typ": "OC",
+  "ra": 109.6728,
+  "de": -24.9542,
+  "gr": [
+   7.2,
+   7.2
+  ],
+  "pa": null,
+  "mag": 4.1,
+  "stb": "CMa",
+  "ly": 4200,
+  "text": "Kleiner, junger Haufen, der sich eng um den hellen Stern Tau im Großen Hund schart.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 64,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C65",
+  "ngc": "NGC253",
+  "name": "Sculptorgalaxie",
+  "typ": "GX",
+  "ra": 11.888,
+  "de": -25.2882,
+  "gr": [
+   26.79,
+   4.58
+  ],
+  "pa": 53.0,
+  "mag": 7.2,
+  "stb": "Scl",
+  "ly": 11400000,
+  "text": "Große, helle Spiralgalaxie in Schrägsicht mit viel Staub. In Mitteleuropa steht sie knapp über dem Südhorizont.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 65,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C66",
+  "ngc": "NGC5694",
+  "name": "NGC 5694",
+  "typ": "GC",
+  "ra": 219.9021,
+  "de": -26.5383,
+  "gr": [
+   3.3,
+   3.3
+  ],
+  "pa": null,
+  "mag": 10.2,
+  "stb": "Hya",
+  "ly": 114000,
+  "text": "Ferner, kleiner Kugelsternhaufen in der Wasserschlange, der sich nur mit langer Brennweite auflösen lässt.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 66,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C67",
+  "ngc": "NGC1097",
+  "name": "NGC 1097",
+  "typ": "GX",
+  "ra": 41.5794,
+  "de": -30.2749,
+  "gr": [
+   10.57,
+   6.44
+  ],
+  "pa": 138.0,
+  "mag": 9.8,
+  "stb": "For",
+  "ly": 45000000,
+  "text": "Balkenspirale im Chemischen Ofen mit zwei langen Armen und einem hellen Ring um den Kern.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 67,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C68",
+  "ngc": "NGC6729",
+  "name": "Corona-Australis-Nebel (R CrA)",
+  "typ": "RN",
+  "ra": 285.4808,
+  "de": -36.9576,
+  "gr": [
+   25.0,
+   20.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "CrA",
+  "ly": 500,
+  "text": "Kleiner, veränderlicher Nebel am jungen Stern R Coronae Australis. Ringsum liegen blaue Nebel und dichter dunkler Staub.",
+  "brenn": "200-800",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "c": 68,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C69",
+  "ngc": "NGC6302",
+  "name": "Käfernebel",
+  "typ": "PN",
+  "ra": 258.436,
+  "de": -37.1031,
+  "gr": [
+   3.0,
+   1.0
+  ],
+  "pa": null,
+  "mag": 9.6,
+  "stb": "Sco",
+  "ly": 3400,
+  "text": "Planetarischer Nebel im Skorpion mit zwei zerfransten Flügeln, auch Schmetterlingsnebel genannt.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 69,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C70",
+  "ngc": "NGC300",
+  "name": "NGC 300",
+  "typ": "GX",
+  "ra": 13.7228,
+  "de": -37.6844,
+  "gr": [
+   19.41,
+   13.06
+  ],
+  "pa": 114.0,
+  "mag": 8.1,
+  "stb": "Scl",
+  "ly": 6100000,
+  "text": "Nahe Spiralgalaxie im Bildhauer, die mit lockeren Armen und rosa Nebeln an M33 erinnert.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 70,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C71",
+  "ngc": "NGC2477",
+  "name": "NGC 2477",
+  "typ": "OC",
+  "ra": 118.0408,
+  "de": -38.5333,
+  "gr": [
+   27.0,
+   27.0
+  ],
+  "pa": null,
+  "mag": 5.8,
+  "stb": "Pup",
+  "ly": 4700,
+  "text": "Außergewöhnlich dichter offener Haufen im Achterdeck, der fast wie ein Kugelsternhaufen wirkt.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 71,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C72",
+  "ngc": "NGC55",
+  "name": "NGC 55",
+  "typ": "GX",
+  "ra": 3.7233,
+  "de": -39.1966,
+  "gr": [
+   29.85,
+   3.05
+  ],
+  "pa": 101.0,
+  "mag": 8.1,
+  "stb": "Scl",
+  "ly": 6500000,
+  "text": "Schmale, schiefe Galaxie am Südhimmel, deren helles Zentrum nicht in der Mitte zu liegen scheint.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 72,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C73",
+  "ngc": "NGC1851",
+  "name": "NGC 1851",
+  "typ": "GC",
+  "ra": 78.528,
+  "de": -40.0466,
+  "gr": [
+   9.0,
+   9.0
+  ],
+  "pa": null,
+  "mag": 7.1,
+  "stb": "Col",
+  "ly": 39000,
+  "text": "Dichter Kugelsternhaufen in der Taube mit hellem Zentrum. Nur vom Süden aus bequem erreichbar.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 73,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C74",
+  "ngc": "NGC3132",
+  "name": "Südlicher Ringnebel",
+  "typ": "PN",
+  "ra": 151.7572,
+  "de": -40.4366,
+  "gr": [
+   1.4,
+   0.9
+  ],
+  "pa": null,
+  "mag": 9.2,
+  "stb": "Vel",
+  "ly": 2500,
+  "text": "Ovaler Planetarischer Nebel am Südhimmel mit bläulicher Mitte und rötlichem Rand.",
+  "brenn": "1500-3000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 74,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C75",
+  "ngc": "NGC6124",
+  "name": "NGC 6124",
+  "typ": "OC",
+  "ra": 246.3336,
+  "de": -40.6537,
+  "gr": [
+   29.0,
+   29.0
+  ],
+  "pa": null,
+  "mag": 5.8,
+  "stb": "Sco",
+  "ly": 2000,
+  "text": "Lockerer Sternhaufen im Skorpion, dessen hellste Sterne sich in der Mitte sammeln.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 75,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C76",
+  "ngc": "NGC6231",
+  "name": "NGC 6231",
+  "typ": "OC",
+  "ra": 253.5455,
+  "de": -41.8243,
+  "gr": [
+   13.8,
+   13.8
+  ],
+  "pa": null,
+  "mag": 2.6,
+  "stb": "Sco",
+  "ly": 5200,
+  "text": "Heller, junger Haufen im Schwanz des Skorpions. Mit dem nahen Nebel IC 4628 ergibt er ein schönes Weitfeldmotiv.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 76,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C77",
+  "ngc": "NGC5128",
+  "name": "Centaurus A",
+  "typ": "GX",
+  "ra": 201.3651,
+  "de": -43.0191,
+  "gr": [
+   25.88,
+   19.77
+  ],
+  "pa": 33.0,
+  "mag": 6.8,
+  "stb": "Cen",
+  "ly": 12000000,
+  "text": "Helle Galaxie mit breitem, dunklem Staubband, Folge einer Verschmelzung. Von Südeuropa aus knapp über dem Horizont.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 77,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C78",
+  "ngc": "NGC6541",
+  "name": "NGC 6541",
+  "typ": "GC",
+  "ra": 272.0097,
+  "de": -43.7159,
+  "gr": [
+   7.5,
+   7.5
+  ],
+  "pa": null,
+  "mag": 6.3,
+  "stb": "CrA",
+  "ly": 24500,
+  "text": "Kugelsternhaufen in der Südlichen Krone mit hellem Kern und lockerem Rand.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 78,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C79",
+  "ngc": "NGC3201",
+  "name": "NGC 3201",
+  "typ": "GC",
+  "ra": 154.4032,
+  "de": -46.4112,
+  "gr": [
+   9.6,
+   9.6
+  ],
+  "pa": null,
+  "mag": 6.8,
+  "stb": "Vel",
+  "ly": 16000,
+  "text": "Lockerer Kugelsternhaufen im Segel, dessen Sterne in kurzen Bögen angeordnet sind.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 79,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C80",
+  "ngc": "NGC5139",
+  "name": "Omega Centauri",
+  "typ": "GC",
+  "ra": 201.6912,
+  "de": -47.4769,
+  "gr": [
+   55.0,
+   55.0
+  ],
+  "pa": null,
+  "mag": 3.9,
+  "stb": "Cen",
+  "ly": 17000,
+  "text": "Riesiger Kugelsternhaufen, mit bloßem Auge als unscharfer Stern zu sehen. Vermutlich der Kern einer früheren Zwerggalaxie.",
+  "brenn": "300-700",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 80,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "mag"
+  ]
+ },
+ {
+  "id": "C81",
+  "ngc": "NGC6352",
+  "name": "NGC 6352",
+  "typ": "GC",
+  "ra": 261.3715,
+  "de": -48.4227,
+  "gr": [
+   7.2,
+   7.2
+  ],
+  "pa": null,
+  "mag": 8.0,
+  "stb": "Ara",
+  "ly": 18000,
+  "text": "Lockerer, sternarmer Kugelsternhaufen im Altar vor dichtem Milchstraßenhintergrund.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 81,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C82",
+  "ngc": "NGC6193",
+  "name": "NGC 6193",
+  "typ": "OC",
+  "ra": 250.3343,
+  "de": -48.7625,
+  "gr": [
+   15.0,
+   15.0
+  ],
+  "pa": null,
+  "mag": 5.2,
+  "stb": "Ara",
+  "ly": 4000,
+  "text": "Junger Haufen im Altar, der den benachbarten Nebel NGC 6188 zum Leuchten bringt.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 82,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "mag"
+  ]
+ },
+ {
+  "id": "C83",
+  "ngc": "NGC4945",
+  "name": "NGC 4945",
+  "typ": "GX",
+  "ra": 196.3645,
+  "de": -49.4682,
+  "gr": [
+   23.33,
+   4.03
+  ],
+  "pa": 44.0,
+  "mag": 8.6,
+  "stb": "Cen",
+  "ly": 12000000,
+  "text": "Fast von der Kante gesehene Spirale im Zentauren, durch Staub fleckig und gelblich.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 83,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C84",
+  "ngc": "NGC5286",
+  "name": "NGC 5286",
+  "typ": "GC",
+  "ra": 206.6108,
+  "de": -51.3735,
+  "gr": [
+   6.6,
+   6.6
+  ],
+  "pa": null,
+  "mag": 7.3,
+  "stb": "Cen",
+  "ly": 36000,
+  "text": "Kompakter Kugelsternhaufen im Zentauren, gleich neben dem hellen Stern M Centauri.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 84,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C85",
+  "ngc": "IC2391",
+  "name": "Omicron-Velorum-Haufen",
+  "typ": "OC",
+  "ra": 130.1328,
+  "de": -53.0355,
+  "gr": [
+   50.0,
+   50.0
+  ],
+  "pa": null,
+  "mag": 2.5,
+  "stb": "Vel",
+  "ly": 490,
+  "text": "Naher, heller Sternhaufen im Segel, schon mit bloßem Auge sichtbar und gut für kurze Teleobjektive.",
+  "brenn": "300-700",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 85,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C86",
+  "ngc": "NGC6397",
+  "name": "NGC 6397",
+  "typ": "GC",
+  "ra": 265.1723,
+  "de": -53.6737,
+  "gr": [
+   15.3,
+   15.3
+  ],
+  "pa": null,
+  "mag": 5.7,
+  "stb": "Ara",
+  "ly": 8000,
+  "text": "Naher Kugelsternhaufen im Altar, der sich leicht in einzelne Sterne auflösen lässt.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 86,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C87",
+  "ngc": "NGC1261",
+  "name": "NGC 1261",
+  "typ": "GC",
+  "ra": 48.0639,
+  "de": -55.2168,
+  "gr": [
+   5.1,
+   5.1
+  ],
+  "pa": null,
+  "mag": 8.6,
+  "stb": "Hor",
+  "ly": 53000,
+  "text": "Kugelsternhaufen in der Pendeluhr abseits der Milchstraße, daher vor einem ruhigen, sternarmen Hintergrund.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 87,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C88",
+  "ngc": "NGC5823",
+  "name": "NGC 5823",
+  "typ": "OC",
+  "ra": 226.3776,
+  "de": -55.6037,
+  "gr": [
+   10.0,
+   10.0
+  ],
+  "pa": null,
+  "mag": 7.9,
+  "stb": "Cir",
+  "ly": 6000,
+  "text": "Unauffälliger Sternhaufen im Zirkel, dessen schwache Sterne gleichmäßig verteilt sind.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 88,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C89",
+  "ngc": "NGC6087",
+  "name": "S-Normae-Haufen",
+  "typ": "OC",
+  "ra": 244.7108,
+  "de": -57.9346,
+  "gr": [
+   12.0,
+   12.0
+  ],
+  "pa": null,
+  "mag": 5.4,
+  "stb": "Nor",
+  "ly": 3100,
+  "text": "Sternhaufen im Winkelmaß rund um den gelblichen, regelmäßig pulsierenden Stern S Normae.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 89,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C90",
+  "ngc": "NGC2867",
+  "name": "NGC 2867",
+  "typ": "PN",
+  "ra": 140.354,
+  "de": -58.3117,
+  "gr": [
+   0.23,
+   0.23
+  ],
+  "pa": null,
+  "mag": 9.7,
+  "stb": "Car",
+  "ly": 7300,
+  "text": "Winziger Planetarischer Nebel im Schiffskiel. Ohne lange Brennweite kaum von einem Stern zu unterscheiden.",
+  "brenn": "1500-3000",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 90,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C91",
+  "ngc": "NGC3532",
+  "name": "NGC 3532",
+  "typ": "OC",
+  "ra": 166.4493,
+  "de": -58.7705,
+  "gr": [
+   55.0,
+   55.0
+  ],
+  "pa": null,
+  "mag": 3.0,
+  "stb": "Car",
+  "ly": 1550,
+  "text": "Großer, sternreicher Haufen nahe dem Carinanebel mit blauen und orangefarbenen Sternen.",
+  "brenn": "300-700",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 91,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C92",
+  "ngc": "NGC3372",
+  "name": "Carinanebel",
+  "typ": "HII",
+  "ra": 161.2855,
+  "de": -59.8667,
+  "gr": [
+   120.0,
+   120.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Car",
+  "ly": 7500,
+  "text": "Riesige Sternentstehungsregion am Südhimmel mit dem instabilen Stern Eta Carinae. Dunkle Staubbänder teilen das rote Gas.",
+  "brenn": "200-400",
+  "schwer": 1,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 92,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C93",
+  "ngc": "NGC6752",
+  "name": "NGC 6752",
+  "typ": "GC",
+  "ra": 287.7158,
+  "de": -59.9819,
+  "gr": [
+   13.2,
+   13.2
+  ],
+  "pa": null,
+  "mag": 5.4,
+  "stb": "Pav",
+  "ly": 13000,
+  "text": "Heller, großer Kugelsternhaufen im Pfau, der schon mit kleiner Ausrüstung in Sterne zerfällt.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 93,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C94",
+  "ngc": "NGC4755",
+  "name": "Schmuckkästchen",
+  "typ": "OC",
+  "ra": 193.4045,
+  "de": -60.3563,
+  "gr": [
+   10.0,
+   10.0
+  ],
+  "pa": null,
+  "mag": 4.2,
+  "stb": "Cru",
+  "ly": 6500,
+  "text": "Junger Haufen im Kreuz des Südens. Ein roter Stern sticht zwischen den blauen hervor.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 94,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "mag"
+  ]
+ },
+ {
+  "id": "C95",
+  "ngc": "NGC6025",
+  "name": "NGC 6025",
+  "typ": "OC",
+  "ra": 240.8241,
+  "de": -60.4314,
+  "gr": [
+   11.4,
+   11.4
+  ],
+  "pa": null,
+  "mag": 5.1,
+  "stb": "TrA",
+  "ly": 2500,
+  "text": "Lockerer Haufen blauer Sterne im Südlichen Dreieck, in einer Kette angeordnet.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 95,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C96",
+  "ngc": "NGC2516",
+  "name": "NGC 2516",
+  "typ": "OC",
+  "ra": 119.5294,
+  "de": -60.7535,
+  "gr": [
+   30.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": 3.8,
+  "stb": "Car",
+  "ly": 1300,
+  "text": "Heller Sternhaufen im Schiffskiel mit mehreren roten Riesensternen, mit bloßem Auge erkennbar.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 96,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C97",
+  "ngc": "NGC3766",
+  "name": "Perlenhaufen",
+  "typ": "OC",
+  "ra": 174.06,
+  "de": -61.6052,
+  "gr": [
+   12.0,
+   12.0
+  ],
+  "pa": null,
+  "mag": 5.3,
+  "stb": "Cen",
+  "ly": 6500,
+  "text": "Dichter, junger Haufen im Zentauren mit zwei auffälligen roten Sternen zwischen vielen blauen.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 97,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C98",
+  "ngc": "NGC4609",
+  "name": "NGC 4609",
+  "typ": "OC",
+  "ra": 190.5701,
+  "de": -62.9958,
+  "gr": [
+   5.4,
+   5.4
+  ],
+  "pa": null,
+  "mag": 6.9,
+  "stb": "Cru",
+  "ly": 4300,
+  "text": "Kleiner Sternhaufen, der vor dem dunklen Kohlensack am Kreuz des Südens steht.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 98,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C99",
+  "ngc": "C099",
+  "name": "Kohlensack",
+  "typ": "DN",
+  "ra": 187.8292,
+  "de": -63.7433,
+  "gr": [
+   420.0,
+   300.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cru",
+  "ly": 600,
+  "text": "Dunkle Staubwolke am Kreuz des Südens, die das Licht der Milchstraße verschluckt. Ein klassisches Weitwinkelmotiv.",
+  "brenn": "24-85",
+  "schwer": 1,
+  "filter": "dunkler Himmel nötig",
+  "c": 99,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C100",
+  "ngc": "IC2944",
+  "name": "Lambda-Centauri-Nebel",
+  "typ": "HII",
+  "ra": 173.9455,
+  "de": -63.0198,
+  "gr": [
+   75.0,
+   50.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cen",
+  "ly": 6500,
+  "text": "Rote Gaswolke mit jungem Sternhaufen im Zentauren. Davor zeichnen sich kleine, tiefschwarze Staubkugeln ab.",
+  "brenn": "200-500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 100,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C101",
+  "ngc": "NGC6744",
+  "name": "NGC 6744",
+  "typ": "GX",
+  "ra": 287.4421,
+  "de": -63.8575,
+  "gr": [
+   15.67,
+   9.75
+  ],
+  "pa": 15.0,
+  "mag": 8.5,
+  "stb": "Pav",
+  "ly": 30000000,
+  "text": "Große Spiralgalaxie im Pfau, die unserer Milchstraße ähneln dürfte, mit zahlreichen feinen Armen.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "c": 101,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C102",
+  "ngc": "IC2602",
+  "name": "Südliche Plejaden",
+  "typ": "OC",
+  "ra": 160.7395,
+  "de": -64.3942,
+  "gr": [
+   100.0,
+   100.0
+  ],
+  "pa": null,
+  "mag": 1.9,
+  "stb": "Car",
+  "ly": 490,
+  "text": "Heller, naher Sternhaufen um den Stern Theta Carinae, ein schönes Ziel für Teleobjektive.",
+  "brenn": "200-400",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 102,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "mag"
+  ]
+ },
+ {
+  "id": "C103",
+  "ngc": "NGC2070",
+  "name": "Tarantelnebel",
+  "typ": "HII",
+  "ra": 84.6765,
+  "de": -69.1009,
+  "gr": [
+   40.0,
+   25.0
+  ],
+  "pa": null,
+  "mag": 7.2,
+  "stb": "Dor",
+  "ly": 160000,
+  "text": "Gewaltige Sternfabrik in der Großen Magellanschen Wolke. Helle Gasbögen erinnern an Spinnenbeine.",
+  "brenn": "300-700",
+  "schwer": 1,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 103,
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "C104",
+  "ngc": "NGC362",
+  "name": "NGC 362",
+  "typ": "GC",
+  "ra": 15.8093,
+  "de": -70.8482,
+  "gr": [
+   8.7,
+   8.7
+  ],
+  "pa": null,
+  "mag": 6.6,
+  "stb": "Tuc",
+  "ly": 29000,
+  "text": "Kugelsternhaufen im Tukan, der am Himmel dicht neben der Kleinen Magellanschen Wolke steht.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 104,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C105",
+  "ngc": "NGC4833",
+  "name": "NGC 4833",
+  "typ": "GC",
+  "ra": 194.8956,
+  "de": -70.8746,
+  "gr": [
+   8.4,
+   8.4
+  ],
+  "pa": null,
+  "mag": 6.9,
+  "stb": "Mus",
+  "ly": 21000,
+  "text": "Lockerer Kugelsternhaufen in der Fliege, durch Staub im Vordergrund etwas gedämpft.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 105,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C106",
+  "ngc": "NGC104",
+  "name": "47 Tucanae",
+  "typ": "GC",
+  "ra": 6.0223,
+  "de": -72.0814,
+  "gr": [
+   31.8,
+   31.8
+  ],
+  "pa": null,
+  "mag": 4.1,
+  "stb": "Tuc",
+  "ly": 14700,
+  "text": "Heller Kugelsternhaufen mit sehr dichtem, gelblichem Kern. Am Südhimmel schon mit bloßem Auge sichtbar.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "c": 106,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "C107",
+  "ngc": "NGC6101",
+  "name": "NGC 6101",
+  "typ": "GC",
+  "ra": 246.4524,
+  "de": -72.2016,
+  "gr": [
+   4.5,
+   4.5
+  ],
+  "pa": null,
+  "mag": 9.2,
+  "stb": "Aps",
+  "ly": 48000,
+  "text": "Schwacher, lockerer Kugelsternhaufen im Paradiesvogel nahe dem südlichen Himmelspol.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 107,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C108",
+  "ngc": "NGC4372",
+  "name": "NGC 4372",
+  "typ": "GC",
+  "ra": 186.4391,
+  "de": -72.6591,
+  "gr": [
+   12.0,
+   12.0
+  ],
+  "pa": null,
+  "mag": 7.2,
+  "stb": "Mus",
+  "ly": 18700,
+  "text": "Matter, weit gestreuter Kugelsternhaufen in der Fliege neben einem langen dunklen Staubband.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "c": 108,
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "C109",
+  "ngc": "NGC3195",
+  "name": "NGC 3195",
+  "typ": "PN",
+  "ra": 152.3374,
+  "de": -80.8586,
+  "gr": [
+   0.7,
+   0.7
+  ],
+  "pa": null,
+  "mag": 11.6,
+  "stb": "Cha",
+  "ly": 5500,
+  "text": "Kleiner Planetarischer Nebel im Chamäleon, nahe am südlichen Himmelspol und nur von der Südhalbkugel aus zu sehen.",
+  "brenn": "1500-3000",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "c": 109,
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC1499",
+  "ngc": "NGC1499",
+  "name": "Kaliforniennebel",
+  "typ": "HII",
+  "ra": 60.8101,
+  "de": 36.3675,
+  "gr": [
+   160.0,
+   40.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Per",
+  "ly": 1300,
+  "text": "Langer roter Nebel im Perseus, dessen Umriss an Kalifornien erinnert. Er leuchtet fast nur in Hα und braucht dafür passende Kameras oder Filter.",
+  "brenn": "135-300",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC281",
+  "ngc": "NGC281",
+  "name": "Pacman-Nebel",
+  "typ": "HII",
+  "ra": 13.2473,
+  "de": 56.6219,
+  "gr": [
+   35.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cas",
+  "ly": 9200,
+  "text": "Runder roter Nebel in der Kassiopeia. Eine dunkle Staubbucht bildet den Mund der Spielfigur.",
+  "brenn": "300-700",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC7822",
+  "ngc": "NGC7822",
+  "name": "NGC 7822",
+  "typ": "HII",
+  "ra": 0.8973,
+  "de": 67.1616,
+  "gr": [
+   100.0,
+   60.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cep",
+  "ly": 3000,
+  "text": "Ausgedehnte rote Wasserstoffwolke im Kepheus mit dunklen Staubsäulen im Inneren.",
+  "brenn": "200-400",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC1333",
+  "ngc": "NGC1333",
+  "name": "NGC 1333",
+  "typ": "RN",
+  "ra": 52.23,
+  "de": 31.37,
+  "gr": [
+   9.0,
+   7.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Per",
+  "ly": 1000,
+  "text": "Blauer Nebel in einer dichten Staubwolke des Perseus, in der gerade Sterne entstehen. Kleine rote Flecken verraten Gasstrahlen.",
+  "brenn": "800-2000",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC2024",
+  "ngc": "NGC2024",
+  "name": "Flammennebel",
+  "typ": "HII",
+  "ra": 85.4274,
+  "de": -1.8563,
+  "gr": [
+   30.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Ori",
+  "ly": 1350,
+  "text": "Gelblich-oranger Nebel neben dem hellen Gürtelstern Alnitak, von dunklen Staubästen durchzogen.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "B33",
+  "ngc": "B33",
+  "name": "Pferdekopfnebel",
+  "typ": "DN",
+  "ra": 85.2458,
+  "de": -2.4583,
+  "gr": [
+   6.0,
+   4.0
+  ],
+  "pa": 90.0,
+  "mag": null,
+  "stb": "Ori",
+  "ly": 1350,
+  "text": "Dunkle Staubwolke in Form eines Pferdekopfs vor dem roten Nebel IC 434. Hα-Filter heben den Umriss deutlich hervor.",
+  "brenn": "300-1000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "IC434",
+  "ngc": "IC434",
+  "name": "IC 434",
+  "typ": "HII",
+  "ra": 85.2537,
+  "de": -2.4538,
+  "gr": [
+   90.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Ori",
+  "ly": 1350,
+  "text": "Roter Gasstreifen südlich von Alnitak, der den Hintergrund für den Pferdekopfnebel bildet.",
+  "brenn": "200-400",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC2264",
+  "ngc": "NGC2264",
+  "name": "Konusnebel und Weihnachtsbaumhaufen",
+  "typ": "HII",
+  "ra": 100.2427,
+  "de": 9.8955,
+  "gr": [
+   60.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": 3.9,
+  "stb": "Mon",
+  "ly": 2400,
+  "text": "Junger Sternhaufen in Tannenbaumform, eingebettet in rotes Gas. An der Spitze ragt ein dunkler Staubkegel auf.",
+  "brenn": "200-500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC2174",
+  "ngc": "NGC2174",
+  "name": "Affenkopfnebel",
+  "typ": "HII",
+  "ra": 92.3484,
+  "de": 20.6596,
+  "gr": [
+   40.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Ori",
+  "ly": 6400,
+  "text": "Roter Nebel im Orion mit dem Profil eines Affenkopfs. Am Rand zeigen sich dunkle Staubkanten.",
+  "brenn": "300-700",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC6334",
+  "ngc": "NGC6334",
+  "name": "Katzenpfotennebel",
+  "typ": "HII",
+  "ra": 260.2071,
+  "de": -36.1027,
+  "gr": [
+   40.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Sco",
+  "ly": 5500,
+  "text": "Mehrere runde rote Nebelflecken im Skorpion, angeordnet wie der Abdruck einer Pfote. Steht bei uns sehr tief.",
+  "brenn": "300-700",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC6357",
+  "ngc": "NGC6357",
+  "name": "Hummernebel",
+  "typ": "HII",
+  "ra": 261.1815,
+  "de": -34.2013,
+  "gr": [
+   50.0,
+   40.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Sco",
+  "ly": 5800,
+  "text": "Große Sternentstehungsregion im Skorpion mit hellen Gasrändern, gut zusammen mit dem Katzenpfotennebel aufzunehmen.",
+  "brenn": "300-700",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC1977",
+  "ngc": "NGC1977",
+  "name": "Running-Man-Nebel",
+  "typ": "RN",
+  "ra": 83.8158,
+  "de": -4.8443,
+  "gr": [
+   40.0,
+   25.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Ori",
+  "ly": 1300,
+  "text": "Blauer Nebel gleich nördlich des Orionnebels. Dunkle Staubzüge zeichnen die Figur eines Läufers.",
+  "brenn": "300-700",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC7380",
+  "ngc": "NGC7380",
+  "name": "Zauberernebel",
+  "typ": "HII",
+  "ra": 341.8375,
+  "de": 58.1324,
+  "gr": [
+   25.0,
+   20.0
+  ],
+  "pa": null,
+  "mag": 7.2,
+  "stb": "Cep",
+  "ly": 8500,
+  "text": "Nebel um einen jungen Sternhaufen im Kepheus. In Schmalbandbildern erinnert er an einen Zauberer mit Umhang.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC2359",
+  "ngc": "NGC2359",
+  "name": "Thors Helm",
+  "typ": "HII",
+  "ra": 109.6291,
+  "de": -13.2272,
+  "gr": [
+   10.0,
+   5.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "CMa",
+  "ly": 12000,
+  "text": "Gasblase um einen heißen, massereichen Stern im Großen Hund. Seitliche Bögen sehen aus wie Flügel an einem Helm.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC3576",
+  "ngc": "NGC3576",
+  "name": "Freiheitsstatuen-Nebel",
+  "typ": "HII",
+  "ra": 167.882,
+  "de": -61.363,
+  "gr": [
+   20.0,
+   15.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Car",
+  "ly": 9000,
+  "text": "Heller Nebel im Schiffskiel mit großen Gasschlaufen. Im Inneren lässt sich eine kleine Figur mit erhobenem Arm entdecken.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC6188",
+  "ngc": "NGC6188",
+  "name": "NGC 6188",
+  "typ": "HII",
+  "ra": 250.0243,
+  "de": -48.6623,
+  "gr": [
+   20.0,
+   12.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Ara",
+  "ly": 4000,
+  "text": "Nebel im Altar, dessen helle und dunkle Kanten wie zwei kämpfende Drachen wirken.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC2170",
+  "ngc": "NGC2170",
+  "name": "NGC 2170",
+  "typ": "RN",
+  "ra": 91.8826,
+  "de": -6.3993,
+  "gr": [
+   40.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Mon",
+  "ly": 2800,
+  "text": "Gruppe blauer Nebel in einer großen Staubwolke im Einhorn, dazwischen einzelne rote Stellen.",
+  "brenn": "300-700",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC1931",
+  "ngc": "NGC1931",
+  "name": "Fliegennebel",
+  "typ": "HII",
+  "ra": 82.8556,
+  "de": 34.2466,
+  "gr": [
+   4.8,
+   4.8
+  ],
+  "pa": null,
+  "mag": 10.1,
+  "stb": "Aur",
+  "ly": 7000,
+  "text": "Kleiner, heller Nebel im Fuhrmann mit rotem und blauem Anteil. Er bildet ein Paar mit dem Spinnennebel IC 417.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "IC417",
+  "ngc": "IC417",
+  "name": "Spinnennebel",
+  "typ": "HII",
+  "ra": 82.025,
+  "de": 34.4239,
+  "gr": [
+   13.0,
+   10.0
+  ],
+  "pa": 90.0,
+  "mag": null,
+  "stb": "Aur",
+  "ly": 10000,
+  "text": "Schwacher roter Nebel im Fuhrmann mit fadenartigen Ausläufern. Der helle Stern Phi Aurigae steht daneben.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC6820",
+  "ngc": "NGC6820",
+  "name": "NGC 6820",
+  "typ": "HII",
+  "ra": 295.6167,
+  "de": 23.0881,
+  "gr": [
+   40.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Vul",
+  "ly": 6000,
+  "text": "Roter Nebel im Fuchs um den Sternhaufen NGC 6823. Eine lange dunkle Staubsäule zeigt auf die jungen Sterne.",
+  "brenn": "300-700",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC2736",
+  "ngc": "NGC2736",
+  "name": "Bleistiftnebel",
+  "typ": "SNR",
+  "ra": 135.0706,
+  "de": -45.9481,
+  "gr": [
+   30.0,
+   7.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Vel",
+  "ly": 900,
+  "text": "Schmaler, gerader Streifen aus leuchtendem Gas, ein Teil des Vela-Supernovarests.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC1788",
+  "ngc": "NGC1788",
+  "name": "NGC 1788",
+  "typ": "RN",
+  "ra": 76.7217,
+  "de": -3.341,
+  "gr": [
+   8.0,
+   5.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Ori",
+  "ly": 1300,
+  "text": "Blauer Reflexionsnebel im Orion in einer dunklen Staubwolke, am Rand ein rötlicher Saum.",
+  "brenn": "400-1200",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC7129",
+  "ngc": "NGC7129",
+  "name": "NGC 7129",
+  "typ": "RN",
+  "ra": 325.746,
+  "de": 66.113,
+  "gr": [
+   7.0,
+   7.0
+  ],
+  "pa": null,
+  "mag": 11.5,
+  "stb": "Cep",
+  "ly": 3000,
+  "text": "Junger Sternhaufen im Kepheus in einem blauen Nebel mit kleinen roten Gasbögen.",
+  "brenn": "400-1200",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC7538",
+  "ngc": "NGC7538",
+  "name": "NGC 7538",
+  "typ": "HII",
+  "ra": 348.411,
+  "de": 61.5124,
+  "gr": [
+   8.0,
+   7.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cep",
+  "ly": 9000,
+  "text": "Kleiner heller Nebel im Kepheus, in dem sehr massereiche Sterne entstehen. Liegt nahe beim Blasennebel.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "IC1805",
+  "ngc": "IC1805",
+  "name": "Herznebel",
+  "typ": "HII",
+  "ra": 38.173,
+  "de": 61.4569,
+  "gr": [
+   150.0,
+   150.0
+  ],
+  "pa": null,
+  "mag": 6.5,
+  "stb": "Cas",
+  "ly": 7000,
+  "text": "Großer roter Nebel in der Kassiopeia, dessen Umriss ein Herz andeutet. In der Mitte stehen junge Sterne zwischen Staubsäulen.",
+  "brenn": "135-300",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "IC1848",
+  "ngc": "IC1848",
+  "name": "Seelennebel",
+  "typ": "HII",
+  "ra": 42.7941,
+  "de": 60.4025,
+  "gr": [
+   150.0,
+   75.0
+  ],
+  "pa": null,
+  "mag": 6.5,
+  "stb": "Cas",
+  "ly": 7000,
+  "text": "Nachbar des Herznebels mit länglicher Form. Viele Staubsäulen zeigen nach innen zu den heißen Sternen.",
+  "brenn": "135-300",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "IC1795",
+  "ngc": "IC1795",
+  "name": "Fischkopfnebel",
+  "typ": "HII",
+  "ra": 36.6332,
+  "de": 62.0416,
+  "gr": [
+   30.0,
+   20.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cas",
+  "ly": 7000,
+  "text": "Heller Teil an der Ecke des Herznebels mit kräftigen dunklen Staubbändern.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "IC1396",
+  "ngc": "IC1396",
+  "name": "IC 1396",
+  "typ": "HII",
+  "ra": 324.7401,
+  "de": 57.4891,
+  "gr": [
+   170.0,
+   140.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cep",
+  "ly": 3000,
+  "text": "Sehr ausgedehnter runder Nebel im Kepheus. Dunkle Staubwolken heben sich vor dem roten Gas ab, darunter der Elefantenrüssel.",
+  "brenn": "135-300",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "IC1396A",
+  "ngc": "IC1396A",
+  "name": "Elefantenrüsselnebel",
+  "typ": "DN",
+  "ra": 324.2,
+  "de": 57.5,
+  "gr": [
+   20.0,
+   10.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cep",
+  "ly": 3000,
+  "text": "Gewundene Staubsäule in IC 1396 mit leuchtendem Rand. In ihrem Inneren entstehen neue Sterne.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "IC5070",
+  "ngc": "IC5070",
+  "name": "Pelikannebel",
+  "typ": "HII",
+  "ra": 312.753,
+  "de": 44.4015,
+  "gr": [
+   60.0,
+   50.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cyg",
+  "ly": 2600,
+  "text": "Roter Nebel neben dem Nordamerikanebel mit dem Profil eines Pelikans. An seinem Hals ragen kleine Staubsäulen auf.",
+  "brenn": "200-500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "IC2118",
+  "ngc": "IC2118",
+  "name": "Hexenkopfnebel",
+  "typ": "RN",
+  "ra": 76.231,
+  "de": -7.2656,
+  "gr": [
+   180.0,
+   60.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Eri",
+  "ly": 900,
+  "text": "Blasser blauer Nebel, der vom Licht des Sterns Rigel beleuchtet wird. Er gleicht einem Gesicht mit spitzem Kinn.",
+  "brenn": "135-300",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "IC443",
+  "ngc": "IC443",
+  "name": "Quallennebel",
+  "typ": "SNR",
+  "ra": 94.1559,
+  "de": 22.5317,
+  "gr": [
+   50.0,
+   40.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Gem",
+  "ly": 5000,
+  "text": "Überrest einer Sternexplosion in den Zwillingen. Eine helle Haube mit Fäden darunter erinnert an eine Qualle.",
+  "brenn": "300-700",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "IC410",
+  "ngc": "IC410",
+  "name": "Kaulquappennebel",
+  "typ": "HII",
+  "ra": 80.675,
+  "de": 33.3667,
+  "gr": [
+   40.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Aur",
+  "ly": 11000,
+  "text": "Roter Nebel im Fuhrmann mit zwei kleinen Gasklumpen, die wie Kaulquappen aussehen.",
+  "brenn": "300-700",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "IC63",
+  "ngc": "IC63",
+  "name": "Geist der Kassiopeia",
+  "typ": "HII",
+  "ra": 14.8702,
+  "de": 60.9117,
+  "gr": [
+   10.0,
+   3.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cas",
+  "ly": 600,
+  "text": "Schwacher, kegelförmiger Nebel beim hellen Stern Gamma Cassiopeiae. Die Kante leuchtet rot, dahinter schimmert Blau.",
+  "brenn": "400-1000",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "IC1318",
+  "ngc": "IC1318",
+  "name": "Gamma-Cygni-Nebel (Schmetterlingsnebel)",
+  "typ": "HII",
+  "ra": 305.557,
+  "de": 40.2567,
+  "gr": [
+   180.0,
+   120.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cyg",
+  "ly": 5000,
+  "text": "Weites Feld aus rotem Gas um den Stern Sadr in der Mitte des Schwans. Eine dunkle Wolke trennt zwei helle „Flügel“.",
+  "brenn": "135-300",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "IC4592",
+  "ngc": "IC4592",
+  "name": "Blauer Pferdekopfnebel",
+  "typ": "RN",
+  "ra": 242.9945,
+  "de": -19.4547,
+  "gr": [
+   150.0,
+   60.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Sco",
+  "ly": 430,
+  "text": "Großer blauer Staubnebel im Skorpion, der einem Pferdekopf mit Ohr gleicht. Das Auge ist der Stern Ny Scorpii.",
+  "brenn": "135-300",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "IC4604",
+  "ngc": "IC4604",
+  "name": "Rho-Ophiuchi-Nebel",
+  "typ": "RN",
+  "ra": 246.3799,
+  "de": -23.4366,
+  "gr": [
+   60.0,
+   25.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Oph",
+  "ly": 450,
+  "text": "Blauer Nebel um den Mehrfachstern Rho Ophiuchi, Teil einer großen Staubwolke.",
+  "brenn": "200-500",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "RhoOph",
+  "ngc": "RhoOph",
+  "name": "Rho-Ophiuchi-Wolkenkomplex",
+  "typ": "RN",
+  "ra": 246.8,
+  "de": -24.5,
+  "gr": [
+   390.0,
+   270.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Oph",
+  "ly": 450,
+  "text": "Farbiges Feld mit blauem, gelbem und rotem Nebel rund um Antares. Schon mit lichtstarkem Teleobjektiv eindrucksvoll, wenn der Himmel dunkel ist.",
+  "brenn": "85-200",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "IC2177",
+  "ngc": "IC2177",
+  "name": "Möwennebel",
+  "typ": "HII",
+  "ra": 106.1538,
+  "de": -10.4711,
+  "gr": [
+   120.0,
+   40.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Mon",
+  "ly": 3700,
+  "text": "Großer roter Nebel zwischen Einhorn und Großem Hund mit ausgebreiteten Schwingen und rundem Kopf.",
+  "brenn": "200-400",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "IC4628",
+  "ngc": "IC4628",
+  "name": "Garnelennebel",
+  "typ": "HII",
+  "ra": 254.2435,
+  "de": -40.451,
+  "gr": [
+   89.13,
+   58.88
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Sco",
+  "ly": 6000,
+  "text": "Ausgedehnter roter Nebel im Skorpion nahe dem Sternhaufen NGC 6231, von Staub durchsetzt.",
+  "brenn": "200-500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "IC10",
+  "ngc": "IC10",
+  "name": "IC 10",
+  "typ": "GX",
+  "ra": 5.0723,
+  "de": 59.3038,
+  "gr": [
+   6.76,
+   6.03
+  ],
+  "pa": 129.0,
+  "mag": 10.3,
+  "stb": "Cas",
+  "ly": 2200000,
+  "text": "Kleine unregelmäßige Galaxie, von Milchstraßenstaub verdeckt. Hα-Aufnahmen zeigen viele rote Gasblasen.",
+  "brenn": "800-2000",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC2841",
+  "ngc": "NGC2841",
+  "name": "NGC 2841",
+  "typ": "GX",
+  "ra": 140.511,
+  "de": 50.9765,
+  "gr": [
+   6.9,
+   3.31
+  ],
+  "pa": 147.0,
+  "mag": 9.2,
+  "stb": "UMa",
+  "ly": 46000000,
+  "text": "Schräge Spiralgalaxie im Großen Bären mit hellem Kern und vielen kurzen, flockigen Armstücken.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "NGC2903",
+  "ngc": "NGC2903",
+  "name": "NGC 2903",
+  "typ": "GX",
+  "ra": 143.0421,
+  "de": 21.5008,
+  "gr": [
+   11.94,
+   5.28
+  ],
+  "pa": 22.0,
+  "mag": 8.9,
+  "stb": "Leo",
+  "ly": 30000000,
+  "text": "Helle Balkenspirale vor dem Kopf des Löwen mit kräftigen Armen und rosa Nebeln.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC3628",
+  "ngc": "NGC3628",
+  "name": "Hamburgergalaxie",
+  "typ": "GX",
+  "ra": 170.0707,
+  "de": 13.5897,
+  "gr": [
+   11.04,
+   3.44
+  ],
+  "pa": 104.0,
+  "mag": 9.4,
+  "stb": "Leo",
+  "ly": 35000000,
+  "text": "Von der Kante gesehene Galaxie im Leo-Triplett mit breitem Staubband. Lange Belichtungen zeigen einen schwachen Sternschweif.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC3521",
+  "ngc": "NGC3521",
+  "name": "NGC 3521",
+  "typ": "GX",
+  "ra": 166.4524,
+  "de": -0.0359,
+  "gr": [
+   8.32,
+   4.47
+  ],
+  "pa": 162.0,
+  "mag": 9.1,
+  "stb": "Leo",
+  "ly": 35000000,
+  "text": "Spiralgalaxie im Löwen mit flockigen Armen und einer weiten, matten Hülle aus Sternen.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC4216",
+  "ngc": "NGC4216",
+  "name": "NGC 4216",
+  "typ": "GX",
+  "ra": 183.9768,
+  "de": 13.1494,
+  "gr": [
+   7.82,
+   1.84
+  ],
+  "pa": 20.0,
+  "mag": 9.9,
+  "stb": "Vir",
+  "ly": 55000000,
+  "text": "Schmale Galaxie in der Jungfrau mit deutlichem Staubband, begleitet von zwei weiteren seitlich gesehenen Galaxien.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC4656",
+  "ngc": "NGC4656",
+  "name": "Hockeyschlägergalaxie",
+  "typ": "GX",
+  "ra": 190.9905,
+  "de": 32.1681,
+  "gr": [
+   15.0,
+   3.0
+  ],
+  "pa": 35.0,
+  "mag": 10.5,
+  "stb": "CVn",
+  "ly": 25000000,
+  "text": "Verbogene Galaxie nahe der Walgalaxie, am einen Ende abgeknickt wie ein Hockeyschläger.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr",
+   "pa",
+   "mag"
+  ]
+ },
+ {
+  "id": "NGC5907",
+  "ngc": "NGC5907",
+  "name": "Splittergalaxie",
+  "typ": "GX",
+  "ra": 228.974,
+  "de": 56.3288,
+  "gr": [
+   11.3,
+   1.75
+  ],
+  "pa": 156.0,
+  "mag": 10.4,
+  "stb": "Dra",
+  "ly": 55000000,
+  "text": "Sehr dünne Galaxie von der Kante im Drachen. Extrem lange Belichtungen zeigen schwache Sternbögen ringsum.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC1365",
+  "ngc": "NGC1365",
+  "name": "NGC 1365",
+  "typ": "GX",
+  "ra": 53.4015,
+  "de": -36.1404,
+  "gr": [
+   12.02,
+   6.14
+  ],
+  "pa": 20.0,
+  "mag": 10.1,
+  "stb": "For",
+  "ly": 60000000,
+  "text": "Große Balkenspirale im Fornaxhaufen mit geradem Balken und zwei schwungvollen Armen.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC1300",
+  "ngc": "NGC1300",
+  "name": "NGC 1300",
+  "typ": "GX",
+  "ra": 49.9212,
+  "de": -19.4114,
+  "gr": [
+   5.96,
+   3.06
+  ],
+  "pa": 101.0,
+  "mag": 10.5,
+  "stb": "Eri",
+  "ly": 61000000,
+  "text": "Lehrbuchhafte Balkenspirale im Eridanus, deren Arme an den Enden des Balkens ansetzen.",
+  "brenn": "800-2000",
+  "schwer": 3,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC2683",
+  "ngc": "NGC2683",
+  "name": "UFO-Galaxie",
+  "typ": "GX",
+  "ra": 133.1722,
+  "de": 33.4217,
+  "gr": [
+   9.48,
+   2.7
+  ],
+  "pa": 44.0,
+  "mag": 9.7,
+  "stb": "Lyn",
+  "ly": 30000000,
+  "text": "Nahezu von der Kante gesehene Spirale im Luchs, geformt wie eine fliegende Untertasse.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC3344",
+  "ngc": "NGC3344",
+  "name": "NGC 3344",
+  "typ": "GX",
+  "ra": 160.8798,
+  "de": 24.9222,
+  "gr": [
+   6.7,
+   6.37
+  ],
+  "pa": 150.0,
+  "mag": 10.0,
+  "stb": "LMi",
+  "ly": 22000000,
+  "text": "Spiralgalaxie in Aufsicht im Kleinen Löwen mit kleinem Balken und zwei hellen Vordergrundsternen.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC3718",
+  "ngc": "NGC3718",
+  "name": "NGC 3718",
+  "typ": "GX",
+  "ra": 173.1452,
+  "de": 53.0679,
+  "gr": [
+   4.7,
+   2.34
+  ],
+  "pa": 9.0,
+  "mag": 10.7,
+  "stb": "UMa",
+  "ly": 52000000,
+  "text": "Ungewöhnlich verdrehte Galaxie im Großen Bären mit gebogenem Staubband. Im Bild steht oft eine kleine Galaxiengruppe daneben.",
+  "brenn": "1000-2500",
+  "schwer": 3,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC4490",
+  "ngc": "NGC4490",
+  "name": "Kokongalaxie",
+  "typ": "GX",
+  "ra": 187.651,
+  "de": 41.6439,
+  "gr": [
+   6.71,
+   1.65
+  ],
+  "pa": 133.0,
+  "mag": 9.7,
+  "stb": "CVn",
+  "ly": 25000000,
+  "text": "Verformte Galaxie in den Jagdhunden, die mit der kleineren NGC 4485 in Wechselwirkung steht.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC5033",
+  "ngc": "NGC5033",
+  "name": "NGC 5033",
+  "typ": "GX",
+  "ra": 198.3645,
+  "de": 36.5939,
+  "gr": [
+   9.84,
+   4.58
+  ],
+  "pa": 172.0,
+  "mag": 10.2,
+  "stb": "CVn",
+  "ly": 45000000,
+  "text": "Schräge Spiralgalaxie mit hellem Kern und weit ausgreifenden, schwachen Armen.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "NGC925",
+  "ngc": "NGC925",
+  "name": "NGC 925",
+  "typ": "GX",
+  "ra": 36.8203,
+  "de": 33.5792,
+  "gr": [
+   10.72,
+   5.75
+  ],
+  "pa": 107.0,
+  "mag": 10.1,
+  "stb": "Tri",
+  "ly": 30000000,
+  "text": "Lockere Balkenspirale im Dreieck mit blauen, ungleichmäßigen Armen und geringem Kontrast.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC4725",
+  "ngc": "NGC4725",
+  "name": "NGC 4725",
+  "typ": "GX",
+  "ra": 192.6107,
+  "de": 25.5008,
+  "gr": [
+   9.71,
+   7.1
+  ],
+  "pa": 36.0,
+  "mag": 9.4,
+  "stb": "Com",
+  "ly": 40000000,
+  "text": "Galaxie im Haar der Berenike mit Balken und einem einzigen, ringförmig umlaufenden Arm.",
+  "brenn": "800-2000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC4395",
+  "ngc": "NGC4395",
+  "name": "NGC 4395",
+  "typ": "GX",
+  "ra": 186.4536,
+  "de": 33.5469,
+  "gr": [
+   13.0,
+   11.0
+  ],
+  "pa": null,
+  "mag": 10.3,
+  "stb": "CVn",
+  "ly": 14000000,
+  "text": "Sehr blasse Spiralgalaxie in den Jagdhunden mit winzigem Kern und fleckigen Armen.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "IC2574",
+  "ngc": "IC2574",
+  "name": "Coddingtons Nebel",
+  "typ": "GX",
+  "ra": 157.0978,
+  "de": 68.4121,
+  "gr": [
+   12.91,
+   5.57
+  ],
+  "pa": 48.0,
+  "mag": 10.5,
+  "stb": "UMa",
+  "ly": 13000000,
+  "text": "Zwerggalaxie in der Nähe von M81 trotz des Namens „Nebel“. Rosa Sternentstehungsgebiete sammeln sich an einem Ende.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "LMC",
+  "ngc": "ESO56-115",
+  "name": "Große Magellansche Wolke",
+  "typ": "GX",
+  "ra": 80.8938,
+  "de": -69.7561,
+  "gr": [
+   646.0,
+   550.0
+  ],
+  "pa": 170.0,
+  "mag": 0.3,
+  "stb": "Dor",
+  "ly": 160000,
+  "text": "Begleitgalaxie der Milchstraße am Südhimmel, mit bloßem Auge sichtbar. Fotos zeigen einen Sternenbalken und viele rosa Nebel.",
+  "brenn": "50-200",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "SMC",
+  "ngc": "NGC292",
+  "name": "Kleine Magellansche Wolke",
+  "typ": "GX",
+  "ra": 13.1866,
+  "de": -72.8286,
+  "gr": [
+   299.92,
+   179.89
+  ],
+  "pa": 45.0,
+  "mag": 2.3,
+  "stb": "Tuc",
+  "ly": 200000,
+  "text": "Kleinere der beiden südlichen Begleitgalaxien. Der helle Kugelsternhaufen 47 Tucanae steht im selben Bildfeld.",
+  "brenn": "50-135",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "HCG92",
+  "ngc": "HCG92",
+  "name": "Stephans Quintett",
+  "typ": "GCL",
+  "ra": 338.9958,
+  "de": 33.9583,
+  "gr": [
+   4.4,
+   4.4
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Peg",
+  "ly": 290000000,
+  "text": "Fünf eng stehende Galaxien im Pegasus, von denen eine nur zufällig davor liegt. Gezeitenschweife verbinden die übrigen.",
+  "brenn": "1000-2500",
+  "schwer": 3,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "HCG44",
+  "ngc": "HCG44",
+  "name": "Hickson 44 (NGC-3190-Gruppe)",
+  "typ": "GCL",
+  "ra": 154.53,
+  "de": 21.83,
+  "gr": [
+   16.0,
+   16.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Leo",
+  "ly": 80000000,
+  "text": "Vier verschiedenartige Galaxien im Löwen dicht beieinander, darunter eine mit verbogenem Staubband.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Markarjan",
+  "ngc": "Markarjan",
+  "name": "Markarjansche Kette",
+  "typ": "GCL",
+  "ra": 186.95,
+  "de": 13.2,
+  "gr": [
+   90.0,
+   40.0
+  ],
+  "pa": 60.0,
+  "mag": null,
+  "stb": "Vir",
+  "ly": 54000000,
+  "text": "Gebogene Reihe von Galaxien im Virgohaufen, angeführt von M84 und M86. Ein dankbares Frühlingsmotiv für mittlere Brennweiten.",
+  "brenn": "300-700",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "pa",
+   "stb"
+  ]
+ },
+ {
+  "id": "LeoTriplett",
+  "ngc": "LeoTriplett",
+  "name": "Leo-Triplett",
+  "typ": "GCL",
+  "ra": 169.95,
+  "de": 13.25,
+  "gr": [
+   50.0,
+   45.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Leo",
+  "ly": 35000000,
+  "text": "Drei Galaxien in einem Bild: M65, M66 und NGC 3628, jede aus einem anderen Blickwinkel zu sehen.",
+  "brenn": "400-1000",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Virgohaufen",
+  "ngc": "Virgohaufen",
+  "name": "Virgohaufen",
+  "typ": "GCL",
+  "ra": 187.7,
+  "de": 12.4,
+  "gr": [
+   480.0,
+   480.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Vir",
+  "ly": 54000000,
+  "text": "Nächster großer Galaxienhaufen mit weit über tausend Mitgliedern. Auf Teleaufnahmen erscheinen Dutzende kleiner Lichtflecke rund um M87.",
+  "brenn": "85-300",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Abell1656",
+  "ngc": "Abell1656",
+  "name": "Comahaufen",
+  "typ": "GCL",
+  "ra": 194.95,
+  "de": 27.98,
+  "gr": [
+   100.0,
+   100.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Com",
+  "ly": 320000000,
+  "text": "Ferner, dicht besetzter Galaxienhaufen. Fast jeder unscharfe Punkt im Bild ist eine eigene Galaxie.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Abell426",
+  "ngc": "Abell426",
+  "name": "Perseushaufen",
+  "typ": "GCL",
+  "ra": 49.95,
+  "de": 41.51,
+  "gr": [
+   60.0,
+   60.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Per",
+  "ly": 240000000,
+  "text": "Galaxienhaufen mit einer auffälligen Reihe gelblicher Galaxien, dicht am Band der Milchstraße.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "NGC1360",
+  "ngc": "NGC1360",
+  "name": "NGC 1360",
+  "typ": "PN",
+  "ra": 53.311,
+  "de": -25.8717,
+  "gr": [
+   6.42,
+   6.42
+  ],
+  "pa": null,
+  "mag": 9.4,
+  "stb": "For",
+  "ly": 1300,
+  "text": "Große, zarte Gashülle im Chemischen Ofen. Sie wirkt wie ein blaugrünes Ei mit hellem Stern in der Mitte.",
+  "brenn": "800-2000",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC1514",
+  "ngc": "NGC1514",
+  "name": "Kristallkugelnebel",
+  "typ": "PN",
+  "ra": 62.3206,
+  "de": 30.7759,
+  "gr": [
+   2.2,
+   2.2
+  ],
+  "pa": null,
+  "mag": 10.2,
+  "stb": "Tau",
+  "ly": 1500,
+  "text": "Schwache runde Hülle um einen auffällig hellen Stern im Stier.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC2438",
+  "ngc": "NGC2438",
+  "name": "NGC 2438",
+  "typ": "PN",
+  "ra": 115.46,
+  "de": -14.7358,
+  "gr": [
+   1.07,
+   1.07
+  ],
+  "pa": null,
+  "mag": 10.8,
+  "stb": "Pup",
+  "ly": 2900,
+  "text": "Kleiner Ringnebel, der vor dem Sternhaufen M46 steht und nicht zu ihm gehört.",
+  "brenn": "1500-3000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC5189",
+  "ngc": "NGC5189",
+  "name": "NGC 5189",
+  "typ": "PN",
+  "ra": 203.3871,
+  "de": -65.9741,
+  "gr": [
+   2.33,
+   2.33
+  ],
+  "pa": null,
+  "mag": 9.5,
+  "stb": "Mus",
+  "ly": 5000,
+  "text": "Planetarischer Nebel mit S-förmiger Gestalt, der wie eine kleine Balkenspirale aussieht.",
+  "brenn": "1000-2500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "NGC6781",
+  "ngc": "NGC6781",
+  "name": "NGC 6781",
+  "typ": "PN",
+  "ra": 289.6178,
+  "de": 6.5397,
+  "gr": [
+   1.8,
+   1.8
+  ],
+  "pa": null,
+  "mag": 11.4,
+  "stb": "Aql",
+  "ly": 2000,
+  "text": "Runde, blasse Blase im Adler, deren südlicher Rand heller leuchtet.",
+  "brenn": "1500-3000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC7008",
+  "ngc": "NGC7008",
+  "name": "Fötusnebel",
+  "typ": "PN",
+  "ra": 315.1367,
+  "de": 54.5432,
+  "gr": [
+   1.43,
+   1.43
+  ],
+  "pa": null,
+  "mag": 10.7,
+  "stb": "Cyg",
+  "ly": 2800,
+  "text": "Planetarischer Nebel im Schwan mit gekrümmter Form und hellen Knoten, daneben ein farbiges Sternpaar.",
+  "brenn": "1500-3000",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "Abell21",
+  "ngc": "Abell21",
+  "name": "Medusanebel",
+  "typ": "PN",
+  "ra": 112.26,
+  "de": 13.25,
+  "gr": [
+   12.0,
+   9.0
+  ],
+  "pa": null,
+  "mag": 10.3,
+  "stb": "Gem",
+  "ly": 1500,
+  "text": "Alter, großer Planetarischer Nebel in den Zwillingen. Seine Sichel aus rotem Gas erinnert an Schlangenhaar.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "mag",
+   "stb"
+  ]
+ },
+ {
+  "id": "Abell31",
+  "ngc": "Abell31",
+  "name": "Abell 31",
+  "typ": "PN",
+  "ra": 133.55,
+  "de": 8.9,
+  "gr": [
+   16.0,
+   16.0
+  ],
+  "pa": null,
+  "mag": 12.2,
+  "stb": "Cnc",
+  "ly": 1800,
+  "text": "Sehr große und schwache Gashülle im Krebs, die viele Stunden mit Schmalbandfilter verlangt.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "mag",
+   "stb"
+  ]
+ },
+ {
+  "id": "Abell39",
+  "ngc": "Abell39",
+  "name": "Abell 39",
+  "typ": "PN",
+  "ra": 246.89,
+  "de": 27.91,
+  "gr": [
+   2.9,
+   2.9
+  ],
+  "pa": null,
+  "mag": 13.7,
+  "stb": "Her",
+  "ly": 3800,
+  "text": "Fast vollkommen runde, zarte Kugelschale im Herkules, die vor allem im Licht des Sauerstoffs leuchtet.",
+  "brenn": "1000-2500",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "mag",
+   "stb"
+  ]
+ },
+ {
+  "id": "Jones1",
+  "ngc": "Jones1",
+  "name": "Jones 1",
+  "typ": "PN",
+  "ra": 353.97,
+  "de": 30.47,
+  "gr": [
+   5.5,
+   5.5
+  ],
+  "pa": null,
+  "mag": 12.1,
+  "stb": "Peg",
+  "ly": 2300,
+  "text": "Großer, lichtschwacher Ring im Pegasus mit zwei helleren Bögen an gegenüberliegenden Seiten.",
+  "brenn": "800-2000",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "mag",
+   "stb"
+  ]
+ },
+ {
+  "id": "Sh2-188",
+  "ngc": "Sh2-188",
+  "name": "Sh2-188 (Shrimp-Nebel)",
+  "typ": "PN",
+  "ra": 22.64,
+  "de": 58.41,
+  "gr": [
+   10.0,
+   10.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cas",
+  "ly": 2800,
+  "text": "Alter Planetarischer Nebel, der sich schnell durchs All bewegt. Deshalb leuchtet vor allem eine sichelförmige Seite.",
+  "brenn": "600-1500",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Cirrusnebel",
+  "ngc": "Cirrusnebel",
+  "name": "Cirrusnebel (gesamter Komplex)",
+  "typ": "SNR",
+  "ra": 312.75,
+  "de": 30.67,
+  "gr": [
+   230.0,
+   160.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cyg",
+  "ly": 2400,
+  "text": "Kompletter Überrest einer Sternexplosion im Schwan. Mit Teleobjektiv und Schmalbandfilter passen alle Bögen in ein Bild.",
+  "brenn": "135-300",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Simeis3-188",
+  "ngc": "Simeis3-188",
+  "name": "Pickerings Dreieck",
+  "typ": "SNR",
+  "ra": 312.3,
+  "de": 31.55,
+  "gr": [
+   60.0,
+   40.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cyg",
+  "ly": 2400,
+  "text": "Mittlerer, keilförmiger Teil des Cirrusnebels aus feinen, verwobenen Fäden.",
+  "brenn": "200-500",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Simeis147",
+  "ngc": "Simeis147",
+  "name": "Simeis 147 (Sh2-240)",
+  "typ": "SNR",
+  "ra": 84.75,
+  "de": 28.0,
+  "gr": [
+   180.0,
+   180.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Tau",
+  "ly": 4500,
+  "text": "Riesiger, sehr schwacher Überrest einer Sternexplosion zwischen Stier und Fuhrmann. Nur Schmalbandfilter und viele Stunden zeigen das Fadengeflecht.",
+  "brenn": "135-300",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Vela-SNR",
+  "ngc": "Vela-SNR",
+  "name": "Vela-Supernovarest",
+  "typ": "SNR",
+  "ra": 128.8,
+  "de": -45.2,
+  "gr": [
+   480.0,
+   480.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Vel",
+  "ly": 900,
+  "text": "Großflächiges Netz aus Gasfäden am Südhimmel, entstanden durch die Explosion eines massereichen Sterns.",
+  "brenn": "50-135",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "CTB1",
+  "ngc": "CTB1",
+  "name": "CTB 1",
+  "typ": "SNR",
+  "ra": 359.8,
+  "de": 62.44,
+  "gr": [
+   34.0,
+   34.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cas",
+  "ly": 9000,
+  "text": "Fast runder, sehr schwacher Explosionsrest in der Kassiopeia, leicht mit einem Planetarischen Nebel zu verwechseln.",
+  "brenn": "400-1000",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Sh2-276",
+  "ngc": "Sh2-276",
+  "name": "Barnards Loop",
+  "typ": "HII",
+  "ra": 81.88,
+  "de": -3.97,
+  "gr": [
+   840.0,
+   840.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Ori",
+  "ly": 1350,
+  "text": "Riesiger roter Gasbogen um den Orion. Mit kurzer Brennweite, dunklem Himmel und Hα-Filter tritt vor allem die Ostseite hervor.",
+  "brenn": "24-85",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Sh2-264",
+  "ngc": "Sh2-264",
+  "name": "Lambda-Orionis-Nebel",
+  "typ": "HII",
+  "ra": 83.78,
+  "de": 9.93,
+  "gr": [
+   390.0,
+   390.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Ori",
+  "ly": 1300,
+  "text": "Großer, runder Wasserstoffnebel um den Kopf des Orion. Er ist sehr schwach und füllt ein Teleobjektivfeld.",
+  "brenn": "50-135",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Sh2-261",
+  "ngc": "Sh2-261",
+  "name": "Lowers Nebel",
+  "typ": "HII",
+  "ra": 92.23,
+  "de": 15.77,
+  "gr": [
+   45.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Ori",
+  "ly": 3200,
+  "text": "Schwacher roter Nebel im Norden des Orion mit dunklen Staubbändern, benannt nach zwei Amateurastronomen.",
+  "brenn": "300-700",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Sh2-308",
+  "ngc": "Sh2-308",
+  "name": "Delfinnebel",
+  "typ": "HII",
+  "ra": 103.55,
+  "de": -23.93,
+  "gr": [
+   40.0,
+   35.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "CMa",
+  "ly": 4900,
+  "text": "Blaue Gasblase um einen sehr heißen Stern im Großen Hund. Sie leuchtet vor allem im Sauerstofflicht und ähnelt einem Delfinkopf.",
+  "brenn": "300-700",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Sh2-101",
+  "ngc": "Sh2-101",
+  "name": "Tulpennebel",
+  "typ": "HII",
+  "ra": 299.98,
+  "de": 35.28,
+  "gr": [
+   16.0,
+   9.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cyg",
+  "ly": 6500,
+  "text": "Roter Nebel im Schwan in Form einer Tulpenblüte. In der Nähe steht das Schwarze Loch Cygnus X-1.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Sh2-129",
+  "ngc": "Sh2-129",
+  "name": "Fledermausnebel",
+  "typ": "HII",
+  "ra": 317.95,
+  "de": 59.95,
+  "gr": [
+   140.0,
+   100.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cep",
+  "ly": 2500,
+  "text": "Bogenförmiger roter Nebel im Kepheus. Darin liegt der extrem schwache, blaue „Riesenkrake“ Ou4.",
+  "brenn": "200-400",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Sh2-132",
+  "ngc": "Sh2-132",
+  "name": "Löwennebel",
+  "typ": "HII",
+  "ra": 334.75,
+  "de": 56.1,
+  "gr": [
+   60.0,
+   45.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cep",
+  "ly": 12000,
+  "text": "Vielschichtiger Nebel im Kepheus, dessen Umriss an einen liegenden Löwen erinnert.",
+  "brenn": "200-500",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Sh2-157",
+  "ngc": "Sh2-157",
+  "name": "Hummerscherennebel",
+  "typ": "HII",
+  "ra": 349.0,
+  "de": 60.03,
+  "gr": [
+   60.0,
+   50.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cas",
+  "ly": 9500,
+  "text": "Schwacher roter Nebel in der Kassiopeia mit zwei gebogenen Armen wie eine Schere, unweit des Blasennebels.",
+  "brenn": "200-500",
+  "schwer": 3,
+  "filter": "Dualband/Hα hilfreich",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "vdB141",
+  "ngc": "vdB141",
+  "name": "Geisternebel",
+  "typ": "RN",
+  "ra": 319.11,
+  "de": 68.26,
+  "gr": [
+   8.0,
+   5.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cep",
+  "ly": 1200,
+  "text": "Bräunliche Staubwolke im Kepheus mit Ausläufern, die wie Gestalten mit erhobenen Armen wirken.",
+  "brenn": "500-1200",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "vdB152",
+  "ngc": "vdB152",
+  "name": "vdB 152",
+  "typ": "RN",
+  "ra": 333.4,
+  "de": 70.3,
+  "gr": [
+   60.0,
+   15.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cep",
+  "ly": 1300,
+  "text": "Lange, schmale Staubwolke im Kepheus, an deren Spitze ein Stern einen blauen Nebel erzeugt.",
+  "brenn": "300-800",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "B72",
+  "ngc": "B72",
+  "name": "Schlangennebel",
+  "typ": "DN",
+  "ra": 260.88,
+  "de": -23.63,
+  "gr": [
+   30.0,
+   20.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Oph",
+  "ly": 650,
+  "text": "Schmale, S-förmige Staubwolke im Schlangenträger vor dichten Milchstraßensternen.",
+  "brenn": "300-700",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "B78",
+  "ngc": "B78",
+  "name": "Pfeifennebel",
+  "typ": "DN",
+  "ra": 261.5,
+  "de": -26.6,
+  "gr": [
+   360.0,
+   120.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Oph",
+  "ly": 520,
+  "text": "Große dunkle Staubwolke in Form einer Tabakspfeife. Schon ein Weitwinkelbild der Sommermilchstraße zeigt sie.",
+  "brenn": "35-135",
+  "schwer": 1,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "B68",
+  "ngc": "B68",
+  "name": "Barnard 68",
+  "typ": "DN",
+  "ra": 260.66,
+  "de": -23.83,
+  "gr": [
+   4.0,
+   4.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Oph",
+  "ly": 450,
+  "text": "Kleine, tiefschwarze Staubkugel im Schlangenträger, die alle Sterne dahinter verdeckt. Sie wirkt wie ein Loch im Himmel.",
+  "brenn": "1000-2500",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "B86",
+  "ngc": "B86",
+  "name": "Tintenfleck",
+  "typ": "DN",
+  "ra": 270.75,
+  "de": -27.87,
+  "gr": [
+   5.0,
+   5.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Sgr",
+  "ly": 6000,
+  "text": "Kleine dunkle Wolke vor einem dichten Sternenfeld im Schützen, direkt neben dem Haufen NGC 6520.",
+  "brenn": "500-1500",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "B143",
+  "ngc": "B143",
+  "name": "Barnards E (B142/B143)",
+  "typ": "DN",
+  "ra": 295.25,
+  "de": 10.9,
+  "gr": [
+   60.0,
+   40.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Aql",
+  "ly": 2000,
+  "text": "Zwei dunkle Wolken bei Altair, die zusammen ein großes E bilden. Gut mit einem Teleobjektiv zu erfassen.",
+  "brenn": "135-400",
+  "schwer": 2,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "B150",
+  "ngc": "B150",
+  "name": "Seepferdchennebel",
+  "typ": "DN",
+  "ra": 312.67,
+  "de": 60.3,
+  "gr": [
+   60.0,
+   20.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cep",
+  "ly": 1200,
+  "text": "Geschwungene dunkle Staubwolke im Kepheus mit dem Umriss eines Seepferdchens.",
+  "brenn": "300-700",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "LDN1235",
+  "ngc": "LDN1235",
+  "name": "Hainebel",
+  "typ": "DN",
+  "ra": 333.73,
+  "de": 73.42,
+  "gr": [
+   120.0,
+   60.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cep",
+  "ly": 1100,
+  "text": "Bräunliche Staubwolke im Kepheus mit dem Profil eines Hais, dazu zwei kleine blaue Nebel. Braucht dunklen Himmel und Geduld.",
+  "brenn": "200-500",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "LDN1495",
+  "ngc": "LDN1495",
+  "name": "Taurus-Molekülwolke (LDN 1495)",
+  "typ": "DN",
+  "ra": 64.5,
+  "de": 28.3,
+  "gr": [
+   180.0,
+   120.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Tau",
+  "ly": 430,
+  "text": "Verzweigte dunkle Staubfäden im Stier, eine der nächsten Geburtsstätten von Sternen.",
+  "brenn": "50-200",
+  "schwer": 3,
+  "filter": "dunkler Himmel nötig",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "SagittariusWolke",
+  "ngc": "SagittariusWolke",
+  "name": "Große Sagittariuswolke",
+  "typ": "AST",
+  "ra": 270.5,
+  "de": -28.5,
+  "gr": [
+   480.0,
+   360.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Sgr",
+  "ly": null,
+  "text": "Heller Teil der Milchstraße über dem Ausguss der „Teekanne“. Hier blicken wir zwischen Staubwolken in Richtung Zentrum.",
+  "brenn": "24-85",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Schildwolke",
+  "ngc": "Schildwolke",
+  "name": "Schildwolke",
+  "typ": "AST",
+  "ra": 280.0,
+  "de": -7.0,
+  "gr": [
+   480.0,
+   360.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Sct",
+  "ly": null,
+  "text": "Dichte Sternwolke der Sommermilchstraße mit dunklen Staubbuchten am Rand. Am Rand steht der Wildentenhaufen.",
+  "brenn": "24-85",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Cr399",
+  "ngc": "Cr399",
+  "name": "Kleiderbügelhaufen",
+  "typ": "AST",
+  "ra": 291.35,
+  "de": 20.1833,
+  "gr": [
+   70.0,
+   70.0
+  ],
+  "pa": null,
+  "mag": 3.6,
+  "stb": "Vul",
+  "ly": null,
+  "text": "Zufälliges Sternmuster im Fuchs in Form eines Kleiderbügels. Ein einfaches Ziel für den Einstieg.",
+  "brenn": "200-500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "Kemble1",
+  "ngc": "Kemble1",
+  "name": "Kembles Kaskade",
+  "typ": "AST",
+  "ra": 59.6,
+  "de": 63.0,
+  "gr": [
+   180.0,
+   30.0
+  ],
+  "pa": null,
+  "mag": null,
+  "stb": "Cam",
+  "ly": null,
+  "text": "Gerade Kette aus vielen Sternen in der Giraffe, die beim kleinen Sternhaufen NGC 1502 endet.",
+  "brenn": "135-300",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "stb"
+  ]
+ },
+ {
+  "id": "Albireo",
+  "ngc": "Albireo",
+  "name": "Albireo",
+  "typ": "DS",
+  "ra": 292.68,
+  "de": 27.96,
+  "gr": [
+   0.6,
+   0.6
+  ],
+  "pa": null,
+  "mag": 3.1,
+  "stb": "Cyg",
+  "ly": 400,
+  "text": "Farbiges Sternpaar am Kopf des Schwans, ein Stern golden, der andere blau. Leicht unscharf gestellt treten die Farben besser hervor.",
+  "brenn": "500-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "mag",
+   "stb"
+  ]
+ },
+ {
+  "id": "Mizar",
+  "ngc": "Mizar",
+  "name": "Mizar und Alkor",
+  "typ": "DS",
+  "ra": 200.98,
+  "de": 54.93,
+  "gr": [
+   12.0,
+   12.0
+  ],
+  "pa": null,
+  "mag": 2.0,
+  "stb": "UMa",
+  "ly": 83,
+  "text": "Bekanntes Sternpaar in der Deichsel des Großen Wagens, mit gutem Auge zu trennen. Mizar selbst besteht im Teleskop aus zwei Sternen.",
+  "brenn": "200-800",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "mag",
+   "stb"
+  ]
+ },
+ {
+  "id": "Mel111",
+  "ngc": "Mel111",
+  "name": "Coma-Berenices-Haufen",
+  "typ": "OC",
+  "ra": 186.275,
+  "de": 26.1,
+  "gr": [
+   253.5,
+   253.5
+  ],
+  "pa": null,
+  "mag": 1.8,
+  "stb": "Com",
+  "ly": 280,
+  "text": "Sehr naher, weit verstreuter Sternhaufen, der dem Haar der Berenike seinen Umriss gibt.",
+  "brenn": "50-135",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "mag"
+  ]
+ },
+ {
+  "id": "Mel20",
+  "ngc": "Mel20",
+  "name": "Alpha-Persei-Haufen",
+  "typ": "OC",
+  "ra": 51.08,
+  "de": 49.86,
+  "gr": [
+   300.0,
+   300.0
+  ],
+  "pa": null,
+  "mag": 1.2,
+  "stb": "Per",
+  "ly": 570,
+  "text": "Heller Sternhaufen um den Stern Mirfak mit einer geschwungenen Sternkette, ideal für kurze Teleobjektive.",
+  "brenn": "50-135",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "ra",
+   "de",
+   "gr",
+   "mag",
+   "stb"
+  ]
+ },
+ {
+  "id": "NGC7789",
+  "ngc": "NGC7789",
+  "name": "Carolines Rose",
+  "typ": "OC",
+  "ra": 359.3503,
+  "de": 56.7083,
+  "gr": [
+   14.4,
+   14.4
+  ],
+  "pa": null,
+  "mag": 6.7,
+  "stb": "Cas",
+  "ly": 7000,
+  "text": "Alter, sternreicher Haufen in der Kassiopeia. Sternketten und dunkle Lücken wirken wie die Blätter einer Rose.",
+  "brenn": "600-1500",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC2169",
+  "ngc": "NGC2169",
+  "name": "37-Haufen",
+  "typ": "OC",
+  "ra": 92.1015,
+  "de": 13.9649,
+  "gr": [
+   7.2,
+   7.2
+  ],
+  "pa": null,
+  "mag": 5.9,
+  "stb": "Ori",
+  "ly": 3100,
+  "text": "Kleiner Haufen im Orion, dessen Sterne wie die Ziffern 3 und 7 angeordnet sind.",
+  "brenn": "800-2000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "OpenNGC"
+ },
+ {
+  "id": "NGC6633",
+  "ngc": "NGC6633",
+  "name": "NGC 6633",
+  "typ": "OC",
+  "ra": 276.8135,
+  "de": 6.5082,
+  "gr": [
+   27.0,
+   27.0
+  ],
+  "pa": null,
+  "mag": 4.6,
+  "stb": "Oph",
+  "ly": 1300,
+  "text": "Heller, länglicher Sternhaufen im Schlangenträger, mit IC 4756 ein weites Haufenpaar.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "IC4665",
+  "ngc": "IC4665",
+  "name": "IC 4665",
+  "typ": "OC",
+  "ra": 266.6132,
+  "de": 5.6487,
+  "gr": [
+   41.0,
+   41.0
+  ],
+  "pa": null,
+  "mag": 4.2,
+  "stb": "Oph",
+  "ly": 1130,
+  "text": "Lockerer Haufen heller Sterne im Schlangenträger, leicht mit einem Teleobjektiv aufzunehmen.",
+  "brenn": "300-700",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC6791",
+  "ngc": "NGC6791",
+  "name": "NGC 6791",
+  "typ": "OC",
+  "ra": 290.2217,
+  "de": 37.7719,
+  "gr": [
+   16.0,
+   16.0
+  ],
+  "pa": null,
+  "mag": 9.5,
+  "stb": "Lyr",
+  "ly": 13300,
+  "text": "Sehr alter, sternreicher Haufen in der Leier aus vielen schwachen, gelblichen Sternen.",
+  "brenn": "600-1500",
+  "schwer": 2,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ },
+ {
+  "id": "NGC6940",
+  "ngc": "NGC6940",
+  "name": "NGC 6940",
+  "typ": "OC",
+  "ra": 308.6112,
+  "de": 28.2827,
+  "gr": [
+   31.0,
+   31.0
+  ],
+  "pa": null,
+  "mag": 6.3,
+  "stb": "Vul",
+  "ly": 3300,
+  "text": "Reicher, älterer Sternhaufen im Fuchs mit einem rötlichen Stern nahe der Mitte.",
+  "brenn": "400-1000",
+  "schwer": 1,
+  "filter": "keiner",
+  "quelle": "Wissen",
+  "wissen": [
+   "gr"
+  ]
+ }
+]

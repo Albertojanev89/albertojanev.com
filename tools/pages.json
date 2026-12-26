@@ -7,6 +7,7 @@
     "css/home.css": ["home"], "js/home.js": ["home"],
     "css/geschenk.css": ["home"], "js/geschenk.js": ["home"],
     "css/kurse.css": ["kurse"], "css/kurse-anim.css": ["kurse"], "js/kurse-anim.js": ["kurse"],
+    "css/astro.css": ["astro"], "js/astro.js": ["astro"], "js/katalog.js": ["astro"], "js/himmel.js": ["astro"],
     "js/aufrufe.js": ["youtube"]
   },
   "pages": [
@@ -37,8 +38,8 @@
      "title": "Das Belichtungsdreieck einfach erklärt · Alberto Janev",
      "description": "Blende, Belichtungszeit und ISO interaktiv erklärt: Dreh an den Reglern und sieh, wie sich das Dreieck und das Foto verändern."},
     {"page": "astro", "slug": "astro", "name": "Astrofotografie", "aliases": ["astrofotografie"],
-     "title": "Astrofotografie: Vom Photon zum Pixel · Alberto Janev",
-     "description": "Astrofotografie verständlich erklärt: Stacking, Bearbeitung in Luminar, Signal und Rauschen, Photonen und Wellenlängen – mit echten Aufnahmen von Alberto Janev."},
+     "title": "Intergalaktisches Observatorium für Astrofotografen · Alberto Janev",
+     "description": "Himmel live, Milchstraßen-Atlas, Planer mit Wetter, 335 Deep-Sky-Objekte, Finsternisse bis 2035 und Rechner. Kostenlos, für jeden Ort der Welt."},
     {"page": "vergleich", "slug": "smartphone-vs-kamera", "name": "Smartphone vs. Kamera", "aliases": ["vergleich"],
      "title": "Smartphone vs. Kamera: ein ehrlicher Vergleich · Alberto Janev",
      "description": "Sensor, Licht, Unschärfe, Nacht und Innenleben: Was Smartphone und Kamera wirklich unterscheidet – und wann dein Handy völlig reicht."},
@@ -55,7 +56,7 @@
      "title": "Impressum · Alberto Janev",
      "description": "Impressum und Offenlegung nach § 5 ECG und § 25 MedienG: Alberto Janev, Schärding, Österreich."}
   ],
-  "extra_urls": ["/principium/", "/en/principium/", "/milchstrassen-kalender-2027/"],
+  "extra_urls": ["/principium/", "/en/principium/", "/milchstrassen-kalender-2027/", "/astro/milchstrassen-planer/", "/astro/live/", "/astro/atlas/", "/astro/objekte/", "/astro/ereignisse/", "/astro/rechner/", "/astro/arten/", "/astro/wissen/"],
   "anchors": {"kontakt": "/#kontakt", "principium": "/principium/", "milchstrasse": "/milchstrassen-kalender-2027/"},
   "book": {
     "name": "Principium",
