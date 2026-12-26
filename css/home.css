@@ -141,7 +141,7 @@
 .hm-javm[data-phase="jan"] .hm-needle{transform:rotate(135deg)}
 .hm-javm[data-phase="jun"] .hm-needle{transform:rotate(180deg)}
 .hm-javm[data-phase="nov"] .hm-needle{transform:rotate(225deg)}
-.hm-javm[data-phase="jan"] .hm-hh{transform:rotate(243deg)}.hm-javm[data-phase="jan"] .hm-mh{transform:rotate(36deg)}
+.hm-javm[data-phase="jan"] .hm-hh{transform:rotate(182.5deg)}.hm-javm[data-phase="jan"] .hm-mh{transform:rotate(30deg)}
 .hm-javm[data-phase="jun"] .hm-hh{transform:rotate(21.5deg)}.hm-javm[data-phase="jun"] .hm-mh{transform:rotate(258deg)}
 .hm-javm[data-phase="nov"] .hm-hh{transform:rotate(195.5deg)}.hm-javm[data-phase="nov"] .hm-mh{transform:rotate(186deg)}
 .hm-read{margin:0}
