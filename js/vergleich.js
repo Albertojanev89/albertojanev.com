@@ -197,7 +197,7 @@
       if(rail)remC(rail,'on');
     }
   }
-  window.addEventListener('hashchange',function(){setTimeout(check,0)});
+  window.addEventListener('ajroute',function(){setTimeout(check,0)});
   check();
   setTimeout(check,0);
 })();

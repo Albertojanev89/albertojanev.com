@@ -92,7 +92,7 @@
     var check = function () { self.resize(); self.update(); };
     if (window.ResizeObserver) { this.ro = new ResizeObserver(check); this.ro.observe(this.root); }
     window.addEventListener('resize', check);
-    window.addEventListener('hashchange', function () { setTimeout(check, 40); });
+    window.addEventListener('ajroute', function () { setTimeout(check, 40); });
     window.addEventListener('popstate', function () { setTimeout(check, 40); });
     document.addEventListener('visibilitychange', function () { self.update(); });
     if (window.IntersectionObserver) {

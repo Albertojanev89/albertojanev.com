@@ -1,0 +1,286 @@
+#!/usr/bin/env python3
+"""Erzeugt aus index.html eine eigene Datei pro Seite (z. B. astro/index.html).
+
+Aufruf (im Hauptordner der Webseite):   python3 tools/build_pages.py
+Prüfen ohne zu schreiben:               python3 tools/build_pages.py --check
+
+Was das Skript macht (jedes Mal gleich, mehrfaches Ausführen ist unschädlich):
+  1. index.html vereinheitlichen:
+     - Links wie href="#astro" werden zu href="/astro/" (Seitennamen aus tools/pages.json)
+     - relative Pfade (bilder/..., galerie/..., css/..., js/...) werden absolut (/bilder/...)
+     - jede <section data-page> bekommt data-slug und data-title
+     - ?v=... an CSS/JS wird auf den aktuellen Inhalt der Datei gesetzt (Cache)
+     - strukturierte Daten (JSON-LD) werden aus tools/pages.json neu geschrieben
+  2. dieselben Pfad-Korrekturen in js/*.js (nur Text in Anführungszeichen)
+  3. für jede Seite außer Home: NAME/index.html mit eigenem Titel, Beschreibung,
+     Canonical, og:url, hreflang – und die richtige Section ist sichtbar
+  4. sitemap.xml und 404.html neu schreiben
+
+Nur Python 3 (ohne Zusatzpakete) wird gebraucht.
+"""
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+from datetime import date
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CHECK = '--check' in sys.argv
+CHANGED = []
+
+
+def rd(rel):
+    with open(os.path.join(ROOT, rel), encoding='utf-8') as f:
+        return f.read()
+
+
+def wr(rel, text):
+    path = os.path.join(ROOT, rel)
+    old = None
+    if os.path.exists(path):
+        with open(path, encoding='utf-8') as f:
+            old = f.read()
+    if old == text:
+        return False
+    CHANGED.append(rel)
+    if not CHECK:
+        d = os.path.dirname(path)
+        if d and not os.path.isdir(d):
+            os.makedirs(d)
+        with open(path, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(text)
+    return True
+
+
+CFG = json.loads(rd('tools/pages.json'))
+for _p in CFG['pages']:
+    if _p['slug'] and '/' + _p['slug'] + '/' in CFG.get('extra_urls', []):
+        sys.exit('FEHLER: Slug "%s" ist ein eigenständiger Ordner (extra_urls) und darf nicht erzeugt werden' % _p['slug'])
+SITE = CFG['site'].rstrip('/')
+PAGES = CFG['pages']
+BY = {p['page']: p for p in PAGES}
+ESC = lambda s: html.escape(s, quote=True)
+
+
+def path_of(p):
+    return '/' + (p['slug'] + '/' if p['slug'] else '')
+
+
+def url_of(p):
+    return SITE + path_of(p)
+
+
+# ---------------------------------------------------------------- Pfade
+SCHEME = re.compile(r'^(?:[a-zA-Z][a-zA-Z0-9+.-]*:|/|#|\?)')
+
+
+def fix_links(s):
+    """href="#seite" -> href="/slug/"; relative Dateipfade -> absolut."""
+    def hash_link(m):
+        name = m.group(2)
+        if name in BY:
+            return m.group(1) + path_of(BY[name]) + m.group(1)[-1:]
+        return m.group(0)
+    s = re.sub(r'(href=")#([A-Za-z][\w-]*)"', lambda m: (hash_link(m)), s)
+
+    def rel(m):
+        v = m.group(3)
+        if not v or SCHEME.match(v) or v.startswith('{'):
+            return m.group(0)
+        return m.group(1) + m.group(2) + '/' + v + m.group(2)
+    return re.sub(r'(\b(?:src|href|poster)=)(")([^"]*)"', rel, s)
+
+
+def fix_js(s):
+    # "bilder/x.jpg", 'galerie/x.jpg', \"bilder/x.png\" -> mit führendem /
+    s = re.sub(r'(?<=["\'(])(bilder|galerie|geschenk)/', r'/\1/', s)
+    # href=\"#dreieck\" (in Übersetzungen) und link:"#luminar"
+    def h(m):
+        name = m.group(2)
+        return m.group(1) + path_of(BY[name]) if name in BY else m.group(0)
+    s = re.sub(r'(href=\\?["\']|link:\s*["\'])#([A-Za-z][\w-]*)(?=\\?["\'])', h, s)
+    return s
+
+
+def sha8(rel):
+    with open(os.path.join(ROOT, rel.lstrip('/')), 'rb') as f:
+        return hashlib.sha1(f.read()).hexdigest()[:8]
+
+
+def fix_versions(s):
+    def v(m):
+        return m.group(1) + '?v=' + sha8(m.group(1))
+    return re.sub(r'(/(?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=[0-9a-f]*)?(?=")', v, s)
+
+
+# ---------------------------------------------------------------- Kopf
+def build_graph(base_graph, p):
+    graph = [n for n in base_graph if n.get('@type') not in ('Book', 'WebPage', 'BreadcrumbList')]
+    b = CFG.get('book')
+    if b:
+        graph.append({
+            "@type": "Book", "@id": SITE + "/#principium",
+            "name": b['name'], "alternativeHeadline": b['alternativeHeadline'],
+            "author": {"@id": SITE + "/#person"}, "inLanguage": b['inLanguage'],
+            "bookFormat": b['bookFormat'], "numberOfPages": b['numberOfPages'],
+            "datePublished": b['datePublished'], "url": b['url'],
+            "offers": {"@type": "Offer", "url": b['url'], "price": b['price'],
+                       "priceCurrency": b['priceCurrency']}})
+    page = {"@type": "WebPage", "@id": url_of(p) + "#webpage", "url": url_of(p),
+            "name": p['title'], "description": p['description'], "inLanguage": "de-AT",
+            "isPartOf": {"@id": SITE + "/#website"}}
+    if p['page'] == 'home':
+        page["about"] = {"@id": SITE + "/#person"}
+    else:
+        page["breadcrumb"] = {"@id": url_of(p) + "#breadcrumb"}
+    graph.append(page)
+    if p['page'] != 'home':
+        graph.append({"@type": "BreadcrumbList", "@id": url_of(p) + "#breadcrumb", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Start", "item": SITE + "/"},
+            {"@type": "ListItem", "position": 2, "name": p['name'], "item": url_of(p)}]})
+    return {"@context": "https://schema.org", "@graph": graph}
+
+
+LD_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
+
+
+def set_head(s, p):
+    u = url_of(p)
+    t = p['title']
+    d = p['description']
+    s = re.sub(r'<title>.*?</title>', '<title>' + ESC(t) + '</title>', s, count=1, flags=re.S)
+    s = re.sub(r'<meta name="description" content="[^"]*">',
+               '<meta name="description" content="' + ESC(d) + '">', s, count=1)
+    s = re.sub(r'<meta property="og:title" content="[^"]*">',
+               '<meta property="og:title" content="' + ESC(p.get('og_title', t)) + '">', s, count=1)
+    s = re.sub(r'<meta property="og:description" content="[^"]*">',
+               '<meta property="og:description" content="' + ESC(p.get('og_description', d)) + '">', s, count=1)
+    s = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="' + u + '">', s, count=1)
+    alt = ['<link rel="alternate" hreflang="de" href="' + u + '">']
+    alt += ['<link rel="alternate" hreflang="%s" href="%s?lang=%s">' % (l, u, l) for l in CFG['langs']]
+    alt += ['<link rel="alternate" hreflang="x-default" href="' + u + '">']
+    s = re.sub(r'(?:<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?)+', '', s)
+    s = re.sub(r'<link rel="canonical" href="[^"]*">', '\n'.join(alt) + '\n<link rel="canonical" href="' + u + '">', s, count=1)
+    m = LD_RE.search(s)
+    if m:
+        base = json.loads(m.group(1))
+        g = build_graph(base.get('@graph', []), p)
+        txt = json.dumps(g, ensure_ascii=False).replace('</', '<\\/')
+        s = s[:m.start(1)] + txt + s[m.end(1):]
+    return s
+
+
+SEC_RE = re.compile(r'<section class="page[^"]*"[^>]*\bdata-page="([\w-]+)"[^>]*>')
+
+
+def set_sections(s, show):
+    def f(m):
+        tag = m.group(0)
+        name = m.group(1)
+        p = BY.get(name)
+        if p is None:
+            print('WARNUNG: Section data-page="%s" fehlt in tools/pages.json' % name)
+            return tag
+        tag = re.sub(r'\s(?:data-slug|data-title)="[^"]*"', '', tag)
+        tag = re.sub(r'\shidden(?=[\s>])', '', tag)
+        extra = ' data-slug="%s" data-title="%s"' % (ESC(p['slug']), ESC(p['title']))
+        tag = tag[:-1] + extra + (' hidden' if name != show else '') + '>'
+        return tag
+    return SEC_RE.sub(f, s)
+
+
+GEN_NOTE = '<!-- Automatisch erzeugt aus /index.html mit tools/build_pages.py – hier nicht bearbeiten. -->\n'
+
+
+# ---------------------------------------------------------------- 404
+def page_404():
+    li = []
+    for p in PAGES:
+        al = ' '.join(p.get('aliases', []))
+        li.append('<li><a href="%s" data-slug="%s"%s>%s</a></li>' % (
+            path_of(p), ESC(p['slug']), (' data-alias="%s"' % ESC(al)) if al else '', ESC(p['name'])))
+    for k, v in CFG.get('anchors', {}).items():
+        li.append('<li hidden><a href="%s" data-slug="%s">%s</a></li>' % (ESC(v), ESC(k), ESC(k)))
+    return ('<!DOCTYPE html>\n<html lang="de"><head><meta charset="utf-8">\n'
+            '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'self\'; style-src \'self\' \'unsafe-inline\'; img-src \'self\'; base-uri \'none\'; form-action \'none\'; object-src \'none\'">\n'
+            '<meta name="viewport" content="width=device-width,initial-scale=1">\n'
+            '<meta name="robots" content="noindex">\n'
+            '<title>Seite nicht gefunden · Alberto Janev</title>\n'
+            '<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">\n'
+            '<style>html{background:#060606;color-scheme:dark}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b0b0b;color:#ececec;font:400 16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;text-align:center;padding:40px 20px;box-sizing:border-box}'
+            'main{max-width:640px}img{height:56px;width:auto;margin:0 auto 28px;display:block}h1{font-weight:400;letter-spacing:.2em;text-transform:uppercase;font-size:1.4rem;margin:0 0 12px}p{color:#9a9a9a;margin:0 0 28px}'
+            'ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}a{color:#ececec;text-decoration:none;border:1px solid #2c2c2c;padding:8px 14px;display:inline-block}a:hover,a:focus-visible{border-color:#f2b544;color:#f2b544}</style>\n'
+            '</head><body>\n<main>\n<a href="/" style="border:0;padding:0"><img src="/logo.png" alt="Alberto Janev"></a>\n'
+            '<h1>Seite nicht gefunden</h1>\n<p id="nf">Diese Adresse gibt es nicht (mehr). Hier geht es weiter:</p>\n'
+            '<ul id="nfl">\n' + '\n'.join(li) + '\n</ul>\n</main>\n'
+            '<script src="/js/404.js?v=' + sha8('js/404.js') + '"></script>\n</body></html>\n')
+
+
+# ---------------------------------------------------------------- Sitemap
+def sitemap(lastmods):
+    rows = []
+    for p in PAGES:
+        u = url_of(p)
+        rows.append('  <url><loc>%s</loc><lastmod>%s</lastmod></url>' % (u, lastmods[u]))
+    # eigenständige Unterordner (z. B. /horus-sky/): nur in die Sitemap, werden nie erzeugt/überschrieben
+    for x in CFG.get('extra_urls', []):
+        u = SITE + x
+        f = os.path.join(ROOT, x.strip('/'), 'index.html')
+        if u not in lastmods:
+            lastmods[u] = date.fromtimestamp(os.path.getmtime(f)).isoformat() if os.path.exists(f) else date.today().isoformat()
+        rows.append('  <url><loc>%s</loc><lastmod>%s</lastmod></url>' % (u, lastmods[u]))
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(rows) + '\n</urlset>\n')
+
+
+def old_lastmods():
+    try:
+        sm = rd('sitemap.xml')
+    except IOError:
+        return {}
+    return dict(re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>', sm))
+
+
+def main():
+    today = date.today().isoformat()
+    # JS-Dateien
+    for fn in sorted(os.listdir(os.path.join(ROOT, 'js'))):
+        if fn.endswith('.js'):
+            rel = 'js/' + fn
+            wr(rel, fix_js(rd(rel)))
+    src = rd('index.html')
+    src = src.replace('\n' + GEN_NOTE.rstrip('\n'), '')
+    src = fix_links(src)
+    src = set_sections(src, 'home')
+    src = fix_versions(src)
+    src = set_head(src, BY['home'])
+    found = set(SEC_RE.findall(src))
+    for p in PAGES:
+        if p['page'] not in found:
+            print('WARNUNG: Seite "%s" aus tools/pages.json gibt es nicht in index.html' % p['page'])
+    rest = re.findall(r'href="#([A-Za-z][\w-]*)"', src)
+    lm = old_lastmods()
+    if wr('index.html', src) or SITE + '/' not in lm:
+        lm[SITE + '/'] = today
+    for p in PAGES:
+        if p['page'] == 'home':
+            continue
+        out = set_sections(src, p['page'])
+        out = set_head(out, p)
+        out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + GEN_NOTE.rstrip('\n'), 1)
+        if wr(p['slug'] + '/index.html', out) or url_of(p) not in lm:
+            lm[url_of(p)] = today
+    wr('sitemap.xml', sitemap(lm))
+    wr('404.html', page_404())
+    print(('Würde ändern: ' if CHECK else 'Geändert: ') + (', '.join(CHANGED) if CHANGED else 'nichts'))
+    left = sorted(set(r for r in rest if r not in ('kontakt',)))
+    if left:
+        print('Hinweis: Anker-Links in index.html (keine eigene Seite, bleiben #):', ', '.join(left))
+    if CHECK and CHANGED:
+        sys.exit(1)
+
+
+if __name__ == '__main__':
+    main()
