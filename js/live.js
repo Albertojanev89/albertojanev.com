@@ -36,7 +36,12 @@
     a = naechst('mond', ms); t('mo-o', u2(a[0], 'mond')); t('mo-u', u2(a[1], 'mond')); a = H.naechstePhase(ms, 0); t('mo-n', a ? H.tag(a, o.tz) + ', ' + H.uhr(a, o.tz) : ''); a = H.naechstePhase(ms, 180); t('mo-v', a ? H.tag(a, o.tz) + ', ' + H.uhr(a, o.tz) : '');
     a = naechst(H.GC, ms, 0); t('gc-o', a[0] ? u2(a[0]) : 'nie'); t('gc-u', a[1] ? u2(a[1]) : 'nie'); k = H.gipfel(H.GC, ms, ms + TAG, o); t('gc-m', k.h > 0 ? grad(k.h) + ' um ' + u2(k.t) + (H.hoch('sonne', k.t, o) > -0.8 ? ', bei Tag' : '') : 'bleibt unter dem Horizont');
     var tb = $('pl-b'); tb.textContent = ''; H.PLAN.forEach(function (i) { var p = H.planet(i, T), n = naechst(i, ms), r = zeile(tb, [p.n, '', '', u2(n[0]).replace(' Uhr', ''), u2(n[1]).replace(' Uhr', ''), z(p.m, 1), z(p.gr, 1) + '″', Math.round(p.k * 100) + ' %', z(p.d, 2)]); r.setAttribute('data-p', i); ['', 'Höhe', 'Richtung', 'Aufgang', 'Untergang', 'Helligkeit', 'Größe', 'Beleuchtet', 'Entfernung'].forEach(function (x, j) { if (j) { r.children[j].setAttribute('data-l', x); } }); });
-    kurve(ms); beste(ms); schnell();
+    satz(ms); kurve(ms); beste(ms); schnell();
+  }
+  function satz(ms) {               /* das Wichtigste in ganzen Sätzen */
+    var o = S.ort, h = H.hoch('sonne', ms, o), d = naechst('sonne', ms, -18), m = naechst('mond', ms), pl = [1, 4, 3, 5].filter(function (i) { return H.hoch(i, ms, o) > 8; }).map(function (i) { return H.planet(i, H.tt(ms)).n; }), s = o.name + ', ' + H.uhr(ms, o.tz) + ' Uhr: ', mo = H.hoch('mond', ms, o) > 0;
+    s += h <= -18 ? 'Es ist ganz dunkel' + (d[0] ? ', und zwar bis ' + H.uhr(d[0], o.tz) + ' Uhr.' : '.') : (h > -0.833 ? 'Es ist Tag.' : 'Es dämmert.') + (d[1] ? ' Ganz dunkel wird es um ' + H.uhr(d[1], o.tz) + ' Uhr.' : ' Ganz dunkel wird es heute nicht.');
+    s += mo ? ' Der Mond steht am Himmel' + (m[1] ? ' und geht um ' + H.uhr(m[1], o.tz) + ' Uhr unter.' : '.') : m[0] ? ' Der Mond geht um ' + H.uhr(m[0], o.tz) + ' Uhr auf.' : ''; if (h < -4 && pl.length) { s += ' Mit freiem Auge siehst du ' + (pl.length > 1 ? pl.slice(0, -1).join(', ') + ' und ' : '') + pl[pl.length - 1] + '.'; } t('l-satz', s);
   }
   function kurve(ms) {                /* Höhen über 24 Stunden */
     var W = Math.max(300, $('l-kurve').clientWidth - 24), Hh = 300, eng = W < 600, l = 40, o = S.ort, d = H.dort(ms, o.tz), a = ms - ((d.getUTCHours() + 12) % 24) * 3600000 - d.getUTCMinutes() * 60000, i, s = '', b = 270, y = function (h) { return 14 + (90 - Math.max(-6, h)) / 96 * (b - 14); }, x = function (q) { return l + (q - a) / TAG * (W - l - 8); };
@@ -84,6 +89,8 @@
   function modus() { [].forEach.call(document.querySelectorAll('[data-modus]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-modus') === A.modus)); }); $('l-himmel').className = 'hv hv-' + A.modus; t('l-hilfe', A.modus === 'kuppel' ? 'So sieht der ganze Himmel aus, wenn du dich hinlegst: Die Mitte ist genau über dir, der Rand ist der Horizont. Osten liegt links.' : 'Rundblick um 360 Grad: So liegt der ganze Milchstraßenbogen über der Landschaft. Zieh das Bild zur Seite, um dich umzudrehen.'); }
   [].forEach.call(document.querySelectorAll('[data-an]'), function (b) { b.addEventListener('click', function () { var k = b.getAttribute('data-an'); A.an[k] = !A.an[k]; b.setAttribute('aria-pressed', String(!!A.an[k])); A.neu(); }); });
   function tippen(x) { t('l-tipp', !x ? '' : x.objekt ? x.objekt.id + (x.objekt.name ? ' ' + x.objekt.name : '') + ': ' + H.TYP[x.objekt.typ][0] + '. ' + x.objekt.text : x.planet ? x.planet.n + ': ' + z(x.planet.m, 1) + ' mag, ' + z(x.planet.gr, 1) + '″ groß, ' + z(x.planet.d, 2) + ' AE entfernt.' : x.mond ? 'Mond: ' + $('mo-p').textContent + ', ' + $('mo-k').textContent + ' beleuchtet.' : 'Sonne. Fotografiere sie nie ohne Sonnenfilter vor dem Objektiv.'); if (x && x.objekt) { A.wahl = x.objekt; A.neu(); } }
+  if (window.innerWidth <= 700) { [].forEach.call(document.querySelectorAll('.ob-felder details'), function (d) { d.open = false; }); }
+  $('l-kurve').parentNode.addEventListener('toggle', function () { if (this.open) { kurve(jetzt()); } });
   modus(); if (g.ort) { H.schreiben(S.ort); }
   A.ort = S.ort; A.ms = jetzt(); A.mittig(); alles();
   var min = 0; setInterval(function () { if (document.hidden) { return; } if (S.live) { schnell(); min++; if (min % 10 === 0) { bild(); zeit(); } if (min % 120 === 0) { langsam(); } } }, 1000);

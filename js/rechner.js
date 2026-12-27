@@ -21,5 +21,6 @@
     var k2 = n('k-n'), kt = n('k-t'); t('k-g', z(kt * k2 / 60, 1) + ' Minuten'); t('k-r', isFinite(k2) ? 'auf ' + Math.round(100 / Math.sqrt(k2)) + ' %' : '–'); t('k-m', isFinite(k2) ? Math.round(k2 * 4) + ' Aufnahmen' : '–');
     var D = n('t-d'), F = n('t-f'), S = n('t-s'), tp = n('t-p'), ts = 206.265 * tp / F; t('t-r', z(138 / D, 2) + '″'); t('t-o', 'f/' + z(F / D, 1)); t('t-k', z(ts, 2) + '″ je Pixel'); var q2 = S / ts; t('t-u', !isFinite(q2) ? '–' : q2 < 1.5 ? 'Pixel zu grob, Details gehen verloren' : q2 <= 4 ? 'passt gut' : 'sehr fein, je 4 Pixel darfst du zusammenfassen'); $('t-u').className = q2 >= 1.5 && q2 <= 4 ? 'ok' : 'g'; t('t-l', isFinite(D) ? Math.round(D * D / 49).toString().replace(/(\d)(?=(\d{3})+$)/g, '$1.') + '-mal so viel Licht wie das Auge' : '–'); $('r-fehler').hidden = !falsch;
   }
+  if (window.innerWidth <= 700) { [].forEach.call(el.querySelectorAll('details'), function (d, i) { d.open = i < 2; }); }
   el.addEventListener('input', rechne); el.addEventListener('change', rechne); rechne();
 })();

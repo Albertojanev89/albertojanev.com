@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
 <!-- Automatisch erzeugt aus tools/vorlage.html mit tools/build_pages.py – hier nicht bearbeiten. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; font-src 'self'; connect-src https://api.met.no https://api.brightsky.dev; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Intergalaktisches Observatorium für Astrofotografen · Alberto Janev</title>
@@ -66,7 +66,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 ::selection{background:var(--gold);color:#111}
 .hm-lk{margin:22px 0 0}.hm-javm .hm-lk{margin:22px auto 0;text-align:center}
 </style>
-<link rel="stylesheet" href="/css/astro.css?v=be27754f">
+<link rel="stylesheet" href="/css/astro.css?v=8c55fbbb">
+<link rel="stylesheet" href="/css/observatorium.css?v=784a5ba6">
+<link rel="stylesheet" href="/css/heute.css?v=0df56038">
 <link rel="stylesheet" href="/css/seite.css?v=bb8ee308">
 </head><body data-seiten="home: bilder:bilder produkte:produkte kurse:kurse luminar:luminar marken:marken quiz:quiz dreieck:belichtungsdreieck astro:astro vergleich:smartphone-vs-kamera youtube:youtube instagram:instagram datenschutz:datenschutz impressum:impressum">
 
@@ -131,22 +133,41 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
   <div class="bo"><div class="bo-b"><img src="/bilder/astro/pano-nachher.jpg" width="2000" height="1020" alt="Milchstraßenbogen über einem Waldstück, fotografiert von Alberto Janev" fetchpriority="high" decoding="async">
     <div class="bo-t">
       <h1 class="as-t" id="axTitle" data-h1>Intergalaktisches Observatorium <span>für Astrofotografen</span></h1>
-      <p class="as-sub">Echte Daten zu Milchstraße, Sternen, Planeten und Nebeln. Für jeden Ort der Welt und für jede Art der Astrofotografie.</p>
-      <div class="as-btns"><a class="btn" href="/astro/milchstrassen-planer/">Nacht planen</a><a class="btn ghost" href="/astro/live/">Live-Himmel öffnen</a></div>
+      <p class="as-sub">Motiv, Ort und Nacht wählen. Du liest sofort, ob es klappt, wann du losgehst und wie du die Kamera einstellst.</p>
     </div></div></div>
-  <nav class="as-nav" aria-label="Astrofotografie"><a href="/astro/" aria-current="page">Übersicht</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/milchstrassen-planer/">Milchstraßen-Planer</a><a href="/astro/atlas/">Atlas</a><a href="/astro/objekte/">Objekte</a><a href="/astro/ereignisse/">Ereignisse</a><a href="/astro/rechner/">Rechner</a><a href="/astro/arten/">Alle Arten</a><a href="/astro/wissen/">Wissen</a><a href="/milchstrassen-kalender-2027/">Kalender 2027</a><a href="#labor">Astro-Labor</a></nav>
+  <nav class="as-nav" aria-label="Astrofotografie"><a href="/astro/" aria-current="page">Heute</a><a href="/astro/milchstrassen-planer/">Milchstraße</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/#werkzeuge">Alles</a></nav>
+  <div class="hn wrap ob" id="heute" data-orte="/js/orte.js?v=a67a5a2f" data-planer="/astro/milchstrassen-planer/" data-live="/astro/live/" data-atlas="/astro/atlas/" data-ereignisse="/astro/ereignisse/" hidden>
+    <h3 class="as-h">Was willst du fotografieren?</h3>
+    <div class="hms" role="group" aria-label="Motiv"><button type="button" class="hm" id="hm-milch" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20C8 17 16 8 21 3M7 21c5-3 11-10 14-14M3 15C7 12 12 7 15 3"/></svg><b>Milchstraße</b><small></small></button><button type="button" class="hm" id="hm-mond" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A8 8 0 1 1 10 4.5a6.5 6.5 0 0 0 9 10z"/></svg><b>Mond</b><small></small></button><button type="button" class="hm" id="hm-sterne" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><b>Sternenhimmel</b><small></small></button><button type="button" class="hm" id="hm-nebel" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-28 12 12)"/><circle cx="12" cy="12" r="2"/></svg><b>Nebel und Galaxien</b><small></small></button><button type="button" class="hm" id="hm-planet" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><ellipse cx="12" cy="12" rx="11" ry="3.5" transform="rotate(-20 12 12)"/></svg><b>Planeten</b><small></small></button><button type="button" class="hm" id="hm-meteor" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21L14 10M3 14l6-6M10 21l6-6"/><circle cx="17.5" cy="6.5" r="3"/></svg><b>Sternschnuppen</b><small></small></button></div>
+    <div class="ob-ort"><label for="o-ort">Wo bist du?</label><input id="o-ort" type="text" role="combobox" aria-expanded="false" aria-controls="o-liste" aria-autocomplete="list" autocomplete="off" spellcheck="false"><button type="button" id="o-gps">Mein Standort</button><ul id="o-liste" role="listbox" aria-label="Gefundene Orte" hidden></ul></div><p id="o-info" role="status"></p>
+    <p class="hl">Welche Nacht?</p>
+    <div id="hn-tage" role="group" aria-label="Nacht wählen"></div>
+    <div class="ha" id="h-antwort" tabindex="-1">
+      <div class="ha-k" aria-live="polite"><p id="h-nacht"></p><p id="h-wort"></p><p id="h-grund"></p></div>
+      <div id="h-statt" hidden></div>
+      <button type="button" id="h-next" class="haupt" hidden></button>
+      <div class="ha-f" id="h-da" hidden>
+        <div><h4>Wann</h4><p class="gr" id="h-zeit"></p><p id="h-best"></p><div id="h-balken"></div></div>
+        <div><h4>Wohin schauen</h4><div class="ha-r"><div id="h-komp"></div><div><p class="gr" id="h-richt"></p><p id="h-hoch"></p></div></div><p class="hkl" id="h-hilf"></p></div>
+        <div><h4>Kamera einstellen</h4><div class="ha-w"><div><label for="h-kam">Kamera</label><select id="h-kam"><option value="voll">Vollformat</option><option value="apsc">APS-C</option><option value="handy">Handy</option></select></div><div id="h-objw"><label for="h-obj">Objektiv</label><select id="h-obj"><option value="12">12 mm</option><option value="14">14 mm</option><option value="20" selected>20 mm</option><option value="24">24 mm</option><option value="35">35 mm</option><option value="50">50 mm</option></select></div></div><dl id="h-werte"></dl><p class="hkl" id="h-tip"></p></div>
+      </div>
+      <div class="ha-u"><p id="h-wtext" role="status"></p><button type="button" id="h-wknopf">Wolken prüfen</button><p class="hkl">Beim Prüfen gehen deine IP-Adresse und der gerundete Ort an MET Norway und Bright Sky. Mehr dazu im <a href="/datenschutz/">Datenschutz</a>.</p></div>
+      <div class="ha-m"><a class="btn ghost" id="h-mehr" href="/astro/milchstrassen-planer/">Himmel für diese Nacht ansehen</a><button type="button" id="h-teil">Plan teilen</button></div>
+    </div>
+    <p class="hkl hq">Berge, Bäume und Stadtlicht sind nicht eingerechnet. Ortsdaten: <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, gekürzt. Wetterdaten: <a href="https://api.met.no/" target="_blank" rel="noopener noreferrer">MET Norway</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</p>
+  </div>
+  <noscript><div class="wrap"><p>Dieser Planer rechnet in deinem Browser und braucht dafür JavaScript.</p></div></noscript>
 
   <div class="jz wrap">
     <div><h3 class="as-h">Der Himmel in diesem Moment</h3>
-      <dl class="as-werte" aria-label="Live-Werte für Schärding"><div><dt>Ortszeit</dt><dd id="hT">–</dd></div><div><dt>Weltzeit UTC</dt><dd id="hU">–</dd></div><div><dt>Sternzeit</dt><dd id="hS">–</dd></div><div><dt>Sonne</dt><dd id="hA">–</dd></div><div><dt>Mond</dt><dd id="hM">–</dd></div><div><dt>Zentrum der Milchstraße</dt><dd id="hG">–</dd></div></dl>
-      <div class="as-tm" id="asTm" hidden><p id="tmN">Nächste Nacht mit mindestens 1 Stunde Milchstraße in Schärding</p><p id="tmJ" hidden>Jetzt läuft eine passende Nacht in Schärding.</p><div role="timer" id="tmR"><span><b id="tmT"></b><small>Tage</small></span><span><b id="tmS"></b><small>Std.</small></span><span><b id="tmM"></b><small>Min.</small></span><span><b id="tmX"></b><small>Sek.</small></span></div></div>
+      <dl class="as-werte" aria-label="Live-Werte für Schärding"><div><dt>Ortszeit</dt><dd id="hT">–</dd></div><div><dt>Sonne</dt><dd id="hA">–</dd></div><div><dt>Mond</dt><dd id="hM">–</dd></div><div><dt>Zentrum der Milchstraße</dt><dd id="hG">–</dd></div></dl>
       <a class="btn ghost" href="/astro/live/">Eigenen Ort wählen</a></div>
     <div><div class="jz-k" id="asKarte" data-farbe="/bilder/astro/mond-farbe.jpg" data-hoehe="/bilder/astro/mond-hoehe.jpg"></div><p class="jz-l"><i></i>ganz dunkel <i class="m"></i>Mond am Himmel <i class="j"></i>jetzt</p></div>
   </div>
 
-  <div class="as-plan wrap">
-    <h3 class="as-h">Planen und nachschlagen</h3>
-    <p class="as-p">Alles, was du vor einer Nacht draußen wissen willst.</p>
+  <div class="as-plan wrap" id="werkzeuge">
+    <h3 class="as-h">Alle Werkzeuge</h3>
+    <p class="as-p">Für alle, die es genauer wissen wollen.</p>
     <div class="as-mods"><svg class="as-lin" aria-hidden="true"><path d="" pathLength="1"/></svg>
       <div class="as-mod"><a class="as-auge" href="/astro/live/" tabindex="-1" aria-hidden="true"><img src="/bilder/astro/m-live.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></a><h4>Live-Himmel</h4><p>Alle Werte für deinen Ort im Sekundentakt: Sonne, Mond, Planeten, Milchstraße und Wetter.</p><a class="btn" href="/astro/live/">Live-Himmel öffnen</a></div>
       <div class="as-mod"><a class="as-auge" href="/astro/milchstrassen-planer/" tabindex="-1" aria-hidden="true"><img src="/bilder/astro/m-planer.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></a><h4>Milchstraßen-Planer</h4><p>Ort und Datum wählen. Der Planer zeigt dir, ob Himmel, Mond und Wetter passen.</p><a class="btn" href="/astro/milchstrassen-planer/">Planer starten</a></div>
@@ -308,10 +329,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
   </div>
 </footer>
 
-<script src="/js/app.js?v=d873d81a"></script>
+<script src="/js/app.js?v=fdf33af1"></script>
 <button type="button" class="snd-hint" id="sndHint" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><span>Ton aktivieren</span></button>
-<script src="/js/himmel.js?v=aaa02b54"></script>
+<script src="/js/himmel.js?v=94139222"></script>
+<script src="/js/heute.js?v=f03377f0"></script>
 <script src="/js/instrument.js?v=609799d1"></script>
 <script src="/js/bewegung.js?v=ea64999e"></script>
-<script src="/js/astro.js?v=ac99ab69"></script>
+<script src="/js/astro.js?v=db5f4eac"></script>
 </body></html>

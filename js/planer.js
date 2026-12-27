@@ -601,7 +601,7 @@
   function eigeneZone() { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || S.ort.tz; } catch (e) { return S.ort.tz; } }
   /* Ort steht in der Adresse (#o=Breite~Länge~Zeitzone~Name) und wandert zu den anderen Seiten mit */
   function adresse(m) { return '#o=' + encodeURIComponent([S.ort.lat, S.ort.lon, S.ort.tz, S.ort.name].join('~')) + (m || ''); }
-  function links() { [].forEach.call(document.querySelectorAll('.as-nav a'), function (a) { var p = a.getAttribute('href').split('#'); if (/^\/astro\/.+|^\/milchstrassen-kalender|^[a-z]+\.html/.test(p[0]) && p[1] !== 'labor') { a.setAttribute('href', p[0] + adresse()); } }); }
+  function links() { [].forEach.call(document.querySelectorAll('.as-nav a'), function (a) { var p = a.getAttribute('href').split('#'); if (/^\/astro\/|^\/milchstrassen-kalender|^[a-z]+\.html/.test(p[0]) && p[1] !== 'labor') { a.setAttribute('href', p[0] + adresse() + (/werkzeuge$/.test(p[1] || '') ? '&werkzeuge' : '')); } }); }
   function anfang() { S.start = false; S.d = heute(); if (nacht(S.d, S.ort).urteil < 2) { var erste = naechste(S.d); if (erste) { S.d = erste; S.start = true; } } S.mon = { y: S.d.y, m: S.d.m }; }
   function setze(o) { if (S.ort !== o && S.start) { S.ort = o; anfang(); } S.ort = o; feld.value = o.name; zu(); meldung(o.land + ', ' + zahl(Math.abs(o.lat).toFixed(2)) + '° ' + (o.lat < 0 ? 'S' : 'N') + ', ' + zahl(Math.abs(o.lon).toFixed(2)) + '° ' + (o.lon < 0 ? 'W' : 'O') + (o.zeig ? '. Uhrzeiten nach Zeitzone ' + o.tz.replace(/^.*\//, '').replace(/_/g, ' ') + '.' : '')); S.info = $('p-info').textContent; if (bereit) { try { history.replaceState(null, '', adresse()); } catch (e) { S.info = S.info; } } if (bereit || S.mit) { links(); } rechne(); }
   function zu() { box.hidden = true; aktiv = -1; feld.setAttribute('aria-expanded', 'false'); feld.removeAttribute('aria-activedescendant'); }
@@ -674,6 +674,7 @@
   })();
   /* Beim Öffnen: heute, wenn die Nacht passt, sonst die nächste passende */
   anfang();
+  (function () { var m = /(?:^#|&)d=(\d{4})-(\d\d)-(\d\d)/.exec(location.hash); if (m && m[1] >= 1950 && m[1] <= 2099) { S.d = plus({ y: +m[1], m: m[2] - 1, d: +m[3] }, 0); S.mon = { y: S.d.y, m: S.d.m }; S.start = false; } })();
   setze(S.ort); bereit = true;
   var bg = $('p-bogen'); if (bg) { bg.addEventListener('click', function () { bg.setAttribute('href', bg.getAttribute('href').split('#')[0] + adresse('&z=bogen&t=' + Math.round((S.n.t + S.i * 300000) / 60000))); }); }
 })();

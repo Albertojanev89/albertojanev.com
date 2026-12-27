@@ -181,6 +181,10 @@ def slim(s, show):
     for f, pages in CFG.get('assets', {}).items():
         if show not in pages:
             s = re.sub(r'<link rel="stylesheet" href="/%s(?:\?[^"]*)?">\n|<script src="/%s(?:\?[^"]*)?"></script>\n' % (re.escape(f), re.escape(f)), '', s)
+    if show == 'astro':  # Wetter nur nach Tipp auf „Wolken prüfen“
+        s = s.replace("connect-src 'none'", 'connect-src https://api.met.no https://api.brightsky.dev', 1)
+    # Ortsliste mit Versionsnummer
+    s = re.sub(r'data-orte="(/js/orte\.js)"', lambda m: 'data-orte="%s?v=%s"' % (m.group(1), sha8(m.group(1))), s)
     return re.sub(r'\n{3,}', '\n\n', s)
 
 

@@ -110,7 +110,7 @@
   H.adresse = function (ort, mehr) { return '#o=' + encodeURIComponent([ort.lat, ort.lon, ort.tz, ort.name].join('~')) + (mehr || ''); };
   H.schreiben = function (ort, mehr) {
     var h = H.adresse(ort, mehr); try { history.replaceState(null, '', h); } catch (e) { return; }
-    [].forEach.call(document.querySelectorAll('.as-nav a, a[data-ort]'), function (a) { var p = a.getAttribute('href').split('#'); if (/^\/astro\/.+|^\/milchstrassen-kalender|^[a-z]+\.html/.test(p[0]) && p[1] !== 'labor') { a.setAttribute('href', p[0] + H.adresse(ort)); } });
+    [].forEach.call(document.querySelectorAll('.as-nav a, a[data-ort]'), function (a) { var p = a.getAttribute('href').split('#'); if (/^\/astro\/|^\/milchstrassen-kalender|^[a-z]+\.html/.test(p[0]) && p[1] !== 'labor') { a.setAttribute('href', p[0] + H.adresse(ort) + (/werkzeuge$/.test(p[1] || '') ? '&werkzeuge' : '')); } });
   };
 
   /* ---------- Ortswahl ---------- */
