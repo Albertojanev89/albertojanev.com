@@ -1,0 +1,510 @@
+# licht
+Capire la luce
+Che cos’è un fotone, perché colore significa energia e quanta poca luce di una stella arriva davvero.
+Sai che cosa conta davvero il tuo sensore.
+Sai leggere i colori come lunghezze d’onda.
+Capisci perché apertura e tempo decidono tutto.
+La luce arriva a porzioni
+La luce è fatta di singoli pacchetti, i fotoni. La tua foto è un conteggio.
+La luce non scorre come l’acqua. Arriva nelle porzioni più piccole possibili, e mezze porzioni non esistono. Una di queste porzioni si chiama fotone. Di giorno sono così tanti che non te ne accorgi. Di notte sì.
+Una stella di magnitudine 6, appena visibile a occhio nudo, manda attraverso un’apertura di 10 millimetri solo circa 2.700 fotoni verdi al secondo. È l’apertura di un 20 mm a f/2. Da una stella di magnitudine 15 passa per la stessa apertura meno di un fotone al secondo. Per questo l’astrofotografia ha bisogno di tempo: aspetti ogni singola particella di luce.
+Non pensare in luminosità, ma in fotoni raccolti. Il doppio del tempo ne porta il doppio.
+Il colore è lunghezza d’onda
+Il blu ha onde corte, il rosso lunghe. È visibile solo una striscia sottile.
+La luce è anche un’onda. La distanza da cresta a cresta si chiama lunghezza d’onda e si misura in nanometri, cioè milionesimi di millimetro. Il tuo occhio vede circa da 400 a 700 nanometri: viola a 400, verde intorno a 530, rosso da circa 620.
+Il tuo sensore vede più di te. Il silicio reagisce fino a circa 1.100 nanometri, ben dentro l’infrarosso. Perché le foto di giorno sembrino naturali, le fotocamere normali hanno davanti un filtro di blocco. Purtroppo assorbe anche una parte del rosso profondo in cui brillano molte nebulose.
+Le nebulose rosse appaiono pallide con una fotocamera normale? Spesso è colpa del filtro, non tua. Le fotocamere modificate per l’astrofotografia lasciano passare questo rosso.
+Il colore è anche energia
+Un fotone blu porta più energia di uno rosso.
+Max Planck e Albert Einstein trovarono il legame: più corta è l’onda, più energia ha il fotone. Si misura in elettronvolt. Il viola a 400 nanometri ha 3,1 elettronvolt, il rosso delle nebulose di idrogeno a 656 nanometri 1,9.
+Questa energia decide che cosa può fare un fotone. L’ultravioletto delle stelle calde strappa elettroni agli atomi e fa brillare le nebulose. La luce visibile può liberare un elettrone nel sensore. L’infrarosso oltre i 1.100 nanometri non riesce nemmeno in questo, per quanto ne arrivi.
+Più luce non sostituisce l’energia che manca. Perciò contro il filtro sbagliato non aiuta nemmeno una posa più lunga.
+La luce si diluisce
+Il doppio della distanza significa solo un quarto della luce.
+Una stella brilla in tutte le direzioni. La sua luce si distribuisce su una sfera sempre più grande. Se la stella è lontana il doppio, sul tuo obiettivo arriva solo un quarto; a dieci volte la distanza, un centesimo.
+Per le superfici come nebulose e galassie vale qualcosa di sorprendente: se una nebulosa è più lontana arriva meno luce, ma appare anche più piccola. Le due cose si compensano. La luminosità per area resta uguale, finché non c’è polvere in mezzo e la distanza non è cosmica.
+Per le superfici conta il numero f dell’obiettivo, per le singole stelle il diametro dell’apertura in millimetri.
+Le magnitudini delle stelle
+Numero piccolo vuol dire luminosa. Cinque magnitudini sono un fattore cento.
+Già più di 2.000 anni fa si dividevano le stelle in classi: le più luminose nella classe 1, le più deboli nella classe 6. Oggi è definito con precisione. Una magnitudine di differenza significa 2,5 volte la luce, cinque magnitudini 100 volte.
+Corrisponde al nostro occhio, che percepisce la luminosità per rapporti e non per passi uguali. La Luna piena ha circa meno 12,7, Sirio meno 1,5, la Stella Polare circa 2. Sotto un cielo buio vedi stelle fino a circa 6. Già un breve stack con un grandangolo luminoso va molto più in profondità.
+Uno stop corrisponde a circa 0,75 magnitudini. Così calcoli a mente di quanto la tua immagine andrà più in profondità.
+Tutta la luce è antica
+Una foto notturna mostra molti tempi insieme.
+La luce percorre quasi 300.000 chilometri al secondo. Dalla Luna impiega 1,3 secondi, dal Sole poco più di 8 minuti. Dalla Nebulosa di Orione sono circa 1.350 anni, dalla galassia di Andromeda circa 2,5 milioni di anni.
+In una sola immagine stanno quindi, uno accanto all’altro, istanti separati da millenni. Molti fotoni della Via Lattea erano già in viaggio quando sulla Terra non c’erano ancora città. Il loro viaggio finisce sul tuo sensore.
+Raccontalo insieme alla foto. Una data accanto alla luce trasforma un’immagine in una storia.
+Una foto è un conteggio di fotoni.
+Il blu ha più energia del rosso.
+Magnitudine: numero piccolo, grande splendore.
+Le superfici vogliono un numero f basso, le stelle un’apertura grande.
+Conta la luce
+Fotografa lo stesso punto del cielo per 2, 4 e 8 secondi con lo stesso diaframma e lo stesso ISO. Confronta i RAW e guarda da quale immagine vedi le stelle più deboli. Vedrai subito quanto rendono i fotoni raccolti.
+Che cosa conta il tuo sensore durante uno scatto?|Singoli fotoni|Le creste delle onde di luce|La temperatura delle stelle|Ogni pixel raccoglie fotoni e conta gli elettroni che liberano.
+Quale fotone porta più energia?|Uno rosso a 656 nanometri|Uno verde a 530 nanometri|Uno viola a 400 nanometri|Più corta è la lunghezza d’onda, più alta è l’energia.
+Una stella di magnitudine 1, rispetto alla magnitudine 6, è ...|cinque volte più luminosa|cento volte più luminosa|cinque volte più debole|Cinque magnitudini sono esattamente un fattore cento.
+Una stella identica è lontana il doppio. Quanta luce arriva?|Un quarto|La metà|La stessa|La luce si distribuisce su un’area quattro volte più grande.
+Perché le nebulose rosse appaiono spesso pallide con le fotocamere normali?|Perché i fotoni rossi arrivano più lentamente|Perché il silicio non riconosce la luce rossa|Perché il filtro di blocco attenua il rosso profondo|Il filtro davanti al sensore toglie una parte della luce a 656 nanometri.
+Fotone|La più piccola porzione di luce.
+Nanometro|Un milionesimo di millimetro, misura della lunghezza d’onda.
+Elettronvolt|Minuscola unità di energia per fotoni ed elettroni.
+Magnitudine|Misura della luminosità delle stelle, abbreviata mag.
+# himmel-in-bewegung
+Il cielo in movimento
+Perché le stelle si spostano, quando un soggetto è più alto e quanto puoi esporre.
+Sai calcolare a mente l’altezza massima di un soggetto.
+Capisci da dove vengono le scie stellari.
+Pianifichi secondo la stagione e la Luna.
+Non è il cielo a girare
+Gira la Terra, e la tua fotocamera gira con lei.
+La Terra compie un giro su sé stessa in 23 ore e 56 minuti. Per noi tutte le stelle si spostano quindi da est a ovest, di 15 gradi all’ora. Sono 15 secondi d’arco ogni secondo.
+Un solo punto resta fermo: il polo celeste. A nord, la Stella Polare si trova quasi esattamente lì. La sua altezza sull’orizzonte corrisponde alla tua latitudine, in Austria quindi da 46 a 49 gradi.
+Prima di ogni notte cerca la Stella Polare. Ti indica il nord e la tua latitudine, senza telefono.
+Gli indirizzi del cielo
+Ascensione retta e declinazione sono longitudine e latitudine del cielo.
+Ogni oggetto ha un indirizzo fisso. La declinazione dice quanto si trova a nord o a sud dell’equatore celeste, da più 90 gradi al polo nord a meno 90. L’ascensione retta è la longitudine celeste e si indica in ore.
+Con questo indirizzo trovi ogni soggetto nell’atlante, nell’app o al telescopio. Per la tua foto conta soprattutto la declinazione. Ti dice quanto in alto sale il soggetto da te e quanto velocemente attraversa il sensore.
+Ricorda tre valori: centro della Via Lattea meno 29 gradi, Nebulosa di Orione meno 5, Andromeda più 41.
+Quanto in alto arriva il mio soggetto?
+Altezza massima = 90 gradi meno la tua latitudine più la declinazione.
+Un soggetto è più alto quando si trova esattamente a sud. Allora vale la semplice formula qui sopra. A Schärding, a 48,5 gradi di latitudine, il centro della Via Lattea arriva solo a circa 12,5 gradi. La Nebulosa di Orione raggiunge 36 gradi, la galassia di Andromeda 83, quasi allo zenit.
+Un soggetto con declinazione oltre 41,5 gradi a Schärding non tramonta mai. Gira tutta la notte intorno al polo. Al contrario, tutto ciò che sta sotto meno 41,5 gradi resta per sempre dietro l’orizzonte.
+Se vuoi il centro della Via Lattea più in alto, vai a sud. Ogni grado di latitudine aggiunge un grado di altezza.
+Le stelle sorgono ogni giorno prima
+Sono 4 minuti al giorno, 2 ore al mese.
+Mentre gira su sé stessa, la Terra percorre anche l’orbita intorno al Sole. Perciò il giorno siderale è quasi 4 minuti più corto di quello solare. Domani ogni stella sarà nello stesso posto 4 minuti prima, tra un mese 2 ore prima.
+Così nascono le stagioni del cielo. D’estate di notte guardi verso il centro della Via Lattea, d’inverno nella direzione opposta, verso Orione. Un soggetto che ad aprile è a sud alle 4 del mattino, a giugno ci arriva già a mezzanotte.
+L’hai perso? Un mese dopo ritrovi la stessa posizione due ore prima, la sera.
+Perché le stelle diventano strisce
+Più lunga è la focale, più breve è il tempo consentito.
+Sul sensore la rotazione diventa un movimento in pixel. Con pixel da 4,5 micrometri, una stella sull’equatore celeste si sposta in 10 secondi di poco più di 3 pixel con un 20 mm. Con un 200 mm sono più di 30.
+Vicino al polo il movimento è minore, perché i cerchi sono più stretti. Vecchie regole come “500 diviso la focale” risalgono alla pellicola e sono troppo generose per i sensori di oggi. Più precisa è la regola NPF, che usa diaframma, dimensione dei pixel, focale e declinazione. È integrata nel pianificatore di questo sito.
+Controlla sempre il primo scatto al 100 per cento nell’angolo. Se le stelle sono allungate, dimezza il tempo e fai più scatti.
+Inseguimento e Luna
+Un inseguitore tiene ferme le stelle. La Luna non la ferma nessuno.
+Un inseguitore ruota la fotocamera una volta in 23 ore e 56 minuti contro la rotazione terrestre. Il suo asse deve puntare al polo celeste. Allora sono possibili minuti invece di secondi, ma il primo piano viene mosso. Lo riprendi a parte.
+La Luna si sposta ogni giorno di circa 12 gradi verso est e quindi sorge in media circa 50 minuti più tardi. Da Luna nuova a Luna nuova passano 29,5 giorni. Per la Via Lattea i giorni migliori sono quelli intorno alla Luna nuova.
+Pianifica intorno alla Luna nuova: da circa cinque notti prima a cinque notti dopo hai lunghe ore di buio.
+Il cielo si sposta di 15 gradi all’ora.
+Altezza a sud: 90 meno latitudine più declinazione.
+Ogni mese due ore prima.
+Più focale, meno tempo.
+Misura la rotazione
+Metti la fotocamera sul treppiede e puntala a sud. Fai uno scatto da 5, 10, 20 e 40 secondi. Poi ripeti verso la Stella Polare. Confronta la lunghezza delle strisce. Vedrai subito l’effetto della declinazione.
+Quanto velocemente si spostano le stelle nel cielo?|1 grado all’ora|15 gradi all’ora|50 gradi all’ora|360 gradi in poco meno di 24 ore fanno circa 15 gradi all’ora.
+Sei a 48 gradi nord. Quanto sale un soggetto con declinazione 0?|42 gradi|48 gradi|90 gradi|90 meno 48 più 0 fa 42 gradi.
+Oggi Orione è a sud alle 23. E tra un mese?|All’1|Di nuovo alle 23|Alle 21|Ogni mese le stelle arrivano nello stesso punto circa due ore prima.
+Dove le stelle diventano strisce più lentamente?|Vicino al polo celeste|Sull’equatore celeste|Ovunque uguale|Al polo i cerchi sono più piccoli.
+Che cosa succede al primo piano quando la fotocamera insegue?|Diventa più chiaro|Viene mosso|Niente|La fotocamera segue le stelle, il paesaggio sta fermo e perciò viene mosso.
+Declinazione|Distanza dall’equatore celeste in gradi.
+Ascensione retta|Longitudine celeste, contata in ore.
+Culminazione|La posizione più alta di un oggetto.
+Circumpolare|Dal tuo luogo non tramonta mai.
+# optik
+Ottica per la notte
+Apertura, focale, diffrazione e pixel: che cosa può mostrare davvero il tuo obiettivo.
+Scegli diaframma e focale con un motivo.
+Sai quando i tuoi pixel sono troppo grossi o troppo fini.
+Riconosci i difetti d’immagine più comuni.
+L’apertura è un secchio
+Il doppio del diametro raccoglie quattro volte la luce.
+Immagina la pioggia che cade in un secchio. Un secchio largo ne raccoglie di più. Negli obiettivi conta il diametro dell’apertura: focale divisa per il numero f. 20 mm a f/2 danno 10 millimetri, 135 mm a f/2 già 67,5 millimetri.
+Conta la superficie. Il doppio del diametro porta quattro volte la luce. Per questo un 135 a f/2 mostra stelle molto più deboli di un 20 a f/2, anche se il numero f è lo stesso.
+Per tante stelle deboli conta il diametro. Per superfici luminose come la Via Lattea conta il numero f.
+Il numero f e la luce per area
+f/2 porta il doppio della luce per pixel rispetto a f/2,8.
+Il numero f descrive quanto densamente la luce arriva sul sensore. Aprire di uno stop la raddoppia: da f/4 a f/2,8, da f/2,8 a f/2. Quattro minuti a f/4 diventano così un minuto a f/2.
+A tutta apertura però molti obiettivi hanno difetti ai bordi. Le stelle diventano piccoli uccelli o trattini e gli angoli si scuriscono. Chiudere di uno stop rende spesso le stelle visibilmente più tonde. Scambi luce con nitidezza.
+Prova una volta a fondo il tuo obiettivo: stesso punto del cielo a tutta apertura, chiuso di uno e di due stop. Poi conosci il tuo valore migliore.
+Diffrazione: il limite della natura
+Una stella non è mai un punto, ma un minuscolo dischetto.
+La luce è un’onda e dietro ogni apertura si allarga un po’. Perciò anche un obiettivo perfetto mostra una stella come un dischetto con anelli sottili. Circa l’84 per cento della luce sta al centro. Più grande è l’apertura, più piccolo è il dischetto nel cielo.
+Sul sensore la dimensione dipende solo dal numero f. A f/2,8 è poco meno di 4 micrometri, a f/8 circa 11. Con pixel da 4 micrometri, chiudere molto prima o poi ti toglie nitidezza.
+Di notte fotografi quasi sempre a tutta apertura, lì la diffrazione non disturba. Per la Luna l’intervallo buono è f/5,6 fino a f/8; f/16 costa dettagli.
+Quanto cielo vede un pixel?
+Secondi d’arco per pixel = 206 per la dimensione del pixel diviso la focale.
+Inserisci la dimensione del pixel in micrometri e la focale in millimetri. Con 4,5 micrometri e 20 mm un pixel vede 46 secondi d’arco di cielo. Con 500 mm sono poco meno di 2. La Luna è larga circa 1.900 secondi d’arco.
+In Europa centrale l’aria sfoca le stelle di solito a 2 fino a 4 secondi d’arco. L’ideale è circa un terzo o la metà per pixel. Pixel più fini non portano più dettagli, solo meno luce per pixel.
+Con il grandangolo sono i pixel a limitare la nitidezza, con le focali lunghe l’aria. Per questo un telescopio costoso serve a poco in un’aria turbolenta.
+Fuoco all’infinito
+Il fine corsa della ghiera non è quasi mai il vero infinito.
+Le stelle sono così lontane che la loro luce arriva perfettamente parallela. Basta un minimo errore di fuoco per trasformare i punti in dischi. A tutta apertura la tolleranza sul sensore è solo di circa un centesimo di millimetro.
+Cerca una stella luminosa, usa l’ingrandimento sullo schermo e gira piano la ghiera finché la stella è più piccola possibile. Quando fa più freddo il fuoco si sposta, perché metallo e vetro si contraggono. Ricontrolla quindi durante la notte.
+Metti a fuoco a mano e blocca la ghiera con un pezzo di nastro adesivo. Controlla dopo un’ora.
+Leggere i difetti d’immagine
+Ogni difetto ha una forma. Chi la conosce trova la causa.
+I piccoli uccelli negli angoli si chiamano coma. Croci o trattini rivolti verso l’esterno indicano astigmatismo. Bordi blu o viola nascono perché il vetro rifrange i colori in modo diverso. Tutti e tre migliorano chiudendo di uno stop.
+Se tutte le stelle sono allungate allo stesso modo, è stata la rotazione terrestre o un urto. Se sono brutte solo da un lato, una lente o l’attacco è storto. I raggi intorno alle stelle luminose nascono dai bordi delle lamelle del diaframma.
+Guarda sempre tutti e quattro gli angoli. Il disegno ti dice se cambiare il tempo, il diaframma o l’obiettivo.
+Diametro per le stelle, numero f per le superfici.
+Uno stop più aperto è il doppio della luce.
+Alle focali lunghe decide l’aria.
+Fuoco sempre su una stella, mai sul fine corsa.
+La prova degli angoli
+Fotografa un cielo stellato con tre diaframmi: tutto aperto, chiuso di uno stop, chiuso di due stop. Ritaglia un angolo di ciascuno al 100 per cento e mettili uno accanto all’altro. Annota da quale valore le stelle sono tonde. Quello è il tuo diaframma standard.
+Quale obiettivo raccoglie più luce da una singola stella?|20 mm a f/2|135 mm a f/2|Entrambi uguale|L’apertura è di 67,5 invece di 10 millimetri. È circa 45 volte l’area.
+Da f/2,8 a f/2: che cosa succede alla luce per pixel?|Raddoppia|Quadruplica|Si dimezza|Uno stop intero è sempre un fattore 2.
+Che cosa limita di solito la nitidezza a 1.000 mm di focale?|Il colore del cielo|La memoria|L’aria turbolenta|L’aria sfoca a 2 fino a 4 secondi d’arco, di solito più di diffrazione e pixel.
+Tutte le stelle sono allungate nella stessa direzione. Qual è la causa probabile?|Coma|Posa troppo lunga|Diffrazione|Trattini uguali ovunque vengono dalla rotazione terrestre o da un urto.
+Dov’è il fuoco per le stelle?|Esattamente al fine corsa della ghiera|Alla distanza iperfocale|Dove la stella è più piccola nell’ingrandimento|Il fine corsa va quasi sempre oltre l’infinito.
+Secondo d’arco|Un 3.600esimo di grado.
+Disco di Airy|La più piccola immagine possibile di una stella, data dalla diffrazione.
+Coma|Difetto che trasforma le stelle ai bordi in uccelli.
+Seeing|Sfocatura dovuta all’aria in movimento.
+# atmosphaere
+Attraverso l’aria
+Crepuscolo, foschia, tremolio, cupole di luce: che cosa fa l’atmosfera alla tua immagine.
+Riconosci una buona notte prima di partire.
+Sai perché i soggetti bassi sono rossi e spenti.
+Distingui luce lunare, luce di città e chiarore del cielo.
+L’aria è un filtro
+Più basso è il soggetto, più aria c’è in mezzo.
+Dritto verso l’alto guardi attraverso uno strato d’aria, si chiama massa d’aria 1. A 30 gradi di altezza sono già due, a 10 gradi più di cinque. Ogni strato assorbe e diffonde luce.
+Nell’aria limpida di montagna arriva dalla verticale circa il 90 per cento della luce. Per il centro della Via Lattea, che in Austria sale solo a poco più di 12 gradi, del verde resta circa la metà e del blu solo un terzo. È uno stop intero e più, solo per colpa dell’aria.
+Aspetta la posizione più alta e sali in quota. Ogni metro di altitudine risparmia aria, e proprio la più sporca.
+Perché il cielo è blu
+Le particelle piccole diffondono il blu più di quattro volte tanto rispetto al rosso.
+Le molecole dell’aria sono molto più piccole dell’onda luminosa. Deviano la luce corta e blu molto più di quella lunga e rossa: 450 nanometri più di quattro volte tanto rispetto a 650. Per questo di giorno arriva luce blu da ogni parte.
+Sul percorso diretto quel blu poi manca. Così il Sole basso diventa rosso, e anche stelle e Via Lattea appaiono giallastre all’orizzonte. Le goccioline d’acqua nelle nuvole sono molto più grandi. Diffondono tutti i colori in modo simile e perciò appaiono grigie o bianche.
+Una dominante gialla vicino all’orizzonte non è un difetto della fotocamera. Correggila con un filtro graduato, non su tutta l’immagine.
+Tremolio e seeing
+Le stelle che tremolano sono belle da vedere e pessime per i dettagli fini.
+L’aria a temperature diverse rifrange la luce in modo diverso. Piccole celle d’aria di circa 10 centimetri si comportano come lenti in movimento. La stella balla e lampeggia, e nella posa si allarga.
+I pianeti tremolano poco, perché sono piccoli dischi. Mentre una parte si schiarisce, un’altra si scurisce, e tutto si compensa. Per le immagini grandangolari della Via Lattea il seeing non conta. Per la Luna e i pianeti con focali lunghe decide tutto.
+Per la Luna: tante immagini molto brevi o un video, poi sovrapponi solo le più nitide. Così sfrutti i momenti calmi.
+Quando è davvero buio?
+Solo quando il Sole è 18 gradi sotto l’orizzonte.
+Dopo il tramonto il Sole illumina ancora a lungo l’aria alta. Fino a 6 gradi sotto l’orizzonte dura il crepuscolo civile, fino a 12 quello nautico, fino a 18 quello astronomico. Solo dopo il cielo è del tutto buio.
+D’estate può essere tardi. A nord di circa 48,5 gradi di latitudine, intorno al 21 giugno non fa mai completamente buio. Schärding sta proprio su questo limite. L’ora blu è invece ideale per il primo piano.
+Riprendi il primo piano al crepuscolo e il cielo più tardi, senza toccare il treppiede. Insieme danno un’immagine pulita.
+Il cielo brilla da sé
+Anche senza città e Luna, la notte non è mai del tutto nera.
+A circa 100 chilometri di quota brillano atomi che di giorno hanno accumulato energia. L’ossigeno emette luce verde a 558 nanometri, più in alto anche rossa. Questo chiarore appare spesso nelle foto come bande verdi o rossastre.
+Le aurore brillano negli stessi colori, solo molto più forti. Lì sono le particelle del Sole a eccitare gli atomi. C’è poi la luce zodiacale, un debole cono di luce solare diffusa dalla polvere tra i pianeti.
+Le bande verdi nella foto sono quasi sempre vere. Puoi mostrarle o calmarle con un po’ meno verde nel cielo.
+Luce di città e luce lunare
+La luce estranea non ti toglie il soggetto, ma il contrasto.
+Sotto la luce della città la tua nebulosa non si indebolisce. Ma il cielo davanti si schiarisce, e il soggetto vi annega. Esporre di più serve a poco, perché cielo e soggetto si schiariscono insieme. Aiutano un luogo più buio, più tempo totale e, per le nebulose di gas, un filtro.
+La Luna piena rende il cielo di campagna circa 30 volte più luminoso di una limpida notte senza Luna. La mezza Luna non dà la metà, ma solo circa un decimo della luce piena, perché la superficie lunare rimanda luce radente con molte ombre.
+Un po’ di Luna è utile: una falce illumina dolcemente le montagne senza cancellare la Via Lattea.
+Sotto i 30 gradi di altezza perdi molta luce.
+Nell’aria si perde prima il blu.
+Buio completo da 18 gradi sotto l’orizzonte.
+La luce di città mangia contrasto, non stelle.
+La scala verso l’orizzonte
+In una notte limpida, con impostazioni fisse, fotografa la stessa stella luminosa o stelle simili a 60, 30 e 10 gradi di altezza. Misura colore e luminosità nel RAW. Vedrai sparire il blu e restare il rosso.
+Attraverso quanti strati d’aria guardi a 30 gradi di altezza?|Uno|Due|Dieci|A 30 gradi il percorso nell’aria è doppio rispetto alla verticale.
+Perché la Via Lattea è giallastra all’orizzonte?|La luce blu viene diffusa di più|Le stelle lì sono più vecchie e fredde|Il bilanciamento del bianco al buio non funziona|La diffusione toglie prima il blu dalla luce diretta.
+Perché i pianeti tremolano poco?|Sono più luminosi di tutte le stelle intorno|Non brillano, riflettono soltanto|In un disco il tremolio si compensa|In un piccolo disco le zone chiare e scure si mediano.
+Da quando la notte è astronomicamente buia?|Subito dopo il tramonto|Quando il Sole è 18 gradi sotto l’orizzonte|Da mezzanotte|Prima, l’aria alta diffonde ancora luce solare.
+Quanto è luminosa la mezza Luna rispetto alla Luna piena?|Circa un decimo|Esattamente la metà|Tre quarti|Le ombre e la luce radente la rendono molto più debole.
+Massa d’aria|Quanti strati d’aria verticali attraversa il tuo sguardo.
+Estinzione|Perdita di luce per assorbimento e diffusione.
+Chiarore del cielo|Luce propria dell’alta atmosfera, in inglese airglow.
+Crepuscolo astronomico|Sole tra 12 e 18 gradi sotto l’orizzonte.
+# quantenphysik
+Fisica quantistica per fotografi
+Caso, onde e livelli di energia: le regole dietro ogni pixel e ogni nebulosa.
+Capisci perché il rumore è una legge di natura.
+Sai perché i gas emettono solo certi colori.
+Sai distinguere onda e particella.
+Onda e particella insieme
+In viaggio la luce si comporta come un’onda, all’arrivo come una particella.
+Se mandi la luce attraverso due fenditure strette, dietro nasce un disegno di strisce chiare e scure. Lo fanno solo le onde, che si rafforzano e si annullano. Ma se mandi la luce fotone per fotone, ognuno arriva come un singolo punto in un posto preciso.
+La cosa strana: dopo migliaia di punti il disegno a strisce è di nuovo lì. Ogni singolo fotone porta quindi l’onda in sé, ma si mostra solo come punto. Succede proprio questo anche nella tua fotocamera. Il dischetto stellare del corso di ottica si costruisce punto dopo punto.
+Una posa brevissima di una stella debole mostra solo singoli colpi. Solo la somma ne fa una stella tonda.
+La natura gioca ai dadi
+Si può calcolare dove un fotone arriverà probabilmente, non dove arriverà davvero.
+Max Born lo capì nel 1926: l’onda descrive una probabilità. Dove è forte arrivano molti fotoni, dove è debole pochi. Per un singolo fotone non c’è previsione. Non dipende da strumenti scadenti: per quanto ne sappiamo, la natura è così.
+Per te significa che due scatti uguali non sono mai uguali. Se in un pixel arrivano in media 100 fotoni, una volta sono 93 e un’altra 108. Questa oscillazione la vedi come rumore. Sta nella luce stessa, non nella tua fotocamera.
+Nessun sensore al mondo può eliminare questo rumore. Solo più luce raccolta lo rende irrilevante.
+La regola della radice
+Da N fotoni segue un’oscillazione pari alla radice di N.
+Con 100 fotoni il numero varia di circa 10, cioè il 10 per cento. Con 10.000 fotoni varia di 100, quindi solo dell’1 per cento. Il rumore cresce anche lui, ma molto più lentamente del segnale.
+Ne deriva la regola più importante della fotografia notturna: quattro volte la luce dimezza il rumore visibile. Che la luce venga da una posa lunga o da molte brevi è quasi uguale. Ne parla il corso su rumore e stacking.
+Per un’immagine due volte più pulita servono quattro volte gli scatti. Passare da 4 a 16 rende quindi più che da 60 a 72.
+Energia a gradini
+Un atomo è come una scala: tra un gradino e l’altro non c’è nulla.
+Un elettrone nell’atomo può avere solo certe energie. Quando salta a un livello più basso, cede la differenza come un fotone. Poiché i livelli sono fissi, è fisso anche il colore. Ogni elemento ha così la sua impronta di righe.
+Nell’idrogeno il salto dal livello 3 al 2 dà luce rossa a 656 nanometri, detta H-alfa. Da 4 a 2 nasce il verde-azzurro a 486 nanometri, H-beta. Questi colori sono gli stessi in tutto l’universo. Così sappiamo di che cosa sono fatte stelle e nebulose.
+I filtri a banda stretta sfruttano proprio questo: lasciano passare una riga e bloccano quasi tutta la luce di città.
+L’incertezza della natura
+Più stringi la luce, più si allarga dopo.
+Werner Heisenberg lo dimostrò: posizione e direzione di una particella non si possono fissare entrambe con precisione a piacere. Se costringi un fotone in una piccola apertura, lì la sua posizione è ben nota. In cambio la direzione diventa più incerta e la luce si apre a ventaglio.
+È la stessa diffrazione che conosci dall’ottica, vista dal lato quantistico. Un’apertura grande dà molto spazio al fotone, la direzione resta precisa, la stella piccola. Per questo i ricercatori costruiscono specchi larghi molti metri.
+Il diaframma 16 imprigiona la luce. Sui crateri lunari più fini vedi subito l’effetto: un’immagine morbida.
+Colori proibiti
+Alcuni salti di luce sono così rari che avvengono quasi solo nello spazio.
+Alcuni salti nell’atomo sono molto improbabili. Uno ione di ossigeno ne aspetta uno in media più di mezzo minuto. Nell’aria in quel tempo urta innumerevoli volte altre particelle e perde la sua energia senza luce. In una nebulosa quasi vuota ha tempo a sufficienza.
+Così nasce la luce turchese a 501 nanometri, detta O III. A lungo la si credette di un elemento sconosciuto, chiamato nebulio. Nel 1927 Ira Bowen chiarì che viene da ossigeno a cui mancano due elettroni.
+Le zone turchesi nelle nebulose planetarie sono quindi veri colori quantistici da uno spazio quasi vuoto. Con un filtro O III le fai emergere.
+In viaggio onda, sul sensore punto.
+Il rumore è una legge di natura.
+Quattro volte la luce, metà del rumore.
+Ogni elemento ha colori fissi.
+Rendi visibile il caso
+Fotografa due volte una parete grigia uniforme con impostazioni identiche, una coppia chiara e una molto sottoesposta. Sovrapponi ogni coppia come livelli e mostra solo la differenza. Nella coppia scura la differenza, in rapporto all’immagine, è molto maggiore: vedi i fotoni giocare ai dadi.
+Che cosa succede se i fotoni passano uno alla volta per due fenditure?|Nascono due strisce nitide|Dopo molti fotoni nasce un disegno a strisce|Non arriva alcuna luce|Ognuno arriva come punto, insieme formano il disegno d’onda.
+Un pixel aspetta 400 fotoni. Di quanto varia circa il numero?|Di 20|Di 200|Per niente|La radice di 400 è 20.
+Da dove viene il rosso di molte nebulose?|Dal ferro incandescente|Dalla polvere nell’aria|Dal salto di un elettrone nell’idrogeno|Il salto dal livello 3 al 2 dà luce a 656 nanometri.
+Vuoi dimezzare il rumore. Quanta luce in più ti serve?|Il doppio|Quattro volte tanto|Dieci volte tanto|Il rumore rispetto al segnale cala con la radice.
+Perché sulla Terra la luce turchese O III non si vede quasi mai?|Perché nell’aria densa gli atomi si urtano prima|Perché sulla Terra non c’è ossigeno|Perché il turchese è invisibile|Il salto raro ha bisogno di una calma che esiste solo in un gas estremamente rarefatto.
+Funzione d’onda|Descrive dove è probabile trovare una particella.
+Livello di energia|Energia permessa di un elettrone nell’atomo.
+H-alfa|Luce rossa dell’idrogeno a 656 nanometri.
+O III|Luce turchese dell’ossigeno ionizzato due volte a 501 nanometri.
+# sensor
+Dentro il sensore
+Come i fotoni diventano elettroni, che cosa fa davvero l’ISO e perché il freddo aiuta.
+Sai che cosa può fare l’ISO e che cosa no.
+Esponi in modo che le stelle mantengano il colore.
+Conosci tutte le fonti di rumore della tua fotocamera.
+Un fotone libera un elettrone
+Il sensore usa l’effetto fotoelettrico: entra luce, esce un elettrone.
+Il tuo sensore è di silicio. Gli elettroni al suo interno sono legati. Se arriva un fotone con abbastanza energia, solleva un elettrone a un livello più alto, dove può muoversi liberamente. Albert Einstein spiegò l’effetto analogo nei metalli nel 1905 e per questo ricevette il Nobel.
+L’energia necessaria si chiama banda proibita. Per il silicio è 1,12 elettronvolt. Corrisponde a luce di circa 1.100 nanometri. Tutto ciò che ha onde più lunghe attraversa senza lasciare traccia. Ogni fotone visibile ha energia sufficiente, ma libera sempre un solo elettrone, che sia rosso o blu.
+Il sensore non conosce colori, solo elettroni. Il colore nasce dai piccoli filtri davanti.
+Il pixel come secchio
+Ogni pixel raccoglie elettroni finché è pieno.
+Durante la posa i pixel si riempiono come piccoli secchi. In un pixel grande entrano, secondo la fotocamera, circa da 20.000 a 100.000 elettroni. Poi trabocca e la stella diventa bianca. Il suo colore è perso e non si recupera.
+Fino a quel punto il sensore lavora in modo molto onesto: il doppio dei fotoni dà il doppio degli elettroni. Questa regolarità è il grande vantaggio rispetto alla pellicola. Solo per questo si possono poi sommare gli scatti in modo pulito.
+Nell’istogramma guarda le stelle luminose. Meglio esporre meno e fare più scatti, così restano blu e arancioni.
+Quanti fotoni si perdono?
+Nel loro intervallo migliore i buoni sensori catturano da più della metà a oltre l’80 per cento.
+La quota di fotoni catturati si chiama efficienza quantica. La pellicola arrivava solo a pochi per cento. I sensori moderni raggiungono nell’intervallo migliore dal 50 a oltre l’80 per cento, le camere astronomiche raffreddate a volte più di 90.
+Davanti ai pixel c’è un mosaico di filtri rossi, verdi e blu: due verdi, uno rosso, uno blu. Ogni pixel vede quindi un solo colore, gli altri vengono calcolati dai vicini. Con la luce rossa delle nebulose lavora in pratica solo un pixel su quattro.
+Le camere senza filtro colore, dette mono, usano ogni pixel per l’H-alfa. In cambio per il colore servono più passaggi.
+Che cosa fa davvero l’ISO
+L’ISO non raccoglie luce. Amplifica solo ciò che c’è già.
+A ISO 1600 sul sensore cadono tanti fotoni quanti a ISO 100. È più alta solo l’amplificazione prima della lettura. L’immagine sullo schermo è più chiara, ma dal cielo non arriva nessuna informazione nuova.
+Di notte un ISO medio conviene comunque. Molte fotocamere con più amplificazione hanno meno rumore di lettura. In cambio nel secchio entra meno: ogni raddoppio dimezza lo spazio in alto. L’intervallo migliore è di solito tra ISO 800 e 3200, secondo il modello.
+Un’immagine scura a ISO 800 e una a ISO 6400 hanno raccolto la stessa luce. Solo nella prima le stelle luminose sono ancora intatte.
+Il rumore della fotocamera
+Due fonti: la lettura e il calore.
+Alla lettura nasce in ogni immagine un piccolo errore, il rumore di lettura. Nelle fotocamere di oggi è spesso solo da 1 a 4 elettroni per pixel. Compare una volta per scatto, per quanto lungo sia. Per questo non si può dividere il tempo in pezzi corti a piacere.
+Poi c’è il calore. Anche senza luce si liberano singoli elettroni: è la corrente di buio. A grandi linee raddoppia ogni 5 fino a 8 gradi in più. In una notte d’estate la vedi come punti chiari colorati, i pixel caldi.
+Concedi alla fotocamera brevi pause tra le pose lunghe e allontana lo schermo dal corpo. Entrambe le cose tengono il sensore più fresco.
+Il RAW è il negativo
+Solo il RAW contiene gli elettroni contati. Il JPG è già un’opinione.
+Un RAW salva 12 o 14 bit, cioè 4.096 o 16.384 livelli di luminosità. Un JPG ha solo 256 livelli per colore e le ombre sono già modificate. Nelle foto notturne però quasi tutto sta nelle ombre.
+Se schiarisci molto un JPG, le sfumature si spezzano in bande. Un RAW regge molto di più. Fai anche attenzione che la riduzione del rumore della fotocamera non cancelli le stelle fini. Con il RAW lo decidi tu.
+RAW attivo, riduzione rumore per pose lunghe disattivata se sovrapponi molti scatti. Altrimenti passi metà della notte ad aspettare.
+Un fotone, al massimo un elettrone.
+L’ISO amplifica, non raccoglie.
+I pixel pieni non hanno più colore.
+Sensore fresco, immagine pulita.
+Trova il tuo ISO migliore
+Fotografa una scena molto buia con lo stesso tempo e diaframma a ISO 200, 400, 800, 1600, 3200 e 6400. Schiarisci tutti i RAW allo stesso livello. Da un certo valore il rumore non diminuisce più. Quello è il tuo ISO per la notte.
+Che cosa fa un numero ISO più alto?|Più fotoni colpiscono il sensore|Il segnale viene amplificato di più|Il sensore si raffredda|La luce la raccolgono solo apertura e tempo.
+Una stella nella foto è bianca pura senza colore. Che cosa è successo?|I pixel sono traboccati|La stella non ha colore|L’ISO era troppo basso|Se tutti i canali colore sono pieni, resta solo il bianco.
+Perché il silicio non vede la luce a 1.500 nanometri?|È troppo luminosa|Il sensore è troppo lento|L’energia dei fotoni è troppo piccola|Sotto 1,12 elettronvolt non si libera nessun elettrone.
+Che cosa aiuta contro i pixel caldi?|Un ISO più alto|Un sensore più fresco|Un diaframma più chiuso|I pixel caldi vengono dal calore nel sensore.
+In una fotocamera a colori quanti pixel su quattro vedono il rosso?|Uno|Due|Tutti e quattro|Il mosaico usuale ha due verdi, uno rosso e uno blu.
+Banda proibita|Energia minima per liberare un elettrone nel silicio.
+Efficienza quantica|Quota di fotoni che liberano un elettrone.
+Rumore di lettura|Piccolo errore alla lettura di ogni immagine.
+Corrente di buio|Elettroni liberati dal calore invece che dalla luce.
+# rauschen-und-stacking
+Rumore e stacking
+Perché tanti scatti battono uno solo, quanto deve durare uno scatto e a che cosa servono dark e flat.
+Pianifichi durata e numero degli scatti con criterio.
+Sai quali scatti di calibrazione ti servono.
+Riconosci quando altri scatti non servono più.
+Segnale contro rumore
+Non conta quanto rumore c’è, ma il suo rapporto con il soggetto.
+Un’immagine è buona quando il soggetto si stacca chiaramente dal caso. Gli esperti lo chiamano rapporto segnale-rumore. Con un valore di 3 intuisci qualcosa, da circa 10 è chiaro, da 30 appare liscio.
+Più luce aumenta entrambi, ma il segnale cresce più in fretta. Quattro volte la luce danno quattro volte il segnale e solo il doppio del rumore. Il rapporto diventa due volte migliore.
+Giudica il rumore sempre nelle parti scure del soggetto, non nel nucleo luminoso.
+Anche il cielo fa rumore
+Oscilla anche la luce del cielo, e questa oscillazione resta nell’immagine.
+Lo sfondo chiaro puoi semplicemente sottrarlo dopo. Il suo rumore no. Sotto un cielo di città arrivano spesso dal cielo cento volte più fotoni che dalla nebulosa. La loro oscillazione copre allora il soggetto debole.
+Per questo un luogo buio è così prezioso. Se il cielo è più scuro di una magnitudine, per i soggetti deboli basta circa il 40 per cento del tempo. Un’ora in montagna può rendere più di una notte intera in periferia.
+Il miglior investimento spesso non è un obiettivo nuovo, ma un’ora d’auto.
+Stacking: caso contro caso
+Il soggetto è uguale in ogni immagine, il rumore ogni volta diverso.
+Nello stacking un programma allinea tutte le immagini sulle stelle e ne fa la media. Il soggetto resta. Gli scarti casuali in su e in giù si annullano. Con 4 scatti il rumore si dimezza, con 16 scende a un quarto, con 100 a un decimo.
+Un effetto utile: satelliti, aerei e colpi di particelle cosmiche stanno sempre su una sola immagine. I metodi moderni riconoscono questi scarti e li escludono. In un’unica posa lunga resterebbero per sempre.
+Per una Via Lattea con paesaggio bastano spesso da 10 a 20 scatti. Per le nebulose conti il tempo totale in ore.
+Quanto deve durare uno scatto?
+Abbastanza perché il cielo sia più forte della fotocamera.
+Ogni lettura aggiunge un piccolo errore. Se uno scatto raccoglie abbastanza luce del cielo, l’errore vi annega. Allora è uguale fare 10 volte 60 o 20 volte 30 secondi. Sotto un cielo chiaro ci arrivi in fretta, sotto uno buio ci vuole di più.
+Un controllo semplice è l’istogramma: la gobba del cielo deve staccarsi bene dal bordo sinistro, circa fino a un quarto della larghezza. Più a destra sprechi solo spazio per le stelle luminose.
+Quando la gobba si stacca dal bordo, non esporre di più. Fai piuttosto più scatti.
+Dark, flat e bias
+Gli scatti di calibrazione tolgono gli errori uguali in ogni immagine.
+Lo stacking aiuta contro il caso, non contro gli errori fissi. I dark sono scatti con il tappo, con lo stesso tempo, ISO e temperatura. Mostrano pixel caldi e macchie di calore. I flat sono immagini di una superficie uniformemente chiara. Mostrano angoli scuri e polvere.
+I bias hanno il tempo più breve possibile e mostrano il livello base dell’elettronica. Il programma sottrae i dark e divide per i flat. Poi il campo è uniforme e puoi schiarire molto di più le zone deboli.
+Fai i flat senza toccare la fotocamera: stesso diaframma, stesso fuoco. Bastano un panno bianco davanti all’obiettivo e il cielo del crepuscolo.
+Spostare e fermarsi
+Piccoli spostamenti tra gli scatti migliorano lo stack.
+Se la fotocamera punta sempre esattamente allo stesso modo, i disegni fissi del sensore si sovrappongono e appaiono come strisce. Se sposti l’inquadratura di qualche pixel ogni pochi scatti, finiscono ogni volta altrove. Si chiama dithering.
+Il vantaggio cala a ogni scatto. Da 1 a 4 il salto è enorme, da 50 a 60 quasi non si vede. A un certo punto è più saggio fotografare un secondo soggetto o continuare la prossima notte buia. Le notti si possono sommare.
+Senza inseguimento il cielo si sposta da solo. Correggi comunque l’inquadratura ogni 10 fino a 15 minuti.
+16 scatti: rumore a un quarto.
+Un cielo buio batte un tempo lungo.
+Scatto singolo: la gobba si stacca dal bordo sinistro.
+Dark contro i pixel caldi, flat contro gli angoli scuri.
+Dallo scatto singolo allo stack
+Fai 16 scatti uguali del cielo stellato. Sovrapponi prima 1, poi 4, poi tutti e 16, e schiarisci ogni risultato allo stesso modo. Metti i tre ritagli uno accanto all’altro. Vedrai il rumore dimezzarsi due volte.
+Sovrapponi 25 scatti. A quale parte scende il rumore?|Un quinto|La metà|Un venticinquesimo|La radice di 25 è 5.
+Perché lo stacking non aiuta contro i pixel caldi se non si sposta nulla?|Sono troppo piccoli|Si accendono una volta sola|Stanno in ogni immagine nello stesso posto|Gli errori fissi restano nella media. Per questo ci sono dark e dithering.
+Quali scatti di calibrazione tolgono angoli scuri e polvere?|Dark|Flat|Bias|I flat mostrano quanto è disuniforme la luce sul sensore.
+Quando uno scatto è abbastanza lungo?|Quando la gobba del cielo si stacca dal bordo sinistro|Quando l’immagine è quasi bianca|Sempre dopo 30 secondi|Allora la luce del cielo copre il rumore di lettura.
+Perché il cielo di città è così cattivo per le nebulose?|Perché lì le nebulose non brillano|Perché il rumore del cielo chiaro copre il soggetto|Perché la fotocamera si scalda|La luminosità si può sottrarre, il suo rumore no.
+Rapporto segnale-rumore|Quanto chiaramente il soggetto si stacca dal caso.
+Dark|Scatto con il tappo, mostra calore e pixel caldi.
+Flat|Scatto di una superficie uniformemente chiara.
+Dithering|Piccoli spostamenti tra gli scatti.
+# sterne
+Le stelle e i loro colori
+Che cosa rivela il colore sulla temperatura, come vivono le stelle e perché la spalla e il piede di Orione sono così diversi.
+Leggi la temperatura di una stella dal suo colore.
+Capisci come vivono e muoiono le stelle.
+Elabori i colori delle stelle in modo credibile.
+Il colore è temperatura
+Le stelle blu sono calde, quelle rosse fredde.
+Un pezzo di ferro caldo brilla prima rosso, poi giallo, poi bianco. Con le stelle è simile. Più calda è la superficie, più corta è l’onda a cui brillano di più. La regola è di Wilhelm Wien: 2,9 milioni diviso la temperatura in kelvin dà la lunghezza d’onda in nanometri.
+Il Sole, con circa 5.800 kelvin, brilla di più a 500 nanometri. Poiché ci sono tutti i colori, dallo spazio appare bianco. Betelgeuse con 3.500 kelvin ha il massimo già nell’infrarosso e appare arancione. Rigel con circa 12.000 kelvin brilla soprattutto nell’ultravioletto e appare bianco-azzurra.
+Orione è la scuola migliore per i colori delle stelle: Betelgeuse arancione sulla spalla, Rigel azzurrina al piede.
+L’alfabeto delle stelle
+O, B, A, F, G, K, M: dalla calda alla fredda.
+Gli esperti dividono le stelle in classi. Le stelle O superano i 30.000 kelvin e sono molto rare. Le stelle A come Vega hanno poco meno di 10.000 kelvin e appaiono bianche. Il nostro Sole è una stella G, Arturo una stella K, Betelgeuse una stella M.
+Le classi si riconoscono dalle righe scure nella luce. Gli atomi negli strati esterni della stella assorbono proprio i loro colori. Vediamo quindi la stessa impronta delle nebulose, solo come vuoto invece che come luce.
+Buoni soggetti per il colore sono le coppie strette: Albireo nel Cigno mostra una stella arancione e una blu fianco a fianco.
+Le stelle vivono della loro massa
+Le stelle grandi brillano enormemente e muoiono giovani.
+Nel nucleo di una stella l’idrogeno si fonde in elio. Il Sole ha combustibile per circa 10 miliardi di anni, e quasi la metà è passata. Una stella con dieci volte la massa consuma la sua riserva molto più in fretta e vive solo qualche decina di milioni di anni.
+Le piccole stelle rosse invece sono parsimoniose. Diventano più vecchie di quanto l’universo sia oggi. Se riporti luminosità e temperatura di tutte le stelle in un diagramma, la maggior parte sta su una fascia obliqua, la sequenza principale. Il diagramma prende il nome da Hertzsprung e Russell.
+Le stelle blu sono quasi sempre giovani. Dove ne vedi molte, gas e nebulose di solito non sono lontani.
+Come finiscono le stelle
+Le piccole finiscono in silenzio come nane bianche, le grandi con un botto.
+Quando il combustibile finisce, una stella si gonfia in una gigante rossa. Le stelle fino a circa otto masse solari perdono poi il loro involucro. Resta una nana bianca, grande circa come la Terra. L’involucro brilla per qualche decina di migliaia di anni come nebulosa planetaria.
+Le stelle più pesanti alla fine collassano ed esplodono come supernove. Resta una stella di neutroni o un buco nero. La materia espulsa passa in nuove stelle e pianeti. Il ferro nel tuo sangue viene da esplosioni di stelle.
+Per entrambe le fini ci sono bei soggetti: la Nebulosa Anello M57 nella Lira e la Nebulosa Velo nel Cigno.
+Ammassi: stelle della stessa età
+Gli ammassi aperti sono giovani e blu, i globulari antichissimi e giallastri.
+Le stelle nascono in gruppi dalla stessa nube. In un ammasso aperto come le Pleiadi sono da qualche centinaio a mille, quasi sempre con meno di un miliardo di anni. Le Pleiadi hanno solo circa 100 milioni di anni, da qui il loro blu freddo.
+Gli ammassi globulari contengono centinaia di migliaia di stelle e hanno più di 10 miliardi di anni. Tutte le grandi stelle blu sono scomparse da tempo. Restano gialle e rosse. M13 in Ercole sale in Austria a 78 gradi ed è un soggetto splendido d’estate.
+Pleiadi già da 85 mm, ammassi globulari da circa 400 mm. Esponi poco i globulari, altrimenti il centro si riempie.
+Salvare i colori delle stelle
+Troppo esposto vuol dire bianco. Troppo stirato anche.
+Le stelle sono molto più luminose di tutto il resto. Bastano pochi secondi per riempire i pixel centrali, e il colore è perso. Si conserva al bordo del dischetto e negli scatti più brevi.
+Regola il bilanciamento del bianco in modo che una stella bianca come Vega sia neutra, oppure usa la luce diurna intorno a 5.500 kelvin. Allora blu e arancione sono nel rapporto giusto. Le impostazioni per luce artificiale rendono tutto blu e distruggono la differenza.
+Fai anche qualche scatto breve con un quarto del tempo e fondilo solo nelle stelle luminose.
+Blu è caldo, rosso è freddo.
+Le stelle grandi muoiono giovani.
+Le stelle blu indicano zone giovani.
+Bilanciamento del bianco su luce diurna.
+La carta dei colori di Orione
+Fotografa Orione da 35 a 85 mm. Poi sfoca di proposito appena un po’ e fai un secondo scatto. Le stelle diventano dischetti dal colore chiaro. Ordina sette stelle per temperatura e verifica il risultato nell’atlante.
+Quale stella è la più calda?|Una arancione|Una gialla|Una blu|Più corta è l’onda della luce più forte, più calda è la stella.
+Dove brilla di più una stella a 2.900 kelvin?|A 1.000 nanometri|A 500 nanometri|A 290 nanometri|2,9 milioni diviso 2.900 fa 1.000 nanometri, quindi infrarosso.
+Quali stelle vivono più a lungo?|Le grandi blu|Le piccole rosse|Tutte uguale|Consumano il combustibile con molta parsimonia.
+Che cosa resta di una stella come il Sole?|Una nana bianca|Un buco nero|Una stella di neutroni|Buchi neri e stelle di neutroni nascono da stelle molto più pesanti.
+Perché gli ammassi globulari sono piuttosto giallastri?|Per via dell’aria|Perché sono molto giovani|Perché le loro stelle blu sono scomparse da tempo|Dopo 10 miliardi di anni vivono solo le stelle più piccole e fredde.
+Kelvin|Temperatura dallo zero assoluto. 0 gradi Celsius sono 273 kelvin.
+Sequenza principale|Fascia del diagramma in cui le stelle passano gran parte della vita.
+Nana bianca|Resto caldo di una stella, grande come la Terra.
+Supernova|Esplosione di una stella.
+# nebel
+Fotografare le nebulose
+Rosso, blu, turchese e nero: perché le nebulose brillano e quale filtro aiuta quando.
+Riconosci i cinque tipi di nebulose.
+Scegli il filtro giusto o lo lasci a casa.
+Sai quali colori sono veri.
+Il nulla tra le stelle
+Tra le stelle ci sono gas rarefatto e un po’ di polvere.
+Lo spazio tra le stelle è quasi vuoto. In media c’è circa un atomo per centimetro cubo. In una nebulosa luminosa sono da centinaia a migliaia. Così rarefatto, sulla Terra, è solo l’interno delle migliori camere a vuoto.
+Una nebulosa brilla solo perché è enorme. Il tuo sguardo attraversa molti anni luce di gas sottile e la luce si somma. Circa il 99 per cento della massa è gas, soprattutto idrogeno ed elio. Solo l’1 per cento è polvere, ma segna molte immagini.
+Da vicino una nebulosa non sarebbe quasi più luminosa. La tua fotocamera la vede meglio di qualsiasi oblò di astronave, perché sa raccogliere.
+Nebulose rosse: brilla l’idrogeno
+Le stelle calde smontano il gas. Quando si ricompone nasce luce rossa.
+Le stelle con più di circa 25.000 fino a 30.000 kelvin emettono un forte ultravioletto. Nell’idrogeno separa l’elettrone dal nucleo; servono 13,6 elettronvolt. Quando il nucleo ritrova un elettrone, questo scende a gradini. Nel salto dal livello 3 al 2 nasce il rosso H-alfa a 656 nanometri.
+In una nebulosa così un atomo resta spesso diviso per centinaia di anni e unito solo per qualche mese. Soggetti noti sono la Nebulosa di Orione, la Laguna e la Nord America. Mostrano tutte luoghi in cui stanno nascendo stelle.
+Orione e Laguna riescono anche con una fotocamera normale. Per la Nord America conviene una modifica astro.
+Nebulose blu: polvere sotto i riflettori
+Le nebulose a riflessione non brillano da sé, diffondono luce di stelle.
+Se l’energia di una stella non basta a smontare il gas, illumina solo la polvere vicina. I granelli diffondono il blu più del rosso, perciò la nebulosa appare blu. L’esempio più noto sono le Pleiadi.
+Qui un filtro a banda stretta non aiuta. La luce è luce stellare diffusa con tutti i colori. Un filtro che lascia passare solo singole righe ne cancellerebbe la maggior parte. Questi soggetti vogliono soprattutto un cielo buio.
+Pleiadi, M78 e Nebulosa Iris: senza filtro, con Luna nuova, lontano dalla città.
+Nebulose oscure: sagome
+Le nebulose oscure non sono buchi, ma polvere davanti a uno sfondo chiaro.
+Dense nubi di polvere inghiottono la luce delle stelle retrostanti. Si vedono solo perché dietro brilla qualcosa. La grande fenditura nella Via Lattea estiva è una di queste nubi, e così la Testa di Cavallo in Orione.
+Dentro fa freddissimo, circa da 10 a 20 kelvin. Proprio lì i grumi si contraggono e diventano nuove stelle. La luce che attraversa appena la polvere si arrossa, perché il blu si perde per primo.
+Le nebulose oscure vivono di contrasto. Non schiarire tutto il cielo: lascialo scuro e lavora sulle nubi stellari chiare accanto.
+Anelli e veli: resti di stelle
+Nebulose planetarie e resti di supernova brillano di rosso e turchese.
+Le nebulose planetarie non hanno nulla a che fare con i pianeti. Sono involucri espulsi, illuminati da un resto di stella caldissimo. All’interno, dove la radiazione è più forte, l’ossigeno brilla turchese a 501 nanometri, all’esterno idrogeno e azoto rossi.
+I resti di supernova come la Nebulosa Velo sembrano fili delicati. Lì un’onda d’urto corre nel gas e lo scalda. La Nebulosa del Granchio nel Toro è il resto di un’esplosione osservata in cielo nell’anno 1054.
+Entrambi i tipi sono fatti quasi solo di righe. Con un filtro dual band per H-alfa e O III riescono perfino dalla città.
+Quale filtro quando?
+I filtri non schiariscono nulla. Scuriscono il resto.
+Un filtro a banda stretta largo 7 nanometri lascia passare quasi del tutto una riga della nebulosa e blocca ben oltre il 90 per cento della luce di città. Il contrasto sale enormemente. In cambio si indeboliscono anche le stelle e servono scatti più lunghi.
+Per galassie, ammassi e nebulose blu questi filtri non vanno bene, perché la loro luce è distribuita su tutti i colori. Le immagini nella cosiddetta tavolozza Hubble assegnano zolfo, idrogeno e ossigeno a rosso, verde e blu. È una rappresentazione, non ciò che si vedrebbe.
+Regola semplice: rosso o turchese, filtro. Blu, bianco o scuro, cielo buio.
+Il rosso brilla da sé, il blu è illuminato.
+Il nero è polvere davanti.
+Filtri solo per nebulose di gas.
+Un cielo buio aiuta sempre.
+Tre nebulose, un’immagine
+D’inverno in Orione stanno tutti i tipi uno accanto all’altro: la rossa Nebulosa di Orione, l’Uomo che corre blu appena sopra e polvere scura tutt’intorno. Fotografa la zona da 135 a 200 mm con molto tempo totale. Poi scrivi sulla tua immagine che cosa brilla da sé, che cosa è illuminato e che cosa nasconde.
+Perché le nebulose a emissione brillano di rosso?|Perché la polvere calda arde come carbone|Per i salti degli elettroni nell’idrogeno|Perché l’aria disperde il blu|Il salto dal livello 3 al 2 dà 656 nanometri.
+Quale filtro va bene per le Pleiadi?|Nessuno, ma un cielo buio|Un filtro stretto per H-alfa|Un filtro dual band per la città|La loro nebulosa è luce stellare diffusa con tutti i colori.
+Che cos’è la Nebulosa Testa di Cavallo?|Una zona vuota senza gas né stelle|Una stella gigante vecchissima e spenta|Una nube di polvere davanti a gas luminoso|Nasconde la nebulosa rossa dietro di sé.
+Che cosa fa un filtro a banda stretta alla nebulosa?|Amplifica la luce della nebulosa|Rende il cielo più scuro|Colora di rosso la nebulosa dopo lo scatto|La nebulosa resta quasi uguale, la luce estranea sparisce.
+Che cosa vedi nella Nebulosa del Granchio?|Il resto di un’esplosione stellare|Una galassia che nasce|Una cometa|La supernova fu osservata nell’anno 1054.
+Nebulosa a emissione|Gas che brilla da sé, di solito rosso.
+Nebulosa a riflessione|Polvere che diffonde luce di stelle, di solito blu.
+Ionizzare|Strappare un elettrone a un atomo.
+Banda stretta|Filtro che lascia passare solo pochi nanometri.
+# milchstrasse-und-galaxien
+Via Lattea e galassie
+Dove abitiamo, perché il centro è nascosto e quanto indietro nel tempo vede la tua fotocamera.
+Sai quale parte della galassia stai fotografando.
+Trovi il soggetto giusto per ogni stagione.
+Capisci distanza, spostamento verso il rosso e materia oscura.
+Il nostro indirizzo
+Siamo in un disco piatto, da 26.000 a 27.000 anni luce dal centro.
+La Via Lattea ha un disco di oltre 100.000 anni luce di diametro, ma spesso solo circa 1.000 anni luce. Al centro c’è un rigonfiamento con una barra di stelle vecchie. Tutt’intorno c’è un alone sferico con gli ammassi globulari.
+Poiché siamo dentro il disco, lo vediamo di profilo: come una fascia che gira intorno a tutto il cielo. Se guardiamo fuori dal disco, il cielo ha meno stelle. Lì la vista su altre galassie è libera.
+Le galassie si fotografano dove non c’è la Via Lattea. La primavera è il periodo migliore.
+Lato estivo e lato invernale
+D’estate guardi verso l’interno, d’inverno verso l’esterno.
+Nelle notti estive guardiamo verso il Sagittario, verso il centro. Lì ci sono più stelle una dietro l’altra e la fascia è larga e luminosa. D’inverno guardiamo verso il bordo della galassia. La fascia è più delicata, ma ci sono stelle e nebulose luminose vicine a noi, per esempio in Orione.
+Il lato invernale non è un cattivo ripiego. Nebulosa Rosetta, Orione e Pleiadi sono vicine tra loro e stanno alte. In autunno la fascia tra Cigno e Cassiopea è ripida sopra di te, lontana dalla foschia dell’orizzonte.
+Centro: da maggio ad agosto. Cigno: da luglio a ottobre. Lato invernale: da novembre a febbraio.
+Polvere davanti al centro
+Il vero centro non l’ha ancora visto nessuno in luce visibile.
+Tra noi e il centro c’è così tanta polvere che la luce visibile viene indebolita da 25 a 30 magnitudini. Su dieci miliardi di fotoni ne arriva al massimo uno. La fenditura scura nella fascia è fatta di queste nubi, molte lontane solo da qualche centinaio a qualche migliaio di anni luce.
+Le nubi stellari chiare nelle tue foto stanno quindi davanti al centro o spuntano da buchi nella polvere. Luce infrarossa e onde radio passano. Così nel centro si è trovato un buco nero di circa quattro milioni di masse solari.
+Sotto la foto scrivi pure “verso il centro”. È esatto e suona bene lo stesso.
+I bracci a spirale sono ingorghi
+I bracci non sono strutture solide, ma onde di gas più denso.
+Stelle e gas girano intorno al centro; il Sole impiega circa 220 milioni di anni per un giro. Secondo la teoria corrente, i bracci si muovono in modo diverso dalle stelle. Come in un ingorgo, le stelle entrano ed escono, ma l’ingorgo resta.
+Nel braccio il gas viene compresso e nascono nuove stelle. Per questo nebulose rosse e stelle blu si allineano lì come perle. Nella nostra galassia e in Andromeda riconosci i bracci proprio da queste perle.
+Con un 135 e molto tempo totale mostri i bracci blu di Andromeda e due piccole compagne.
+Altre galassie
+Andromeda è la cosa più lontana che la maggior parte delle persone vede a occhio nudo.
+La galassia di Andromeda M31 dista circa 2,5 milioni di anni luce e in cielo è lunga più di 3 gradi, cioè sei Lune piene affiancate. È facile non accorgersene, perché si nota solo il nucleo luminoso. Il resto è molto debole e appare solo con il tempo di posa.
+Se si misura quanto velocemente ruotano le galassie, qualcosa non torna: le stelle esterne corrono troppo per la massa visibile. La maggior parte deve essere invisibile. La si chiama materia oscura. Di che cosa sia fatta, finora nessuno lo sa.
+M31 sta bene tra 200 e 300 mm. Esponi separatamente nucleo e zone esterne e poi uniscile.
+Spostamento verso il rosso e sguardo indietro
+Più lontana è una galassia, più la sua luce viene stirata.
+Edwin Hubble lo mostrò nel 1929: quasi tutte le galassie si allontanano, e più sono lontane, più vanno veloci. È lo spazio stesso che si espande e stira le onde di luce. La luce blu diventa più rossa. Ogni 3,26 milioni di anni luce di distanza si aggiungono circa 70 chilometri al secondo.
+Andromeda è un’eccezione. È così vicina che vince la gravità, e ci viene incontro. Le galassie lontane più luminose, di magnitudine da 12 a 14, le raggiungi con un piccolo telescopio. La loro luce è spesso in viaggio da 50 milioni di anni o più, da un’epoca poco dopo i dinosauri.
+In primavera esplora la Vergine: lì c’è il grande ammasso di galassie più vicino, decine di soggetti in un solo campo.
+Estate: verso il centro. Inverno: verso il bordo.
+Primavera: fuori, verso le galassie.
+La fenditura scura è polvere.
+Lontano vuol dire tanto tempo fa.
+La tua mappa della galassia
+Nel corso di un anno fotografa tre volte con lo stesso grandangolo: d’estate verso il Sagittario, in autunno verso il Cigno, d’inverno verso Orione. Metti le immagini una accanto all’altra. Hai misurato la tua galassia dall’interno verso l’esterno.
+In quale direzione della Via Lattea guardi nelle notti d’estate?|Verso il centro|Verso il bordo esterno|Fuori dal disco|Il centro è verso il Sagittario e d’estate è in cielo di notte.
+Che cos’è la fenditura scura nella fascia luminosa?|Una zona senza stelle|Polvere che inghiotte la luce dietro|Un difetto d’immagine|Lì ci sono altrettante stelle, ma davanti c’è polvere.
+Quando è il periodo migliore per le galassie lontane?|D’estate|D’inverno|In primavera|Allora la sera guardiamo fuori dal disco polveroso.
+Quanto è vecchia la luce della galassia di Andromeda nella tua foto?|Circa 2.500 anni|Circa 2,5 milioni di anni|Circa 2,5 miliardi di anni|Dista circa 2,5 milioni di anni luce.
+Da che cosa si capì che deve esistere la materia oscura?|Le stelle esterne girano troppo in fretta|Il cielo notturno è buio|Le galassie hanno macchie nere|La massa visibile non basta a tenerle in orbita.
+Anno luce|Distanza percorsa dalla luce in un anno, circa 9,5 bilioni di chilometri.
+Braccio a spirale|Zona più densa con molte stelle giovani.
+Spostamento verso il rosso|Stiramento delle onde di luce, soprattutto per l’espansione dello spazio.
+Materia oscura|Massa invisibile, rivelata solo dalla sua gravità.

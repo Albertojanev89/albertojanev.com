@@ -1,0 +1,268 @@
+# de | en | sk | it | es | hr | ru   (kurze Texte: Oberfläche, Zeichnungen, Versuche)
+Alle Lernkurse|All courses|Všetky kurzy|Tutti i corsi|Todos los cursos|Svi tečajevi|Все курсы
+Kurs {a} von 10, rund {b} Minuten|Course {a} of 10, about {b} minutes|Kurz {a} z 10, asi {b} minút|Corso {a} di 10, circa {b} minuti|Curso {a} de 10, unos {b} minutos|Tečaj {a} od 10, oko {b} minuta|Курс {a} из 10, около {b} минут
+Kurs {a} von 10|Course {a} of 10|Kurz {a} z 10|Corso {a} di 10|Curso {a} de 10|Tečaj {a} od 10|Курс {a} из 10
+rund {b} Minuten|about {b} minutes|asi {b} minút|circa {b} minuti|unos {b} minutos|oko {b} minuta|около {b} минут
+Kurs herunterladen ({a})|Download course ({a})|Stiahnuť kurz ({a})|Scarica il corso ({a})|Descargar el curso ({a})|Preuzmi tečaj ({a})|Скачать курс ({a})
+Zum Quiz|Go to the quiz|Na kvíz|Vai al quiz|Ir al test|Na kviz|К тесту
+Lektionen|Lessons|Lekcie|Lezioni|Lecciones|Lekcije|Уроки
+Für dein Foto|For your photo|Pre tvoju fotku|Per la tua foto|Para tu foto|Za tvoju fotografiju|Для твоего фото
+Zum Merken|Remember this|Zapamätaj si|Da ricordare|Para recordar|Zapamti|Запомни
+Übung: {a}|Exercise: {a}|Cvičenie: {a}|Esercizio: {a}|Ejercicio: {a}|Vježba: {a}|Задание: {a}
+Quiz|Quiz|Kvíz|Quiz|Test|Kviz|Тест
+Fünf Fragen. Tippe auf eine Antwort.|Five questions. Tap an answer.|Päť otázok. Ťukni na odpoveď.|Cinque domande. Tocca una risposta.|Cinco preguntas. Toca una respuesta.|Pet pitanja. Dodirni odgovor.|Пять вопросов. Нажми на ответ.
+Wörter aus diesem Kurs|Words from this course|Slová z tohto kurzu|Parole di questo corso|Palabras de este curso|Riječi iz ovog tečaja|Слова из этого курса
+Weiter|Next|Ďalej|Avanti|Siguiente|Dalje|Дальше
+Voriger Kurs|Previous course|Predchádzajúci kurz|Corso precedente|Curso anterior|Prethodni tečaj|Предыдущий курс
+Nächster Kurs|Next course|Ďalší kurz|Corso successivo|Curso siguiente|Sljedeći tečaj|Следующий курс
+Zurück|Back|Späť|Indietro|Volver|Natrag|Назад
+Geschafft. Jetzt raus damit|Done. Now get outside|Hotovo. A teraz von|Fatto. Ora esci a fotografare|Hecho. Ahora sal a practicar|Gotovo. Sada van|Готово. Теперь на улицу
+Deine nächste Nacht planen|Plan your next night|Naplánuj si ďalšiu noc|Pianifica la tua prossima notte|Planifica tu próxima noche|Isplaniraj sljedeću noć|Спланируй следующую ночь
+Dieser Versuch braucht JavaScript.|This experiment needs JavaScript.|Tento pokus potrebuje JavaScript.|Questo esperimento richiede JavaScript.|Este experimento necesita JavaScript.|Ovaj pokus treba JavaScript.|Для этого опыта нужен JavaScript.
+Fachliche Grundlage und zum Weiterlesen: {a}. Texte, Zeichnungen und Versuche: Alberto Janev. Zahlen sind gerundet.|Based on, and for further reading: {a}. Texts, drawings and experiments: Alberto Janev. Numbers are rounded.|Odborný základ a ďalšie čítanie: {a}. Texty, kresby a pokusy: Alberto Janev. Čísla sú zaokrúhlené.|Basi scientifiche e letture consigliate: {a}. Testi, disegni ed esperimenti: Alberto Janev. I numeri sono arrotondati.|Base científica y para seguir leyendo: {a}. Textos, dibujos y experimentos: Alberto Janev. Las cifras están redondeadas.|Stručna osnova i za daljnje čitanje: {a}. Tekstovi, crteži i pokusi: Alberto Janev. Brojevi su zaokruženi.|Научная основа и что почитать: {a}. Тексты, рисунки и опыты: Alberto Janev. Числа округлены.
+Astrofotografie verstehen|Understanding astrophotography|Pochopiť astrofotografiu|Capire l’astrofotografia|Entender la astrofotografía|Razumjeti astrofotografiju|Понять астрофотографию
+Zehn Kurse über Astronomie und Quantenphysik, geschrieben für deine Kamera. Kurze Lektionen, Versuche zum Ausprobieren, Übungen für draußen und ein Quiz.|Ten courses on astronomy and quantum physics, written for your camera. Short lessons, experiments to try, exercises for outdoors and a quiz.|Desať kurzov o astronómii a kvantovej fyzike napísaných pre tvoj fotoaparát. Krátke lekcie, pokusy na vyskúšanie, cvičenia vonku a kvíz.|Dieci corsi di astronomia e fisica quantistica scritti per la tua fotocamera. Lezioni brevi, esperimenti da provare, esercizi all’aperto e un quiz.|Diez cursos de astronomía y física cuántica escritos para tu cámara. Lecciones cortas, experimentos para probar, ejercicios al aire libre y un test.|Deset tečajeva o astronomiji i kvantnoj fizici napisanih za tvoj fotoaparat. Kratke lekcije, pokusi za isprobavanje, vježbe vani i kviz.|Десять курсов по астрономии и квантовой физике, написанных для твоей камеры. Короткие уроки, опыты, задания на улице и тест.
+Mit Kurs 1 beginnen|Start with course 1|Začať kurzom 1|Inizia dal corso 1|Empezar por el curso 1|Počni s tečajem 1|Начать с курса 1
+Alle 10 Kurse herunterladen ({a})|Download all 10 courses ({a})|Stiahnuť všetkých 10 kurzov ({a})|Scarica tutti i 10 corsi ({a})|Descargar los 10 cursos ({a})|Preuzmi svih 10 tečajeva ({a})|Скачать все 10 курсов ({a})
+Den Himmel lesen|Reading the sky|Čítať oblohu|Leggere il cielo|Leer el cielo|Čitati nebo|Читать небо
+Licht, Bewegung, Optik und Luft.|Light, motion, optics and air.|Svetlo, pohyb, optika a vzduch.|Luce, movimento, ottica e aria.|Luz, movimiento, óptica y aire.|Svjetlo, kretanje, optika i zrak.|Свет, движение, оптика и воздух.
+In die Tiefe|Going deeper|Do hĺbky|In profondità|A fondo|U dubinu|Вглубь
+Quanten, Sensor und Rauschen.|Quanta, sensor and noise.|Kvantá, snímač a šum.|Quanti, sensore e rumore.|Cuantos, sensor y ruido.|Kvanti, senzor i šum.|Кванты, матрица и шум.
+Die Motive verstehen|Understanding your subjects|Pochopiť motívy|Capire i soggetti|Entender los motivos|Razumjeti motive|Понять объекты
+Sterne, Nebel und Galaxien.|Stars, nebulae and galaxies.|Hviezdy, hmloviny a galaxie.|Stelle, nebulose e galassie.|Estrellas, nebulosas y galaxias.|Zvijezde, maglice i galaksije.|Звёзды, туманности и галактики.
+{a} als PDF herunterladen|Download {a} as a PDF|Stiahnuť {a} ako PDF|Scarica {a} in PDF|Descargar {a} en PDF|Preuzmi {a} kao PDF|Скачать «{a}» в PDF
+Die Kurse bauen aufeinander auf, du kannst aber überall einsteigen. Du brauchst keine Mathematik über Grundrechnen hinaus. Fachliche Grundlage: {a}. Alle Texte und Zeichnungen sind eigene Arbeit.|The courses build on each other, but you can start anywhere. You need no maths beyond basic arithmetic. Based on: {a}. All texts and drawings are original work.|Kurzy na seba nadväzujú, začať však môžeš kdekoľvek. Stačia základné počty. Odborný základ: {a}. Všetky texty a kresby sú vlastná práca.|I corsi si basano l’uno sull’altro, ma puoi iniziare ovunque. Basta l’aritmetica di base. Basi scientifiche: {a}. Tutti i testi e i disegni sono originali.|Los cursos se apoyan unos en otros, pero puedes empezar por cualquiera. Basta con la aritmética básica. Base científica: {a}. Todos los textos y dibujos son propios.|Tečajevi se nadovezuju, ali možeš početi bilo gdje. Dovoljno je osnovno računanje. Stručna osnova: {a}. Svi tekstovi i crteži vlastiti su rad.|Курсы связаны между собой, но начать можно с любого. Хватит простой арифметики. Научная основа: {a}. Все тексты и рисунки авторские.
+Astrofotografie lernen: 10 Kurse über Himmel, Licht und Quanten|Learn astrophotography: 10 courses on sky, light and quanta|Nauč sa astrofotografiu: 10 kurzov o oblohe, svetle a kvantách|Impara l’astrofotografia: 10 corsi su cielo, luce e quanti|Aprende astrofotografía: 10 cursos sobre cielo, luz y cuantos|Nauči astrofotografiju: 10 tečajeva o nebu, svjetlu i kvantima|Астрофотография: 10 курсов о небе, свете и квантах
+Zehn kostenlose Lernkurse für Astrofotografen: Licht, Optik, Sensor, Rauschen, Sterne, Nebel und Galaxien. Mit Versuchen, Quiz und PDF zum Herunterladen.|Ten free courses for astrophotographers: light, optics, sensor, noise, stars, nebulae and galaxies. With experiments, quizzes and PDF downloads.|Desať bezplatných kurzov pre astrofotografov: svetlo, optika, snímač, šum, hviezdy, hmloviny a galaxie. S pokusmi, kvízom a PDF na stiahnutie.|Dieci corsi gratuiti per astrofotografi: luce, ottica, sensore, rumore, stelle, nebulose e galassie. Con esperimenti, quiz e PDF da scaricare.|Diez cursos gratuitos para astrofotógrafos: luz, óptica, sensor, ruido, estrellas, nebulosas y galaxias. Con experimentos, test y PDF para descargar.|Deset besplatnih tečajeva za astrofotografe: svjetlo, optika, senzor, šum, zvijezde, maglice i galaksije. S pokusima, kvizom i PDF-om za preuzimanje.|Десять бесплатных курсов для астрофотографов: свет, оптика, матрица, шум, звёзды, туманности и галактики. С опытами, тестами и PDF.
+{a}: Lernkurs {b} für Astrofotografen|{a}: course {b} for astrophotographers|{a}: kurz {b} pre astrofotografov|{a}: corso {b} per astrofotografi|{a}: curso {b} para astrofotógrafos|{a}: tečaj {b} za astrofotografe|{a}: курс {b} для астрофотографов
+Mit Versuch, Übung, Quiz und PDF.|With an experiment, exercise, quiz and PDF.|S pokusom, cvičením, kvízom a PDF.|Con esperimento, esercizio, quiz e PDF.|Con experimento, ejercicio, test y PDF.|S pokusom, vježbom, kvizom i PDF-om.|С опытом, заданием, тестом и PDF.
+Dreh an der Wellenlänge|Turn the wavelength|Otáčaj vlnovou dĺžkou|Gira la lunghezza d’onda|Cambia la longitud de onda|Okreni valnu duljinu|Покрути длину волны
+Vom Ultraviolett bis ins Infrarot: Farbe, Energie und was dein Sensor davon merkt.|From ultraviolet to infrared: colour, energy and what your sensor notices.|Od ultrafialového po infračervené: farba, energia a čo z toho zachytí snímač.|Dall’ultravioletto all’infrarosso: colore, energia e cosa vede il tuo sensore.|Del ultravioleta al infrarrojo: color, energía y lo que nota tu sensor.|Od ultraljubičastog do infracrvenog: boja, energija i što senzor primijeti.|От ультрафиолета до инфракрасного: цвет, энергия и что замечает матрица.
+Punkt oder Strich?|Dot or streak?|Bod alebo čiarka?|Punto o striscia?|¿Punto o raya?|Točka ili crta?|Точка или штрих?
+Stell Brennweite, Zeit und Ziel ein und sieh, wie weit der Stern über die Pixel wandert.|Set focal length, time and target and see how far the star moves across the pixels.|Nastav ohnisko, čas a cieľ a sleduj, ako ďaleko hviezda prejde po pixeloch.|Imposta focale, tempo e soggetto e guarda quanto si sposta la stella sui pixel.|Ajusta focal, tiempo y objetivo y mira cuánto se mueve la estrella por los píxeles.|Namjesti žarišnu duljinu, vrijeme i cilj i gledaj koliko se zvijezda pomakne po pikselima.|Задай фокусное, выдержку и объект и смотри, как далеко звезда уйдёт по пикселям.
+Was begrenzt deine Schärfe?|What limits your sharpness?|Čo obmedzuje tvoju ostrosť?|Cosa limita la nitidezza?|¿Qué limita tu nitidez?|Što ograničava tvoju oštrinu?|Что ограничивает резкость?
+Beugung, Luft oder Pixel: Der größte Kreis gewinnt.|Diffraction, air or pixels: the largest circle wins.|Ohyb, vzduch alebo pixely: vyhráva najväčší kruh.|Diffrazione, aria o pixel: vince il cerchio più grande.|Difracción, aire o píxeles: gana el círculo más grande.|Ogib, zrak ili pikseli: pobjeđuje najveći krug.|Дифракция, воздух или пиксели: побеждает самый большой круг.
+Lass das Ziel sinken|Let the target sink|Nechaj cieľ klesať|Fai scendere il soggetto|Deja que baje el objetivo|Spusti cilj prema obzoru|Опусти объект к горизонту
+Beobachte, welche Farbe in der Luft zuerst verloren geht.|Watch which colour the air takes first.|Sleduj, ktorá farba sa vo vzduchu stratí prvá.|Osserva quale colore si perde per primo nell’aria.|Observa qué color se pierde primero en el aire.|Promatraj koja se boja u zraku prva izgubi.|Смотри, какой цвет воздух забирает первым.
+Photon für Photon|Photon by photon|Fotón po fotóne|Fotone dopo fotone|Fotón a fotón|Foton po foton|Фотон за фотоном
+Schick Licht durch zwei Spalte und schau zu, wie aus Zufall ein Muster wird.|Send light through two slits and watch chance turn into a pattern.|Pošli svetlo cez dve štrbiny a sleduj, ako z náhody vznikne vzor.|Manda la luce attraverso due fenditure e guarda il caso diventare un disegno.|Envía luz por dos rendijas y mira cómo el azar forma un patrón.|Pošalji svjetlo kroz dva proreza i gledaj kako slučaj postaje uzorak.|Пропусти свет через две щели и смотри, как случайность станет узором.
+Füll die Pixel|Fill the pixels|Naplň pixely|Riempi i pixel|Llena los píxeles|Napuni piksele|Наполни пиксели
+Finde die Grenze, ab der ein Stern seine Farbe verliert.|Find the point where a star loses its colour.|Nájdi hranicu, pri ktorej hviezda stratí farbu.|Trova il limite oltre il quale una stella perde il colore.|Encuentra el límite en que una estrella pierde su color.|Nađi granicu na kojoj zvijezda gubi boju.|Найди предел, где звезда теряет цвет.
+Stapel dein eigenes Bild|Stack your own image|Zlož si vlastnú snímku|Fai lo stacking della tua immagine|Apila tu propia imagen|Složi vlastitu sliku|Сложи свой снимок
+Erhöhe die Anzahl der Bilder und hol den Nebel aus dem Rauschen.|Add more frames and pull the nebula out of the noise.|Pridávaj snímky a vytiahni hmlovinu zo šumu.|Aumenta il numero di scatti ed estrai la nebulosa dal rumore.|Aumenta el número de tomas y saca la nebulosa del ruido.|Povećaj broj snimaka i izvuci maglicu iz šuma.|Добавляй кадры и вытащи туманность из шума.
+Heiz einen Stern auf|Heat up a star|Zohrej hviezdu|Scalda una stella|Calienta una estrella|Zagrij zvijezdu|Нагрей звезду
+Temperatur, Farbe und Klasse hängen direkt zusammen.|Temperature, colour and class go hand in hand.|Teplota, farba a trieda spolu priamo súvisia.|Temperatura, colore e classe sono legati direttamente.|Temperatura, color y clase van directamente unidos.|Temperatura, boja i klasa izravno su povezane.|Температура, цвет и класс напрямую связаны.
+Welcher Filter hilft?|Which filter helps?|Ktorý filter pomôže?|Quale filtro aiuta?|¿Qué filtro ayuda?|Koji filtar pomaže?|Какой фильтр поможет?
+Zwei Nebel, drei Filter und Stadtlicht davor.|Two nebulae, three filters and city light in front.|Dve hmloviny, tri filtre a svetlo mesta pred nimi.|Due nebulose, tre filtri e luce cittadina davanti.|Dos nebulosas, tres filtros y luz urbana delante.|Dvije maglice, tri filtra i gradsko svjetlo ispred.|Две туманности, три фильтра и городской свет перед ними.
+Reise in die Vergangenheit|Journey into the past|Cesta do minulosti|Viaggio nel passato|Viaje al pasado|Putovanje u prošlost|Путешествие в прошлое
+Wie lange war das Licht unterwegs, das du heute fotografierst?|How long did the light you photograph today travel?|Ako dlho cestovalo svetlo, ktoré dnes fotíš?|Da quanto viaggia la luce che fotografi oggi?|¿Cuánto tiempo viajó la luz que fotografías hoy?|Koliko je dugo putovalo svjetlo koje danas snimaš?|Сколько летел свет, который ты снимаешь сегодня?
+Inhalt|Contents|Obsah|Indice|Contenido|Sadržaj|Содержание
+Lösungen|Answers|Riešenia|Soluzioni|Soluciones|Rješenja|Ответы
+Seite|Page|Strana|Pagina|Página|Stranica|Страница
+Zehn Kurse über Astronomie und Quantenphysik, geschrieben für deine Kamera.|Ten courses on astronomy and quantum physics, written for your camera.|Desať kurzov o astronómii a kvantovej fyzike napísaných pre tvoj fotoaparát.|Dieci corsi di astronomia e fisica quantistica scritti per la tua fotocamera.|Diez cursos de astronomía y física cuántica escritos para tu cámara.|Deset tečajeva o astronomiji i kvantnoj fizici napisanih za tvoj fotoaparat.|Десять курсов по астрономии и квантовой физике, написанных для твоей камеры.
+Die Kurse bauen aufeinander auf, du kannst aber überall einsteigen. © 2026 Alberto Janev. Für den eigenen Gebrauch, Weitergabe nur unverändert und kostenlos.|The courses build on each other, but you can start anywhere. © 2026 Alberto Janev. For personal use; share only unchanged and free of charge.|Kurzy na seba nadväzujú, začať však môžeš kdekoľvek. © 2026 Alberto Janev. Na osobné použitie, šíriť len nezmenené a zadarmo.|I corsi si basano l’uno sull’altro, ma puoi iniziare ovunque. © 2026 Alberto Janev. Per uso personale, condivisione solo gratuita e senza modifiche.|Los cursos se apoyan unos en otros, pero puedes empezar por cualquiera. © 2026 Alberto Janev. Para uso personal; compártelos solo sin cambios y gratis.|Tečajevi se nadovezuju, ali možeš početi bilo gdje. © 2026 Alberto Janev. Za osobnu upotrebu, dijeliti samo nepromijenjeno i besplatno.|Курсы связаны между собой, но начать можно с любого. © 2026 Alberto Janev. Для личного пользования; делиться только без изменений и бесплатно.
+Kapitel {a}|chapter {a}|kapitola {a}|capitolo {a}|capítulo {a}|poglavlje {a}|глава {a}
+Kapitel|chapter|kapitola|capitolo|capítulo|poglavlje|глава
+Abschnitte|sections|časti|sezioni|secciones|odjeljci|разделы
+Abschnitt|section|časť|sezione|sección|odjeljak|раздел
+Anhang|appendix|príloha|appendice|apéndice|dodatak|приложение
+Kasten|box|rámček|riquadro|recuadro|okvir|врезка
+gesamtes Buch|whole book|celá kniha|tutto il libro|libro completo|cijela knjiga|вся книга
+Kapitel zu Sternatmosphären und Entwicklung|chapters on stellar atmospheres and evolution|kapitoly o atmosférach a vývoji hviezd|capitoli su atmosfere ed evoluzione stellare|capítulos sobre atmósferas y evolución estelar|poglavlja o atmosferama i razvoju zvijezda|главы об атмосферах и эволюции звёзд
+und|and|a|e|y|i|и
+Sichtbares Licht von 380 bis 720 Nanometern mit wichtigen Linien|Visible light from 380 to 720 nanometres with important lines|Viditeľné svetlo od 380 do 720 nanometrov s dôležitými čiarami|Luce visibile da 380 a 720 nanometri con righe importanti|Luz visible de 380 a 720 nanómetros con líneas importantes|Vidljivo svjetlo od 380 do 720 nanometara s važnim linijama|Видимый свет от 380 до 720 нанометров с важными линиями
+Straßenlicht 589|Street light 589|Pouličné svetlo 589|Lampioni 589|Farolas 589|Ulična rasvjeta 589|Фонари 589
+Wellenlänge in Nanometern|Wavelength in nanometres|Vlnová dĺžka v nanometroch|Lunghezza d’onda in nanometri|Longitud de onda en nanómetros|Valna duljina u nanometrima|Длина волны, нанометры
+3,1 Elektronenvolt|3.1 electronvolts|3,1 elektrónvoltu|3,1 elettronvolt|3,1 electronvoltios|3,1 elektronvolt|3,1 электронвольта
+1,8 Elektronenvolt|1.8 electronvolts|1,8 elektrónvoltu|1,8 elettronvolt|1,8 electronvoltios|1,8 elektronvolt|1,8 электронвольта
+Energie|Energy|Energia|Energia|Energía|Energija|Энергия
+Sichtbares Licht und die Farben, die in der Nacht wichtig sind.|Visible light and the colours that matter at night.|Viditeľné svetlo a farby, ktoré sú v noci dôležité.|La luce visibile e i colori che contano di notte.|La luz visible y los colores que importan de noche.|Vidljivo svjetlo i boje koje su noću važne.|Видимый свет и цвета, важные ночью.
+Höchste Stellung bekannter Ziele über Schärding|Highest position of well-known targets above Schärding|Najvyššia poloha známych cieľov nad Schärdingom|Altezza massima di soggetti noti sopra Schärding|Altura máxima de objetivos conocidos sobre Schärding|Najviši položaj poznatih ciljeva iznad Schärdinga|Наибольшая высота известных объектов над Шердингом
+Süden|South|Juh|Sud|Sur|Jug|Юг
+Norden|North|Sever|Nord|Norte|Sjever|Север
+Zentrum 12,5°|Centre 12.5°|Stred 12,5°|Centro 12,5°|Centro 12,5°|Središte 12,5°|Центр 12,5°
+Orionnebel 36°|Orion Nebula 36°|Hmlovina Orión 36°|Neb. di Orione 36°|Neb. de Orión 36°|Orionova maglica 36°|Туманность Ориона 36°
+Andromeda 83°|Andromeda 83°|Andromeda 83°|Andromeda 83°|Andrómeda 83°|Andromeda 83°|Андромеда 83°
+Polarstern|North Star|Polárka|Stella Polare|Polar|Sjevernjača|Полярная
+So hoch kommen drei Ziele über Schärding.|How high three targets climb above Schärding.|Tak vysoko vystúpia tri ciele nad Schärdingom.|Ecco quanto salgono tre soggetti sopra Schärding.|Hasta aquí suben tres objetivos sobre Schärding.|Ovoliko se visoko popnu tri cilja iznad Schärdinga.|Так высоко поднимаются три объекта над Шердингом.
+Beugung und Luftunruhe im Vergleich|Diffraction and seeing compared|Porovnanie ohybu a nepokoja vzduchu|Diffrazione e turbolenza a confronto|Comparación de difracción y turbulencia|Usporedba ogiba i nemira zraka|Сравнение дифракции и турбулентности
+Luft: 2 bis 4 Bogensekunden|Air: 2 to 4 arcseconds|Vzduch: 2 až 4 sekundy|Aria: da 2 a 4 secondi|Aire: 2 a 4 segundos|Zrak: 2 do 4 sekunde|Воздух: 2–4 секунды
+Grenze durch Beugung|Diffraction limit|Hranica ohybu|Limite di diffrazione|Límite por difracción|Granica ogiba|Предел дифракции
+Öffnung in Millimetern|Aperture in millimetres|Otvor v milimetroch|Apertura in millimetri|Apertura en milímetros|Otvor u milimetrima|Отверстие, миллиметры
+kleinstes Detail in Bogensekunden|smallest detail in arcseconds|najmenší detail v oblúkových sekundách|dettaglio minimo in secondi d’arco|detalle mínimo en segundos de arco|najmanji detalj u lučnim sekundama|мельчайшая деталь, угловые секунды
+Ab etwa 70 Millimetern Öffnung begrenzt meist die Luft, nicht das Objektiv.|From about 70 millimetres of aperture, the air is usually the limit, not the lens.|Od otvoru asi 70 milimetrov obmedzuje zväčša vzduch, nie objektív.|Da circa 70 millimetri di apertura il limite è di solito l’aria, non l’obiettivo.|A partir de unos 70 milímetros de apertura suele limitar el aire, no el objetivo.|Od otvora oko 70 milimetara obično ograničava zrak, a ne objektiv.|При отверстии больше 70 миллиметров обычно ограничивает воздух, а не объектив.
+Weg des Lichts durch die Luft bei verschiedenen Höhen|Path of light through the air at different altitudes|Dráha svetla vzduchom pri rôznych výškach|Percorso della luce nell’aria a diverse altezze|Camino de la luz por el aire a distintas alturas|Put svjetla kroz zrak na različitim visinama|Путь света через воздух на разной высоте
+dichte Luft|dense air|hustý vzduch|aria densa|aire denso|gusti zrak|плотный воздух
+1-fach|1 ×|1 ×|1 ×|1 ×|1 ×|1 ×
+2-fach|2 ×|2 ×|2 ×|2 ×|2 ×|2 ×
+90° hoch|90° up|výška 90°|a 90°|a 90°|na 90°|высота 90°
+30° hoch|30° up|výška 30°|a 30°|a 30°|na 30°|высота 30°
+12° hoch: 4,6-fach|12° up: 4.6 ×|výška 12°: 4,6 ×|a 12°: 4,6 ×|a 12°: 4,6 ×|na 12°: 4,6 ×|высота 12°: 4,6 ×
+Je flacher der Blick, desto länger der Weg durch die Luft|The lower you look, the longer the path through the air|Čím nižší pohľad, tým dlhšia cesta vzduchom|Più basso è lo sguardo, più lungo è il percorso|Cuanto más bajo miras, más largo es el camino|Što je pogled niži, put kroz zrak je dulji|Чем ниже взгляд, тем длиннее путь в воздухе
+Das Zentrum der Milchstraße schaut in Österreich durch mehr als vier Luftschichten.|In Austria, light from the Milky Way’s centre passes through more than four air masses.|V Rakúsku prechádza svetlo zo stredu Mliečnej cesty viac než štyrmi vrstvami vzduchu.|In Austria la luce del centro della Via Lattea attraversa più di quattro masse d’aria.|En Austria, la luz del centro de la Vía Láctea atraviesa más de cuatro masas de aire.|U Austriji svjetlo iz središta Mliječne staze prolazi kroz više od četiri zračne mase.|В Австрии свет центра Млечного Пути проходит более четырёх воздушных масс.
+Energiestufen des Wasserstoffs und ihre Farben|Energy levels of hydrogen and their colours|Energetické hladiny vodíka a ich farby|Livelli energetici dell’idrogeno e i loro colori|Niveles de energía del hidrógeno y sus colores|Energijske razine vodika i njihove boje|Энергетические уровни водорода и их цвета
+Stufe 2|Level 2|Hladina 2|Livello 2|Nivel 2|Razina 2|Уровень 2
+Stufe 3|Level 3|Hladina 3|Livello 3|Nivel 3|Razina 3|Уровень 3
+Stufe 4|Level 4|Hladina 4|Livello 4|Nivel 4|Razina 4|Уровень 4
+Stufe 5|Level 5|Hladina 5|Livello 5|Nivel 5|Razina 5|Уровень 5
+Beim Sprung nach unten entsteht Licht mit fester Farbe|A jump down makes light of one fixed colour|Skok nadol vytvorí svetlo pevnej farby|Un salto verso il basso crea luce di colore fisso|Un salto hacia abajo crea luz de un color fijo|Skok prema dolje daje svjetlo stalne boje|Прыжок вниз даёт свет строго одного цвета
+Wasserstoff|Hydrogen|Vodík|Idrogeno|Hidrógeno|Vodik|Водород
+Jeder Sprung hat genau eine Farbe. Darum leuchten Nebel in festen Tönen.|Each jump has exactly one colour. That is why nebulae glow in fixed tones.|Každý skok má presne jednu farbu. Preto hmloviny žiaria v pevných tónoch.|Ogni salto ha un solo colore. Per questo le nebulose brillano in toni fissi.|Cada salto tiene un solo color. Por eso las nebulosas brillan en tonos fijos.|Svaki skok ima točno jednu boju. Zato maglice svijetle u stalnim tonovima.|У каждого прыжка ровно один цвет. Поэтому туманности светятся в постоянных тонах.
+Querschnitt durch drei Pixel mit Linse, Farbfilter und Silizium|Cross-section of three pixels with lens, colour filter and silicon|Prierez troma pixelmi so šošovkou, farebným filtrom a kremíkom|Sezione di tre pixel con lente, filtro colore e silicio|Corte de tres píxeles con lente, filtro de color y silicio|Presjek triju piksela s lećom, filtrom boje i silicijem|Разрез трёх пикселей: линза, цветной фильтр и кремний
+Rot|Red|Červená|Rosso|Rojo|Crvena|Красный
+Grün|Green|Zelená|Verde|Verde|Zelena|Зелёный
+Blau|Blue|Modrá|Blu|Azul|Plava|Синий
+Photonen|Photons|Fotóny|Fotoni|Fotones|Fotoni|Фотоны
+Jedes gefangene Photon hinterlässt ein Elektron|Every captured photon leaves one electron|Každý zachytený fotón zanechá jeden elektrón|Ogni fotone catturato lascia un elettrone|Cada fotón capturado deja un electrón|Svaki uhvaćeni foton ostavlja jedan elektron|Каждый пойманный фотон оставляет один электрон
+Silizium|Silicon|Kremík|Silicio|Silicio|Silicij|Кремний
+Mikrolinse, Farbfilter, Silizium: der Weg eines Photons.|Microlens, colour filter, silicon: the path of a photon.|Mikrošošovka, farebný filter, kremík: cesta fotónu.|Microlente, filtro colore, silicio: il percorso di un fotone.|Microlente, filtro de color, silicio: el camino de un fotón.|Mikroleća, filtar boje, silicij: put fotona.|Микролинза, цветной фильтр, кремний: путь фотона.
+Rauschen sinkt mit der Wurzel aus der Bildanzahl|Noise falls with the square root of the number of frames|Šum klesá s odmocninou počtu snímok|Il rumore cala con la radice del numero di scatti|El ruido baja con la raíz del número de tomas|Šum pada s korijenom broja snimaka|Шум падает как корень из числа кадров
+Anzahl der Bilder|Number of frames|Počet snímok|Numero di scatti|Número de tomas|Broj snimaka|Число кадров
+Rauschen im Vergleich zum Einzelbild|Noise compared with a single frame|Šum v porovnaní s jednou snímkou|Rumore rispetto a uno scatto singolo|Ruido comparado con una sola toma|Šum u usporedbi s jednom snimkom|Шум по сравнению с одним кадром
+Die ersten Bilder bringen am meisten.|The first frames help the most.|Najviac prinesú prvé snímky.|I primi scatti aiutano di più.|Las primeras tomas son las que más aportan.|Prve snimke donose najviše.|Больше всего дают первые кадры.
+Hertzsprung-Russell-Diagramm mit bekannten Sternen|Hertzsprung–Russell diagram with well-known stars|Hertzsprungov-Russellov diagram so známymi hviezdami|Diagramma di Hertzsprung-Russell con stelle note|Diagrama de Hertzsprung-Russell con estrellas conocidas|Hertzsprung-Russellov dijagram s poznatim zvijezdama|Диаграмма Герцшпрунга-Рассела с известными звёздами
+Sonne|Sun|Slnko|Sole|Sol|Sunce|Солнце
+Wega|Vega|Vega|Vega|Vega|Vega|Вега
+Rigel|Rigel|Rigel|Rigel|Rigel|Rigel|Ригель
+Beteigeuze|Betelgeuse|Betelgeuze|Betelgeuse|Betelgeuse|Betelgeuse|Бетельгейзе
+Arktur|Arcturus|Arktúr|Arturo|Arturo|Arktur|Арктур
+Weißer Zwerg|White dwarf|Biely trpaslík|Nana bianca|Enana blanca|Bijeli patuljak|Белый карлик
+heiß, blau|hot, blue|horúce, modré|calde, blu|calientes, azules|vruće, plave|горячие, синие
+kühl, rot|cool, red|chladné, červené|fredde, rosse|frías, rojas|hladne, crvene|холодные, красные
+hell|bright|jasné|luminose|brillantes|sjajne|яркие
+Hauptreihe|Main sequence|Hlavná postupnosť|Sequenza principale|Secuencia principal|Glavni niz|Главная последовательность
+Temperatur nach links, Leuchtkraft nach oben. Auf der Hauptreihe leben die meisten Sterne.|Temperature rises to the left, luminosity upwards. Most stars live on the main sequence.|Teplota rastie doľava, žiarivý výkon nahor. Na hlavnej postupnosti žije väčšina hviezd.|La temperatura cresce verso sinistra, la luminosità verso l’alto. Quasi tutte le stelle vivono sulla sequenza principale.|La temperatura sube hacia la izquierda, la luminosidad hacia arriba. La mayoría de las estrellas vive en la secuencia principal.|Temperatura raste ulijevo, sjaj prema gore. Na glavnom nizu živi većina zvijezda.|Температура растёт влево, светимость вверх. Большинство звёзд живёт на главной последовательности.
+Drei Arten von Nebeln: Emission, Reflexion, Dunkelnebel|Three kinds of nebula: emission, reflection, dark|Tri druhy hmlovín: emisná, reflexná, tmavá|Tre tipi di nebulose: a emissione, a riflessione, oscure|Tres tipos de nebulosa: emisión, reflexión, oscura|Tri vrste maglica: emisijska, refleksijska, tamna|Три вида туманностей: эмиссионная, отражательная, тёмная
+Leuchtet selbst|Glows itself|Žiari sama|Brilla da sé|Brilla por sí misma|Svijetli sama|Светится сама
+Gas, rot|Gas, red|Plyn, červená|Gas, rosso|Gas, rojo|Plin, crvena|Газ, красный
+Wird beleuchtet|Is lit up|Je osvetlená|È illuminata|Está iluminada|Osvijetljena je|Освещена
+Staub, blau|Dust, blue|Prach, modrá|Polvere, blu|Polvo, azul|Prašina, plava|Пыль, синий
+Verdeckt|Blocks light|Zakrýva|Nasconde|Oculta|Zaklanja|Закрывает
+Staub, dunkel|Dust, dark|Prach, tmavá|Polvere, scura|Polvo, oscuro|Prašina, tamna|Пыль, тёмный
+Dieselbe Wolke kann leuchten, glänzen oder verdecken. Es kommt auf die Sterne in der Nähe an.|The same cloud can glow, shine or block light. It depends on the stars nearby.|Ten istý oblak môže žiariť, lesknúť sa alebo zakrývať. Záleží na hviezdach v okolí.|La stessa nube può brillare, riflettere o nascondere. Dipende dalle stelle vicine.|La misma nube puede brillar, reflejar u ocultar. Depende de las estrellas cercanas.|Isti oblak može svijetliti, odbijati svjetlo ili zaklanjati. Ovisi o zvijezdama u blizini.|Одно и то же облако может светиться, отражать или закрывать. Всё зависит от звёзд рядом.
+Die Milchstraße von der Seite mit den Blickrichtungen der Jahreszeiten|The Milky Way from the side with the viewing directions of the seasons|Mliečna cesta zboku so smermi pohľadu podľa ročných období|La Via Lattea di profilo con le direzioni di vista delle stagioni|La Vía Láctea de perfil con las direcciones de visión de las estaciones|Mliječna staza sa strane sa smjerovima pogleda po godišnjim dobima|Млечный Путь сбоку и направления взгляда по временам года
+Zentrum|Centre|Stred|Centro|Centro|Središte|Центр
+Sommer|Summer|Leto|Estate|Verano|Ljeto|Лето
+Winter|Winter|Zima|Inverno|Invierno|Zima|Зима
+Frühling|Spring|Jar|Primavera|Primavera|Proljeće|Весна
+Kugelhaufen|Globular clusters|Guľové hviezdokopy|Ammassi globulari|Cúmulos globulares|Kuglasti skupovi|Шаровые скопления
+über 100.000 Lichtjahre|over 100,000 light-years|vyše 100 000 svetelných rokov|oltre 100.000 anni luce|más de 100.000 años luz|više od 100.000 svjetlosnih godina|более 100 000 световых лет
+Wohin du nachts schaust, hängt von der Jahreszeit ab.|Where you look at night depends on the season.|Kam sa v noci pozeráš, závisí od ročného obdobia.|Dove guardi di notte dipende dalla stagione.|Hacia dónde miras de noche depende de la estación.|Kamo noću gledaš ovisi o godišnjem dobu.|Куда ты смотришь ночью, зависит от времени года.
+1 Photon|1 photon|1 fotón|1 fotone|1 fotón|1 foton|1 фотон
+100 Photonen|100 photons|100 fotónov|100 fotoni|100 fotones|100 fotona|100 фотонов
+3.000 Photonen|3,000 photons|3 000 fotónov|3.000 fotoni|3.000 fotones|3.000 fotona|3000 фотонов
+Neu beginnen|Start again|Začať znova|Ricomincia|Empezar de nuevo|Počni ispočetka|Начать заново
+1,3 Sekunden|1.3 seconds|1,3 sekundy|1,3 secondi|1,3 segundos|1,3 sekunde|1,3 секунды
+8,3 Minuten|8.3 minutes|8,3 minúty|8,3 minuti|8,3 minutos|8,3 minute|8,3 минуты
+8,6 Jahre|8.6 years|8,6 roka|8,6 anni|8,6 años|8,6 godina|8,6 года
+rund 4 Stunden|about 4 hours|asi 4 hodiny|circa 4 ore|unas 4 horas|oko 4 sata|около 4 часов
+rund 440 Jahre|about 440 years|asi 440 rokov|circa 440 anni|unos 440 años|oko 440 godina|около 440 лет
+rund 1.350 Jahre|about 1,350 years|asi 1 350 rokov|circa 1.350 anni|unos 1.350 años|oko 1.350 godina|около 1350 лет
+rund 6.500 Jahre|about 6,500 years|asi 6 500 rokov|circa 6.500 anni|unos 6.500 años|oko 6.500 godina|около 6500 лет
+rund 26.000 Jahre|about 26,000 years|asi 26 000 rokov|circa 26.000 anni|unos 26.000 años|oko 26.000 godina|около 26 000 лет
+rund 2,5 Millionen Jahre|about 2.5 million years|asi 2,5 milióna rokov|circa 2,5 milioni di anni|unos 2,5 millones de años|oko 2,5 milijuna godina|около 2,5 миллиона лет
+rund 54 Millionen Jahre|about 54 million years|asi 54 miliónov rokov|circa 54 milioni di anni|unos 54 millones de años|oko 54 milijuna godina|около 54 миллионов лет
+Alle Kanäle sind voll. Der Stern ist nur noch weiß.|All channels are full. The star is just white.|Všetky kanály sú plné. Hviezda je už len biela.|Tutti i canali sono pieni. La stella è solo bianca.|Todos los canales están llenos. La estrella ya solo es blanca.|Svi su kanali puni. Zvijezda je samo bijela.|Все каналы полны. Звезда просто белая.
+Alles passt hinein, die Farbe stimmt.|Everything fits, the colour is right.|Všetko sa zmestí, farba sedí.|Ci sta tutto, il colore è giusto.|Todo cabe, el color es correcto.|Sve stane, boja je točna.|Всё помещается, цвет верный.
+Ein Kanal ist voll. Die Farbe kippt schon.|A channel is full. The colour is already shifting.|Jeden kanál je plný. Farba sa už posúva.|Un canale è pieno. Il colore sta già cambiando.|Un canal está lleno. El color ya se desvía.|Jedan je kanal pun. Boja se već mijenja.|Один канал полон. Цвет уже искажается.
+Ein oranger Stern füllt die drei Farbkanäle. Platz pro Pixel: {a} Elektronen.|An orange star fills the three colour channels. Room per pixel: {a} electrons.|Oranžová hviezda plní tri farebné kanály. Miesto na pixel: {a} elektrónov.|Una stella arancione riempie i tre canali colore. Spazio per pixel: {a} elettroni.|Una estrella naranja llena los tres canales de color. Espacio por píxel: {a} electrones.|Narančasta zvijezda puni tri kanala boje. Mjesta po pikselu: {a} elektrona.|Оранжевая звезда наполняет три цветовых канала. Место в пикселе: {a} электронов.
+So sieht der|This is how|Takto|Ecco come|Así se ve|Ovako|Так
+Stern aus|the star looks|vyzerá hviezda|appare la stella|la estrella|izgleda zvijezda|выглядит звезда
+Belichtung|Exposure|Expozícia|Esposizione|Exposición|Ekspozicija|Выдержка
+Brennweite|Focal length|Ohnisková vzdialenosť|Focale|Distancia focal|Žarišna duljina|Фокусное расстояние
+Deklination des Ziels|Target declination|Deklinácia cieľa|Declinazione del soggetto|Declinación del objetivo|Deklinacija cilja|Склонение объекта
+Öffnung|Aperture|Otvor|Apertura|Apertura|Otvor|Отверстие
+Unruhe der Luft|Seeing|Nepokoj vzduchu|Turbolenza dell’aria|Turbulencia del aire|Nemir zraka|Турбулентность воздуха
+Höhe über dem Horizont|Altitude above the horizon|Výška nad obzorom|Altezza sull’orizzonte|Altura sobre el horizonte|Visina iznad obzora|Высота над горизонтом
+Wellenlänge|Wavelength|Vlnová dĺžka|Lunghezza d’onda|Longitud de onda|Valna duljina|Длина волны
+Temperatur|Temperature|Teplota|Temperatura|Temperatura|Temperatura|Температура
+Ziel|Target|Cieľ|Soggetto|Objetivo|Cilj|Объект
+Beugung|Diffraction|Ohyb|Diffrazione|Difracción|Ogib|Дифракция
+Luft|Air|Vzduch|Aria|Aire|Zrak|Воздух
+Zwei Pixel|Two pixels|Dva pixely|Due pixel|Dos píxeles|Dva piksela|Два пикселя
+Dualband|Dual band|Dvojpásmový|Dual band|Doble banda|Dvopojasni|Двухполосный
+Nur H-alpha|H-alpha only|Len H-alfa|Solo H-alfa|Solo H-alfa|Samo H-alfa|Только H-альфа
+Ohne Filter|No filter|Bez filtra|Senza filtro|Sin filtro|Bez filtra|Без фильтра
+Roter Gasnebel|Red gas nebula|Červená plynná hmlovina|Nebulosa rossa di gas|Nebulosa roja de gas|Crvena plinska maglica|Красная газовая туманность
+Blauer Staubnebel|Blue dust nebula|Modrá prachová hmlovina|Nebulosa blu di polvere|Nebulosa azul de polvo|Plava prašinasta maglica|Синяя пылевая туманность
+Dunkler Himmel|Dark sky|Tmavá obloha|Cielo buio|Cielo oscuro|Tamno nebo|Тёмное небо
+Stadthimmel|City sky|Mestská obloha|Cielo di città|Cielo urbano|Gradsko nebo|Городское небо
+Als dieses Licht losflog:|When this light set out:|Keď sa toto svetlo vydalo na cestu:|Quando questa luce è partita:|Cuando esta luz partió:|Kad je ovo svjetlo krenulo:|Когда этот свет отправился в путь:
+Du hast gerade geblinzelt.|You had just blinked.|Práve si žmurkol.|Avevi appena battuto le ciglia.|Acababas de parpadear.|Upravo si trepnuo.|Ты только что моргнул.
+So lange dauert ein Kaffee.|That is one coffee ago.|Toľko trvá jedna káva.|Il tempo di un caffè.|Lo que dura un café.|Toliko traje jedna kava.|Столько длится чашка кофе.
+Ein halber Arbeitstag.|Half a working day ago.|Pol pracovného dňa.|Mezza giornata di lavoro fa.|Hace media jornada de trabajo.|Pola radnog dana.|Половина рабочего дня назад.
+Damals hattest du ein anderes Handy.|You had a different phone back then.|Vtedy si mal iný telefón.|Allora avevi un altro telefono.|Entonces tenías otro móvil.|Tada si imao drugi mobitel.|Тогда у тебя был другой телефон.
+Kurz bevor das Fernrohr erfunden wurde.|Shortly before the telescope was invented.|Krátko pred vynálezom ďalekohľadu.|Poco prima dell’invenzione del telescopio.|Poco antes de inventarse el telescopio.|Malo prije izuma teleskopa.|Незадолго до изобретения телескопа.
+Frühes Mittelalter in Europa.|Early Middle Ages in Europe.|Raný stredovek v Európe.|Alto Medioevo in Europa.|Alta Edad Media en Europa.|Rani srednji vijek u Europi.|Раннее Средневековье в Европе.
+Jungsteinzeit in Mitteleuropa.|Neolithic in Central Europe.|Mladšia doba kamenná v strednej Európe.|Neolitico in Europa centrale.|Neolítico en Europa Central.|Mlađe kameno doba u srednjoj Europi.|Новый каменный век в Центральной Европе.
+Eiszeit. Menschen malten in Höhlen.|Ice age. People painted in caves.|Doba ľadová. Ľudia maľovali v jaskyniach.|Era glaciale. Gli uomini dipingevano nelle grotte.|Era glacial. La gente pintaba en cuevas.|Ledeno doba. Ljudi su slikali u špiljama.|Ледниковый период. Люди рисовали в пещерах.
+In Afrika lebten die ersten Menschen der Gattung Homo.|The first humans of the genus Homo lived in Africa.|V Afrike žili prví ľudia rodu Homo.|In Africa vivevano i primi esseri umani del genere Homo.|En África vivían los primeros humanos del género Homo.|U Africi su živjeli prvi ljudi roda Homo.|В Африке жили первые люди рода Homo.
+Gut zehn Millionen Jahre nach dem Ende der Dinosaurier.|A good ten million years after the end of the dinosaurs.|Vyše desať miliónov rokov po konci dinosaurov.|Oltre dieci milioni di anni dopo la fine dei dinosauri.|Más de diez millones de años tras el fin de los dinosaurios.|Više od deset milijuna godina nakon kraja dinosaura.|Более десяти миллионов лет после гибели динозавров.
+Jeder Schritt auf der Linie ist ein Vielfaches des vorigen.|Each step along the line is a multiple of the last.|Každý krok na čiare je násobkom predošlého.|Ogni passo sulla linea è un multiplo del precedente.|Cada paso en la línea es un múltiplo del anterior.|Svaki je korak na crti višekratnik prethodnog.|Каждый шаг на линии в разы больше предыдущего.
+Licht unterwegs: {a}|Light on its way: {a}|Svetlo na ceste: {a}|Luce in viaggio: {a}|Luz en camino: {a}|Svjetlo na putu: {a}|Свет в пути: {a}
+nah|near|blízko|vicino|cerca|blizu|близко
+fern|far|ďaleko|lontano|lejos|daleko|далеко
+Mond|Moon|Mesiac|Luna|Luna|Mjesec|Луна
+Neptun|Neptune|Neptún|Nettuno|Neptuno|Neptun|Нептун
+Sirius|Sirius|Sírius|Sirio|Sirio|Sirius|Сириус
+Plejaden|Pleiades|Plejády|Pleiadi|Pléyades|Plejade|Плеяды
+Orionnebel|Orion Nebula|Hmlovina Orión|Nebulosa di Orione|Nebulosa de Orión|Orionova maglica|Туманность Ориона
+Krebsnebel|Crab Nebula|Krabia hmlovina|Nebulosa del Granchio|Nebulosa del Cangrejo|Rakova maglica|Крабовидная туманность
+Zentrum der Milchstraße|Centre of the Milky Way|Stred Mliečnej cesty|Centro della Via Lattea|Centro de la Vía Láctea|Središte Mliječne staze|Центр Млечного Пути
+Andromedagalaxie|Andromeda Galaxy|Galaxia Andromeda|Galassia di Andromeda|Galaxia de Andrómeda|Galaksija Andromeda|Галактика Андромеды
+Virgo-Galaxienhaufen|Virgo galaxy cluster|Kopa galaxií v Panne|Ammasso della Vergine|Cúmulo de Virgo|Skup galaksija u Djevici|Скопление галактик в Деве
+Am stärksten strahlt er bei {a} Nanometern.|It shines most strongly at {a} nanometres.|Najsilnejšie žiari pri {a} nanometroch.|Brilla di più a {a} nanometri.|Brilla con más fuerza a {a} nanómetros.|Najjače zrači na {a} nanometara.|Сильнее всего она светит на {a} нанометрах.
+Das ist Infrarot.|That is infrared.|To je infračervené svetlo.|È infrarosso.|Eso es infrarrojo.|To je infracrveno.|Это инфракрасный свет.
+Das ist Ultraviolett.|That is ultraviolet.|To je ultrafialové svetlo.|È ultravioletto.|Eso es ultravioleta.|To je ultraljubičasto.|Это ультрафиолет.
+Das ist sichtbares Licht.|That is visible light.|To je viditeľné svetlo.|È luce visibile.|Eso es luz visible.|To je vidljivo svjetlo.|Это видимый свет.
+Klasse {a}, zum Beispiel {b}.|Class {a}, for example {b}.|Trieda {a}, napríklad {b}.|Classe {a}, per esempio {b}.|Clase {a}, por ejemplo {b}.|Klasa {a}, primjerice {b}.|Класс {a}, например {b}.
+Mintaka im Orion|Mintaka in Orion|Mintaka v Orióne|Mintaka in Orione|Mintaka en Orión|Mintaka u Orionu|Минтака в Орионе
+Rigel im Orion|Rigel in Orion|Rigel v Orióne|Rigel in Orione|Rigel en Orión|Rigel u Orionu|Ригель в Орионе
+Wega und Sirius|Vega and Sirius|Vega a Sírius|Vega e Sirio|Vega y Sirio|Vega i Sirius|Вега и Сириус
+Prokyon|Procyon|Prokyón|Procione|Proción|Prokion|Процион
+unsere Sonne|our Sun|naše Slnko|il nostro Sole|nuestro Sol|naše Sunce|наше Солнце
+Beste Bedingungen, kaum Verlust.|Best conditions, hardly any loss.|Najlepšie podmienky, takmer bez straty.|Condizioni ideali, quasi nessuna perdita.|Las mejores condiciones, casi sin pérdida.|Najbolji uvjeti, gotovo bez gubitka.|Лучшие условия, почти без потерь.
+Gute Höhe für fast alle Motive.|A good altitude for almost any subject.|Dobrá výška pre takmer všetky motívy.|Buona altezza per quasi tutti i soggetti.|Buena altura para casi cualquier motivo.|Dobra visina za gotovo sve motive.|Хорошая высота почти для любых объектов.
+Spürbarer Verlust, vor allem bei Blau.|Noticeable loss, above all in blue.|Citeľná strata, najmä v modrej.|Perdita sensibile, soprattutto nel blu.|Pérdida notable, sobre todo en azul.|Osjetan gubitak, osobito u plavom.|Заметные потери, особенно в синем.
+Viel Verlust und ein deutlicher Gelbstich.|Heavy loss and a clear yellow cast.|Veľká strata a zreteľné zažltnutie.|Molta perdita e una netta dominante gialla.|Mucha pérdida y un tono amarillo claro.|Velik gubitak i jasan žuti ton.|Большие потери и явная желтизна.
+Weg durch die Luft: {a}-mal so lang wie senkrecht.|Path through the air: {a} times as long as straight up.|Cesta vzduchom: {a}-krát dlhšia než kolmo nahor.|Percorso nell’aria: {a} volte quello verticale.|Camino por el aire: {a} veces el vertical.|Put kroz zrak: {a} puta dulji nego okomito.|Путь в воздухе: в {a} раза длиннее, чем вертикально.
+Das Wellenmuster ist klar zu sehen, gebaut aus lauter einzelnen Punkten.|The wave pattern is clear, built from nothing but single dots.|Vlnový vzor je jasný, zložený zo samých jednotlivých bodov.|Il disegno d’onda è chiaro, fatto solo di singoli punti.|El patrón de ondas se ve claro, hecho solo de puntos sueltos.|Valni je uzorak jasan, sastavljen od samih točaka.|Волновой узор ясно виден, и весь он из отдельных точек.
+Die ersten Streifen tauchen auf.|The first stripes appear.|Objavujú sa prvé pruhy.|Appaiono le prime strisce.|Aparecen las primeras franjas.|Pojavljuju se prve pruge.|Появляются первые полосы.
+Noch sieht alles nach Zufall aus.|It still looks like pure chance.|Zatiaľ to vyzerá ako náhoda.|Per ora sembra tutto casuale.|Por ahora todo parece azar.|Zasad sve izgleda slučajno.|Пока всё выглядит случайным.
+Photonen durch zwei Spalte: {a}.|Photons through two slits: {a}.|Fotóny cez dve štrbiny: {a}.|Fotoni attraverso due fenditure: {a}.|Fotones por dos rendijas: {a}.|Fotoni kroz dva proreza: {a}.|Фотонов через две щели: {a}.
+Der Filter hat den Kontrast stark angehoben.|The filter raised the contrast a lot.|Filter výrazne zvýšil kontrast.|Il filtro ha aumentato molto il contrasto.|El filtro ha subido mucho el contraste.|Filtar je jako podigao kontrast.|Фильтр сильно поднял контраст.
+Der Filter hilft hier fast nicht und kostet {a} % des Nebellichts.|The filter hardly helps here and costs {a}% of the nebula’s light.|Filter tu takmer nepomáha a stojí {a} % svetla hmloviny.|Qui il filtro non aiuta quasi e costa il {a} % della luce della nebulosa.|Aquí el filtro casi no ayuda y cuesta el {a} % de la luz de la nebulosa.|Filtar ovdje gotovo ne pomaže i odnosi {a} % svjetla maglice.|Здесь фильтр почти не помогает и отнимает {a} % света туманности.
+Helligkeit des Nebels gegenüber dem Stadtlicht davor: {a} %.|Brightness of the nebula against the city light in front: {a}%.|Jas hmloviny oproti svetlu mesta pred ňou: {a} %.|Luminosità della nebulosa rispetto alla luce cittadina: {a} %.|Brillo de la nebulosa frente a la luz urbana: {a} %.|Sjaj maglice u odnosu na gradsko svjetlo ispred: {a} %.|Яркость туманности к городскому свету перед ней: {a} %.
+Hier hilft nur ein dunkler Ort.|Only a dark place helps here.|Tu pomôže len tmavé miesto.|Qui aiuta solo un luogo buio.|Aquí solo ayuda un lugar oscuro.|Ovdje pomaže samo tamno mjesto.|Здесь поможет только тёмное место.
+Probier jetzt einen Filter.|Now try a filter.|Teraz vyskúšaj filter.|Ora prova un filtro.|Ahora prueba un filtro.|Sada isprobaj filtar.|Теперь попробуй фильтр.
+Vereinfachtes Modell.|Simplified model.|Zjednodušený model.|Modello semplificato.|Modelo simplificado.|Pojednostavljen model.|Упрощённая модель.
+Grau: Stadtlicht. Farbig: Nebel|Grey: city light. Colour: nebula|Sivá: mesto. Farebná: hmlovina|Grigio: città. Colore: nebulosa|Gris: ciudad. Color: nebulosa|Sivo: grad. U boji: maglica|Серое: город. Цветное: туманность
+Der Nebel ist da, aber körnig.|The nebula is there, but grainy.|Hmlovina je viditeľná, ale zrnitá.|La nebulosa c’è, ma è granulosa.|La nebulosa está, pero con grano.|Maglica je tu, ali zrnata.|Туманность видна, но зернистая.
+Du ahnst höchstens etwas.|You can barely guess it.|Nanajvýš niečo tušíš.|Si intuisce appena.|Apenas se intuye.|Tek nešto naslućuješ.|Её едва можно угадать.
+Klar zu sehen und glatt.|Clear and smooth.|Jasne viditeľná a hladká.|Nitida e uniforme.|Clara y limpia.|Jasna i glatka.|Чётко и гладко.
+Signal-Rausch-Verhältnis im Ring: {a}.|Signal-to-noise ratio in the ring: {a}.|Pomer signálu a šumu v prstenci: {a}.|Rapporto segnale-rumore nell’anello: {a}.|Relación señal-ruido en el anillo: {a}.|Omjer signala i šuma u prstenu: {a}.|Отношение сигнал/шум в кольце: {a}.
+Der Stern wandert {a} Pixel weit.|The star moves {a} pixels.|Hviezda sa posunie o {a} pixelov.|La stella si sposta di {a} pixel.|La estrella se mueve {a} píxeles.|Zvijezda se pomakne za {a} piksela.|Звезда сдвигается на {a} пикс.
+Er bleibt ein runder Punkt.|It stays a round dot.|Zostáva okrúhlym bodom.|Resta un punto rotondo.|Sigue siendo un punto redondo.|Ostaje okrugla točka.|Она остаётся круглой точкой.
+In der 100-Prozent-Ansicht leicht länglich, im ganzen Bild noch gut.|Slightly stretched at 100 percent, still fine in the full image.|Pri 100 percentách mierne pretiahnutá, v celej snímke ešte dobrá.|Leggermente allungata al 100 per cento, ancora buona nell’immagine intera.|Algo alargada al 100 por cien, todavía bien en la imagen completa.|Pri 100 posto malo izdužena, u cijeloj slici još dobra.|При 100 процентах слегка вытянута, в целом кадре ещё хорошо.
+Deutlich länglich. Kürzer belichten oder nachführen.|Clearly stretched. Expose for less time or track.|Zreteľne pretiahnutá. Skráť čas alebo použi pointáciu.|Chiaramente allungata. Riduci il tempo o usa un inseguitore.|Claramente alargada. Expón menos o usa seguimiento.|Jasno izdužena. Skrati ekspoziciju ili prati nebo.|Явно вытянута. Сократи выдержку или веди камеру за небом.
+Ein klarer Strich. Hier brauchst du eine Nachführung.|A clear streak. You need a tracker here.|Jasná čiarka. Tu potrebuješ montáž so sledovaním.|Una striscia netta. Qui serve un inseguitore.|Una raya clara. Aquí necesitas un seguidor.|Jasna crta. Ovdje trebaš praćenje.|Явный штрих. Здесь нужен трекер.
+Ein Kästchen ist ein Pixel (4,5 Mikrometer)|One box is one pixel (4.5 micrometres)|Jeden štvorček je pixel (4,5 mikrometra)|Un quadretto è un pixel (4,5 micrometri)|Un cuadro es un píxel (4,5 micrómetros)|Jedan kvadratić je piksel (4,5 mikrometra)|Одна клетка это пиксель (4,5 микрометра)
+Die Schärfe begrenzt hier die Beugung. Eine größere Öffnung bringt mehr Details.|Diffraction limits sharpness here. A larger aperture brings more detail.|Ostrosť tu obmedzuje ohyb. Väčší otvor prinesie viac detailov.|Qui la nitidezza è limitata dalla diffrazione. Un’apertura maggiore dà più dettaglio.|Aquí la nitidez la limita la difracción. Una apertura mayor da más detalle.|Oštrinu ovdje ograničava ogib. Veći otvor donosi više detalja.|Резкость здесь ограничивает дифракция. Большее отверстие даст больше деталей.
+Die Schärfe begrenzt hier die Luft. Mehr Brennweite bringt keine Details mehr.|The air limits sharpness here. More focal length adds no detail.|Ostrosť tu obmedzuje vzduch. Dlhšie ohnisko už nepridá detaily.|Qui la nitidezza è limitata dall’aria. Più focale non aggiunge dettaglio.|Aquí la nitidez la limita el aire. Más focal no añade detalle.|Oštrinu ovdje ograničava zrak. Veća žarišna duljina ne donosi detalje.|Резкость здесь ограничивает воздух. Большее фокусное деталей не добавит.
+Die Schärfe begrenzt hier die Pixelgröße. Mehr Brennweite zeigt mehr Details.|Pixel size limits sharpness here. More focal length shows more detail.|Ostrosť tu obmedzuje veľkosť pixelov. Dlhšie ohnisko ukáže viac detailov.|Qui la nitidezza è limitata dai pixel. Più focale mostra più dettaglio.|Aquí la nitidez la limita el tamaño del píxel. Más focal muestra más detalle.|Oštrinu ovdje ograničava veličina piksela. Veća žarišna duljina pokazuje više detalja.|Резкость здесь ограничивает размер пикселя. Большее фокусное покажет больше деталей.
+Die Energie reicht, um im Sensor ein Elektron zu lösen.|The energy is enough to free an electron in the sensor.|Energia stačí na uvoľnenie elektrónu v snímači.|L’energia basta per liberare un elettrone nel sensore.|La energía basta para liberar un electrón en el sensor.|Energija je dovoljna da oslobodi elektron u senzoru.|Энергии хватает, чтобы освободить электрон в матрице.
+Silizium merkt davon nichts, die Energie reicht nicht.|Silicon notices nothing, the energy is too low.|Kremík si nič nevšimne, energia nestačí.|Il silicio non se ne accorge, l’energia non basta.|El silicio no nota nada, la energía no alcanza.|Silicij ništa ne primijeti, energija nije dovoljna.|Кремний этого не замечает, энергии не хватает.
+H-alpha: das Rot der Wasserstoffnebel.|H-alpha: the red of hydrogen nebulae.|H-alfa: červená vodíkových hmlovín.|H-alfa: il rosso delle nebulose di idrogeno.|H-alfa: el rojo de las nebulosas de hidrógeno.|H-alfa: crvena boja vodikovih maglica.|H-альфа: красный цвет водородных туманностей.
+O III: das Türkis in Planetarischen Nebeln.|O III: the teal in planetary nebulae.|O III: tyrkysová v planetárnych hmlovinách.|O III: il turchese delle nebulose planetarie.|O III: el turquesa de las nebulosas planetarias.|O III: tirkizna u planetarnim maglicama.|O III: бирюзовый цвет планетарных туманностей.
+Natrium: das Orange alter Straßenlampen.|Sodium: the orange of old street lamps.|Sodík: oranžová starých pouličných lámp.|Sodio: l’arancione dei vecchi lampioni.|Sodio: el naranja de las farolas antiguas.|Natrij: narančasta starih uličnih svjetiljki.|Натрий: оранжевый цвет старых фонарей.
+Ultraviolett: für dich unsichtbar, aber stark genug, um Nebel zum Leuchten zu bringen.|Ultraviolet: invisible to you, but strong enough to make nebulae glow.|Ultrafialové: pre teba neviditeľné, no dosť silné na rozžiarenie hmlovín.|Ultravioletto: invisibile per te, ma abbastanza forte da far brillare le nebulose.|Ultravioleta: invisible para ti, pero capaz de hacer brillar las nebulosas.|Ultraljubičasto: tebi nevidljivo, ali dovoljno jako da maglice zasvijetle.|Ультрафиолет: для тебя невидим, но способен зажечь туманность.
+Infrarot: für dich unsichtbar.|Infrared: invisible to you.|Infračervené: pre teba neviditeľné.|Infrarosso: invisibile per te.|Infrarrojo: invisible para ti.|Infracrveno: tebi nevidljivo.|Инфракрасный: для тебя невидим.
+Sichtbares Licht.|Visible light.|Viditeľné svetlo.|Luce visibile.|Luz visible.|Vidljivo svjetlo.|Видимый свет.
+{a} Elektronenvolt|{a} electronvolts|{a} elektrónvoltu|{a} elettronvolt|{a} electronvoltios|{a} elektronvolta|{a} эВ
+{a} von {b} beantwortet|{a} of {b} answered|Zodpovedané: {a} z {b}|{a} di {b} risposte|{a} de {b} contestadas|Odgovoreno: {a} od {b}|Отвечено: {a} из {b}
+{a} von {b} richtig.|{a} of {b} correct.|Správne: {a} z {b}.|{a} su {b} giuste.|{a} de {b} correctas.|Točno: {a} od {b}.|Верно: {a} из {b}.
+richtig|correct|správne|giusto|correcto|točno|верно
+leider nicht|not quite|bohužiaľ nie|purtroppo no|no exactamente|nažalost ne|увы, нет
+Stark, dieser Kurs sitzt.|Great, you have mastered this course.|Výborne, tento kurz ovládaš.|Ottimo, questo corso è tuo.|Genial, dominas este curso.|Odlično, ovaj tečaj je svladan.|Отлично, курс усвоен.
+Gut. Lies bei den falschen Antworten noch einmal nach.|Good. Read up again on the wrong answers.|Dobre. Pri nesprávnych odpovediach si ešte raz prečítaj lekciu.|Bene. Rileggi le lezioni sulle risposte sbagliate.|Bien. Repasa las respuestas falladas.|Dobro. Ponovno pročitaj lekcije uz netočne odgovore.|Хорошо. Перечитай уроки к неверным ответам.
+Geh die Lektionen in Ruhe noch einmal durch.|Go through the lessons again at your own pace.|Prejdi si lekcie ešte raz v pokoji.|Ripassa le lezioni con calma.|Repasa las lecciones con calma.|Prođi lekcije još jednom u miru.|Спокойно пройди уроки ещё раз.

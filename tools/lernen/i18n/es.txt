@@ -1,0 +1,510 @@
+# licht
+Entender la luz
+Qué es un fotón, por qué color significa energía y qué poca luz de una estrella llega de verdad.
+Sabes qué cuenta en realidad tu sensor.
+Sabes leer los colores como longitudes de onda.
+Entiendes por qué la apertura y el tiempo lo deciden todo.
+La luz llega en porciones
+La luz está hecha de paquetes sueltos, los fotones. Tu foto es un recuento.
+La luz no fluye como el agua. Llega en las porciones más pequeñas posibles, y no hay medias porciones. Una de esas porciones se llama fotón. De día son tantos que no lo notas. De noche sí.
+Una estrella de magnitud 6, apenas visible a simple vista, envía por una abertura de 10 milímetros solo unos 2.700 fotones verdes por segundo. Es la abertura de un 20 mm a f/2. De una estrella de magnitud 15 pasa por la misma abertura menos de un fotón por segundo. Por eso la astrofotografía necesita tiempo: esperas cada partícula de luz.
+No pienses en brillo, piensa en fotones recogidos. El doble de tiempo trae el doble.
+El color es longitud de onda
+El azul tiene ondas cortas, el rojo largas. Solo es visible una franja estrecha.
+La luz es también una onda. La distancia de cresta a cresta se llama longitud de onda y se mide en nanómetros, millonésimas de milímetro. Tu ojo ve de unos 400 a 700 nanómetros: violeta a 400, verde hacia 530, rojo desde unos 620.
+Tu sensor ve más que tú. El silicio reacciona hasta unos 1.100 nanómetros, muy dentro del infrarrojo. Para que las fotos de día parezcan naturales, las cámaras normales llevan delante un filtro de bloqueo. Por desgracia también se traga parte del rojo profundo en el que brillan muchas nebulosas.
+¿Las nebulosas rojas salen pálidas con una cámara normal? Suele ser el filtro, no tú. Las cámaras modificadas para astrofotografía dejan pasar ese rojo.
+El color también es energía
+Un fotón azul lleva más energía que uno rojo.
+Max Planck y Albert Einstein encontraron la relación: cuanto más corta es la onda, más energía tiene el fotón. Se mide en electronvoltios. El violeta a 400 nanómetros tiene 3,1 electronvoltios; el rojo de las nebulosas de hidrógeno a 656 nanómetros, 1,9.
+Esa energía decide qué puede hacer un fotón. La luz ultravioleta de estrellas calientes arranca electrones de los átomos y hace brillar las nebulosas. La luz visible puede liberar un electrón en el sensor. La infrarroja más allá de 1.100 nanómetros ni siquiera consigue eso, por mucha que llegue.
+Más luz no sustituye la energía que falta. Por eso una exposición más larga no arregla un filtro equivocado.
+La luz se diluye
+El doble de distancia significa solo un cuarto de la luz.
+Una estrella brilla en todas las direcciones. Su luz se reparte en una esfera cada vez mayor. Si la estrella está al doble de distancia, a tu objetivo solo llega un cuarto; a diez veces la distancia, una centésima.
+En superficies como nebulosas y galaxias ocurre algo sorprendente: si una nebulosa está más lejos, llega menos luz, pero también se ve más pequeña. Una cosa compensa la otra. El brillo por superficie sigue igual, mientras no haya polvo por medio y la distancia no sea cósmica.
+En superficies cuenta el número f de tu objetivo; en estrellas sueltas, el diámetro de la abertura en milímetros.
+Las magnitudes de las estrellas
+Número pequeño significa brillante. Cinco magnitudes son un factor de cien.
+Hace más de 2.000 años ya se repartían las estrellas en clases: las más brillantes en la clase 1, las más débiles en la clase 6. Hoy está definido con exactitud. Una magnitud de diferencia significa 2,5 veces la luz, cinco magnitudes 100 veces.
+Encaja con nuestro ojo, que percibe el brillo por proporciones y no por pasos iguales. La Luna llena tiene cerca de menos 12,7, Sirio menos 1,5, la Polar alrededor de 2. Bajo un cielo oscuro ves estrellas hasta 6 más o menos. Ya un apilado corto con un gran angular luminoso llega mucho más hondo.
+Un paso de diafragma equivale a unas 0,75 magnitudes. Así calculas de cabeza cuánto más profunda será tu imagen.
+Toda la luz es antigua
+Una foto nocturna muestra muchos tiempos a la vez.
+La luz recorre casi 300.000 kilómetros por segundo. Desde la Luna tarda 1,3 segundos, desde el Sol algo más de 8 minutos. Desde la Nebulosa de Orión son unos 1.350 años, desde la galaxia de Andrómeda unos 2,5 millones de años.
+En una sola imagen hay, por tanto, instantes separados por milenios. Muchos fotones de la Vía Láctea ya iban de camino cuando en la Tierra aún no había ciudades. Su viaje termina en tu sensor.
+Cuéntalo junto a tu foto. Un año al lado de la luz convierte una imagen en una historia.
+Una foto es un recuento de fotones.
+El azul tiene más energía que el rojo.
+Magnitud: número pequeño, gran brillo.
+Las superficies piden un número f bajo; las estrellas, una gran abertura.
+Cuenta la luz
+Fotografía la misma zona del cielo con 2, 4 y 8 segundos, con el mismo diafragma y el mismo ISO. Compara los RAW y mira a partir de qué imagen ves las estrellas más débiles. Verás directamente cómo rinden los fotones recogidos.
+¿Qué cuenta tu sensor en una toma?|Fotones sueltos|Las crestas de las ondas de luz|La temperatura de las estrellas|Cada píxel recoge fotones y cuenta los electrones que liberan.
+¿Qué fotón lleva más energía?|Uno rojo de 656 nanómetros|Uno verde de 530 nanómetros|Uno violeta de 400 nanómetros|Cuanto más corta es la longitud de onda, mayor es la energía.
+Una estrella de magnitud 1, comparada con la magnitud 6, es ...|cinco veces más brillante|cien veces más brillante|cinco veces más débil|Cinco magnitudes son exactamente un factor de cien.
+Una estrella idéntica está al doble de distancia. ¿Cuánta luz llega?|Un cuarto|La mitad|La misma|La luz se reparte en una superficie cuatro veces mayor.
+¿Por qué salen a menudo pálidas las nebulosas rojas en cámaras normales?|Porque los fotones rojos llegan más despacio|Porque el silicio no reconoce la luz roja|Porque el filtro de bloqueo debilita el rojo profundo|El filtro delante del sensor quita parte de la luz a 656 nanómetros.
+Fotón|La porción más pequeña de luz.
+Nanómetro|Una millonésima de milímetro, medida de la longitud de onda.
+Electronvoltio|Unidad diminuta de energía para fotones y electrones.
+Magnitud|Medida del brillo de las estrellas, abreviada mag.
+# himmel-in-bewegung
+El cielo en movimiento
+Por qué se mueven las estrellas, cuándo está más alto un objetivo y cuánto puedes exponer.
+Calculas de cabeza la altura máxima de un objetivo.
+Entiendes de dónde salen los trazos de estrellas.
+Planificas según la estación y la Luna.
+No es el cielo el que gira
+Gira la Tierra, y tu cámara gira con ella.
+La Tierra da una vuelta sobre sí misma en 23 horas y 56 minutos. Para nosotros, todas las estrellas se mueven así de este a oeste, 15 grados por hora. Son 15 segundos de arco cada segundo.
+Solo un punto queda quieto: el polo celeste. En el norte, la estrella Polar está casi justo ahí. Su altura sobre el horizonte equivale a tu latitud, en Austria pues de 46 a 49 grados.
+Antes de cada noche busca la Polar. Te muestra el norte y tu latitud, sin móvil.
+Direcciones en el cielo
+Ascensión recta y declinación son la longitud y la latitud del cielo.
+Cada objeto tiene una dirección fija. La declinación dice cuánto está al norte o al sur del ecuador celeste, desde más 90 grados en el polo norte hasta menos 90. La ascensión recta es la longitud celeste y se da en horas.
+Con esa dirección encuentras cualquier objetivo en un atlas, una app o un telescopio. Para tu foto importa sobre todo la declinación. Te dice cuánto sube el objetivo donde tú estás y lo rápido que cruza el sensor.
+Recuerda tres valores: centro de la Vía Láctea menos 29 grados, Nebulosa de Orión menos 5, Andrómeda más 41.
+¿Hasta dónde sube mi objetivo?
+Altura máxima = 90 grados menos tu latitud más la declinación.
+Un objetivo está más alto cuando se halla justo al sur. Entonces vale la sencilla fórmula de arriba. En Schärding, a 48,5 grados de latitud, el centro de la Vía Láctea solo llega a unos 12,5 grados. La Nebulosa de Orión alcanza 36 grados, la galaxia de Andrómeda 83, casi el cenit.
+Un objetivo con declinación superior a 41,5 grados no se pone nunca en Schärding. Da vueltas al polo toda la noche. Al revés, todo lo que está por debajo de menos 41,5 grados queda siempre tras el horizonte.
+Si quieres el centro de la Vía Láctea más alto, viaja al sur. Cada grado de latitud añade un grado de altura.
+Las estrellas salen cada día antes
+Son 4 minutos al día y 2 horas al mes.
+Mientras gira, la Tierra también da la vuelta al Sol. Por eso el día sidéreo es casi 4 minutos más corto que el solar. Mañana cada estrella estará en el mismo sitio 4 minutos antes, en un mes 2 horas antes.
+Así nacen las estaciones del cielo. En las noches de verano miras hacia el centro de la Vía Láctea, en invierno en la dirección opuesta, hacia Orión. Un objetivo que en abril está al sur a las 4 de la madrugada, en junio ya lo está a medianoche.
+¿Lo perdiste? Un mes después tienes la misma posición dos horas antes, por la noche.
+Por qué las estrellas se vuelven rayas
+Cuanto más larga es la focal, menos tiempo puedes exponer.
+En el sensor, el giro se convierte en un movimiento en píxeles. Con píxeles de 4,5 micrómetros, una estrella en el ecuador celeste se mueve algo más de 3 píxeles en 10 segundos con un 20 mm. Con un 200 mm son más de 30.
+Cerca del polo el movimiento es menor, porque los círculos son más cerrados. Viejas reglas como “500 dividido por la focal” vienen de la época de la película y son demasiado generosas para los sensores actuales. La regla NPF es más precisa: usa diafragma, tamaño de píxel, focal y declinación. Está integrada en el planificador de esta web.
+Revisa siempre la primera toma al 100 por cien en la esquina. Si las estrellas están alargadas, reduce el tiempo a la mitad y haz más tomas.
+Seguimiento y Luna
+Un seguidor mantiene quietas las estrellas. A la Luna no la detiene nada.
+Un seguidor gira la cámara una vez en 23 horas 56 minutos contra la rotación terrestre. Su eje debe apuntar al polo celeste. Entonces son posibles minutos en vez de segundos, aunque el primer plano sale movido. Ese lo tomas aparte.
+La Luna se desplaza cada día unos 12 grados al este y por eso sale de media unos 50 minutos más tarde. De luna nueva a luna nueva pasan 29,5 días. Para la Vía Láctea, los mejores días son los cercanos a la luna nueva.
+Planifica en torno a la luna nueva: desde unas cinco noches antes hasta cinco noches después tienes largas horas oscuras.
+El cielo se mueve 15 grados por hora.
+Altura al sur: 90 menos latitud más declinación.
+Cada mes, dos horas antes.
+Más focal, menos tiempo.
+Mide el giro
+Pon la cámara en el trípode y apúntala al sur. Haz una toma de 5, 10, 20 y 40 segundos. Luego repite hacia la Polar. Compara la longitud de las rayas. Verás enseguida qué hace la declinación.
+¿A qué velocidad se mueven las estrellas por el cielo?|1 grado por hora|15 grados por hora|50 grados por hora|360 grados en algo menos de 24 horas dan unos 15 grados por hora.
+Estás a 48 grados norte. ¿Hasta dónde sube un objetivo con declinación 0?|42 grados|48 grados|90 grados|90 menos 48 más 0 son 42 grados.
+Hoy Orión está al sur a las 23 horas. ¿Y dentro de un mes?|A la 1|Otra vez a las 23|A las 21|Cada mes las estrellas llegan al mismo punto unas dos horas antes.
+¿Dónde se vuelven rayas más despacio las estrellas?|Cerca del polo celeste|En el ecuador celeste|Igual en todas partes|En el polo los círculos son más pequeños.
+¿Qué le pasa al primer plano cuando la cámara sigue el cielo?|Se aclara|Sale movido|Nada|La cámara sigue a las estrellas, el paisaje está quieto y por eso sale movido.
+Declinación|Distancia al ecuador celeste en grados.
+Ascensión recta|Longitud celeste, contada en horas.
+Culminación|La posición más alta de un objeto.
+Circumpolar|En tu lugar no se pone nunca.
+# optik
+Óptica para la noche
+Apertura, focal, difracción y píxeles: qué puede mostrar de verdad tu objetivo.
+Eliges diafragma y focal con motivo.
+Sabes cuándo tus píxeles son demasiado gruesos o demasiado finos.
+Reconoces los fallos de imagen más comunes.
+La apertura es un cubo
+El doble de diámetro recoge cuatro veces la luz.
+Imagina la lluvia cayendo en un cubo. Un cubo ancho recoge más. En los objetivos cuenta el diámetro de la abertura: focal dividida por el número f. 20 mm a f/2 dan 10 milímetros; 135 mm a f/2, ya 67,5 milímetros.
+Lo que importa es la superficie. El doble de diámetro trae cuatro veces la luz. Por eso un 135 a f/2 muestra estrellas mucho más débiles que un 20 a f/2, aunque el número f sea igual.
+Para muchas estrellas finas cuenta el diámetro. Para superficies brillantes como la Vía Láctea, el número f.
+El número f y la luz por superficie
+f/2 da el doble de luz por píxel que f/2,8.
+El número f describe con qué densidad llega la luz al sensor. Abrir un paso la duplica: de f/4 a f/2,8, de f/2,8 a f/2. Así, cuatro minutos a f/4 se quedan en un minuto a f/2.
+Pero a plena abertura muchos objetivos tienen fallos en el borde. Las estrellas se vuelven pajaritos o rayitas y las esquinas se oscurecen. Cerrar un paso suele redondear las estrellas a ojos vista. Cambias luz por nitidez.
+Prueba a fondo tu objetivo una vez: la misma zona del cielo a plena abertura, cerrando uno y dos pasos. Entonces conocerás tu mejor valor.
+Difracción: el límite de la naturaleza
+Una estrella nunca es un punto, sino un disco diminuto.
+La luz es una onda y se ensancha un poco tras cualquier abertura. Por eso incluso un objetivo perfecto muestra una estrella como un disquito con anillos finos. Cerca del 84 por ciento de la luz está en el centro. Cuanto mayor es la abertura, menor es el disco en el cielo.
+En el sensor, el tamaño depende solo del número f. A f/2,8 son algo menos de 4 micrómetros; a f/8, unos 11. Con píxeles de 4 micrómetros, cerrar mucho te acabará quitando nitidez.
+De noche sueles disparar muy abierto y la difracción no molesta. Para la Luna, el buen intervalo es de f/5,6 a f/8; f/16 cuesta detalle.
+¿Cuánto cielo ve un píxel?
+Segundos de arco por píxel = 206 por tamaño de píxel dividido por la focal.
+Pon el tamaño de píxel en micrómetros y la focal en milímetros. Con 4,5 micrómetros y 20 mm, un píxel ve 46 segundos de arco de cielo. Con 500 mm son algo menos de 2. La Luna mide unos 1.900 segundos de arco de ancho.
+En Europa Central el aire suele emborronar las estrellas a 2 a 4 segundos de arco. Lo ideal es de un tercio a la mitad de eso por píxel. Píxeles más finos no dan más detalle, solo menos luz por píxel.
+Con gran angular limitan los píxeles; con focales largas, el aire. Por eso un telescopio caro ayuda poco con el aire revuelto.
+Enfocar al infinito
+El tope del anillo casi nunca es el verdadero infinito.
+Las estrellas están tan lejos que su luz llega totalmente paralela. Un error de enfoque mínimo ya convierte los puntos en discos. A plena abertura, el margen en el sensor es de solo una centésima de milímetro más o menos.
+Busca una estrella brillante, amplía la imagen en la pantalla y gira despacio el anillo hasta que se vea lo más pequeña posible. Cuando refresca, el enfoque se mueve, porque metal y vidrio se contraen. Compruébalo otra vez durante la noche.
+Enfoca a mano y fija el anillo con una tira de cinta adhesiva. Revisa al cabo de una hora.
+Leer los fallos de imagen
+Cada fallo tiene una forma. Quien la conoce encuentra la causa.
+Los pajaritos en las esquinas se llaman coma. Cruces o rayitas hacia fuera indican astigmatismo. Los bordes azules o violetas aparecen porque el vidrio desvía los colores de forma distinta. Los tres mejoran cerrando un paso.
+Si todas las estrellas están alargadas por igual, fue la rotación terrestre o un golpe. Si solo están mal en un lado, una lente o la montura está torcida. Los rayos alrededor de estrellas brillantes nacen en los bordes de las láminas del diafragma.
+Mira siempre las cuatro esquinas. El patrón te dice si cambiar el tiempo, el diafragma o el objetivo.
+Diámetro para estrellas, número f para superficies.
+Un paso más abierto es el doble de luz.
+Con focales largas decide el aire.
+Enfoca siempre en una estrella, nunca en el tope.
+La prueba de las esquinas
+Fotografía un cielo estrellado con tres diafragmas: a plena abertura, un paso cerrado y dos pasos cerrado. Recorta una esquina de cada una al 100 por cien y ponlas juntas. Anota desde qué valor las estrellas son redondas. Ese es tu diafragma estándar.
+¿Qué objetivo recoge más luz de una sola estrella?|20 mm a f/2|135 mm a f/2|Los dos igual|La abertura es de 67,5 en lugar de 10 milímetros. Es unas 45 veces la superficie.
+De f/2,8 a f/2: ¿qué pasa con la luz por píxel?|Se duplica|Se cuadruplica|Se reduce a la mitad|Un paso entero es siempre un factor de 2.
+¿Qué suele limitar la nitidez a 1.000 mm de focal?|El color del cielo|La memoria|El aire revuelto|El aire emborrona a 2 a 4 segundos de arco, normalmente más que difracción y píxeles.
+Todas las estrellas están alargadas en la misma dirección. ¿Cuál es la causa probable?|Coma|Exposición demasiado larga|Difracción|Rayitas iguales en todas partes vienen de la rotación terrestre o de un golpe.
+¿Dónde está el foco para las estrellas?|Justo en el tope del anillo|En la distancia hiperfocal|Donde la estrella se ve más pequeña en la ampliación|El tope suele pasar del infinito.
+Segundo de arco|Una parte de 3.600 de un grado.
+Disco de Airy|La imagen más pequeña posible de una estrella, por difracción.
+Coma|Fallo que convierte las estrellas del borde en pajaritos.
+Seeing|Borrosidad por el aire en movimiento.
+# atmosphaere
+A través del aire
+Crepúsculo, calima, titileo, cúpulas de luz: qué hace la atmósfera con tu imagen.
+Reconoces una buena noche antes de salir.
+Sabes por qué los objetivos bajos se ven rojos y apagados.
+Distingues luz de luna, luz urbana y resplandor del cielo.
+El aire es un filtro
+Cuanto más bajo está un objetivo, más aire hay por medio.
+En vertical miras a través de una capa de aire, se llama masa de aire 1. A 30 grados de altura ya son dos; a 10 grados, más de cinco. Cada capa absorbe y dispersa luz.
+Con aire limpio de montaña llega desde la vertical cerca del 90 por ciento de la luz. Del centro de la Vía Láctea, que en Austria sube apenas algo más de 12 grados, queda más o menos la mitad del verde y solo un tercio del azul. Es un paso entero de diafragma y más, solo por el aire.
+Espera a la posición más alta y sube a un sitio elevado. Cada metro de altitud ahorra aire, y justo el más sucio.
+Por qué el cielo es azul
+Las partículas pequeñas dispersan el azul más de cuatro veces más que el rojo.
+Las moléculas del aire son mucho menores que la onda de luz. Desvían la luz corta y azul mucho más que la larga y roja: 450 nanómetros algo más de cuatro veces más que 650. Por eso de día llega luz azul de todas partes.
+En el camino directo ese azul falta después. Así el Sol bajo se vuelve rojo, y también estrellas y Vía Láctea se ven amarillentas en el horizonte. Las gotitas de agua de las nubes son mucho más grandes. Dispersan todos los colores de forma parecida y por eso se ven grises o blancas.
+Un tono amarillo cerca del horizonte no es un fallo de la cámara. Corrígelo con un degradado, no en toda la imagen.
+Titileo y seeing
+Las estrellas que titilan son bonitas de ver y malas para el detalle fino.
+El aire a distinta temperatura desvía la luz de forma distinta. Pequeñas celdas de aire de unos 10 centímetros actúan como lentes que se mueven. La estrella baila y parpadea, y en la exposición se ensancha.
+Los planetas apenas titilan, porque son pequeños discos. Mientras una parte se aclara, otra se oscurece, y se compensa. En imágenes de gran angular de la Vía Láctea el seeing no importa. En la Luna y los planetas con focal larga lo decide todo.
+Para la Luna: muchas tomas muy cortas o un vídeo, y luego apila solo las más nítidas. Así aprovechas los momentos de calma.
+¿Cuándo está de verdad oscuro?
+Solo cuando el Sol está 18 grados bajo el horizonte.
+Tras la puesta, el Sol ilumina todavía mucho rato el aire alto. Hasta 6 grados bajo el horizonte dura el crepúsculo civil, hasta 12 el náutico, hasta 18 el astronómico. Solo después el cielo está del todo oscuro.
+En verano puede ser tarde. Al norte de unos 48,5 grados de latitud, alrededor del 21 de junio no llega a oscurecer del todo. Schärding está justo en ese límite. La hora azul, en cambio, es ideal para el primer plano.
+Toma el primer plano en el crepúsculo y el cielo más tarde, sin mover el trípode. Juntos dan una imagen limpia.
+El cielo brilla solo
+Incluso sin ciudad ni Luna, la noche nunca es del todo negra.
+A unos 100 kilómetros de altura brillan átomos que de día acumularon energía. El oxígeno emite luz verde a 558 nanómetros, y más arriba también roja. Este resplandor aparece a menudo en las fotos como bandas verdes o rojizas.
+Las auroras brillan en los mismos colores, solo que mucho más fuerte. Ahí son partículas del Sol las que excitan los átomos. Además está la luz zodiacal, un tenue cono de luz solar dispersada por el polvo entre los planetas.
+Las bandas verdes de tu foto suelen ser reales. Puedes mostrarlas o suavizarlas con algo menos de verde en el cielo.
+Luz urbana y luz de luna
+La luz ajena no te quita el motivo, sino el contraste.
+Bajo la luz urbana tu nebulosa no se debilita. Pero el cielo de delante se aclara y el motivo se ahoga en él. Exponer más apenas ayuda, porque cielo y motivo se aclaran a la vez. Ayudan un sitio más oscuro, más tiempo total y, en nebulosas de gas, un filtro.
+La luna llena hace el cielo rural unas 30 veces más brillante que una noche clara sin luna. La media luna no da la mitad, sino solo una décima parte de la luz llena, porque la superficie lunar devuelve luz rasante con muchas sombras.
+Un poco de luna es útil: un creciente ilumina suavemente las montañas sin borrar la Vía Láctea.
+Por debajo de 30 grados de altura pierdes mucha luz.
+En el aire se pierde primero el azul.
+Oscuridad total desde 18 grados bajo el horizonte.
+La luz urbana se come el contraste, no las estrellas.
+La escalera al horizonte
+En una noche clara, con ajustes fijos, fotografía la misma estrella brillante o estrellas parecidas a 60, 30 y 10 grados de altura. Mide color y brillo en el RAW. Verás cómo desaparece el azul y queda el rojo.
+¿A través de cuántas capas de aire miras a 30 grados de altura?|Una|Dos|Diez|A 30 grados el camino por el aire es el doble que en vertical.
+¿Por qué la Vía Láctea es amarillenta en el horizonte?|La luz azul se dispersa más|Allí las estrellas son más viejas y frías|El balance de blancos falla a oscuras|La dispersión quita primero el azul de la luz directa.
+¿Por qué los planetas apenas titilan?|Son más brillantes que todas las estrellas de alrededor|No brillan, solo reflejan|En un disco el parpadeo se compensa|En un disco pequeño las zonas claras y oscuras se promedian.
+¿Desde cuándo es de noche astronómicamente?|Justo tras la puesta de sol|Cuando el Sol está 18 grados bajo el horizonte|Desde medianoche|Antes, el aire alto aún dispersa luz solar.
+¿Cuánto brilla la media luna comparada con la llena?|Cerca de una décima parte|Justo la mitad|Tres cuartos|Las sombras y la luz rasante la hacen mucho más débil.
+Masa de aire|Cuántas capas de aire verticales atraviesa tu mirada.
+Extinción|Pérdida de luz por absorción y dispersión.
+Resplandor del cielo|Luz propia de la alta atmósfera, en inglés airglow.
+Crepúsculo astronómico|Sol entre 12 y 18 grados bajo el horizonte.
+# quantenphysik
+Física cuántica para fotógrafos
+Azar, ondas y niveles de energía: las reglas detrás de cada píxel y cada nebulosa.
+Entiendes por qué el ruido es una ley natural.
+Sabes por qué los gases emiten solo ciertos colores.
+Sabes distinguir onda y partícula.
+Onda y partícula a la vez
+En camino, la luz se comporta como una onda; al llegar, como una partícula.
+Si envías luz por dos rendijas estrechas, detrás aparece un patrón de franjas claras y oscuras. Eso solo lo hacen las ondas, que se refuerzan y se anulan. Pero si envías la luz fotón a fotón, cada uno cae como un punto suelto en un lugar concreto.
+Lo asombroso: tras miles de puntos, el patrón de franjas vuelve a estar ahí. Cada fotón lleva pues la onda dentro, pero solo se muestra como punto. Justo eso pasa también en tu cámara. El disco estelar del curso de óptica se construye punto a punto.
+Una exposición muy corta de una estrella débil muestra solo impactos sueltos. Solo la suma forma una estrella redonda.
+La naturaleza juega a los dados
+Se puede calcular dónde caerá probablemente un fotón, pero no dónde caerá de verdad.
+Max Born lo vio en 1926: la onda describe una probabilidad. Donde es fuerte caen muchos fotones; donde es débil, pocos. Para un solo fotón no hay predicción. No es culpa de malos aparatos: hasta donde sabemos, la naturaleza es así.
+Para ti significa que dos tomas iguales nunca son iguales. Si a un píxel llegan de media 100 fotones, una vez son 93 y otra 108. Esa oscilación la ves como ruido. Está en la propia luz, no en tu cámara.
+Ningún sensor del mundo puede eliminar ese ruido. Solo más luz recogida lo vuelve insignificante.
+La regla de la raíz
+De N fotones resulta una oscilación igual a la raíz de N.
+Con 100 fotones el número varía en unos 10, es decir, el 10 por ciento. Con 10.000 fotones varía en 100, o sea solo el 1 por ciento. El ruido también crece, pero mucho más despacio que la señal.
+De ahí sale la regla más importante de la fotografía nocturna: cuatro veces la luz reduce a la mitad el ruido visible. Que la luz venga de una exposición larga o de muchas cortas da casi igual. Más en el curso sobre ruido y apilado.
+Para una imagen el doble de limpia necesitas cuatro veces más tomas. Pasar de 4 a 16 compensa pues más que de 60 a 72.
+Energía por escalones
+Un átomo es como una escalera: no hay escalones intermedios.
+Un electrón en el átomo solo puede tener ciertas energías. Cuando salta a un nivel inferior, entrega la diferencia como un fotón. Como los niveles son fijos, también lo es el color. Cada elemento tiene así su propia huella de líneas.
+En el hidrógeno, el salto del nivel 3 al 2 da luz roja de 656 nanómetros, llamada H-alfa. Del 4 al 2 sale un verde azulado de 486 nanómetros, H-beta. Estos colores son iguales en todo el universo. Así sabemos de qué están hechas estrellas y nebulosas.
+Los filtros de banda estrecha usan justo eso: dejan pasar una línea y bloquean casi toda la luz urbana.
+La incertidumbre de la naturaleza
+Cuanto más encierras la luz, más se ensancha después.
+Werner Heisenberg lo demostró: la posición y la dirección de una partícula no se pueden fijar ambas con toda la precisión que uno quiera. Si obligas a un fotón a pasar por una abertura pequeña, allí su posición se conoce bien. A cambio su dirección se vuelve más incierta y la luz se abre en abanico.
+Es la misma difracción que conoces de la óptica, vista desde el lado cuántico. Una abertura grande da mucho sitio al fotón, la dirección sigue precisa y la estrella, pequeña. Por eso los científicos construyen espejos de muchos metros.
+El diafragma 16 encierra la luz. En los cráteres lunares finos ves enseguida el resultado: una imagen blanda.
+Colores prohibidos
+Algunos saltos de luz son tan raros que casi solo ocurren en el espacio.
+Algunos saltos en el átomo son muy improbables. Un ion de oxígeno espera uno de media más de medio minuto. En el aire choca en ese tiempo incontables veces con otras partículas y pierde su energía sin luz. En una nebulosa casi vacía tiene tiempo de sobra.
+Así nace la luz turquesa de 501 nanómetros, llamada O III. Durante mucho tiempo se creyó de un elemento desconocido y se llamó nebulio. En 1927 Ira Bowen aclaró que viene de oxígeno al que le faltan dos electrones.
+Las zonas turquesa de las nebulosas planetarias son pues auténticos colores cuánticos de un espacio casi vacío. Con un filtro O III las sacas a la luz.
+En camino onda, en el sensor punto.
+El ruido es una ley natural.
+Cuatro veces la luz, la mitad del ruido.
+Cada elemento tiene colores fijos.
+Haz visible el azar
+Fotografía dos veces una pared gris uniforme con ajustes idénticos, un par claro y otro muy subexpuesto. Superpón cada par como capas y muestra solo la diferencia. En el par oscuro la diferencia, en relación con la imagen, es mucho mayor: ves a los fotones jugar a los dados.
+¿Qué pasa si los fotones atraviesan dos rendijas de uno en uno?|Aparecen dos franjas nítidas|Tras muchos fotones aparece un patrón de franjas|No llega ninguna luz|Cada uno cae como un punto; juntos forman el patrón de onda.
+Un píxel espera 400 fotones. ¿Cuánto varía más o menos el número?|En 20|En 200|Nada|La raíz de 400 es 20.
+¿De dónde viene el rojo de muchas nebulosas?|Del hierro incandescente|Del polvo del aire|Del salto de un electrón en el hidrógeno|El salto del nivel 3 al 2 da luz de 656 nanómetros.
+Quieres reducir el ruido a la mitad. ¿Cuánta más luz necesitas?|El doble|Cuatro veces más|Diez veces más|El ruido respecto a la señal baja con la raíz.
+¿Por qué en la Tierra casi no se ve la luz turquesa O III?|Porque en el aire denso los átomos chocan antes|Porque en la Tierra no hay oxígeno|Porque el turquesa es invisible|Ese salto raro necesita una calma que solo existe en gas extremadamente tenue.
+Función de onda|Describe dónde es probable encontrar una partícula.
+Nivel de energía|Energía permitida de un electrón en el átomo.
+H-alfa|Luz roja del hidrógeno a 656 nanómetros.
+O III|Luz turquesa del oxígeno doblemente ionizado a 501 nanómetros.
+# sensor
+Dentro del sensor
+Cómo los fotones se vuelven electrones, qué hace de verdad el ISO y por qué ayuda el frío.
+Sabes qué puede hacer el ISO y qué no.
+Expones de modo que las estrellas conserven su color.
+Conoces todas las fuentes de ruido de tu cámara.
+Un fotón libera un electrón
+El sensor usa el efecto fotoeléctrico: entra luz, sale un electrón.
+Tu sensor es de silicio. Los electrones están sujetos en él. Si llega un fotón con energía suficiente, sube un electrón a un nivel más alto, donde se mueve libremente. Albert Einstein explicó el efecto equivalente en metales en 1905 y recibió por ello el Nobel.
+La energía necesaria se llama banda prohibida. En el silicio son 1,12 electronvoltios. Corresponde a luz de unos 1.100 nanómetros. Todo lo que tiene ondas más largas lo atraviesa sin dejar huella. Cualquier fotón visible tiene energía suficiente, pero libera siempre un solo electrón, sea rojo o azul.
+El sensor no conoce colores, solo electrones. El color nace de los pequeños filtros que lleva delante.
+El píxel como cubo
+Cada píxel recoge electrones hasta llenarse.
+Durante la exposición los píxeles se llenan como cubitos. En un píxel grande caben, según la cámara, de unos 20.000 a 100.000 electrones. Después rebosa y la estrella queda blanca. Su color se ha perdido y no se recupera.
+Hasta ese punto el sensor trabaja con mucha honradez: el doble de fotones da el doble de electrones. Esa regularidad es la gran ventaja frente a la película. Solo por eso se pueden sumar luego las tomas limpiamente.
+En el histograma vigila las estrellas brillantes. Mejor exponer menos y hacer más tomas, así siguen azules y naranjas.
+¿Cuántos fotones se pierden?
+En su mejor intervalo, los buenos sensores atrapan desde más de la mitad hasta más del 80 por ciento.
+La proporción de fotones atrapados se llama eficiencia cuántica. La película lograba solo unos pocos por ciento. Los sensores modernos alcanzan en su mejor intervalo del 50 a más del 80 por ciento, y las cámaras astronómicas refrigeradas a veces más de 90.
+Delante de los píxeles hay un mosaico de filtros rojos, verdes y azules: dos verdes, uno rojo y uno azul. Cada píxel ve pues un solo color; los demás se calculan con los vecinos. Con la luz roja de las nebulosas trabaja en la práctica solo uno de cada cuatro píxeles.
+Las cámaras sin filtro de color, llamadas mono, usan todos los píxeles para H-alfa. A cambio, para el color necesitas varias pasadas.
+Qué hace de verdad el ISO
+El ISO no recoge luz. Solo amplifica lo que ya hay.
+A ISO 1600 caen en el sensor exactamente tantos fotones como a ISO 100. Solo es mayor la amplificación antes de la lectura. La imagen en pantalla se ve más clara, pero del cielo no llega información nueva.
+Aun así, de noche compensa un ISO medio. Muchas cámaras tienen menos ruido de lectura con más amplificación. A cambio cabe menos en el cubo: cada duplicación reduce a la mitad el margen superior. El mejor intervalo suele estar entre ISO 800 y 3200, según el modelo.
+Una imagen oscura a ISO 800 y otra a ISO 6400 han recogido la misma luz. Solo en la primera siguen intactas las estrellas brillantes.
+El ruido de la cámara
+Dos fuentes: la lectura y el calor.
+Al leer se produce en cada imagen un pequeño error, el ruido de lectura. En las cámaras actuales suelen ser solo de 1 a 4 electrones por píxel. Aparece una vez por toma, dure lo que dure. Por eso no se puede dividir el tiempo en trozos tan cortos como uno quiera.
+A eso se suma el calor. También sin luz se sueltan electrones: es la corriente de oscuridad. A grandes rasgos se duplica cada 5 a 8 grados más. En una noche de verano la ves como puntos claros de colores, los píxeles calientes.
+Da a la cámara breves pausas entre tomas largas y separa la pantalla del cuerpo. Ambas cosas mantienen el sensor más fresco.
+El RAW es el negativo
+Solo el RAW contiene los electrones contados. El JPG ya es una opinión.
+Un RAW guarda 12 o 14 bits, es decir, 4.096 o 16.384 niveles de brillo. Un JPG tiene solo 256 niveles por color y las sombras ya están cambiadas. Pero en las fotos nocturnas casi todo está en las sombras.
+Si aclaras mucho un JPG, los degradados se rompen en bandas. Un RAW aguanta mucho más. Vigila además que la reducción de ruido de la cámara no borre las estrellas finas. Con RAW lo decides tú.
+RAW activado, reducción de ruido en largas exposiciones desactivada si apilas muchas tomas. Si no, pierdes media noche esperando.
+Un fotón, como mucho un electrón.
+El ISO amplifica, no recoge.
+Los píxeles llenos ya no tienen color.
+Sensor fresco, imagen limpia.
+Encuentra tu mejor ISO
+Fotografía una escena muy oscura con el mismo tiempo y diafragma a ISO 200, 400, 800, 1600, 3200 y 6400. Aclara todos los RAW al mismo nivel. A partir de cierto valor el ruido deja de bajar. Ese es tu ISO para la noche.
+¿Qué provoca un número ISO más alto?|Llegan más fotones al sensor|La señal se amplifica más|El sensor se enfría|La luz solo la recogen la apertura y el tiempo.
+Una estrella sale blanca pura, sin color. ¿Qué ha pasado?|Los píxeles han rebosado|La estrella no tiene color|El ISO era demasiado bajo|Si todos los canales de color están llenos, solo queda blanco.
+¿Por qué el silicio no ve la luz de 1.500 nanómetros?|Es demasiado brillante|El sensor es demasiado lento|La energía de los fotones es demasiado baja|Por debajo de 1,12 electronvoltios no se libera ningún electrón.
+¿Qué ayuda contra los píxeles calientes?|Un ISO más alto|Un sensor más frío|Un diafragma más cerrado|Los píxeles calientes vienen del calor del sensor.
+En una cámara de color, ¿cuántos píxeles de cada cuatro ven el rojo?|Uno|Dos|Los cuatro|El mosaico habitual tiene dos verdes, uno rojo y uno azul.
+Banda prohibida|Energía mínima para liberar un electrón en el silicio.
+Eficiencia cuántica|Proporción de fotones que liberan un electrón.
+Ruido de lectura|Pequeño error al leer cada imagen.
+Corriente de oscuridad|Electrones liberados por calor en vez de por luz.
+# rauschen-und-stacking
+Ruido y apilado
+Por qué muchas tomas son mejores que una, cuánto debe durar cada una y para qué sirven darks y flats.
+Planificas duración y número de tomas con criterio.
+Sabes qué tomas de calibración necesitas.
+Reconoces cuándo más tomas ya no aportan nada.
+Señal contra ruido
+No cuenta la cantidad de ruido, sino su relación con el motivo.
+Una imagen es buena cuando el motivo destaca claramente del azar. Los expertos lo llaman relación señal-ruido. Con un valor de 3 intuyes algo, desde unos 10 está claro, desde 30 se ve liso.
+Más luz sube ambas cosas, pero la señal crece más deprisa. Cuatro veces la luz dan cuatro veces la señal y solo el doble de ruido. La relación mejora el doble.
+Juzga el ruido siempre en las partes oscuras del motivo, no en el núcleo brillante.
+El cielo también hace ruido
+La luz del cielo también oscila, y esa oscilación se queda en la imagen.
+El fondo claro puedes restarlo después sin más. Su ruido no. Bajo un cielo urbano llegan a menudo cien veces más fotones del cielo que de la nebulosa. Su oscilación tapa entonces el motivo débil.
+Por eso vale tanto un sitio oscuro. Si el cielo es una magnitud más oscuro, para objetivos débiles basta cerca del 40 por ciento del tiempo. Una hora en la montaña puede rendir más que una noche entera en las afueras.
+La mejor inversión muchas veces no es un objetivo nuevo, sino una hora de coche.
+Apilado: azar contra azar
+El motivo es igual en cada imagen; el ruido, distinto cada vez.
+Al apilar, un programa alinea todas las imágenes por las estrellas y calcula la media. El motivo se queda. Los desvíos casuales hacia arriba y hacia abajo se anulan. Con 4 tomas el ruido baja a la mitad, con 16 a un cuarto, con 100 a una décima parte.
+Un beneficio añadido: satélites, aviones e impactos de partículas cósmicas están siempre en una sola imagen. Los métodos modernos reconocen esos desvíos y los dejan fuera. En una única exposición larga quedarían para siempre.
+Para una Vía Láctea con paisaje suelen bastar de 10 a 20 tomas. En nebulosas cuentas el tiempo total en horas.
+¿Cuánto debe durar una toma?
+Lo bastante para que el cielo suene más fuerte que la cámara.
+Cada lectura añade un pequeño error. Si una toma recoge suficiente luz del cielo, ese error se ahoga en ella. Entonces da igual hacer 10 veces 60 o 20 veces 30 segundos. Bajo un cielo claro se llega pronto; bajo uno oscuro tarda más.
+Un control sencillo es el histograma: la montaña del cielo debe separarse claramente del borde izquierdo, hasta un cuarto del ancho más o menos. Más a la derecha solo malgastas margen para las estrellas brillantes.
+Cuando la montaña se separa del borde, no expongas más. Haz mejor más tomas.
+Darks, flats y bias
+Las tomas de calibración quitan los errores que son iguales en cada imagen.
+El apilado ayuda contra el azar, no contra errores fijos. Los darks son tomas con la tapa puesta, con el mismo tiempo, ISO y temperatura. Muestran píxeles calientes y manchas de calor. Los flats son imágenes de una superficie de brillo uniforme. Muestran esquinas oscuras y polvo.
+Los bias tienen el tiempo más corto posible y muestran el nivel base de la electrónica. El programa resta los darks y divide por los flats. Después el campo es uniforme y puedes aclarar mucho más las zonas débiles.
+Haz los flats sin tocar la cámara: mismo diafragma, mismo enfoque. Bastan un paño blanco delante del objetivo y el cielo del crepúsculo.
+Desplazar y parar
+Pequeños desplazamientos entre tomas mejoran el apilado.
+Si la cámara apunta siempre exactamente igual, los patrones fijos del sensor coinciden y aparecen como rayas. Si cada pocas tomas mueves el encuadre unos píxeles, caen cada vez en otro sitio. Se llama dithering.
+La ganancia baja con cada toma. De 1 a 4 el salto es enorme; de 50 a 60 casi no se ve. En algún momento es más sensato fotografiar un segundo motivo o seguir la próxima noche oscura. Las noches se pueden sumar.
+Sin seguimiento, el cielo se desplaza solo. Aun así, corrige el encuadre cada 10 a 15 minutos.
+16 tomas: ruido a un cuarto.
+Un cielo oscuro gana a mucho tiempo.
+Toma suelta: la montaña se separa del borde izquierdo.
+Darks contra píxeles calientes, flats contra esquinas oscuras.
+De una toma al apilado
+Haz 16 tomas iguales del cielo estrellado. Apila primero 1, luego 4, luego las 16 y aclara cada resultado por igual. Pon los tres recortes juntos. Verás dos veces cómo el ruido baja a la mitad.
+Apilas 25 tomas. ¿A qué parte baja el ruido?|A un quinto|A la mitad|A una veinticincoava parte|La raíz de 25 es 5.
+¿Por qué el apilado no ayuda contra los píxeles calientes si no se desplaza nada?|Son demasiado pequeños|Solo se encienden una vez|Están en el mismo sitio en cada imagen|Los errores fijos quedan en la media. Para eso hay darks y dithering.
+¿Qué tomas de calibración quitan esquinas oscuras y polvo?|Darks|Flats|Bias|Los flats muestran lo desigual que llega la luz al sensor.
+¿Cuándo dura bastante una toma?|Cuando la montaña del cielo se separa del borde izquierdo|Cuando la imagen es casi blanca|Siempre tras 30 segundos|Entonces la luz del cielo tapa el ruido de lectura.
+¿Por qué el cielo urbano es tan malo para las nebulosas?|Porque allí las nebulosas no brillan|Porque el ruido del cielo claro tapa el motivo|Porque la cámara se calienta|El brillo se puede restar; su ruido, no.
+Relación señal-ruido|Con qué claridad destaca el motivo sobre el azar.
+Dark|Toma con la tapa, muestra calor y píxeles calientes.
+Flat|Toma de una superficie de brillo uniforme.
+Dithering|Pequeños desplazamientos entre tomas.
+# sterne
+Las estrellas y sus colores
+Qué revela el color sobre la temperatura, cómo viven las estrellas y por qué el hombro y el pie de Orión son tan distintos.
+Lees la temperatura de una estrella en su color.
+Entiendes cómo viven y mueren las estrellas.
+Editas los colores de las estrellas de forma creíble.
+El color es temperatura
+Las estrellas azules son calientes; las rojas, frías.
+Un trozo de hierro caliente brilla primero rojo, luego amarillo, luego blanco. Con las estrellas es parecido. Cuanto más caliente es la superficie, más corta es la onda en la que más brillan. Wilhelm Wien halló esta regla: 2,9 millones divididos por la temperatura en kelvin dan la longitud de onda en nanómetros.
+El Sol, con unos 5.800 kelvin, brilla más a 500 nanómetros. Como están todos los colores, desde el espacio se ve blanco. Betelgeuse, con 3.500 kelvin, tiene su máximo ya en el infrarrojo y se ve naranja. Rigel, con unos 12.000 kelvin, brilla sobre todo en el ultravioleta y se ve blanca azulada.
+Orión es la mejor escuela de colores: Betelgeuse naranja en el hombro, Rigel azulada en el pie.
+El abecedario de las estrellas
+O, B, A, F, G, K, M: de caliente a fría.
+Los expertos ordenan las estrellas por clases. Las estrellas O superan los 30.000 kelvin y son muy raras. Las estrellas A, como Vega, tienen algo menos de 10.000 kelvin y se ven blancas. Nuestro Sol es una estrella G, Arturo una K, Betelgeuse una M.
+Las clases se reconocen por líneas oscuras en la luz. Los átomos de la capa exterior de la estrella absorben justo sus propios colores. Vemos pues la misma huella que en las nebulosas, solo que como hueco en vez de brillo.
+Buenos objetivos de color son las parejas cercanas: Albireo, en el Cisne, muestra una estrella naranja y otra azul lado a lado.
+Las estrellas viven de su masa
+Las estrellas grandes brillan enormemente y mueren jóvenes.
+En el núcleo de una estrella el hidrógeno se fusiona en helio. El Sol tiene combustible para unos 10.000 millones de años, y casi la mitad ya ha pasado. Una estrella con diez veces la masa gasta su reserva mucho más deprisa y vive solo unas decenas de millones de años.
+Las pequeñas estrellas rojas, en cambio, son ahorradoras. Llegan a ser más viejas que el universo actual. Si se dibujan luminosidad y temperatura de todas las estrellas en un diagrama, la mayoría cae en una banda inclinada, la secuencia principal. El diagrama lleva el nombre de Hertzsprung y Russell.
+Las estrellas azules son casi siempre jóvenes. Donde ves muchas, el gas y las nebulosas no suelen estar lejos.
+Cómo acaban las estrellas
+Las pequeñas acaban en silencio como enanas blancas; las grandes, con un estallido.
+Cuando se acaba el combustible, la estrella se hincha hasta gigante roja. Las estrellas de hasta unas ocho masas solares expulsan después su envoltura. Queda una enana blanca, del tamaño de la Tierra más o menos. La envoltura brilla unas decenas de miles de años como nebulosa planetaria.
+Las estrellas más pesadas se hunden al final y explotan como supernovas. Queda una estrella de neutrones o un agujero negro. La materia expulsada pasa a nuevas estrellas y planetas. El hierro de tu sangre procede de explosiones de estrellas.
+Para ambos finales hay bonitos objetivos: la Nebulosa del Anillo M57 en la Lira y la Nebulosa del Velo en el Cisne.
+Cúmulos: estrellas de la misma edad
+Los cúmulos abiertos son jóvenes y azules; los globulares, antiquísimos y amarillentos.
+Las estrellas nacen en grupos de la misma nube. En un cúmulo abierto como las Pléyades son de unos cientos a mil, casi siempre con menos de mil millones de años. Las Pléyades tienen solo unos 100 millones de años, de ahí su azul frío.
+Los cúmulos globulares contienen cientos de miles de estrellas y tienen más de 10.000 millones de años. Todas sus grandes estrellas azules desaparecieron hace mucho. Quedan amarillas y rojas. M13, en Hércules, sube en Austria a 78 grados y es un objetivo estrella del verano.
+Pléyades ya desde 85 mm, globulares desde unos 400 mm. Expón poco los globulares o el centro se llenará.
+Salvar los colores de las estrellas
+Sobreexpuesto significa blanco. Estirado de más, también.
+Las estrellas brillan mucho más que todo lo demás. Unos segundos bastan para llenar los píxeles centrales, y el color se pierde. Se conserva en el borde del disco estelar y en tomas más cortas.
+Ajusta el balance de blancos de modo que una estrella blanca como Vega se vea neutra, o usa luz de día, unos 5.500 kelvin. Entonces azul y naranja guardan la proporción correcta. Los ajustes de luz artificial lo vuelven todo azul y destruyen la diferencia.
+Haz además unas tomas cortas con un cuarto del tiempo y mézclalas solo en las estrellas brillantes.
+Azul es caliente, rojo es frío.
+Las estrellas grandes mueren jóvenes.
+Las estrellas azules señalan zonas jóvenes.
+Balance de blancos en luz de día.
+La carta de color de Orión
+Fotografía Orión con 35 a 85 mm. Después desenfoca a propósito muy poco y haz una segunda toma. Las estrellas se vuelven discos de color claro. Ordena siete estrellas por temperatura y comprueba el resultado en el atlas.
+¿Qué estrella es la más caliente?|Una naranja|Una amarilla|Una azul|Cuanto más corta es la onda de su mayor brillo, más caliente.
+¿Dónde brilla más una estrella de 2.900 kelvin?|A 1.000 nanómetros|A 500 nanómetros|A 290 nanómetros|2,9 millones divididos por 2.900 son 1.000 nanómetros, o sea infrarrojo.
+¿Qué estrellas viven más?|Las grandes azules|Las pequeñas rojas|Todas igual|Gastan su combustible con mucho ahorro.
+¿Qué queda de una estrella como el Sol?|Una enana blanca|Un agujero negro|Una estrella de neutrones|Agujeros negros y estrellas de neutrones nacen de estrellas mucho más pesadas.
+¿Por qué los cúmulos globulares son más bien amarillentos?|Por el aire|Porque son muy jóvenes|Porque sus estrellas azules desaparecieron hace mucho|Tras 10.000 millones de años solo viven las estrellas más pequeñas y frías.
+Kelvin|Temperatura desde el cero absoluto. 0 grados Celsius son 273 kelvin.
+Secuencia principal|Banda del diagrama donde las estrellas pasan casi toda su vida.
+Enana blanca|Resto caliente de una estrella, del tamaño de la Tierra.
+Supernova|Explosión de una estrella.
+# nebel
+Fotografiar nebulosas
+Rojo, azul, turquesa y negro: por qué brillan las nebulosas y qué filtro ayuda en cada caso.
+Reconoces los cinco tipos de nebulosa.
+Eliges el filtro adecuado o lo dejas en casa.
+Sabes qué colores son reales.
+La nada entre las estrellas
+Entre las estrellas hay gas tenue y un poco de polvo.
+El espacio entre las estrellas está casi vacío. De media hay cerca de un átomo por centímetro cúbico. En una nebulosa brillante son de cientos a miles. En la Tierra, algo tan tenue solo se logra en las mejores cámaras de vacío.
+Una nebulosa solo brilla porque es enorme. Tu mirada atraviesa muchos años luz de gas tenue, y el brillo se suma. Cerca del 99 por ciento de la masa es gas, sobre todo hidrógeno y helio. Solo el 1 por ciento es polvo, pero marca muchas imágenes.
+De cerca, una nebulosa apenas se vería más brillante. Tu cámara la ve mejor que cualquier ventanilla de nave, porque sabe acumular.
+Nebulosas rojas: brilla el hidrógeno
+Las estrellas calientes desmontan el gas. Al volver a unirse surge luz roja.
+Las estrellas con más de unos 25.000 a 30.000 kelvin emiten un fuerte ultravioleta. En el hidrógeno separa el electrón del núcleo; hacen falta 13,6 electronvoltios. Cuando el núcleo vuelve a encontrar un electrón, este baja por escalones. En el salto del nivel 3 al 2 nace el rojo H-alfa de 656 nanómetros.
+En una nebulosa así, un átomo pasa a menudo cientos de años separado y solo unos meses unido. Objetivos conocidos son la Nebulosa de Orión, la Laguna y Norteamérica. Todas muestran lugares donde están naciendo estrellas.
+Orión y la Laguna salen también con una cámara normal. Para Norteamérica merece la pena una modificación astronómica.
+Nebulosas azules: polvo bajo el foco
+Las nebulosas de reflexión no brillan solas, dispersan luz de estrellas.
+Si la energía de una estrella no basta para desmontar el gas, solo ilumina el polvo cercano. Los granos dispersan el azul más que el rojo, por eso la nebulosa se ve azul. El ejemplo más conocido son las Pléyades.
+Aquí no ayuda un filtro de banda estrecha. La luz es luz estelar dispersada con todos los colores. Un filtro que solo deja pasar líneas sueltas borraría la mayor parte. Estos objetivos piden sobre todo un cielo oscuro.
+Pléyades, M78 y Nebulosa Iris: sin filtro, con luna nueva, lejos de la ciudad.
+Nebulosas oscuras: siluetas
+Las nebulosas oscuras no son agujeros, sino polvo ante un fondo claro.
+Densas nubes de polvo se tragan la luz de las estrellas de detrás. Solo se ven porque algo brilla detrás. La gran grieta de la Vía Láctea de verano es una de esas nubes, igual que la Cabeza de Caballo en Orión.
+Dentro hace un frío extremo, de 10 a 20 kelvin. Justo ahí se contraen grumos y se vuelven estrellas nuevas. La luz que apenas atraviesa el polvo se enrojece, porque el azul se pierde primero.
+Las nebulosas oscuras viven del contraste. No aclares todo el cielo: déjalo oscuro y trabaja las nubes estelares claras de al lado.
+Anillos y velos: restos de estrellas
+Nebulosas planetarias y restos de supernova brillan en rojo y turquesa.
+Las nebulosas planetarias no tienen nada que ver con planetas. Son envolturas expulsadas, iluminadas por un resto de estrella muy caliente. Dentro, donde la radiación es más fuerte, el oxígeno brilla turquesa a 501 nanómetros; fuera, hidrógeno y nitrógeno rojos.
+Los restos de supernova como la Nebulosa del Velo parecen hilos delicados. Allí una onda de choque recorre el gas y lo calienta. La Nebulosa del Cangrejo, en Tauro, es el resto de una explosión que la gente observó en el cielo en el año 1054.
+Ambos tipos están hechos casi solo de líneas. Con un filtro de doble banda para H-alfa y O III salen incluso desde la ciudad.
+¿Qué filtro y cuándo?
+Los filtros no aclaran nada. Oscurecen el resto.
+Un filtro de banda estrecha de 7 nanómetros deja pasar casi entera una línea de la nebulosa y bloquea bastante más del 90 por ciento de la luz urbana. El contraste sube enormemente. A cambio también se debilitan las estrellas y necesitas tomas más largas.
+Para galaxias, cúmulos y nebulosas azules esos filtros no sirven, porque su luz está repartida en todos los colores. Las imágenes en la llamada paleta Hubble asignan azufre, hidrógeno y oxígeno a rojo, verde y azul. Es una representación, no lo que se vería.
+Regla sencilla: rojo o turquesa, filtro. Azul, blanco u oscuro, cielo oscuro.
+El rojo brilla solo, el azul está iluminado.
+El negro es polvo delante.
+Filtros solo en nebulosas de gas.
+Un cielo oscuro ayuda siempre.
+Tres nebulosas, una imagen
+En invierno hay en Orión de todos los tipos juntos: la roja Nebulosa de Orión, el azul Hombre Corriendo justo encima y polvo oscuro alrededor. Fotografía la zona con 135 a 200 mm y mucho tiempo total. Rotula después en tu imagen qué brilla solo, qué está iluminado y qué oculta.
+¿Por qué brillan en rojo las nebulosas de emisión?|Porque su polvo caliente arde como carbón|Por saltos de electrones en el hidrógeno|Porque el aire dispersa el azul|El salto del nivel 3 al 2 da 656 nanómetros.
+¿Qué filtro va bien para las Pléyades?|Ninguno, pero sí un cielo oscuro|Un filtro estrecho para H-alfa|Un filtro de doble banda para la ciudad|Su nebulosa es luz estelar dispersada con todos los colores.
+¿Qué es la Nebulosa Cabeza de Caballo?|Una zona vacía sin gas ni estrellas|Una estrella gigante muy vieja y apagada|Una nube de polvo ante gas brillante|Oculta la nebulosa roja que tiene detrás.
+¿Qué hace un filtro de banda estrecha con la nebulosa?|Amplifica la luz de la nebulosa|Oscurece el cielo|Tiñe la nebulosa de rojo después|La nebulosa queda casi igual, la luz ajena desaparece.
+¿Qué ves en la Nebulosa del Cangrejo?|El resto de una explosión estelar|Una galaxia naciendo|Un cometa|La supernova se observó en el año 1054.
+Nebulosa de emisión|Gas que brilla por sí mismo, casi siempre rojo.
+Nebulosa de reflexión|Polvo que dispersa luz de estrellas, casi siempre azul.
+Ionizar|Arrancar un electrón a un átomo.
+Banda estrecha|Filtro que deja pasar solo unos pocos nanómetros.
+# milchstrasse-und-galaxien
+Vía Láctea y galaxias
+Dónde vivimos, por qué el centro está oculto y hasta qué pasado llega tu cámara.
+Sabes qué parte de la galaxia estás fotografiando.
+Encuentras el objetivo adecuado para cada estación.
+Entiendes distancia, corrimiento al rojo y materia oscura.
+Nuestra dirección
+Estamos en un disco plano, a entre 26.000 y 27.000 años luz del centro.
+La Vía Láctea tiene un disco de más de 100.000 años luz de diámetro, pero de solo unos 1.000 años luz de grosor. En el medio hay un abultamiento con una barra de estrellas viejas. Alrededor hay un halo esférico con los cúmulos globulares.
+Como estamos dentro del disco, lo vemos de perfil: como una banda que rodea todo el cielo. Si miramos hacia fuera del disco, hay menos estrellas. Ahí la vista a otras galaxias está libre.
+Las galaxias se fotografían donde no hay Vía Láctea. La primavera es la mejor época.
+Lado de verano y lado de invierno
+En verano miras hacia dentro, en invierno hacia fuera.
+En las noches de verano miramos hacia Sagitario, al centro. Ahí hay más estrellas unas tras otras, y la banda es ancha y brillante. En invierno miramos al borde de la galaxia. La banda es más tenue, pero hay estrellas y nebulosas brillantes cerca de nosotros, por ejemplo en Orión.
+El lado de invierno no es un mal sustituto. La Nebulosa Roseta, Orión y las Pléyades están juntas y altas. En otoño la banda entre el Cisne y Casiopea queda empinada sobre ti, lejos de la calima del horizonte.
+Centro: de mayo a agosto. Cisne: de julio a octubre. Lado de invierno: de noviembre a febrero.
+Polvo delante del centro
+El verdadero centro no lo ha visto nadie aún en luz visible.
+Entre nosotros y el centro hay tanto polvo que la luz visible se debilita entre 25 y 30 magnitudes. De diez mil millones de fotones llega como mucho uno. La grieta oscura de la banda son esas nubes, muchas a solo unos cientos o pocos miles de años luz.
+Las nubes estelares claras de tus fotos están pues delante del centro o asoman por huecos del polvo. La luz infrarroja y las ondas de radio sí pasan. Así se encontró en el centro un agujero negro de unos cuatro millones de masas solares.
+Escribe tranquilo bajo tu foto “hacia el centro”. Es exacto y suena bien igual.
+Los brazos espirales son atascos
+Los brazos no son estructuras fijas, sino ondas de gas más denso.
+Estrellas y gas giran alrededor del centro; el Sol tarda unos 220 millones de años en dar una vuelta. Según la teoría habitual, los brazos se mueven de otra manera que las estrellas. Como en un atasco, las estrellas entran y salen, pero el atasco sigue.
+En el brazo el gas se comprime y nacen estrellas nuevas. Por eso nebulosas rojas y estrellas azules se alinean allí como perlas. En nuestra galaxia y en Andrómeda reconoces los brazos justo por esas perlas.
+Con un 135 y mucho tiempo total muestras los brazos azules de Andrómeda y dos pequeñas compañeras.
+Otras galaxias
+Andrómeda es lo más lejano que ve a simple vista la mayoría de la gente.
+La galaxia de Andrómeda M31 está a unos 2,5 millones de años luz y mide en el cielo más de 3 grados, es decir, seis lunas llenas en fila. Es fácil no verlo, porque solo destaca el núcleo brillante. El resto es muy débil y solo aparece con tiempo de exposición.
+Si se mide lo rápido que giran las galaxias, algo no cuadra: por fuera las estrellas van demasiado rápido para la masa visible. La mayor parte debe ser invisible. Se llama materia oscura. De qué está hecha no lo sabe nadie todavía.
+M31 encaja bien con 200 a 300 mm. Expón núcleo y zonas exteriores por separado y combínalos.
+Corrimiento al rojo y mirada atrás
+Cuanto más lejos está una galaxia, más se estira su luz.
+Edwin Hubble lo mostró en 1929: casi todas las galaxias se alejan, y cuanto más lejos, más deprisa. Es el propio espacio el que se expande y estira las ondas de luz. La luz azul se vuelve más roja. Por cada 3,26 millones de años luz de distancia se suman unos 70 kilómetros por segundo.
+Andrómeda es una excepción. Está tan cerca que gana la gravedad, y viene hacia nosotros. Galaxias lejanas más brillantes, de magnitud 12 a 14, las alcanzas con un telescopio pequeño. Su luz lleva a menudo 50 millones de años o más de camino, desde poco después de los dinosaurios.
+En primavera explora Virgo: ahí está el gran cúmulo de galaxias más cercano, con decenas de objetivos en un solo campo.
+Verano: hacia el centro. Invierno: hacia el borde.
+Primavera: fuera, hacia las galaxias.
+La grieta oscura es polvo.
+Muy lejos significa hace mucho.
+Tu mapa de la galaxia
+A lo largo de un año fotografía tres veces con el mismo gran angular: en verano hacia Sagitario, en otoño hacia el Cisne, en invierno hacia Orión. Pon las imágenes juntas. Habrás medido tu galaxia de dentro afuera.
+¿En qué dirección de la Vía Láctea miras en las noches de verano?|Hacia el centro|Hacia el borde exterior|Hacia fuera del disco|El centro está hacia Sagitario y en verano está en el cielo de noche.
+¿Qué es la grieta oscura en la banda clara?|Una zona sin estrellas|Polvo que se traga la luz de detrás|Un fallo de imagen|Allí hay igual de muchas estrellas, pero delante hay polvo.
+¿Cuándo es la mejor época para galaxias lejanas?|En verano|En invierno|En primavera|Entonces por la noche miramos fuera del disco polvoriento.
+¿Qué edad tiene la luz de la galaxia de Andrómeda en tu foto?|Unos 2.500 años|Unos 2,5 millones de años|Unos 2.500 millones de años|Está a unos 2,5 millones de años luz.
+¿Cómo se notó que debe existir la materia oscura?|Las estrellas exteriores giran demasiado rápido|El cielo nocturno es oscuro|Las galaxias tienen manchas negras|La masa visible no basta para mantenerlas en su órbita.
+Año luz|Distancia que recorre la luz en un año, unos 9,5 billones de kilómetros.
+Brazo espiral|Zona más densa con muchas estrellas jóvenes.
+Corrimiento al rojo|Estiramiento de las ondas de luz, sobre todo por la expansión del espacio.
+Materia oscura|Masa invisible que solo se nota por su gravedad.

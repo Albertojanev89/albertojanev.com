@@ -42,7 +42,7 @@ window.SPRACHE={
 "Wann und wo klappt dein Foto?": "Когда и где получится твоё фото?",
 "Entdecken": "Открытия",
 "Was gibt es am Himmel zu sehen?": "Что можно увидеть на небе?",
-"10 Lernkurse": "10 курсов","Astronomie und Quantenphysik leicht erklärt, damit deine Nachtfotos besser werden. Mit Versuchen, Quiz und PDF.": "Астрономия и квантовая физика простыми словами, чтобы ночные фото стали лучше. С опытами, тестом и PDF. На немецком языке.","Lernen starten": "Начать учиться","Milchstraße in Echtzeit": "Млечный Путь в реальном времени",
+"10 Lernkurse": "10 курсов","Astronomie und Quantenphysik leicht erklärt, damit deine Nachtfotos besser werden. Mit Versuchen, Quiz und PDF.": "Астрономия и квантовая физика простыми словами, чтобы ночные фото стали лучше. С опытами, тестом и PDF.","Lernen starten": "Начать учиться","Milchstraße in Echtzeit": "Млечный Путь в реальном времени",
 "Flieg durch Galaxie und Sonnensystem, dreh die Zeit zurück und sieh jede Mission der NASA.": "Лети сквозь галактику и Солнечную систему, верни время назад и посмотри каждую миссию NASA.",
 "Reise starten": "Начать путешествие",
 "Verstehen und selbst rechnen.": "Понять и посчитать.",

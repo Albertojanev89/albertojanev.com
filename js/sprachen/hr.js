@@ -42,7 +42,7 @@ window.SPRACHE={
 "Wann und wo klappt dein Foto?": "Kada i gdje uspijeva tvoja fotografija?",
 "Entdecken": "Istraži",
 "Was gibt es am Himmel zu sehen?": "Što se može vidjeti na nebu?",
-"10 Lernkurse": "10 tečajeva","Astronomie und Quantenphysik leicht erklärt, damit deine Nachtfotos besser werden. Mit Versuchen, Quiz und PDF.": "Astronomija i kvantna fizika jednostavno objašnjene za bolje noćne fotografije. S pokusima, kvizom i PDF-om. Na njemačkom.","Lernen starten": "Počni učiti","Milchstraße in Echtzeit": "Mliječna staza uživo",
+"10 Lernkurse": "10 tečajeva","Astronomie und Quantenphysik leicht erklärt, damit deine Nachtfotos besser werden. Mit Versuchen, Quiz und PDF.": "Astronomija i kvantna fizika jednostavno objašnjene za bolje noćne fotografije. S pokusima, kvizom i PDF-om.","Lernen starten": "Počni učiti","Milchstraße in Echtzeit": "Mliječna staza uživo",
 "Flieg durch Galaxie und Sonnensystem, dreh die Zeit zurück und sieh jede Mission der NASA.": "Leti kroz galaksiju i Sunčev sustav, vrati vrijeme i pogledaj svaku NASA-inu misiju.",
 "Reise starten": "Započni putovanje",
 "Verstehen und selbst rechnen.": "Razumij i izračunaj.",

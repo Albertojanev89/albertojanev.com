@@ -2,7 +2,7 @@
    Er wird im Browser erzeugt (Web Audio), keine Aufnahmen, keine fremden Dateien, nichts wird gespeichert. */
 (function () {
   'use strict';
-  var AC = window.AudioContext || window.webkitAudioContext, c = null, an = !/[#&]ton=0\b/.test(location.hash), rausch = null, TX = (window.SPRACHE && window.SPRACHE.ton) || ['Tastenton ausschalten', 'Tastenton einschalten'], T = window.TON = { klick: function () { return; } };
+  var AC = window.AudioContext || window.webkitAudioContext, c = null, an = !/[#&]ton=0\b/.test(location.hash), rausch = null, TX = (window.SPRACHE && window.SPRACHE.ton) || { en: ['Turn key sound off', 'Turn key sound on'], sk: ['Vypnúť zvuk tlačidiel', 'Zapnúť zvuk tlačidiel'], it: ['Disattiva il suono dei tasti', 'Attiva il suono dei tasti'], es: ['Desactivar sonido de teclas', 'Activar sonido de teclas'], hr: ['Isključi zvuk tipki', 'Uključi zvuk tipki'], ru: ['Выключить звук кнопок', 'Включить звук кнопок'] }[(document.documentElement.lang || 'de').slice(0, 2)] || ['Tastenton ausschalten', 'Tastenton einschalten'], T = window.TON = { klick: function () { return; } };
   if (!AC) { return; }
   function lauf(sek) { var n = Math.floor(c.sampleRate * sek), b = c.createBuffer(1, n, c.sampleRate), d = b.getChannelData(0), i; for (i = 0; i < n; i++) { d[i] = Math.random() * 2 - 1; } return b; }
   function filter(typ, f, q) { var x = c.createBiquadFilter(); x.type = typ; x.frequency.value = f; x.Q.value = q || 0.7; return x; }
@@ -23,7 +23,7 @@
   document.addEventListener('change', function (e) { if (/^(select|input)$/i.test(e.target.tagName) && /range|select-one|date/.test(e.target.type)) { T.klick(); } }, true);
   document.addEventListener('visibilitychange', function () { if (!c) { return; } if (document.hidden) { c.suspend(); } else if (an) { c.resume(); } });
   /* Ausgeschaltet bleibt ausgeschaltet: wandert wie der Ort in der Adresse mit */
-  document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href]'), h, p; if (!a || an) { return; } h = a.getAttribute('href'); if (!/^(\/astro\/|\/milchstrassen-kalender|[a-z]+\.html)/.test(h) || /[#&]ton=0/.test(h)) { return; } p = h.split('#'); a.setAttribute('href', p[0] + '#' + (p[1] && p[1].indexOf('=') < 0 ? 'ton=0&' + p[1] : (p[1] ? p[1].replace(/(&werkzeuge)?$/, '&ton=0$1') : 'ton=0'))); }, true);
+  document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href]'), h, p; if (!a || an) { return; } h = a.getAttribute('href'); if (!/^(\/([a-z]{2}\/)?astro\/|\/milchstrassen-kalender|[a-z]+\.html)/.test(h) || /[#&]ton=0/.test(h)) { return; } p = h.split('#'); a.setAttribute('href', p[0] + '#' + (p[1] && p[1].indexOf('=') < 0 ? 'ton=0&' + p[1] : (p[1] ? p[1].replace(/(&werkzeuge)?$/, '&ton=0$1') : 'ton=0'))); }, true);
   var k = document.createElement('button'); k.type = 'button'; k.className = 'tonk'; function zeig() { k.setAttribute('aria-label', TX[an ? 0 : 1]); k.title = TX[an ? 0 : 1]; k.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/>' + (an ? '<path d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/>' : '<path d="M16 9.500l5 5M21 9.500l-5 5"/>') + '</svg>'; k.classList.toggle('an', an); }
   k.addEventListener('click', function () { an = !an; if (an) { erst = false; starten(); T.klick(); } else if (c) { T.schalter(c.currentTime, c.destination); } zeig(); }); zeig(); (document.querySelector('.as-nav') || document.body).appendChild(k);
 })();

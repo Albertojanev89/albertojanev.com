@@ -44,7 +44,7 @@ dict(slug='himmel-in-bewegung', titel='Himmel in Bewegung', kurz='Warum Sterne w
  lek=[
  ('Nicht der Himmel dreht sich', 'Die Erde dreht sich, und deine Kamera dreht sich mit.',
   ['In 23 Stunden und 56 Minuten dreht sich die Erde einmal um sich selbst. Für uns wandern dadurch alle Sterne von Ost nach West, um 15 Grad pro Stunde. Das sind 15 Bogensekunden in jeder Sekunde.',
-   'Nur ein Punkt bleibt stehen: der Himmelspol. Im Norden steht der Polarstern fast genau dort. Seine Höhe über dem Horizont entspricht deiner geografischen Breite, in Österreich also rund 47 bis 48 Grad.'],
+   'Nur ein Punkt bleibt stehen: der Himmelspol. Im Norden steht der Polarstern fast genau dort. Seine Höhe über dem Horizont entspricht deiner geografischen Breite, in Österreich also 46 bis 49 Grad.'],
   'Such vor jeder Nacht den Polarstern. Er zeigt dir Norden und deine Breite, ganz ohne Handy.'),
  ('Adressen am Himmel', 'Rektaszension und Deklination sind Länge und Breite des Himmels.',
   ['Jedes Objekt hat eine feste Adresse. Die Deklination sagt, wie weit nördlich oder südlich es vom Himmelsäquator steht, von plus 90 Grad am Nordpol bis minus 90. Die Rektaszension ist die Himmelslänge und wird in Stunden angegeben.',
@@ -97,7 +97,7 @@ dict(slug='optik', titel='Optik für die Nacht', kurz='Öffnung, Brennweite, Beu
    'Die Luft verwischt Sterne in Mitteleuropa meist auf 2 bis 4 Bogensekunden. Etwa ein Drittel bis die Hälfte davon pro Pixel ist ideal. Feinere Pixel bringen keine Details mehr, nur weniger Licht je Pixel.'],
   'Mit Weitwinkel begrenzen die Pixel deine Schärfe, mit langen Brennweiten die Luft. Darum hilft ein teures Teleskop in unruhiger Luft wenig.'),
  ('Schärfe auf unendlich', 'Der Anschlag am Ring ist fast nie das echte Unendlich.',
-  ['Sterne sind so weit weg, dass ihr Licht völlig parallel ankommt. Schon ein winziger Fokusfehler macht aus Punkten Scheiben. Bei offener Blende ist der Spielraum auf dem Sensor nur wenige Hundertstel Millimeter groß.',
+  ['Sterne sind so weit weg, dass ihr Licht völlig parallel ankommt. Schon ein winziger Fokusfehler macht aus Punkten Scheiben. Bei offener Blende ist der Spielraum auf dem Sensor nur rund ein Hundertstel Millimeter groß.',
    'Such dir einen hellen Stern, geh in die Bildschirmlupe und dreh langsam am Ring, bis er am kleinsten ist. Wird es kälter, verschiebt sich der Fokus, weil sich Metall und Glas zusammenziehen. Prüf darum in der Nacht noch einmal nach.'],
   'Manuell scharfstellen, dann den Ring mit einem Streifen Klebeband sichern. Nach einer Stunde kontrollieren.'),
  ('Bildfehler lesen', 'Jeder Fehler hat eine Form. Wer sie kennt, findet die Ursache.',

@@ -1,0 +1,510 @@
+# licht
+Understanding light
+What a photon is, why colour means energy, and how little light from a star actually arrives.
+You know what your sensor really counts.
+You can read colours as wavelengths.
+You understand why aperture and time decide everything.
+Light comes in portions
+Light is made of single packets called photons. Your photo is a count.
+Light does not flow like water. It arrives in the smallest possible portions, and there are no half portions. One such portion is called a photon. In daylight there are so many that you never notice. At night you do.
+A star of magnitude 6, just visible to the eye, sends only about 2,700 green photons per second through an opening of 10 millimetres. That is the opening of a 20 mm lens at f/2. From a star of magnitude 15, less than one photon per second comes through the same opening. That is why astrophotography needs time: you are waiting for every single particle of light.
+Do not think in brightness, think in collected photons. Twice the time brings twice as many.
+Colour is wavelength
+Blue has short waves, red has long ones. Only a narrow strip is visible.
+Light is also a wave. The distance from crest to crest is called the wavelength and is measured in nanometres, millionths of a millimetre. Your eye sees about 400 to 700 nanometres: violet at 400, green around 530, red from about 620.
+Your sensor sees more than you do. Silicon responds up to about 1,100 nanometres, far into the infrared. To make daylight photos look natural, normal cameras have a blocking filter in front. Unfortunately it also swallows part of the deep red light in which many nebulae glow.
+Do red nebulae look pale with a normal camera? That is often the blocking filter, not you. Astro-modified cameras let this red through.
+Colour is also energy
+A blue photon carries more energy than a red one.
+Max Planck and Albert Einstein found the link: the shorter the wave, the more energy in a photon. It is measured in electronvolts. Violet at 400 nanometres has 3.1 electronvolts, the red of hydrogen nebulae at 656 nanometres has 1.9.
+This energy decides what a photon can do. Ultraviolet light from hot stars tears electrons out of atoms and makes nebulae glow. Visible light can free an electron in the sensor. Infrared light beyond 1,100 nanometres cannot even do that, no matter how much of it arrives.
+More light does not replace missing energy. That is why a longer exposure cannot fix the wrong filter.
+Light thins out
+Twice the distance means only a quarter of the light.
+A star shines in every direction. Its light spreads over an ever larger sphere. If the star is twice as far away, only a quarter reaches your lens; at ten times the distance, one hundredth.
+For surfaces such as nebulae and galaxies something surprising happens: if a nebula is further away, less light arrives, but it also looks smaller. The two cancel out. The brightness per area stays the same, as long as there is no dust in between and the distance is not cosmically large.
+For surfaces the f-number of your lens counts; for single stars it is the diameter of the opening in millimetres.
+The magnitudes of stars
+A small number means bright. Five magnitudes are a factor of one hundred.
+More than 2,000 years ago people sorted stars into classes: the brightest in class 1, the faintest in class 6. Today this is precisely defined. One magnitude means 2.5 times the light, five magnitudes 100 times.
+This suits our eyes, which sense brightness in ratios rather than equal steps. The full Moon has about minus 12.7, Sirius minus 1.5, the North Star about 2. Under a dark sky you see stars down to about 6. Even a short stack with a fast wide-angle lens goes much deeper.
+One stop equals about 0.75 magnitudes. That lets you work out in your head how much deeper your image will go.
+All light is old
+A night photo shows many times at once.
+Light covers almost 300,000 kilometres per second. From the Moon it takes 1.3 seconds, from the Sun just over 8 minutes. From the Orion Nebula it is about 1,350 years, from the Andromeda Galaxy about 2.5 million years.
+So a single image holds moments side by side that are thousands of years apart. Many of the Milky Way’s photons were already on their way when there were no cities on Earth. Their journey ends on your sensor.
+Tell this with your picture. A year next to the light turns a photo into a story.
+A photo is a count of photons.
+Blue has more energy than red.
+Magnitude: small number, great brilliance.
+Surfaces need a fast f-number, stars need a wide opening.
+Count the light
+Photograph the same patch of sky for 2, 4 and 8 seconds with the same aperture and ISO. Compare the RAW files and see from which image on you can make out the faintest stars. You will see directly how collected photons pay off.
+What does your sensor count during an exposure?|Single photons|The wave crests of light|The temperature of the stars|Every pixel collects photons and counts the electrons they release.
+Which photon carries the most energy?|A red one at 656 nanometres|A green one at 530 nanometres|A violet one at 400 nanometres|The shorter the wavelength, the higher the energy.
+Compared with magnitude 6, a star of magnitude 1 is ...|five times as bright|one hundred times as bright|five times fainter|Five magnitudes are exactly a factor of one hundred.
+An identical star is twice as far away. How much light arrives?|A quarter|Half|The same amount|The light spreads over four times the area.
+Why do red nebulae often look pale in normal cameras?|Because red photons arrive more slowly|Because silicon cannot detect red light|Because the blocking filter weakens deep red|The filter in front of the sensor removes part of the light at 656 nanometres.
+Photon|The smallest portion of light.
+Nanometre|One millionth of a millimetre, used for wavelengths.
+Electronvolt|A tiny unit of energy for photons and electrons.
+Magnitude|Measure of a star’s brightness, short: mag.
+# himmel-in-bewegung
+The moving sky
+Why stars wander, when a target stands highest and how long you may expose.
+You can work out a target’s highest position in your head.
+You understand where star trails come from.
+You plan by season and Moon.
+It is not the sky that turns
+The Earth turns, and your camera turns with it.
+The Earth spins once in 23 hours and 56 minutes. For us, all stars therefore move from east to west, by 15 degrees per hour. That is 15 arcseconds every second.
+Only one point stands still: the celestial pole. In the north, the North Star sits almost exactly there. Its height above the horizon equals your latitude, so 46 to 49 degrees in Austria.
+Find the North Star before every session. It shows you north and your latitude, without any phone.
+Addresses in the sky
+Right ascension and declination are the longitude and latitude of the sky.
+Every object has a fixed address. Declination says how far north or south of the celestial equator it is, from plus 90 degrees at the north pole to minus 90. Right ascension is the sky’s longitude and is given in hours.
+With this address you can find any target in an atlas, app or telescope. For your photo, declination matters most. It tells you how high the target climbs at your place and how fast it crosses the sensor.
+Remember three values: centre of the Milky Way minus 29 degrees, Orion Nebula minus 5, Andromeda plus 41.
+How high will my target get?
+Highest altitude = 90 degrees minus your latitude plus declination.
+A target stands highest when it is exactly in the south. Then the simple formula above applies. In Schärding at latitude 48.5 degrees, the centre of the Milky Way only reaches about 12.5 degrees. The Orion Nebula gets to 36 degrees, the Andromeda Galaxy to 83, almost overhead.
+A target with a declination above 41.5 degrees never sets in Schärding. It circles the pole all night. Conversely, everything below minus 41.5 degrees stays behind the horizon forever.
+If you want the centre of the Milky Way higher, travel south. Every degree of latitude adds one degree of altitude.
+Stars rise earlier every day
+It is 4 minutes per day and 2 hours per month.
+While the Earth spins, it also travels around the Sun. That makes a star day almost 4 minutes shorter than a solar day. Tomorrow every star will be in the same place 4 minutes earlier, in a month 2 hours earlier.
+This is how the seasons of the sky arise. On summer nights you look towards the centre of the Milky Way, in winter in the opposite direction, towards Orion. A target due south at 4 a.m. in April is there at midnight in June.
+Missed it? A month later you get the same position two hours earlier in the evening.
+Why stars turn into streaks
+The longer the focal length, the shorter the time you may expose.
+On the sensor, the rotation becomes a movement in pixels. With 4.5 micrometre pixels, a star on the celestial equator moves a good 3 pixels in 10 seconds at 20 mm. At 200 mm it is more than 30.
+Near the pole the movement is smaller because the circles are tighter. Old rules of thumb such as “500 divided by focal length” date from film days and are too generous for modern sensors. The NPF rule is more precise: it uses aperture, pixel size, focal length and declination. It is built into the planner on this site.
+Always check the first shot at 100 percent in the corner. If the stars are stretched, halve the time and take more frames.
+Tracking and the Moon
+A tracker holds the stars still. Nothing holds the Moon.
+A tracker turns the camera once in 23 hours 56 minutes against the Earth’s rotation. Its axis has to point at the celestial pole. Then minutes are possible instead of seconds, but the foreground blurs. You shoot that separately.
+The Moon moves about 12 degrees east every day and so rises about 50 minutes later on average. From new Moon to new Moon takes 29.5 days. For the Milky Way, the days around new Moon are best.
+Plan around new Moon: from about five nights before to five nights after, you have long dark hours.
+The sky moves 15 degrees per hour.
+Altitude in the south: 90 minus latitude plus declination.
+Two hours earlier every month.
+More focal length, less time.
+Measure the rotation
+Put the camera on a tripod and point it south. Take one image each at 5, 10, 20 and 40 seconds. Then do the same towards the North Star. Compare the length of the streaks. You will see at once what declination does.
+How fast do the stars move across the sky?|1 degree per hour|15 degrees per hour|50 degrees per hour|360 degrees in just under 24 hours makes about 15 degrees per hour.
+You are at 48 degrees north. How high does a target with declination 0 get?|42 degrees|48 degrees|90 degrees|90 minus 48 plus 0 is 42 degrees.
+Today Orion is due south at 11 p.m. And in a month?|At 1 a.m.|At 11 p.m. again|At 9 p.m.|Stars reach the same spot about two hours earlier every month.
+Where do stars turn into streaks most slowly?|Near the celestial pole|On the celestial equator|The same everywhere|The circles are smallest at the pole.
+What happens to the foreground when the camera tracks?|It gets brighter|It blurs|Nothing|The camera follows the stars, the landscape stands still and therefore blurs.
+Declination|Distance from the celestial equator in degrees.
+Right ascension|The sky’s longitude, counted in hours.
+Culmination|The highest position of an object.
+Circumpolar|Never sets at your location.
+# optik
+Optics for the night
+Aperture, focal length, diffraction and pixels: what your lens can really show.
+You choose aperture and focal length for a reason.
+You know when your pixels are too coarse or too fine.
+You recognise the most common image flaws.
+Aperture is a bucket
+Twice the diameter collects four times the light.
+Imagine rain falling into a bucket. A wide bucket catches more. For lenses, the diameter of the opening counts: focal length divided by f-number. 20 mm at f/2 gives 10 millimetres, 135 mm at f/2 already 67.5 millimetres.
+It is the area that matters. Twice the diameter brings four times the light. That is why a 135 at f/2 shows far fainter stars than a 20 at f/2, although the f-number is the same.
+For many fine stars, the diameter counts. For bright surfaces such as the Milky Way, the f-number counts.
+The f-number and light per area
+f/2 brings twice as much light per pixel as f/2.8.
+The f-number describes how densely light lands on the sensor. Opening by one stop doubles it: from f/4 to f/2.8, from f/2.8 to f/2. So four minutes at f/4 become one minute at f/2.
+Wide open, however, many lenses show flaws at the edge. Stars turn into little birds or lines, and the corners go dark. Stopping down once often makes the stars visibly rounder. You are trading light for sharpness.
+Test your lens thoroughly once: the same patch of sky wide open, and one and two stops down. Then you know your best setting.
+Diffraction: nature’s limit
+A star is never a point but a tiny disc.
+Light is a wave and spreads a little behind every opening. So even a perfect lens shows a star as a small disc with fine rings. About 84 percent of the light lies in the middle. The larger the opening, the smaller the disc in the sky.
+On the sensor, the size depends only on the f-number. At f/2.8 it is just under 4 micrometres, at f/8 about 11. With 4 micrometre pixels, strong stopping down will therefore eventually make you less sharp.
+At night you mostly shoot wide open, so diffraction does not matter. For the Moon, f/5.6 to f/8 is the good range; f/16 costs detail.
+How much sky does a pixel see?
+Arcseconds per pixel = 206 times pixel size divided by focal length.
+Use the pixel size in micrometres and the focal length in millimetres. With 4.5 micrometres and 20 mm, one pixel sees 46 arcseconds of sky. At 500 mm it is just under 2. The Moon is about 1,900 arcseconds wide.
+In Central Europe the air usually blurs stars to 2 to 4 arcseconds. About a third to half of that per pixel is ideal. Finer pixels bring no more detail, only less light per pixel.
+With wide-angle lenses the pixels limit your sharpness, with long focal lengths the air does. That is why an expensive telescope is of little use in turbulent air.
+Focusing at infinity
+The end stop of the focus ring is almost never true infinity.
+Stars are so far away that their light arrives perfectly parallel. Even a tiny focus error turns points into discs. Wide open, the tolerance at the sensor is only about one hundredth of a millimetre.
+Find a bright star, use the magnified live view and turn the ring slowly until the star is smallest. When it gets colder the focus shifts, because metal and glass contract. So check again during the night.
+Focus manually, then secure the ring with a strip of tape. Check after an hour.
+Reading image flaws
+Every flaw has a shape. Know it and you will find the cause.
+Little birds in the corners are called coma. Crosses or lines pointing outwards suggest astigmatism. Blue or violet fringes appear because glass bends colours by different amounts. All three improve when you stop down by one.
+If all stars in the image are stretched the same way, it was the Earth’s rotation or a knock. If they are bad on one side only, a lens element or the mount is tilted. Rays around bright stars come from the edges of the aperture blades.
+Always look into all four corners. The pattern tells you whether to change the time, the aperture or the lens.
+Diameter for stars, f-number for surfaces.
+One stop wider is twice the light.
+At long focal lengths, the air decides.
+Focus on a star, never on the end stop.
+The corner test
+Photograph a starry sky at three apertures: wide open, one stop down, two stops down. Crop one corner from each at 100 percent and place them side by side. Note from which setting the stars are round. That is your standard aperture.
+Which lens collects more light from a single star?|20 mm at f/2|135 mm at f/2|Both the same|The opening is 67.5 instead of 10 millimetres. That is about 45 times the area.
+From f/2.8 to f/2: what happens to the light per pixel?|It doubles|It quadruples|It halves|A full stop is always a factor of 2.
+What usually limits sharpness at 1,000 mm focal length?|The colour of the sky|The memory card|The turbulent air|Air blurs to 2 to 4 arcseconds, usually more than diffraction and pixels.
+All stars in the image are stretched in the same direction. What is the likely cause?|Coma|Too long an exposure|Diffraction|Equal streaks everywhere come from the Earth’s rotation or a knock.
+Where is the focus for stars?|Exactly at the end stop of the ring|At the hyperfocal distance|Where the star is smallest in the magnified view|The end stop usually goes past infinity.
+Arcsecond|One 3,600th of a degree.
+Airy disc|The smallest possible image of a star, set by diffraction.
+Coma|A lens flaw that pulls stars at the edge into birds.
+Seeing|Blur caused by moving air.
+# atmosphaere
+Through the air
+Twilight, haze, twinkling, light domes: what the atmosphere does to your image.
+You recognise a good night before you drive off.
+You know why low targets are red and dull.
+You can tell moonlight, city light and airglow apart.
+Air is a filter
+The lower a target stands, the more air lies in between.
+Straight up you look through one layer of air, called air mass 1. At 30 degrees altitude it is already two, at 10 degrees more than five. Every layer absorbs and scatters light.
+In clear mountain air, about 90 percent of the light arrives from straight above. For the centre of the Milky Way, which climbs only a good 12 degrees in Austria, about half of the green and only a third of the blue is left. That is a full stop and more, just because of the air.
+Wait for the highest position and go up high. Every metre of altitude saves air, and it saves the dirtiest part.
+Why the sky is blue
+Small particles scatter blue more than four times as strongly as red.
+Air molecules are much smaller than the light wave. They deflect short, blue light far more than long, red light: 450 nanometres a good four times as strongly as 650. That is why blue light reaches us from everywhere by day.
+On the direct path, that blue is then missing. So the low Sun turns red, and stars and the Milky Way also look yellowish near the horizon. Water droplets in clouds are much larger. They scatter all colours alike and therefore look grey or white.
+A yellow cast near the horizon is not a camera fault. Correct it with a gradient, not across the whole image.
+Twinkling and seeing
+Twinkling stars are lovely to look at and bad for fine detail.
+Air at different temperatures bends light by different amounts. Small cells of air, about 10 centimetres across, act like wandering lenses. The star dances and flickers; in the exposure it gets wider.
+Planets hardly twinkle, because they are small discs. While one part gets brighter, another gets darker, and it evens out. Seeing does not matter for wide-angle Milky Way images. For the Moon and planets at long focal lengths, it decides everything.
+For the Moon: take many very short images or a video, then stack only the sharpest. That way you use the calm moments.
+When is it truly dark?
+Only when the Sun is 18 degrees below the horizon.
+After sunset the Sun still lights the upper air for a long time. Civil twilight lasts until it is 6 degrees below the horizon, nautical until 12, astronomical until 18. Only then is the sky fully dark.
+In summer that can be late. North of about 48.5 degrees latitude it does not get completely dark at all around 21 June. Schärding lies right on this limit. The blue hour, on the other hand, is ideal for the foreground.
+Shoot the foreground at twilight and the sky later, with the tripod untouched. Together they make a clean image.
+The sky glows by itself
+Even without city and Moon, the night is never quite black.
+At an altitude of about 100 kilometres, atoms glow that took up energy during the day. Oxygen emits green light at 558 nanometres, and higher up also red. This airglow often appears in photos as green or reddish bands.
+Auroras glow in the same colours, only much more strongly. There, particles from the Sun excite the atoms. Then there is the zodiacal light, a faint cone of sunlight scattered by dust between the planets.
+Green bands in your image are usually real. You may show them, or calm them with a little less green in the sky.
+City light and moonlight
+Stray light does not take away your subject, only the contrast.
+Your nebula does not get fainter under city light. But the sky in front gets brighter, and the subject drowns in it. More exposure hardly helps, because sky and subject brighten together. What helps is a darker place, more total time and, for gas nebulae, a filter.
+A full Moon makes a rural sky about 30 times as bright as a clear moonless night. A half Moon does not give half, but only about a tenth of full moonlight, because the lunar surface returns slanting light with many shadows.
+A little moonlight is useful: a crescent gently lights the mountains without wiping out the Milky Way.
+Below 30 degrees altitude you lose a lot of light.
+Blue is the first to be lost in the air.
+Fully dark from 18 degrees below the horizon.
+City light eats contrast, not stars.
+Steps to the horizon
+On a clear night, with fixed settings, photograph the same bright star or similarly bright stars at 60, 30 and 10 degrees altitude. Measure colour and brightness in the RAW. You will see blue disappear and red remain.
+Through how many air layers do you look at 30 degrees altitude?|One|Two|Ten|At 30 degrees the path through the air is twice as long as straight up.
+Why is the Milky Way yellowish near the horizon?|Blue light is scattered away more strongly|The stars there are older and cooler|White balance fails in the dark|Scattering takes blue out of the direct light first.
+Why do planets hardly twinkle?|They are brighter than all the stars around|They do not shine but only reflect|On a disc the flicker evens out|On a small disc, bright and dark patches average out.
+From when is the night astronomically dark?|Right after sunset|When the Sun is 18 degrees below the horizon|From midnight|Before that, the upper air still scatters sunlight.
+How bright is the half Moon compared with the full Moon?|About a tenth|Exactly half|Three quarters|Shadows and the slanting light make it much fainter.
+Air mass|How many vertical layers of air you look through.
+Extinction|Loss of light by absorption and scattering.
+Airglow|The upper atmosphere’s own light.
+Astronomical twilight|Sun between 12 and 18 degrees below the horizon.
+# quantenphysik
+Quantum physics for photographers
+Chance, waves and energy levels: the rules behind every pixel and every nebula.
+You understand why noise is a law of nature.
+You know why gases give off only certain colours.
+You can tell wave and particle apart.
+Wave and particle at once
+On its way, light behaves like a wave; on arrival, like a particle.
+Send light through two narrow slits and a pattern of bright and dark stripes appears behind them. Only waves do that, by reinforcing and cancelling each other. But if you send the light photon by photon, each one lands as a single dot in one place.
+The strange part: after thousands of dots, the stripe pattern is back. So every single photon carries the wave within it but only ever shows up as a dot. Exactly that happens in your camera. The star disc from the optics course is built up dot by dot.
+A very short exposure of a faint star shows only single hits. Only the sum makes a round star.
+Nature rolls dice
+You can calculate where a photon will probably land, but not where it will actually land.
+In 1926 Max Born realised that the wave describes a probability. Where it is strong, many photons land; where it is weak, few. For a single photon there is no prediction. That is not down to bad instruments; as far as we know, nature is like that.
+For you it means that two identical exposures are never identical. If a pixel receives 100 photons on average, it is 93 one time and 108 the next. You see this fluctuation as noise. It is in the light itself, not in your camera.
+No sensor in the world can abolish this noise. Only more collected light makes it unimportant.
+The square root rule
+N photons fluctuate by the square root of N.
+With 100 photons the number varies by about 10, that is 10 percent. With 10,000 photons it varies by 100, so only 1 percent. Noise does grow, but much more slowly than the signal.
+This gives the most important rule of night photography: four times the light halves the visible noise. Whether the light comes from one long exposure or many short ones hardly matters. More on this in the course on noise and stacking.
+For an image twice as clean you need four times as many frames. So going from 4 to 16 is worth more than from 60 to 72.
+Energy in steps
+An atom is like a staircase: there is nothing between the steps.
+An electron in an atom can only have certain energies. When it jumps to a lower level, it gives off the difference as one photon. Because the levels are fixed, the colour is fixed too. Every element therefore has its own fingerprint of lines.
+In hydrogen, the jump from level 3 to 2 gives red light at 656 nanometres, called H-alpha. From 4 to 2 comes blue-green at 486 nanometres, H-beta. These colours are the same everywhere in space. That is how we know what stars and nebulae are made of.
+Narrowband filters use exactly this: they pass one line and block almost all city light.
+Nature’s uncertainty
+The more tightly you confine light, the more it spreads afterwards.
+Werner Heisenberg showed that a particle’s position and direction cannot both be fixed as precisely as you like. If you force a photon through a small opening, its position there is well known. Its direction becomes less certain in return, and the light fans out.
+This is the same diffraction you know from optics, just seen from the quantum side. A large opening gives the photon plenty of room, the direction stays precise and the star stays small. That is why researchers build mirrors many metres across.
+f/16 locks the light in. On fine lunar craters you see the result at once as a soft image.
+Forbidden colours
+Some light jumps are so rare that they happen almost only in space.
+Some jumps in an atom are very unlikely. An oxygen ion waits more than half a minute for one on average. In air it collides countless times in that span and loses its energy without light. In an almost empty nebula it has time enough.
+That is how the teal light at 501 nanometres arises, called O III. For a long time it was thought to be an unknown element and was named nebulium. In 1927 Ira Bowen showed that it comes from oxygen missing two electrons.
+So the teal areas in planetary nebulae are true quantum colours from almost empty space. An O III filter brings them out.
+A wave on the way, a dot on the sensor.
+Noise is a law of nature.
+Four times the light, half the noise.
+Every element has fixed colours.
+Make chance visible
+Photograph an evenly grey wall twice with exactly the same settings, once bright and once very underexposed. Place each pair on top of each other as layers and show only the difference. In the dark pair the difference is much larger relative to the image: you are watching photons roll dice.
+What happens when photons pass through two slits one at a time?|Two sharp stripes appear|After many photons a stripe pattern appears|No light arrives at all|Each lands as a dot; together they form the wave pattern.
+A pixel expects 400 photons. By roughly how much does the number vary?|By 20|By 200|Not at all|The square root of 400 is 20.
+Where does the red of many nebulae come from?|From glowing iron|From dust in the air|From an electron jump in hydrogen|The jump from level 3 to 2 gives light at 656 nanometres.
+You want to halve the noise. How much more light do you need?|Twice as much|Four times as much|Ten times as much|Noise relative to the signal falls with the square root.
+Why is teal O III light hardly ever seen on Earth?|Because atoms in dense air collide first|Because there is no oxygen on Earth|Because teal is invisible|The rare jump needs calm that exists only in extremely thin gas.
+Wave function|Describes where a particle is likely to be found.
+Energy level|An allowed energy of an electron in an atom.
+H-alpha|Red hydrogen light at 656 nanometres.
+O III|Teal light from doubly ionised oxygen at 501 nanometres.
+# sensor
+Inside the sensor
+How photons become electrons, what ISO really does and why cold helps.
+You know what ISO can and cannot do.
+You expose so that stars keep their colour.
+You know all the noise sources in your camera.
+One photon knocks one electron free
+The sensor uses the photoelectric effect: light in, electron out.
+Your sensor is made of silicon. The electrons in it are held in place. If a photon with enough energy hits, it lifts an electron to a higher level where it can move freely. Albert Einstein explained the related effect in metals in 1905 and received the Nobel Prize for it.
+The energy needed is called the band gap. For silicon it is 1.12 electronvolts. That matches light at about 1,100 nanometres. Anything with a longer wave passes through without a trace. Every visible photon has enough energy but only ever frees one electron, whether red or blue.
+The sensor knows no colours, only electrons. Colour comes from the tiny filters in front.
+The pixel as a bucket
+Each pixel collects electrons until it is full.
+During the exposure the pixels fill up like little buckets. Depending on the camera, a large pixel holds about 20,000 to 100,000 electrons. After that it overflows and the star turns white. Its colour is then lost and cannot be recovered.
+Until then the sensor is very honest: twice as many photons give twice as many electrons. This evenness is its great advantage over film. It is the only reason images can be added up cleanly later.
+Watch the bright stars in the histogram. Better to expose shorter and take more frames, then they stay blue and orange.
+How many photons are lost?
+In their best colour range, good sensors catch from more than half to over 80 percent.
+The share of captured photons is called quantum efficiency. Photographic film managed only a few percent. Modern sensors reach 50 to over 80 percent in their best range, cooled astro cameras sometimes more than 90.
+In front of the pixels lies a pattern of red, green and blue filters: two green, one red, one blue. So each pixel sees only one colour, and the others are calculated from its neighbours. For red nebula light, essentially only every fourth pixel works.
+Cameras without a colour filter, called mono cameras, use every pixel for H-alpha. In return you need several passes for colour.
+What ISO really does
+ISO does not collect light. It only amplifies what is already there.
+At ISO 1600 exactly as many photons fall on the sensor as at ISO 100. Only the amplification before readout is higher. The picture on the display gets brighter, but no new information from the sky is added.
+Medium ISO is still worthwhile at night. Many cameras have less read noise at higher gain. In return the bucket holds less: every doubling halves the headroom. The best range is usually between ISO 800 and 3200, depending on the model.
+A dark image at ISO 800 and one at ISO 6400 have collected the same light. Only in the first are the bright stars still intact.
+Noise from the camera
+Two sources: readout and heat.
+Reading out creates a small error in every image, the read noise. In today’s cameras it is often only 1 to 4 electrons per pixel. It occurs once per frame, no matter how long the frame is. That is why you cannot split the time into arbitrarily short pieces.
+Then there is heat. Even without light, single electrons come loose; this is the dark current. Roughly, it doubles with every 5 to 8 degrees. On a summer night you see it as coloured bright dots, the hot pixels.
+Give the camera short breaks between long exposures and fold the display away from the body. Both keep the sensor cooler.
+RAW is the negative
+Only RAW holds the counted electrons. JPG is already an opinion.
+A RAW stores 12 or 14 bits, that is 4,096 or 16,384 levels of brightness. A JPG has only 256 levels per colour, and the shadows have already been altered. In night images, almost everything lies in the shadows.
+If you push a JPG hard, gradients break into bands. A RAW can take much more. Also make sure the camera’s noise reduction does not wipe away fine stars. With RAW you decide that yourself.
+RAW on, long-exposure noise reduction off if you are stacking many frames. Otherwise you spend half the night waiting.
+One photon, at most one electron.
+ISO amplifies, it does not collect.
+Full pixels have no colour left.
+Cool sensor, clean image.
+Find your best ISO
+Photograph a very dark scene with the same time and aperture at ISO 200, 400, 800, 1600, 3200 and 6400. Brighten all RAW files to the same level. From a certain value on, the noise stops shrinking. That is your ISO for the night.
+What does a higher ISO number do?|More photons hit the sensor|The signal is amplified more|The sensor gets cooler|Only aperture and time collect light.
+A star in the image is pure white with no colour. What happened?|The pixels overflowed|The star has no colour|The ISO was too low|When all colour channels are full, only white is left.
+Why does silicon not see light at 1,500 nanometres?|It is too bright|The sensor is too slow|The photons carry too little energy|Below 1.12 electronvolts no electron is freed.
+What helps against hot pixels?|A higher ISO|A cooler sensor|A smaller aperture|Hot pixels come from heat in the sensor.
+In a colour camera, how many pixels out of four see red?|One|Two|All four|The usual pattern has two green, one red and one blue.
+Band gap|The minimum energy to free an electron in silicon.
+Quantum efficiency|Share of photons that release an electron.
+Read noise|Small error when reading out each image.
+Dark current|Electrons released by heat instead of light.
+# rauschen-und-stacking
+Noise and stacking
+Why many images beat one, how long a single frame must be and what darks and flats are for.
+You plan frame length and number with good sense.
+You know which calibration frames you need.
+You recognise when more frames no longer help.
+Signal against noise
+It is not the amount of noise that counts but its ratio to the subject.
+An image is good when the subject stands out clearly from chance. Experts call this the signal-to-noise ratio. At 3 you sense something, from about 10 it is clear, from 30 it looks smooth.
+More light raises both, but the signal grows faster. Four times the light gives four times the signal and only twice the noise. The ratio becomes twice as good.
+Always judge noise in the dark parts of the subject, not in the bright core.
+The sky adds noise too
+The light of the sky fluctuates as well, and that fluctuation stays in the image.
+You can simply subtract the bright background later. Not its noise, though. Under a city sky, often a hundred times more photons come from the sky than from the nebula. Their fluctuation then buries the faint subject.
+That is why a dark site is so valuable. If the sky is one magnitude darker, you need only about 40 percent of the time for faint targets. One hour on the mountain can bring more than a whole night at the edge of town.
+The best investment is often not a new lens but an hour’s drive.
+Stacking: chance against chance
+The subject is the same in every image, the noise is different each time.
+When stacking, a program aligns all images on the stars and averages them. The subject stays. Random outliers up and down cancel out. With 4 frames the noise halves, with 16 it falls to a quarter, with 100 to a tenth.
+A side benefit: satellites, aircraft and cosmic particle hits are only ever in one image. Modern methods recognise such outliers and leave them out. In a single long exposure they would be there forever.
+For a Milky Way with landscape, 10 to 20 frames are often enough. For nebulae you count in hours of total time.
+How long must a single frame be?
+Long enough for the sky to be louder than the camera.
+Every readout adds a small error. If a single frame collects enough sky light, this error drowns in it. Then it does not matter whether you take 10 times 60 or 20 times 30 seconds. Under a bright sky you get there quickly, under a dark one it takes longer.
+The histogram is a simple check: the hump of the sky should be clearly clear of the left edge, up to about a quarter of the width. Further right you only waste headroom for bright stars.
+Once the hump leaves the edge, do not expose longer. Take more frames instead.
+Darks, flats and bias
+Calibration frames remove errors that are the same in every image.
+Stacking helps against chance, not against fixed errors. Darks are shots with the cap on, with the same time, ISO and temperature. They show hot pixels and warm patches. Flats are images of an evenly bright surface. They show dark corners and dust.
+Bias frames use the shortest possible time and show the base level of the electronics. The program subtracts the darks and divides by the flats. After that the field is even, and you can brighten faint areas much more.
+Take flats without touching the camera: same aperture, same focus. A white cloth over the lens and the twilight sky are enough.
+Shifting and stopping
+Small shifts between frames make the stack better.
+If the camera always points exactly the same way, fixed patterns of the sensor line up and show as streaks. If you move the framing by a few pixels every few images, they land somewhere else each time. This is called dithering.
+The benefit shrinks with every frame. From 1 to 4 the leap is huge, from 50 to 60 hardly visible. At some point it is wiser to shoot a second subject or continue on the next dark night. You are allowed to add nights together.
+Without tracking, the sky shifts by itself. Still, reframe every 10 to 15 minutes.
+16 frames: noise down to a quarter.
+A dark sky beats a long time.
+Single frame: the hump leaves the left edge.
+Darks against hot pixels, flats against dark corners.
+From single frame to stack
+Take 16 identical shots of the starry sky. First stack 1, then 4, then all 16, and brighten each result by the same amount. Place the three crops side by side. You will see the noise halve twice.
+You stack 25 frames. To what fraction does the noise fall?|One fifth|One half|One twenty-fifth|The square root of 25 is 5.
+Why does stacking not help against hot pixels if nothing is shifted?|They are too small|They light up only once|They sit in the same place in every image|Fixed errors survive the average. That is what darks and dithering are for.
+Which calibration frames remove dark corners and dust?|Darks|Flats|Bias|Flats show how unevenly light falls on the sensor.
+When is a single frame long enough?|When the sky’s hump leaves the left edge|When the image is almost white|Always after 30 seconds|Then the sky light drowns out the read noise.
+Why is a city sky so bad for nebulae?|Because nebulae do not glow there|Because the noise of the bright sky hides the subject|Because the camera gets warmer|Brightness can be subtracted, its noise cannot.
+Signal-to-noise ratio|How clearly the subject stands above chance.
+Dark|Shot with the cap on; shows heat and hot pixels.
+Flat|Shot of an evenly bright surface.
+Dithering|Small shifts between frames.
+# sterne
+Stars and their colours
+What colour reveals about temperature, how stars live and why Orion’s shoulder and foot look so different.
+You read a star’s temperature from its colour.
+You understand how stars live and die.
+You edit star colours believably.
+Colour means temperature
+Blue stars are hot, red ones are cool.
+A hot piece of iron first glows red, then yellow, then white. Stars are similar. The hotter the surface, the shorter the wave at which it shines most strongly. Wilhelm Wien found this rule: 2.9 million divided by the temperature in kelvin gives the wavelength in nanometres.
+The Sun, at about 5,800 kelvin, shines most strongly at 500 nanometres. Because all colours are present, it looks white from space. Betelgeuse at 3,500 kelvin peaks in the infrared and looks orange. Rigel at about 12,000 kelvin shines mostly in the ultraviolet and looks blue-white.
+Orion is the best school for star colours: Betelgeuse orange at the shoulder, Rigel bluish at the foot.
+The alphabet of the stars
+O, B, A, F, G, K, M: from hot to cool.
+Experts sort stars into classes. O stars are hotter than 30,000 kelvin and very rare. A stars such as Vega have just under 10,000 kelvin and look white. Our Sun is a G star, Arcturus a K star, Betelgeuse an M star.
+The classes are recognised by dark lines in the light. Atoms in the star’s outer layers absorb exactly their own colours. So we see the same fingerprint as in nebulae, only as a gap instead of a glow.
+Close pairs make good colour targets: Albireo in Cygnus shows an orange and a blue star side by side.
+Stars live by their mass
+Big stars shine mightily and die young.
+In a star’s core, hydrogen fuses into helium. The Sun has fuel for about 10 billion years, and almost half is over. A star with ten times the mass uses up its supply much faster and lives only a few tens of millions of years.
+Small red stars, by contrast, are thrifty. They grow older than the universe is today. If you plot the luminosity and temperature of all stars in a diagram, most lie on a slanting band, the main sequence. The diagram is named after Hertzsprung and Russell.
+Blue stars are almost always young. Where you see many of them, gas and nebulae are usually not far away.
+How stars end
+Small ones end quietly as white dwarfs, big ones with a bang.
+When the fuel runs out, a star swells into a red giant. Stars up to about eight solar masses then shed their outer layers. What remains is a white dwarf, about the size of the Earth. The shell glows for a few tens of thousands of years as a planetary nebula.
+Heavier stars collapse at the end and explode as supernovae. A neutron star or a black hole is left behind. The ejected material moves on into new stars and planets. The iron in your blood comes from stellar explosions.
+There are fine targets for both endings: the Ring Nebula M57 in Lyra and the Veil Nebula in Cygnus.
+Clusters: stars of the same age
+Open clusters are young and blue, globular clusters ancient and yellowish.
+Stars form in groups from the same cloud. An open cluster such as the Pleiades has some hundreds to thousands, mostly less than a billion years old. The Pleiades are only about 100 million years old, hence their cool blue.
+Globular clusters contain hundreds of thousands of stars and are more than 10 billion years old. All their large blue stars are long gone. Yellow and red ones remain. M13 in Hercules climbs to 78 degrees in Austria and is a showpiece in summer.
+Pleiades from 85 mm, globular clusters from about 400 mm. Expose globular clusters briefly, or the centre fills up.
+Saving star colours
+Overexposed means white. Overstretched does too.
+Stars are far brighter than anything else in the image. Even a few seconds fill the central pixels, and the colour is lost. It survives at the edge of the star disc and in shorter exposures.
+Set the white balance so that a white star such as Vega looks neutral, or use daylight at about 5,500 kelvin. Then blue and orange are in the right proportion. Tungsten settings turn everything blue and destroy the difference.
+Take a few extra short frames with a quarter of the time and blend them only into the bright stars.
+Blue is hot, red is cool.
+Big stars die young.
+Blue stars mark young regions.
+White balance to daylight.
+Orion’s colour chart
+Photograph Orion at 35 to 85 mm. Then defocus very slightly on purpose and take a second image. The stars become discs with a clear colour. Sort seven stars by temperature and check the result in the atlas.
+Which star is the hottest?|An orange one|A yellow one|A blue one|The shorter the wave of the strongest glow, the hotter.
+Where does a star at 2,900 kelvin shine most strongly?|At 1,000 nanometres|At 500 nanometres|At 290 nanometres|2.9 million divided by 2,900 is 1,000 nanometres, so infrared.
+Which stars live longest?|Big blue ones|Small red ones|All the same|They are very thrifty with their fuel.
+What is left of a star like the Sun?|A white dwarf|A black hole|A neutron star|Black holes and neutron stars come from much heavier stars.
+Why are globular clusters rather yellowish?|Because of the air|Because they are very young|Because their blue stars are long gone|After 10 billion years only the smaller, cooler stars are still alive.
+Kelvin|Temperature counted from absolute zero. 0 degrees Celsius is 273 kelvin.
+Main sequence|Band in the diagram where stars spend most of their lives.
+White dwarf|Hot, Earth-sized remnant of a star.
+Supernova|Explosion of a star.
+# nebel
+Photographing nebulae
+Red, blue, teal and black: why nebulae glow and which filter helps when.
+You recognise the five kinds of nebula.
+You choose the right filter or leave it off.
+You know which colours are real.
+The nothing between the stars
+Between the stars lies thin gas and a little dust.
+The space between the stars is almost empty. On average there is about one atom per cubic centimetre. In a bright nebula there are hundreds to thousands. On Earth, only the very best vacuum chambers get that thin.
+A nebula only shines because it is huge. Your gaze passes through many light-years of thin gas, and the glow adds up. About 99 percent of the mass is gas, mostly hydrogen and helium. Only 1 percent is dust, but it shapes many images.
+Up close, a nebula would hardly look brighter. Your camera sees it better than any spaceship window, because it can collect.
+Red nebulae: hydrogen glows
+Hot stars take the gas apart. When it comes back together, red light appears.
+Stars hotter than about 25,000 to 30,000 kelvin emit strong ultraviolet. It separates the electron from the nucleus in hydrogen, which takes 13.6 electronvolts. When the nucleus finds an electron again, it falls down step by step. The jump from level 3 to 2 produces the H-alpha red at 656 nanometres.
+In such a nebula an atom often stays split for hundreds of years and whole for only a few months. Well-known targets are the Orion Nebula, the Lagoon Nebula and the North America Nebula. They all show places where stars are being born right now.
+The Orion Nebula and the Lagoon work with a normal camera. For the North America Nebula an astro modification pays off.
+Blue nebulae: dust in the spotlight
+Reflection nebulae do not glow themselves, they scatter starlight.
+If a star’s energy is not enough to split the gas, it only lights up the dust nearby. Dust grains scatter blue more than red, so the nebula looks blue. The best-known example is the Pleiades.
+A narrowband filter does not help here. The light is scattered starlight with all colours. A filter that passes only single lines would delete most of it. Such targets above all need a dark sky.
+Pleiades, M78 and the Iris Nebula: no filter, at new Moon, far from the city.
+Dark nebulae: silhouettes
+Dark nebulae are not holes but dust in front of a bright background.
+Dense dust clouds swallow the light of the stars behind them. They are only visible because something glows behind them. The great rift in the summer Milky Way is such a cloud, and so is the Horsehead in Orion.
+Inside it is extremely cold, about 10 to 20 kelvin. That is exactly where clumps contract and become new stars. Light that just makes it through the dust turns reddish, because blue is lost first.
+Dark nebulae live on contrast. Do not lift the whole sky; keep it dark and work on the bright star clouds next to them.
+Rings and veils: remains of stars
+Planetary nebulae and supernova remnants glow red and teal.
+Planetary nebulae have nothing to do with planets. They are shed shells, lit by a very hot stellar remnant. Inside, where the radiation is strongest, oxygen glows teal at 501 nanometres; outside, hydrogen and nitrogen glow red.
+Supernova remnants such as the Veil Nebula look like delicate threads. There, a shock wave races through the gas and heats it. The Crab Nebula in Taurus is the remnant of an explosion that people watched in the sky in the year 1054.
+Both kinds consist almost only of lines. With a dual-band filter for H-alpha and O III they work even from the city.
+Which filter when?
+Filters make nothing brighter. They make the rest darker.
+A narrowband filter 7 nanometres wide passes a nebula line almost completely and blocks well over 90 percent of city light. Contrast rises enormously. In return the stars get fainter too, and you need longer frames.
+Such filters are unsuitable for galaxies, star clusters and blue nebulae, because their light is spread over all colours. Images in the so-called Hubble palette assign sulphur, hydrogen and oxygen to red, green and blue. That is a way of displaying data, not what you would see.
+A simple rule: red or teal, use a filter. Blue, white or dark, find a dark sky.
+Red glows itself, blue is lit up.
+Black is dust in front.
+Filters only for gas nebulae.
+A dark sky always helps.
+Three nebulae, one image
+In winter, all kinds lie side by side in Orion: the red Orion Nebula, the blue Running Man just above it and dark dust all around. Photograph the area at 135 to 200 mm with plenty of total time. Then label in your image what glows itself, what is lit up and what blocks light.
+Why do emission nebulae glow red?|Because hot dust in them glows like coal|Because of electron jumps in hydrogen|Because the air scatters the blue away|The jump from level 3 to 2 gives 656 nanometres.
+Which filter suits the Pleiades?|None, but a dark sky|A narrow filter for H-alpha|A dual-band filter for the city|Their nebula is scattered starlight with all colours.
+What is the Horsehead Nebula?|An empty area without gas and stars|A very old, extinct giant star|A dust cloud in front of glowing gas|It hides the red nebula behind it.
+What does a narrowband filter do for the nebula?|It amplifies the nebula’s light|It makes the sky darker|It colours the nebula red afterwards|The nebula stays almost the same, the stray light disappears.
+What do you see in the Crab Nebula?|The remains of a stellar explosion|A galaxy being born|A comet|The supernova was observed in the year 1054.
+Emission nebula|Gas that glows itself, mostly red.
+Reflection nebula|Dust that scatters starlight, mostly blue.
+Ionise|To tear an electron from an atom.
+Narrowband|Filter that passes only a few nanometres.
+# milchstrasse-und-galaxien
+Milky Way and galaxies
+Where we live, why the centre is hidden and how far into the past your camera can see.
+You know which part of the galaxy you are photographing.
+You find the right target for every season.
+You understand distance, redshift and dark matter.
+Our address
+We sit in a flat disc, 26,000 to 27,000 light-years from the centre.
+The Milky Way has a disc more than 100,000 light-years across but only about 1,000 light-years thin. In the middle is a bulge with a bar of old stars. Around it lies a spherical halo with the globular clusters.
+Because we are inside the disc, we see it from the side: as a band that runs once around the whole sky. If we look out of the disc, the sky has fewer stars. There the view to other galaxies is clear.
+You photograph galaxies where there is no Milky Way. Spring is the best time for it.
+Summer side and winter side
+In summer you look inwards, in winter outwards.
+On summer nights we look towards Sagittarius, to the centre. That is where most stars line up behind each other, and the band is wide and bright. In winter we look to the edge of the galaxy. The band is more delicate, but there are bright stars and nebulae close to us, for example in Orion.
+The winter side is no poor substitute. The Rosette Nebula, Orion and the Pleiades are close together and stand high. In autumn the band between Cygnus and Cassiopeia is steep above you, far from the haze at the horizon.
+Centre: May to August. Cygnus: July to October. Winter side: November to February.
+Dust in front of the centre
+Nobody has ever seen the actual centre in visible light.
+Between us and the centre lies so much dust that visible light is dimmed by 25 to 30 magnitudes. Out of ten billion photons, one arrives at best. The dark rift in the band consists of such clouds, many of them only a few hundred to a few thousand light-years away.
+So the bright star clouds in your images lie in front of the centre or peek through gaps in the dust. Infrared and radio light gets through. That is how a black hole of about four million solar masses was found in the centre.
+Feel free to write “towards the centre” under your image. It is accurate and still sounds good.
+Spiral arms are traffic jams
+Arms are not solid structures but waves of denser gas.
+Stars and gas orbit the centre; the Sun takes about 220 million years for one lap. According to the common theory, the arms move differently from the stars. As in a traffic jam, the stars drive in and out again, but the jam remains.
+In the arm, gas is compressed and new stars form. That is why red nebulae and blue stars line up there like pearls. In our galaxy and in Andromeda you recognise arms by exactly these pearls.
+With a 135 and plenty of total time you can show Andromeda’s blue arms and two small companions.
+Other galaxies
+Andromeda is the most distant thing most people can see with the naked eye.
+The Andromeda Galaxy M31 is about 2.5 million light-years away and more than 3 degrees long in the sky, six full Moons side by side. That is easy to miss because only the bright core stands out. The rest is very faint and only appears with exposure time.
+If you measure how fast galaxies rotate, something does not add up: the outer stars move far too fast for the visible mass. Most of it must be invisible. It is called dark matter. Nobody yet knows what it is made of.
+M31 fits nicely at 200 to 300 mm. Expose core and outer parts separately and combine them.
+Redshift and looking back
+The further away a galaxy is, the more its light is stretched.
+In 1929 Edwin Hubble showed that almost all galaxies are receding, and the further away, the faster. Space itself expands and stretches the light waves with it. Blue light becomes redder. For every 3.26 million light-years of distance, about 70 kilometres per second are added.
+Andromeda is an exception. It is so close that gravity wins, and it is coming towards us. Brighter distant galaxies of magnitude 12 to 14 are within reach of a small telescope. Their light has often travelled 50 million years or longer, from a time shortly after the dinosaurs.
+In spring, search Virgo: that is where the nearest large galaxy cluster lies, with dozens of targets in one field of view.
+Summer: to the centre. Winter: to the edge.
+Spring: out to the galaxies.
+The dark rift is dust.
+Far away means long ago.
+Your map of the galaxy
+Over a year, shoot three times with the same wide-angle lens: in summer towards Sagittarius, in autumn towards Cygnus, in winter towards Orion. Place the images side by side. You have surveyed your galaxy from the inside out.
+In which direction of the Milky Way do you look on summer nights?|Towards the centre|Towards the outer edge|Out of the disc|The centre lies towards Sagittarius and is up on summer nights.
+What is the dark rift in the bright band?|An area without stars|Dust that swallows the light behind it|An image flaw|There are just as many stars there, but dust lies in front.
+When is the best time for distant galaxies?|In summer|In winter|In spring|Then in the evening we look out of the dusty disc.
+How old is the light of the Andromeda Galaxy in your image?|About 2,500 years|About 2.5 million years|About 2.5 billion years|It is about 2.5 million light-years away.
+What revealed that there must be dark matter?|Outer stars orbit too fast|The night sky is dark|Galaxies have black spots|The visible mass is not enough to keep them in orbit.
+Light-year|The distance light travels in a year, about 9.5 trillion kilometres.
+Spiral arm|Denser region with many young stars.
+Redshift|Stretching of light waves, mainly by the expansion of space.
+Dark matter|Invisible mass noticed only through its gravity.

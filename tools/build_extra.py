@@ -18,12 +18,28 @@ ASNAV = (('/astro/', 'Heute'), ('/astro/milchstrasse/', 'Milchstraße'), ('/astr
 PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Alberto Janev", "url": SITE + "/"}
 
 
+# Kopf, Menü und Fuß der übersetzten Lernseiten (/en/astro/lernen/ …)
+RAHMEN = {'en': ('Home', 'Photos', 'Astrophotography', 'Privacy', 'Legal notice', 'Contact', 'Menu', ('Tonight', 'Milky Way', 'Live sky', 'Everything')),
+          'sk': ('Domov', 'Fotky', 'Astrofotografia', 'Ochrana súkromia', 'Tiráž', 'Kontakt', 'Ponuka', ('Dnes', 'Mliečna cesta', 'Obloha naživo', 'Všetko')),
+          'it': ('Home', 'Foto', 'Astrofotografia', 'Privacy', 'Note legali', 'Contatti', 'Menu', ('Stanotte', 'Via Lattea', 'Cielo dal vivo', 'Tutto')),
+          'es': ('Inicio', 'Fotos', 'Astrofotografía', 'Privacidad', 'Aviso legal', 'Contacto', 'Menú', ('Hoy', 'Vía Láctea', 'Cielo en vivo', 'Todo')),
+          'hr': ('Početna', 'Fotografije', 'Astrofotografija', 'Zaštita podataka', 'Impresum', 'Kontakt', 'Izbornik', ('Danas', 'Mliječna staza', 'Nebo uživo', 'Sve')),
+          'ru': ('Главная', 'Фото', 'Астрофотография', 'Конфиденциальность', 'Выходные данные', 'Контакты', 'Меню', ('Сегодня', 'Млечный Путь', 'Живое небо', 'Всё'))}
+OGL = {'de': 'de_AT', 'en': 'en_US', 'sk': 'sk_SK', 'it': 'it_IT', 'es': 'es_ES', 'hr': 'hr_HR', 'ru': 'ru_RU'}
+
+
 def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js='', netz='', astro=''):
     de = lang == 'de'
     nav = ([('/', 'Start'), ('/bilder/', 'Bilder'), ('/principium/', 'Principium'), ('/astro/', 'Astrofotografie'), ('/youtube/', 'YouTube')] if de else
            [('/?lang=en', 'Home'), ('/bilder/?lang=en', 'Photos'), ('/en/principium/', 'Principium'), ('/astro/?lang=en', 'Astrophotography'), ('/youtube/?lang=en', 'YouTube'), ('/principium/', 'Deutsch')])
     foot = ([('/datenschutz/', 'Datenschutz'), ('/impressum/', 'Impressum'), ('/#kontakt', 'Kontakt')] if de else
             [('/datenschutz/?lang=en', 'Privacy'), ('/impressum/?lang=en', 'Legal notice'), ('/?lang=en#kontakt', 'Contact')])
+    asn, R = ASNAV, None
+    if astro and not de:
+        R, q = RAHMEN[lang], '?lang=' + lang
+        nav = [('/' + q, R[0]), ('/bilder/' + q, R[1]), ('/en/principium/', 'Principium'), ('/astro/' + q, R[2]), ('/youtube/' + q, 'YouTube')]
+        foot = [('/datenschutz/' + q, R[3]), ('/impressum/' + q, R[4]), ('/' + q + '#kontakt', R[5])]
+        asn = [(h.split('#')[0] + q + ('#' + h.split('#')[1] if '#' in h else ''), t) for (h, _), t in zip(ASNAV, R[7])]
     u = SITE + path
     if astro:
         js = (js + ' js/ton.js js/befehl.js').strip()
@@ -32,16 +48,16 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
         css = css + ' css/neu.css'
     zus = ''.join(f'<link rel="stylesheet" href="/{x}?v={VER(x)}">\n' for x in css.split()) + ''.join(f'<script src="/{x}?v={VER(x)}" defer></script>\n' for x in js.split())
     a = ''.join('<link rel="alternate" hreflang="%s" href="%s">\n' % (l, SITE + p) for l, p in alts)
-    n = ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (astro and h == '/astro/') else '', t) for h, t in nav)
-    if de and alts:
+    n = ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (astro and h.split('?')[0] == '/astro/') else '', t) for h, t in nav)
+    if de and alts and 'principium' in path:
         n += '<a href="/en/principium/" lang="en">English</a>'
     unter = ''
     if astro:
-        unter = '<nav class="as-nav" aria-label="Astrofotografie"><a class="hm-k" href="/" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 9.800V20h4.5v-5.5h3V20H18V9.800"/></svg></a>' + ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (h.endswith('#werkzeuge') and path not in [x for x, _ in ASNAV]) else '', t) for h, t in ASNAV) + '</nav>\n'
-    crumb = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start" if de else "Home", "item": SITE + "/"}, *([{"@type": "ListItem", "position": 2, "name": "Astrofotografie", "item": SITE + "/astro/"}] if astro else []), {"@type": "ListItem", "position": 3 if astro else 2, "name": cur, "item": u}]}
+        unter = '<nav class="as-nav" aria-label="' + (R[2] if R else 'Astrofotografie') + '"><a class="hm-k" href="' + nav[0][0] + '" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 9.800V20h4.5v-5.5h3V20H18V9.800"/></svg></a>' + ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (h.endswith('#werkzeuge') and path not in [x for x, _ in ASNAV]) else '', t) for h, t in asn) + '</nav>\n'
+    crumb = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start" if de else R[0] if R else "Home", "item": SITE + "/"}, *([{"@type": "ListItem", "position": 2, "name": R[2] if R else "Astrofotografie", "item": SITE + "/astro/"}] if astro else []), {"@type": "ListItem", "position": 3 if astro else 2, "name": cur, "item": u}]}
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph + [PERSON, crumb]}, ensure_ascii=False).replace('</', '<\\/')
     out = f'''<!DOCTYPE html>
-<html lang="{'de-AT' if de else 'en'}"><head><meta charset="utf-8">
+<html lang="{'de-AT' if de else lang}"><head><meta charset="utf-8">
 <!-- Automatisch erzeugt mit tools/build_extra.py – hier nicht bearbeiten. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self';{' connect-src ' + netz + ';' if netz else ''} base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -55,7 +71,7 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="{'book' if 'principium' in path else 'article'}">
 <meta property="og:site_name" content="Alberto Janev">
-<meta property="og:locale" content="{'de_AT' if de else 'en_US'}">
+<meta property="og:locale" content="{OGL[lang]}">
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{u}">
@@ -64,7 +80,7 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
 <script type="application/ld+json">{ld}</script>
 <link rel="stylesheet" href="/css/artikel.css?v={V}">
 {zus}</head><body{' class="as"' if astro else ''}>
-<header class="top"><div class="w wide"><a href="{nav[0][0]}"><img src="/logo.png" width="184" height="240" alt="Alberto Janev"></a><nav aria-label="{'Menü' if de else 'Menu'}">{n}</nav></div></header>
+<header class="top"><div class="w wide"><a href="{nav[0][0]}"><img src="/logo.png" width="184" height="240" alt="Alberto Janev"></a><nav aria-label="{'Menü' if de else R[6] if R else 'Menu'}">{n}</nav></div></header>
 {unter}<main>
 {body}
 </main>
@@ -278,9 +294,10 @@ page('/astro/milchstrassen-planer/', 'de', 'Milchstraßen-Planer: Passt die Nach
 
 
 # ------------------------------------------------------------------ Observatorium
-def ob(slug, title, desc, body, name, js='', netz='', app=True):
-    u = f'/astro/{slug}/'
-    page(u, 'de', title, desc, body, [{"@type": "WebApplication", "name": name, "url": SITE + u, "inLanguage": "de-AT", "applicationCategory": "EducationalApplication", "operatingSystem": "Browser", "isAccessibleForFree": True, "author": {"@id": SITE + "/#person"}} if app else {"@type": "Article", "headline": title.split(' · ')[0], "inLanguage": "de-AT", "author": {"@id": SITE + "/#person"}, "datePublished": "2026-12-27", "mainEntityOfPage": SITE + u}], '/bilder/astro/p2-final.jpg', (), name, 'css/astro.css css/observatorium.css', js, netz, astro=slug)
+def ob(slug, title, desc, body, name, js='', netz='', app=True, lang='de'):
+    u = ('' if lang == 'de' else '/' + lang) + f'/astro/{slug}/'
+    alts = [(l, ('' if l == 'de' else '/' + l) + f'/astro/{slug}/') for l in ('de', *RAHMEN)] + [('x-default', f'/astro/{slug}/')] if slug.startswith('lernen') else ()
+    page(u, lang, title, desc, body, [{"@type": "WebApplication", "name": name, "url": SITE + u, "inLanguage": "de-AT", "applicationCategory": "EducationalApplication", "operatingSystem": "Browser", "isAccessibleForFree": True, "author": {"@id": SITE + "/#person"}} if app else {"@type": "Article", "headline": title.split(' · ')[0], "inLanguage": "de-AT" if lang == 'de' else lang, "author": {"@id": SITE + "/#person"}, "datePublished": "2026-12-27", "mainEntityOfPage": SITE + u}], '/bilder/astro/p2-final.jpg', alts, name, 'css/astro.css css/observatorium.css', js, netz, astro=slug)
 
 
 KARTE = f'data-karte="/bilder/astro/himmelskarte.jpg?v={VER("bilder/astro/himmelskarte.jpg")}" data-orte="/js/orte.js?v={VER("js/orte.js")}"'

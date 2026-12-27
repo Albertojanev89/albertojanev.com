@@ -1,0 +1,510 @@
+# licht
+Razumjeti svjetlo
+Što je foton, zašto boja znači energiju i kako malo svjetla sa zvijezde zaista stigne.
+Znaš što tvoj senzor zapravo broji.
+Možeš čitati boje kao valne duljine.
+Razumiješ zašto otvor i vrijeme odlučuju o svemu.
+Svjetlo dolazi u obrocima
+Svjetlo se sastoji od pojedinačnih paketića, fotona. Tvoja je fotografija brojanje.
+Svjetlo ne teče kao voda. Dolazi u najmanjim mogućim obrocima, a polovice obroka ne postoje. Takav se obrok zove foton. Danju ih je toliko da to ne primjećuješ. Noću se osjeti.
+Zvijezda magnitude 6, jedva vidljiva okom, kroz otvor od 10 milimetara pošalje samo oko 2.700 zelenih fotona u sekundi. Toliki je otvor pri 20 mm i f/2. Od zvijezde magnitude 15 kroz isti otvor prođe manje od jednog fotona u sekundi. Zato astrofotografija treba vrijeme: čekaš svaku pojedinu česticu svjetla.
+Ne razmišljaj o sjaju, nego o skupljenim fotonima. Dvostruko vrijeme donosi dvostruko više.
+Boja je valna duljina
+Plava ima kratke valove, crvena duge. Vidljiva je samo uska pruga.
+Svjetlo je ujedno i val. Razmak od brijega do brijega zove se valna duljina i mjeri se u nanometrima, a to su milijuntinke milimetra. Tvoje oko vidi otprilike od 400 do 700 nanometara: ljubičastu na 400, zelenu oko 530, crvenu od približno 620.
+Tvoj senzor vidi više od tebe. Silicij reagira do oko 1.100 nanometara, dakle daleko u infracrvenom. Da bi dnevne fotografije izgledale prirodno, obični aparati imaju ispred senzora blokirajući filtar. On nažalost guta i dio tamnocrvenog svjetla u kojem svijetle mnoge maglice.
+Crvene maglice s običnim aparatom izgledaju blijedo? Često je kriv filtar, a ne ti. Aparati prilagođeni astrofotografiji propuštaju tu crvenu.
+Boja je i energija
+Plavi foton nosi više energije od crvenog.
+Vezu su našli Max Planck i Albert Einstein: što je val kraći, to foton ima više energije. Mjeri se u elektronvoltima. Ljubičasta na 400 nanometara ima 3,1 elektronvolt, crvena vodikovih maglica na 656 nanometara 1,9.
+Ta energija odlučuje što foton može. Ultraljubičasto svjetlo vrućih zvijezda izbija elektrone iz atoma i pali maglice. Vidljivo svjetlo može u senzoru osloboditi elektron. Infracrveno iznad 1.100 nanometara ne uspijeva ni to, koliko god ga stiglo.
+Više svjetla ne nadomješta energiju koja nedostaje. Zato protiv pogrešnog filtra ne pomaže ni dulja ekspozicija.
+Svjetlo se razrjeđuje
+Dvostruka udaljenost znači samo četvrtinu svjetla.
+Zvijezda sja u svim smjerovima. Njezino se svjetlo raspoređuje na sve veću kuglu. Ako je zvijezda dvostruko dalje, na tvoj objektiv padne samo četvrtina, na deseterostrukoj udaljenosti stotinka.
+Za plohe poput maglica i galaksija vrijedi nešto iznenađujuće: kad je maglica dalje, stiže manje svjetla, ali izgleda i manja. Jedno poništi drugo. Sjaj po površini ostaje isti, dok god nema prašine između i udaljenost nije kozmički velika.
+Kod ploha je važan f-broj objektiva, kod pojedinih zvijezda promjer otvora u milimetrima.
+Magnitude zvijezda
+Mali broj znači sjajna. Pet magnituda razlike je stostruko.
+Već prije više od 2.000 godina ljudi su zvijezde dijelili u razrede: najsjajnije u razred 1, najslabije u razred 6. Danas je to točno određeno. Jedna magnituda razlike znači 2,5 puta više svjetla, pet magnituda 100 puta.
+To odgovara našem oku, koje sjaj osjeća u omjerima, a ne u jednakim koracima. Pun Mjesec ima oko minus 12,7, Sirius minus 1,5, Sjevernjača oko 2. Pod tamnim nebom vidiš zvijezde otprilike do 6. Već kratki stack sa svjetlosno jakim širokokutnim objektivom seže mnogo dublje.
+Jedan stupanj blende odgovara otprilike 0,75 magnituda. Tako u glavi izračunaš koliko će dublje tvoja slika dosegnuti.
+Svako je svjetlo staro
+Noćna fotografija pokazuje mnoga vremena odjednom.
+Svjetlo prijeđe gotovo 300.000 kilometara u sekundi. S Mjeseca treba 1,3 sekunde, sa Sunca nešto više od 8 minuta. Od Orionove maglice to je oko 1.350 godina, od galaksije Andromede oko 2,5 milijuna godina.
+Na jednoj jedinoj slici tako jedan uz drugi stoje trenuci koje dijele tisućljeća. Mnogi fotoni Mliječne staze bili su na putu već kad na Zemlji još nije bilo gradova. Njihovo putovanje završava na tvom senzoru.
+Ispričaj to uz svoju sliku. Godina uz svjetlo pretvara fotografiju u priču.
+Fotografija je brojanje fotona.
+Plava ima više energije od crvene.
+Magnituda: mali broj, velik sjaj.
+Plohe trebaju mali f-broj, zvijezde velik otvor.
+Prebroji svjetlo
+Snimi isti dio neba s 2, 4 i 8 sekundi uz istu blendu i isti ISO. U RAW-u usporedi od koje slike vidiš najslabije zvijezde. Izravno ćeš vidjeti kako se skupljeni fotoni isplate.
+Što tvoj senzor broji pri snimanju?|Pojedinačne fotone|Bregove svjetlosnih valova|Temperaturu zvijezda|Svaki piksel skuplja fotone i broji elektrone koje oni oslobode.
+Koji foton nosi najviše energije?|Crveni sa 656 nanometara|Zeleni s 530 nanometara|Ljubičasti s 400 nanometara|Što je valna duljina kraća, energija je veća.
+Zvijezda magnitude 1 prema magnitudi 6 je ...|pet puta sjajnija|sto puta sjajnija|pet puta slabija|Pet magnituda točno je stostruko.
+Ista je zvijezda dvostruko dalje. Koliko svjetla stiže?|Četvrtina|Polovica|Jednako|Svjetlo se raspoređuje na četiri puta veću površinu.
+Zašto crvene maglice u običnim aparatima često izgledaju blijedo?|Jer crveni fotoni stižu sporije|Jer silicij ne prepoznaje crveno svjetlo|Jer blokirajući filtar slabi tamnocrvenu|Filtar ispred senzora oduzima dio svjetla na 656 nanometara.
+Foton|Najmanji obrok svjetla.
+Nanometar|Milijuntinka milimetra, mjera valne duljine.
+Elektronvolt|Sićušna jedinica energije za fotone i elektrone.
+Magnituda|Mjera sjaja zvijezda, kratica mag.
+# himmel-in-bewegung
+Nebo u pokretu
+Zašto zvijezde putuju, kada je cilj najviši i koliko dugo smiješ eksponirati.
+U glavi možeš izračunati najviši položaj cilja.
+Razumiješ odakle dolaze tragovi zvijezda.
+Planiraš prema godišnjem dobu i Mjesecu.
+Ne okreće se nebo
+Okreće se Zemlja, a tvoj aparat s njom.
+Zemlja se okrene oko sebe za 23 sata i 56 minuta. Zato nama sve zvijezde putuju od istoka prema zapadu, 15 stupnjeva na sat. To je 15 lučnih sekundi svake sekunde.
+Samo jedna točka miruje: nebeski pol. Na sjeveru Sjevernjača stoji gotovo točno ondje. Njezina visina iznad obzora odgovara tvojoj zemljopisnoj širini, u Austriji dakle 46 do 49 stupnjeva.
+Prije svake noći nađi Sjevernjaču. Pokazuje ti sjever i tvoju širinu, bez mobitela.
+Adrese na nebu
+Rektascenzija i deklinacija dužina su i širina neba.
+Svaki objekt ima stalnu adresu. Deklinacija kaže koliko je sjeverno ili južno od nebeskog ekvatora, od plus 90 stupnjeva na sjevernom polu do minus 90. Rektascenzija je nebeska dužina i navodi se u satima.
+S tom adresom nađeš svaki cilj u atlasu, aplikaciji ili teleskopu. Za tvoju fotografiju najvažnija je deklinacija. Otkriva koliko se visoko cilj kod tebe popne i kako brzo prelazi preko senzora.
+Zapamti tri vrijednosti: središte Mliječne staze minus 29 stupnjeva, Orionova maglica minus 5, Andromeda plus 41.
+Koliko se visoko popne moj cilj?
+Najveća visina = 90 stupnjeva minus tvoja širina plus deklinacija.
+Cilj je najviši kad je točno na jugu. Tada vrijedi jednostavna formula iznad. U Schärdingu na 48,5 stupnjeva širine središte Mliječne staze dođe samo na oko 12,5 stupnjeva. Orionova maglica doseže 36 stupnjeva, galaksija Andromeda 83, dakle gotovo zenit.
+Cilj s deklinacijom iznad 41,5 stupnjeva u Schärdingu nikad ne zalazi. Cijelu noć kruži oko pola. Obratno, sve ispod minus 41,5 stupnjeva zauvijek ostaje iza obzora.
+Želiš li središte Mliječne staze više, idi na jug. Svaki stupanj širine donosi stupanj visine.
+Zvijezde svaki dan izlaze ranije
+Na dan su to 4 minute, na mjesec 2 sata.
+Dok se okreće, Zemlja putuje i oko Sunca. Zato je zvjezdani dan gotovo 4 minute kraći od Sunčeva. Svaka je zvijezda sutra na istom mjestu 4 minute ranije, za mjesec dana 2 sata ranije.
+Tako nastaju godišnja doba neba. Ljeti noću gledaš prema središtu Mliječne staze, zimi u suprotnom smjeru, prema Orionu. Cilj koji je u travnju u 4 sata ujutro na jugu, u lipnju je ondje već u ponoć.
+Propušteno? Mjesec dana poslije dobivaš isti položaj dva sata ranije, navečer.
+Zašto zvijezde postaju crte
+Što je žarišna duljina veća, to je dopušteno vrijeme kraće.
+Na senzoru se okretanje pretvara u pomak u pikselima. Uz piksele od 4,5 mikrometara zvijezda na nebeskom ekvatoru s 20 mm u 10 sekundi prijeđe nešto više od 3 piksela. S 200 mm više je od 30.
+Blizu pola pomak je manji, jer su krugovi uži. Stara pravila poput „500 podijeljeno žarišnom duljinom“ potječu iz doba filma i za današnje su senzore prevelikodušna. Točnije računa pravilo NPF s blendom, veličinom piksela, žarišnom duljinom i deklinacijom. Ugrađeno je u planer na ovoj stranici.
+Prvu snimku uvijek provjeri na 100 posto u kutu. Ako su zvijezde izdužene, prepolovi vrijeme i napravi više snimaka.
+Praćenje i Mjesec
+Praćenje drži zvijezde na mjestu. Mjesec ne drži ništa.
+Montaža s praćenjem okrene aparat jednom u 23 sata i 56 minuta suprotno od Zemljine vrtnje. Njezina os mora pokazivati na nebeski pol. Tada su moguće minute umjesto sekundi, ali se prednji plan zamuti. Njega snimaš zasebno.
+Mjesec se svaki dan pomakne oko 12 stupnjeva prema istoku i zato u prosjeku izlazi oko 50 minuta kasnije. Od mladog do mladog Mjeseca prođe 29,5 dana. Za Mliječnu stazu najbolji su dani oko mladog Mjeseca.
+Planiraj oko mladog Mjeseca: otprilike pet noći prije do pet noći poslije imaš duge tamne sate.
+Nebo se pomiče 15 stupnjeva na sat.
+Visina na jugu: 90 minus širina plus deklinacija.
+Svaki mjesec dva sata ranije.
+Više žarišne duljine, manje vremena.
+Izmjeri okretanje
+Stavi aparat na stativ i usmjeri ga na jug. Napravi po jednu snimku s 5, 10, 20 i 40 sekundi. Zatim isto prema Sjevernjači. Usporedi duljinu crta. Odmah vidiš što radi deklinacija.
+Kojom brzinom zvijezde putuju nebom?|1 stupanj na sat|15 stupnjeva na sat|50 stupnjeva na sat|360 stupnjeva u nepuna 24 sata daje oko 15 stupnjeva na sat.
+Nalaziš se na 48 stupnjeva sjeverno. Koliko se visoko popne cilj s deklinacijom 0?|42 stupnja|48 stupnjeva|90 stupnjeva|90 minus 48 plus 0 je 42 stupnja.
+Danas je Orion u 23 sata na jugu. A za mjesec dana?|U 1 sat|Opet u 23 sata|U 21 sat|Zvijezde svaki mjesec dođu na isto mjesto oko dva sata ranije.
+Gdje zvijezde najsporije postaju crte?|Blizu nebeskog pola|Na nebeskom ekvatoru|Svugdje jednako|Na polu su krugovi najmanji.
+Što se dogodi s prednjim planom kad aparat prati nebo?|Postane svjetliji|Zamuti se|Ništa|Aparat slijedi zvijezde, krajolik stoji i zato se zamuti.
+Deklinacija|Udaljenost od nebeskog ekvatora u stupnjevima.
+Rektascenzija|Nebeska dužina, brojena u satima.
+Kulminacija|Najviši položaj objekta.
+Cirkumpolaran|Na tvom mjestu nikad ne zalazi.
+# optik
+Optika za noć
+Otvor, žarišna duljina, ogib i pikseli: što tvoj objektiv zaista može pokazati.
+Blendu i žarišnu duljinu biraš s razlogom.
+Znaš kad su ti pikseli pregrubi ili presitni.
+Prepoznaješ najčešće greške slike.
+Otvor je kanta
+Dvostruki promjer skuplja četiri puta više svjetla.
+Zamisli kišu koja pada u kantu. Široka kanta uhvati više. Kod objektiva je važan promjer otvora: žarišna duljina podijeljena f-brojem. 20 mm pri f/2 daje 10 milimetara, 135 mm pri f/2 već 67,5 milimetara.
+Važna je površina. Dvostruki promjer donosi četverostruku količinu svjetla. Zato 135 mm pri f/2 pokazuje mnogo slabije zvijezde nego 20 mm pri f/2, iako je f-broj isti.
+Za mnogo sitnih zvijezda važan je promjer. Za svijetle plohe poput Mliječne staze važan je f-broj.
+F-broj i svjetlo po površini
+f/2 donosi dvostruko više svjetla po pikselu nego f/2,8.
+F-broj opisuje koliko gusto svjetlo pada na senzor. Otvaranje za jedan stupanj ga udvostruči: s f/4 na f/2,8, s f/2,8 na f/2. Od četiri minute pri f/4 tako ostaje jedna minuta pri f/2.
+Potpuno otvoreni mnogi objektivi ipak imaju greške na rubu. Zvijezde postanu male ptice ili crtice, a kutovi potamne. Jedno zatvaranje često vidljivo zaobli zvijezde. Mijenjaš svjetlo za oštrinu.
+Jednom temeljito ispitaj svoj objektiv: isti dio neba pri punom otvoru, zatvoren za jedan i za dva stupnja. Tada znaš svoju najbolju vrijednost.
+Ogib: granica prirode
+Zvijezda nikad nije točka, nego sićušan disk.
+Svjetlo je val i iza svakog otvora malo se širi. Zato i savršen objektiv prikazuje zvijezdu kao mali disk s finim prstenima. Oko 84 posto svjetla nalazi se u sredini. Što je otvor veći, disk na nebu je manji.
+Na senzoru veličina ovisi samo o f-broju. Pri f/2,8 to je nepuna 4 mikrometra, pri f/8 oko 11. S pikselima od 4 mikrometra jako zatvaranje s vremenom te dakle čini manje oštrim.
+Noću uglavnom snimaš širom otvoreno, tu ogib ne smeta. Za Mjesec je dobar raspon f/5,6 do f/8, f/16 stoji detalja.
+Koliko neba vidi jedan piksel?
+Lučne sekunde po pikselu = 206 puta veličina piksela podijeljeno žarišnom duljinom.
+Uvrsti veličinu piksela u mikrometrima i žarišnu duljinu u milimetrima. Uz 4,5 mikrometara i 20 mm jedan piksel vidi 46 lučnih sekundi neba. S 500 mm to su nepune 2. Mjesec je širok oko 1.900 lučnih sekundi.
+Zrak u srednjoj Europi zvijezde uglavnom razmaže na 2 do 4 lučne sekunde. Idealna je otprilike trećina do polovica toga po pikselu. Sitniji pikseli ne donose više detalja, samo manje svjetla po pikselu.
+Uz širokokutni objektiv oštrinu ograničavaju pikseli, uz duge žarišne duljine zrak. Zato skup teleskop u nemirnom zraku malo pomaže.
+Oštrina na beskonačno
+Krajnji graničnik na prstenu gotovo nikad nije pravo beskonačno.
+Zvijezde su tako daleko da njihovo svjetlo stiže potpuno paralelno. Već sićušna greška fokusa točke pretvara u diskove. Pri punom otvoru dopušteno odstupanje na senzoru samo je oko stotinke milimetra.
+Nađi sjajnu zvijezdu, uključi povećalo na zaslonu i polako okreći prsten dok nije najmanja. Kad zahladi, fokus se pomakne, jer se metal i staklo stisnu. Zato noću provjeri još jednom.
+Izoštri ručno, a prsten osiguraj komadom ljepljive trake. Provjeri nakon sat vremena.
+Čitati greške slike
+Svaka greška ima oblik. Tko ga poznaje, nađe uzrok.
+Male ptice u kutovima zovu se koma. Križići ili crtice prema van upućuju na astigmatizam. Plavi ili ljubičasti rubovi nastaju jer staklo različito lomi boje. Sve tri greške smanji zatvaranje za jedan stupanj.
+Ako su sve zvijezde jednako izdužene, kriva je Zemljina vrtnja ili udarac. Ako su loše samo na jednoj strani, leća ili bajunet stoji koso. Zrake oko sjajnih zvijezda nastaju na rubovima lamela blende.
+Uvijek pogledaj sva četiri kuta. Uzorak ti kaže trebaš li mijenjati vrijeme, blendu ili objektiv.
+Promjer za zvijezde, f-broj za plohe.
+Stupanj otvorenije dvostruko je više svjetla.
+Kod dugih žarišnih duljina odlučuje zrak.
+Fokus uvijek na zvijezdi, nikad na graničniku.
+Test kutova
+Snimi zvjezdano nebo s tri blende: potpuno otvoreno, zatvoreno za jedan i za dva stupnja. Od svake izreži jedan kut na 100 posto i stavi ih jedan uz drugi. Zapiši od kada su zvijezde okrugle. To je tvoja standardna blenda.
+Koji objektiv s jedne zvijezde skupi više svjetla?|20 mm pri f/2|135 mm pri f/2|Oba jednako|Otvor je 67,5 umjesto 10 milimetara. To je oko 45 puta veća površina.
+S f/2,8 na f/2: što se dogodi sa svjetlom po pikselu?|Udvostruči se|Učetverostruči se|Prepolovi se|Puni stupanj blende uvijek je faktor 2.
+Što uglavnom ograničava oštrinu na 1.000 mm žarišne duljine?|Boja neba|Memorija|Nemiran zrak|Zrak razmazuje na 2 do 4 lučne sekunde, uglavnom više od ogiba i piksela.
+Sve su zvijezde izdužene u istom smjeru. Koji je vjerojatan uzrok?|Koma|Preduga ekspozicija|Ogib|Jednake crtice posvuda dolaze od Zemljine vrtnje ili udarca.
+Gdje je fokus za zvijezde?|Točno na graničniku prstena|Na hiperfokalnoj udaljenosti|Ondje gdje je zvijezda u povećalu najmanja|Graničnik uglavnom ide preko beskonačnog.
+Lučna sekunda|Jedan 3.600-ti dio stupnja.
+Airyjev disk|Najmanja moguća slika zvijezde, određena ogibom.
+Koma|Greška koja zvijezde na rubu razvuče u ptice.
+Seeing|Neoštrina zbog pokretnog zraka.
+# atmosphaere
+Kroz zrak
+Sumrak, izmaglica, treperenje, svjetlosne kupole: što atmosfera radi s tvojom slikom.
+Dobru noć prepoznaš prije nego što kreneš.
+Znaš zašto su niski ciljevi crveni i mutni.
+Razlikuješ mjesečinu, gradsko svjetlo i sjaj neba.
+Zrak je filtar
+Što je cilj niži, to je više zraka između.
+Okomito gore gledaš kroz jedan sloj zraka, to se zove zračna masa 1. Na 30 stupnjeva visine već su dva, na 10 stupnjeva više od pet. Svaki sloj guta i raspršuje svjetlo.
+U čistom planinskom zraku okomito stiže oko 90 posto svjetla. Od središta Mliječne staze, koje se u Austriji popne samo nešto iznad 12 stupnjeva, ostane otprilike polovica zelene i samo trećina plave. To je cijeli stupanj blende i više, samo zbog zraka.
+Pričekaj najviši položaj i popni se visoko. Svaki metar visine štedi zrak, i to onaj najprljaviji.
+Zašto je nebo plavo
+Male čestice plavu raspršuju više od četiri puta jače nego crvenu.
+Molekule zraka mnogo su manje od svjetlosnog vala. Kratko, plavo svjetlo skreću mnogo jače nego dugo, crveno: 450 nanometara više od četiri puta jače nego 650. Zato danju plavo svjetlo stiže odasvud.
+Na izravnom putu plave onda nema. Tako nisko Sunce pocrveni, a i zvijezde i Mliječna staza na obzoru izgledaju žućkasto. Kapljice vode u oblacima mnogo su veće. Sve boje raspršuju slično i zato izgledaju sivo ili bijelo.
+Žuti ton blizu obzora nije greška aparata. Ispravi ga prijelazom, a ne na cijeloj slici.
+Treperenje i seeing
+Treperave zvijezde lijepe su za gledanje, a loše za sitne detalje.
+Zrak različite temperature različito lomi svjetlo. Male ćelije zraka od oko 10 centimetara djeluju kao leće koje putuju. Zvijezda pleše i žmirka, a na ekspoziciji se proširi.
+Planeti jedva trepere, jer su mali diskovi. Dok jedan dio posvijetli, drugi potamni, i to se izjednači. Za širokokutne slike Mliječne staze seeing nije važan. Za Mjesec i planete s dugom žarišnom duljinom odlučuje o svemu.
+Za Mjesec: mnogo vrlo kratkih slika ili video, zatim složi samo najoštrije. Tako iskoristiš mirne trenutke.
+Kada je zaista mrak?
+Tek kad je Sunce 18 stupnjeva ispod obzora.
+Nakon zalaska Sunce još dugo obasjava visoki zrak. Do 6 stupnjeva ispod obzora traje građanski sumrak, do 12 stupnjeva nautički, do 18 stupnjeva astronomski. Tek je tada nebo potpuno tamno.
+Ljeti to može biti kasno. Sjeverno od otprilike 48,5 stupnjeva širine oko 21. lipnja uopće se potpuno ne smrači. Schärding je točno na toj granici. Plavi je sat zato idealan za prednji plan.
+Prednji plan snimi u sumrak, a nebo kasnije, bez pomicanja stativa. Zajedno daju čistu sliku.
+Nebo svijetli samo
+Ni bez grada i Mjeseca noć nikad nije sasvim crna.
+Na visini od oko 100 kilometara svijetle atomi koji su danju primili energiju. Kisik daje zeleno svjetlo na 558 nanometara, više gore i crveno. Taj se sjaj neba na fotografijama često vidi kao zelene ili crvenkaste pruge.
+Polarna svjetlost svijetli istim bojama, samo mnogo jače. Kod nje atome pobuđuju čestice sa Sunca. Tu je i zodijačka svjetlost, blijedi stožac Sunčeva svjetla raspršenog na prašini među planetima.
+Zelene pruge na slici uglavnom su stvarne. Smiješ ih pokazati ili smiriti s malo manje zelene na nebu.
+Gradsko svjetlo i mjesečina
+Tuđe ti svjetlo ne oduzima motiv, nego kontrast.
+Pod gradskim svjetlom tvoja maglica ne slabi. Ali nebo ispred nje posvijetli i motiv se u njemu utopi. Dulja ekspozicija tada jedva pomaže, jer nebo i motiv svijetle zajedno. Pomažu tamnije mjesto, više ukupnog vremena i kod plinskih maglica filtar.
+Pun Mjesec seosko nebo učini oko 30 puta svjetlijim od vedre noći bez Mjeseca. Polumjesec ne daje polovicu, nego samo oko desetinu svjetla punog Mjeseca, jer Mjesečeva površina vraća koso svjetlo s mnogo sjena.
+Malo mjesečine je korisno: srp blago osvijetli planine, a Mliječnu stazu ne izbriše.
+Ispod 30 stupnjeva visine gubiš mnogo svjetla.
+U zraku se prva gubi plava.
+Potpuni mrak je od 18 stupnjeva ispod obzora.
+Gradsko svjetlo jede kontrast, ne zvijezde.
+Stube prema obzoru
+U vedroj noći sa stalnim postavkama snimi istu sjajnu zvijezdu ili slično sjajne zvijezde na 60, 30 i 10 stupnjeva visine. Izmjeri boju i sjaj u RAW-u. Vidiš kako plava nestaje, a crvena ostaje.
+Kroz koliko slojeva zraka gledaš na 30 stupnjeva visine?|Jedan|Dva|Deset|Na 30 stupnjeva put kroz zrak dvostruko je dulji nego okomito.
+Zašto je Mliječna staza na obzoru žućkasta?|Plavo se svjetlo jače raspršuje|Zvijezde su ondje starije i hladnije|Balans bijele u mraku zakaže|Raspršenje iz izravnog svjetla prvo oduzme plavu.
+Zašto planeti jedva trepere?|Sjajniji su od svih zvijezda uokolo|Ne svijetle sami, nego odbijaju svjetlo|Kod diska se treperenje izjednači|Kod malog diska svijetla i tamna mjesta daju prosjek.
+Od kada je noć astronomski tamna?|Odmah nakon zalaska Sunca|Kad je Sunce 18 stupnjeva ispod obzora|Od ponoći|Prije toga visoki zrak još raspršuje Sunčevo svjetlo.
+Koliko je sjajan polumjesec prema punom Mjesecu?|Oko desetine|Točno polovica|Tri četvrtine|Sjene i koso svjetlo čine ga mnogo slabijim.
+Zračna masa|Kroz koliko okomitih slojeva zraka gledaš.
+Ekstinkcija|Gubitak svjetla gutanjem i raspršenjem.
+Sjaj neba|Vlastito svjetlo visoke atmosfere, engleski airglow.
+Astronomski sumrak|Sunce između 12 i 18 stupnjeva ispod obzora.
+# quantenphysik
+Kvantna fizika za fotografe
+Slučaj, valovi i energijske razine: pravila iza svakog piksela i svake maglice.
+Razumiješ zašto je šum prirodni zakon.
+Znaš zašto plinovi daju samo određene boje.
+Znaš razlikovati val i česticu.
+Val i čestica istodobno
+Na putu se svjetlo ponaša kao val, pri dolasku kao čestica.
+Pošalješ li svjetlo kroz dva uska proreza, iza njih nastane uzorak svijetlih i tamnih pruga. To rade samo valovi, koji se pojačavaju i poništavaju. Ali ako svjetlo šalješ foton po foton, svaki padne kao jedna točka na određeno mjesto.
+Čudno je ovo: nakon tisuća točaka uzorak pruga opet je tu. Svaki pojedini foton dakle nosi val u sebi, ali se pokaže samo kao točka. Upravo se to događa i u tvom aparatu. Zvjezdani disk iz tečaja optike gradi se točku po točku.
+Vrlo kratka ekspozicija slabe zvijezde pokazuje samo pojedine pogotke. Tek zbroj od njih čini okruglu zvijezdu.
+Priroda baca kocku
+Može se izračunati kamo će foton vjerojatno pasti, ali ne i kamo će zaista pasti.
+Max Born je 1926. spoznao: val opisuje vjerojatnost. Gdje je jak, padne mnogo fotona, gdje je slab, malo. Za jedan foton nema predviđanja. To nije zbog loših uređaja: koliko znamo, priroda je takva.
+Za tebe to znači: dvije jednake snimke nikad nisu jednake. Ako u piksel u prosjeku dođe 100 fotona, jednom ih je 93, drugi put 108. To kolebanje vidiš kao šum. Ono je u samom svjetlu, ne u tvom aparatu.
+Nijedan senzor na svijetu ne može ukloniti taj šum. Samo ga više skupljenog svjetla čini nevažnim.
+Pravilo korijena
+Iz N fotona slijedi kolebanje od korijena iz N.
+Kod 100 fotona broj koleba za oko 10, to je 10 posto. Kod 10.000 fotona koleba za 100, dakle samo 1 posto. Šum doduše također raste, ali mnogo sporije od signala.
+Iz toga slijedi najvažnije pravilo noćne fotografije: četiri puta više svjetla prepolovi vidljivi šum. Dolazi li svjetlo iz jedne duge ekspozicije ili iz mnogih kratkih, gotovo je svejedno. Više o tome u tečaju o šumu i stackingu.
+Želiš li dvostruko čišću sliku, trebaš četiri puta više snimaka. S 4 na 16 isplati se dakle više nego sa 60 na 72.
+Energija u stubama
+Atom je kao stubište: međustuba nema.
+Elektron u atomu može imati samo određene energije. Kad skoči na nižu razinu, razliku preda kao jedan foton. Budući da su razine stalne, stalna je i boja. Svaki element tako ima vlastiti otisak od linija.
+Kod vodika skok s razine 3 na 2 daje crveno svjetlo od 656 nanometara, zvano H-alfa. S 4 na 2 nastaje plavozelena na 486 nanometara, H-beta. Te su boje svugdje u svemiru iste. Tako znamo od čega su zvijezde i maglice.
+Uskopojasni filtri koriste upravo to: propuste jednu liniju, a gotovo sve gradsko svjetlo zaustave.
+Neodređenost prirode
+Što svjetlo tješnje zatvoriš, to se poslije jače širi.
+Werner Heisenberg pokazao je: položaj i smjer čestice ne mogu se oba odrediti po volji točno. Protjeraš li foton kroz malen otvor, njegov je položaj ondje dobro poznat. Zato je njegov smjer neizvjesniji i svjetlo se raširi u lepezu.
+To je isti ogib koji poznaješ iz optike, samo gledan s kvantne strane. Velik otvor daje fotonu mnogo mjesta, smjer ostaje točan, zvijezda mala. Zato znanstvenici grade zrcala promjera mnogo metara.
+Blenda 16 zatvori svjetlo. Na sitnim Mjesečevim kraterima posljedicu odmah vidiš kao mekanu sliku.
+Zabranjene boje
+Neki su skokovi svjetla toliko rijetki da se događaju gotovo samo u svemiru.
+Neki su skokovi u atomu vrlo malo vjerojatni. Ion kisika na njih u prosjeku čeka dulje od pola minute. U zraku se u tom vremenu bezbroj puta sudari s drugim česticama i izgubi energiju bez svjetla. U gotovo praznoj maglici ima dovoljno vremena.
+Tako nastaje tirkizno svjetlo na 501 nanometar, zvano O III. Dugo se mislilo da je od nepoznatog elementa i zvalo se nebulij. Ira Bowen 1927. je objasnio da dolazi od kisika kojem nedostaju dva elektrona.
+Tirkizna područja u planetarnim maglicama dakle su prave kvantne boje iz gotovo praznog prostora. S filtrom O III ih izvučeš.
+Na putu val, na senzoru točka.
+Šum je prirodni zakon.
+Četiri puta više svjetla, pola šuma.
+Svaki element ima stalne boje.
+Učini slučaj vidljivim
+Snimi jednoliko sivi zid dvaput s potpuno istim postavkama, jednom svijetlo i jednom jako podeksponirano. Svaki par stavi jedan na drugi kao slojeve i prikaži samo razliku. U tamnom paru razlika je u odnosu na sliku mnogo veća: vidiš kako fotoni bacaju kocku.
+Što se dogodi kad fotoni jedan po jedan prolaze kroz dva proreza?|Nastanu dvije oštre pruge|Nakon mnogo fotona nastane uzorak pruga|Svjetlo uopće ne stigne|Svaki padne kao točka, zajedno tvore valni uzorak.
+Piksel očekuje 400 fotona. Za koliko otprilike broj koleba?|Za 20|Za 200|Nimalo|Korijen iz 400 je 20.
+Odakle crvena boja mnogih maglica?|Od užarenog željeza|Od prašine u zraku|Od skoka elektrona u vodiku|Skok s razine 3 na 2 daje svjetlo od 656 nanometara.
+Želiš prepoloviti šum. Koliko više svjetla trebaš?|Dvostruko|Četiri puta više|Deset puta više|Šum u odnosu na signal pada s korijenom.
+Zašto se tirkizno svjetlo O III na Zemlji gotovo ne vidi?|Jer se atomi u gustom zraku prije sudare|Jer na Zemlji nema kisika|Jer je tirkizna nevidljiva|Rijedak skok treba mir kakav postoji samo u iznimno rijetkom plinu.
+Valna funkcija|Opisuje gdje će se čestica vjerojatno naći.
+Energijska razina|Dopuštena energija elektrona u atomu.
+H-alfa|Crveno svjetlo vodika na 656 nanometara.
+O III|Tirkizno svjetlo dvostruko ioniziranog kisika na 501 nanometar.
+# sensor
+Unutar senzora
+Kako fotoni postaju elektroni, što ISO zaista radi i zašto pomaže hladnoća.
+Znaš što ISO može, a što ne.
+Eksponiraš tako da zvijezde zadrže boju.
+Poznaješ sve izvore šuma svog aparata.
+Foton izbije elektron
+Senzor koristi fotoelektrični učinak: svjetlo unutra, elektron van.
+Tvoj je senzor od silicija. Elektroni su u njemu čvrsto vezani. Padne li foton s dovoljno energije, podigne elektron na višu razinu, gdje se slobodno kreće. Albert Einstein objasnio je srodan učinak na metalima 1905. i za to dobio Nobelovu nagradu.
+Potrebna energija zove se zabranjeni pojas. Kod silicija je to 1,12 elektronvolta. Odgovara svjetlu od oko 1.100 nanometara. Sve s duljim valom prođe bez traga. Svaki vidljivi foton ima dovoljno energije, ali uvijek oslobodi samo jedan elektron, bio crven ili plav.
+Senzor ne poznaje boje, samo elektrone. Boja nastaje tek zbog malih filtara ispred njega.
+Piksel kao kanta
+Svaki piksel skuplja elektrone dok se ne napuni.
+Tijekom ekspozicije pikseli se pune kao male kante. U velik piksel, ovisno o aparatu, stane oko 20.000 do 100.000 elektrona. Zatim se prelije i zvijezda postane bijela. Boja je tada izgubljena i ne može se vratiti.
+Dotad senzor radi vrlo pošteno: dvostruko više fotona daje dvostruko više elektrona. Ta je ravnomjernost velika prednost pred filmom. Samo se zato snimke poslije mogu čisto zbrajati.
+Na histogramu pazi na sjajne zvijezde. Radije eksponiraj kraće i napravi više snimaka, tada ostaju plave i narančaste.
+Koliko se fotona izgubi?
+Dobri senzori u najboljem rasponu boja uhvate više od polovice do preko 80 posto.
+Udio uhvaćenih fotona zove se kvantna učinkovitost. Fotografski film postizao je samo nekoliko posto. Moderni senzori u najboljem rasponu dosežu 50 do preko 80 posto, hlađene astrokamere ponekad više od 90.
+Ispred piksela je mozaik crvenih, zelenih i plavih filtara: dva zelena, jedan crveni, jedan plavi. Svaki piksel dakle vidi samo jednu boju, ostale se računaju iz susjednih. Kod crvenog svjetla maglica zapravo radi samo svaki četvrti piksel.
+Kamere bez filtra boje, takozvane mono kamere, za H-alfa koriste svaki piksel. Za boju zato trebaš više prolaza.
+Što ISO zaista radi
+ISO ne skuplja svjetlo. Samo pojačava ono što već postoji.
+Pri ISO 1600 na senzor padne točno onoliko fotona koliko pri ISO 100. Veće je samo pojačanje prije očitavanja. Slika na zaslonu je svjetlija, ali s neba ne stiže nova informacija.
+Srednji ISO noću se ipak isplati. Mnogi aparati pri većem pojačanju imaju manji šum očitavanja. Zato u kantu stane manje: svako udvostručenje prepolovi prostor prema gore. Najbolji je raspon uglavnom između ISO 800 i 3200, ovisno o modelu.
+Tamna slika s ISO 800 i slika s ISO 6400 skupile su jednako svjetla. Samo su na prvoj sjajne zvijezde još čitave.
+Šum iz aparata
+Dva izvora: očitavanje i toplina.
+Pri očitavanju u svakoj slici nastane mala greška, šum očitavanja. Kod današnjih aparata to je često samo 1 do 4 elektrona po pikselu. Javi se jednom po snimci, koliko god ona trajala. Zato se vrijeme ne smije dijeliti na po volji kratke komade.
+K tome dolazi toplina. I bez svjetla oslobađaju se pojedini elektroni, to je tamna struja. Grubo vrijedi: svakih 5 do 8 stupnjeva više udvostruči se. U ljetnoj noći vidiš je kao šarene svijetle točke, vruće piksele.
+Daj aparatu kratke stanke između dugih snimaka i odmakni zaslon od kućišta. Oboje drži senzor hladnijim.
+RAW je negativ
+Samo RAW sadrži prebrojene elektrone. JPG je već mišljenje.
+RAW sprema 12 ili 14 bita, to je 4.096 ili 16.384 stupnjeva sjaja. JPG ima samo 256 stupnjeva po boji, a sjene su već promijenjene. Na noćnim je slikama gotovo sve u sjenama.
+Ako JPG jako posvijetliš, prijelazi se raspadnu u pruge. RAW podnosi mnogo više. Pazi i da smanjenje šuma u aparatu ne izbriše sitne zvijezde. S RAW-om o tome odlučuješ sam.
+RAW uključi, smanjenje šuma kod dugih ekspozicija isključi ako slažeš mnogo slika. Inače pola noći izgubiš čekajući.
+Jedan foton, najviše jedan elektron.
+ISO pojačava, ne skuplja.
+Puni pikseli više nemaju boju.
+Hladan senzor, čista slika.
+Nađi svoj najbolji ISO
+Snimi vrlo tamnu scenu s istim vremenom i blendom pri ISO 200, 400, 800, 1600, 3200 i 6400. Sve RAW datoteke posvijetli na istu razinu. Od određene vrijednosti šum se više ne smanjuje. To je tvoj ISO za noć.
+Što čini viši broj ISO?|Više fotona pada na senzor|Signal se jače pojačava|Senzor se hladi|Svjetlo skupljaju samo otvor i vrijeme.
+Zvijezda je na slici čisto bijela bez boje. Što se dogodilo?|Pikseli su se prelili|Zvijezda nema boju|ISO je bio prenizak|Kad su svi kanali boje puni, ostaje samo bijela.
+Zašto silicij ne vidi svjetlo od 1.500 nanometara?|Presvijetlo je|Senzor je prespor|Energija fotona je premala|Ispod 1,12 elektronvolta ne oslobodi se nijedan elektron.
+Što pomaže protiv vrućih piksela?|Viši ISO|Hladniji senzor|Manji otvor blende|Vrući pikseli dolaze od topline u senzoru.
+Koliko piksela od četiri u aparatu u boji vidi crvenu?|Jedan|Dva|Sva četiri|Uobičajeni mozaik ima dva zelena, jedan crveni i jedan plavi.
+Zabranjeni pojas|Najmanja energija da se u siliciju oslobodi elektron.
+Kvantna učinkovitost|Udio fotona koji oslobode elektron.
+Šum očitavanja|Mala greška pri čitanju svake slike.
+Tamna struja|Elektroni koje oslobodi toplina umjesto svjetla.
+# rauschen-und-stacking
+Šum i stacking
+Zašto je mnogo slika bolje od jedne, koliko mora trajati pojedina snimka i čemu služe darkovi i flatovi.
+Trajanje i broj snimaka planiraš s razumom.
+Znaš koje korekcijske snimke trebaš.
+Prepoznaš kad više slika više ništa ne donosi.
+Signal protiv šuma
+Ne broji se količina šuma, nego njegov omjer prema motivu.
+Slika je dobra kad se motiv jasno izdvaja iz slučaja. Stručnjaci to zovu omjer signala i šuma. Kod vrijednosti 3 nešto naslućuješ, od oko 10 jasno je, od 30 izgleda glatko.
+Više svjetla povećava oboje, ali signal raste brže. Četiri puta više svjetla daje četiri puta više signala i samo dvostruko više šuma. Omjer je dvostruko bolji.
+Šum uvijek procjenjuj u tamnim dijelovima motiva, ne u svijetloj jezgri.
+I nebo šumi
+Koleba i svjetlo neba, a to kolebanje ostaje u slici.
+Svijetlu pozadinu poslije možeš jednostavno oduzeti. Njezin šum ne možeš. Pod gradskim nebom s neba često dolazi sto puta više fotona nego iz maglice. Njihovo kolebanje tada prekrije slabi motiv.
+Zato je tamno mjesto toliko vrijedno. Ako je nebo za jednu magnitudu tamnije, za slabe ciljeve trebaš samo oko 40 posto vremena. Sat na planini može donijeti više nego cijela noć na rubu grada.
+Najbolje ulaganje često nije nov objektiv, nego sat vožnje.
+Stacking: slučaj protiv slučaja
+Motiv je na svakoj slici isti, šum svaki put drukčiji.
+Pri stackingu program sve slike poravna po zvijezdama i izračuna prosjek. Motiv ostaje. Slučajna odstupanja gore i dolje se ponište. S 4 slike šum se prepolovi, sa 16 padne na četvrtinu, sa 100 na desetinu.
+Usputna korist: sateliti, zrakoplovi i pogoci kozmičkih čestica uvijek su samo na jednoj slici. Moderni postupci takva odstupanja prepoznaju i izostave. U jednoj jedinoj dugoj ekspoziciji ostali bi zauvijek.
+Za Mliječnu stazu s krajolikom često je dovoljno 10 do 20 slika. Kod maglica ukupno vrijeme računaš u satima.
+Koliko mora trajati pojedina slika?
+Dovoljno da nebo bude glasnije od aparata.
+Svako očitavanje doda malu grešku. Ako pojedina slika skupi dovoljno svjetla neba, ta se greška u njemu utopi. Tada je svejedno snimaš li 10 puta 60 ili 20 puta 30 sekundi. Pod svijetlim nebom to brzo postigneš, pod tamnim traje dulje.
+Jednostavna provjera je histogram: brijeg neba treba se jasno odvojiti od lijevog ruba, otprilike do četvrtine širine. Dalje udesno samo trošiš prostor za sjajne zvijezde.
+Kad se brijeg odvoji od ruba, ne eksponiraj dulje. Radije napravi više slika.
+Darkovi, flatovi i bias
+Korekcijske snimke uklanjaju greške koje su na svakoj slici iste.
+Stacking pomaže protiv slučaja, ne protiv stalnih grešaka. Darkovi su snimke s poklopcem, s istim vremenom, ISO-om i temperaturom. Pokazuju vruće piksele i tople mrlje. Flatovi su slike jednoliko svijetle plohe. Pokazuju tamne kutove i prašinu.
+Bias snimke imaju najkraće moguće vrijeme i pokazuju osnovnu razinu elektronike. Program oduzme darkove i podijeli flatovima. Tada je polje jednoliko i slaba područja možeš mnogo jače posvijetliti.
+Flatove radi bez promjena na aparatu: ista blenda, isti fokus. Dovoljni su bijela tkanina ispred objektiva i nebo u sumrak.
+Pomicati i stati
+Mali pomaci između slika poboljšavaju stack.
+Ako je aparat uvijek usmjeren potpuno jednako, stalni uzorci senzora poklope se i pokažu kao pruge. Pomakneš li kadar svakih nekoliko slika za par piksela, svaki put padnu drugdje. To se zove dithering.
+Korist se sa svakom slikom smanjuje. S 1 na 4 slike skok je golem, s 50 na 60 jedva vidljiv. U nekom je trenutku pametnije snimiti drugi motiv ili nastaviti sljedeće tamne noći. Noći se smiju zbrajati.
+Bez praćenja nebo se pomiče samo. Kadar ipak popravi svakih 10 do 15 minuta.
+16 slika: šum na četvrtinu.
+Tamno nebo pobjeđuje dugo vrijeme.
+Pojedina slika: brijeg se odvoji od lijevog ruba.
+Darkovi protiv vrućih piksela, flatovi protiv tamnih kutova.
+Od jedne slike do stacka
+Napravi 16 jednakih snimaka zvjezdanog neba. Složi prvo 1, zatim 4, zatim svih 16 i svaki rezultat jednako posvijetli. Tri izreska stavi jedan uz drugi. Dvaput ćeš vidjeti kako se šum prepolovi.
+Slažeš 25 slika. Na koji dio padne šum?|Petinu|Polovicu|Dvadesetpetinu|Korijen iz 25 je 5.
+Zašto stacking ne pomaže protiv vrućih piksela ako se ništa ne pomiče?|Premali su|Zasvijetle samo jednom|Na svakoj su slici na istom mjestu|Stalne greške u prosjeku ostaju. Zato postoje darkovi i dithering.
+Koje korekcijske snimke uklanjaju tamne kutove i prašinu?|Darkovi|Flatovi|Bias|Flatovi pokazuju koliko nejednoliko svjetlo pada na senzor.
+Kada je pojedina slika dovoljno duga?|Kad se brijeg neba odvoji od lijevog ruba|Kad je slika gotovo bijela|Uvijek nakon 30 sekundi|Tada svjetlo neba nadglasa šum očitavanja.
+Zašto je gradsko nebo tako loše za maglice?|Jer maglice ondje ne svijetle|Jer šum svijetlog neba prekrije motiv|Jer se aparat zagrije|Sjaj se može oduzeti, njegov šum ne.
+Omjer signala i šuma|Koliko se jasno motiv izdiže iznad slučaja.
+Dark|Snimka s poklopcem, pokazuje toplinu i vruće piksele.
+Flat|Snimka jednoliko svijetle plohe.
+Dithering|Mali pomaci između slika.
+# sterne
+Zvijezde i njihove boje
+Što boja otkriva o temperaturi, kako zvijezde žive i zašto su Orionovo rame i stopalo tako različiti.
+Temperaturu zvijezde čitaš iz njezine boje.
+Razumiješ kako zvijezde žive i umiru.
+Boje zvijezda obrađuješ uvjerljivo.
+Boja znači temperaturu
+Plave su zvijezde vruće, crvene hladne.
+Vruć komad željeza prvo svijetli crveno, zatim žuto, zatim bijelo. Sa zvijezdama je slično. Što je površina toplija, to je kraći val na kojem najjače zrače. To je pravilo našao Wilhelm Wien: 2,9 milijuna podijeljeno temperaturom u kelvinima daje valnu duljinu u nanometrima.
+Sunce s oko 5.800 kelvina najjače zrači na 500 nanometara. Budući da su u njemu sve boje, iz svemira izgleda bijelo. Betelgeuse s 3.500 kelvina ima maksimum već u infracrvenom i djeluje narančasto. Rigel s oko 12.000 kelvina zrači najviše u ultraljubičastom i djeluje plavobijelo.
+Orion je najbolja škola za boje zvijezda: Betelgeuse narančasta na ramenu, Rigel plavkasta na stopalu.
+Abeceda zvijezda
+O, B, A, F, G, K, M: od vrućih prema hladnima.
+Stručnjaci zvijezde dijele u klase. Zvijezde O imaju više od 30.000 kelvina i vrlo su rijetke. Zvijezde A poput Vege imaju nepunih 10.000 kelvina i izgledaju bijelo. Naše je Sunce zvijezda G, Arktur zvijezda K, Betelgeuse zvijezda M.
+Klase se prepoznaju po tamnim linijama u svjetlu. Atomi u vanjskom omotaču zvijezde upijaju upravo svoje boje. Vidimo dakle isti otisak kao kod maglica, samo kao prazninu umjesto sjaja.
+Dobri ciljevi za boju su bliski parovi: Albireo u Labudu pokazuje narančastu i plavu zvijezdu jednu uz drugu.
+Zvijezde žive od svoje mase
+Velike zvijezde silno sjaje i umiru mlade.
+U jezgri zvijezde vodik se spaja u helij. Sunce ima goriva za oko 10 milijardi godina, a gotovo je polovica prošla. Zvijezda s deset puta većom masom zalihu troši mnogo brže i živi samo nekoliko desetaka milijuna godina.
+Male crvene zvijezde naprotiv su štedljive. Postanu starije nego što je svemir danas. Unesu li se sjaj i temperatura svih zvijezda u dijagram, većina leži na kosom pojasu, glavnom nizu. Dijagram se zove po Hertzsprungu i Russellu.
+Plave su zvijezde gotovo uvijek mlade. Gdje ih vidiš mnogo, plin i maglice uglavnom nisu daleko.
+Kako zvijezde završavaju
+Male završe tiho kao bijeli patuljci, velike s praskom.
+Kad nestane goriva, zvijezda se napuhne u crvenog diva. Zvijezde do otprilike osam Sunčevih masa zatim odbace omotač. Ostane bijeli patuljak, velik otprilike kao Zemlja. Omotač svijetli nekoliko desetaka tisuća godina kao planetarna maglica.
+Teže se zvijezde na kraju uruše i eksplodiraju kao supernova. Ostane neutronska zvijezda ili crna rupa. Izbačene tvari putuju u nove zvijezde i planete. Željezo u tvojoj krvi potječe iz eksplozija zvijezda.
+Za oba kraja postoje lijepi ciljevi: Prstenasta maglica M57 u Liri i Koprenasta maglica u Labudu.
+Skupovi: zvijezde iste dobi
+Otvoreni skupovi su mladi i plavi, kuglasti prastari i žućkasti.
+Zvijezde nastaju u skupinama iz istog oblaka. U otvorenom skupu poput Plejada ima ih od nekoliko stotina do tisuću, uglavnom mlađih od milijardu godina. Plejade su stare samo oko 100 milijuna godina, otud njihova hladna plava.
+Kuglasti skupovi sadrže stotine tisuća zvijezda i stariji su od 10 milijardi godina. Sve velike plave zvijezde u njima odavno su nestale. Ostale su žute i crvene. M13 u Herkulu u Austriji se popne na 78 stupnjeva i ljeti je izvrstan cilj.
+Plejade već od 85 mm, kuglasti skupovi od oko 400 mm. Kuglaste skupove eksponiraj kratko, inače se sredina napuni.
+Spasiti boje zvijezda
+Predugo eksponirano znači bijelo. Prejako rastegnuto također.
+Zvijezde su mnogo sjajnije od svega ostalog na slici. Već nekoliko sekundi napuni srednje piksele i boja se izgubi. Sačuva se na rubu zvjezdanog diska i na kraće eksponiranim slikama.
+Balans bijele namjesti tako da bijela zvijezda poput Vege djeluje neutralno ili uzmi dnevno svjetlo oko 5.500 kelvina. Tada su plava i narančasta u pravom omjeru. Postavke za umjetnu rasvjetu sve oboje u plavo i unište razliku.
+Napravi dodatno nekoliko kratkih slika s četvrtinom vremena i umiješaj ih samo u sjajne zvijezde.
+Plava je vruća, crvena hladna.
+Velike zvijezde umiru mlade.
+Plave zvijezde pokazuju mlada područja.
+Balans bijele na dnevno svjetlo.
+Orionova karta boja
+Snimi Orion s 35 do 85 mm. Zatim namjerno sasvim malo izmakni fokus i napravi drugu sliku. Zvijezde postanu diskovi jasne boje. Poredaj sedam zvijezda po temperaturi i rezultat provjeri u atlasu.
+Koja je zvijezda najtoplija?|Narančasta|Žuta|Plava|Što je val najjačeg zračenja kraći, zvijezda je toplija.
+Gdje najjače zrači zvijezda s 2.900 kelvina?|Na 1.000 nanometara|Na 500 nanometara|Na 290 nanometara|2,9 milijuna podijeljeno s 2.900 je 1.000 nanometara, dakle infracrveno.
+Koje zvijezde žive najdulje?|Velike plave|Male crvene|Sve jednako|Gorivo troše vrlo štedljivo.
+Što ostane od zvijezde poput Sunca?|Bijeli patuljak|Crna rupa|Neutronska zvijezda|Crne rupe i neutronske zvijezde nastaju iz mnogo težih zvijezda.
+Zašto su kuglasti skupovi više žućkasti?|Zbog zraka|Jer su vrlo mladi|Jer su njihove plave zvijezde odavno nestale|Nakon 10 milijardi godina žive još samo manje, hladnije zvijezde.
+Kelvin|Temperatura od apsolutne nule. 0 Celzijevih stupnjeva je 273 kelvina.
+Glavni niz|Pojas u dijagramu na kojem zvijezde provedu veći dio života.
+Bijeli patuljak|Vruć ostatak zvijezde velik kao Zemlja.
+Supernova|Eksplozija zvijezde.
+# nebel
+Fotografirati maglice
+Crvena, plava, tirkizna i crna: zašto maglice svijetle i koji filtar kada pomaže.
+Prepoznaješ pet vrsta maglica.
+Biraš pravi filtar ili ga izostaviš.
+Znaš koje su boje stvarne.
+Ništa među zvijezdama
+Među zvijezdama je rijedak plin i malo prašine.
+Prostor među zvijezdama gotovo je prazan. U prosjeku je ondje oko jedan atom po kubičnom centimetru. U sjajnoj su maglici stotine do tisuće. Tako rijetko na Zemlji je samo u najboljim vakuumskim komorama.
+Maglica svijetli samo zato što je golema. Tvoj pogled prolazi kroz mnogo svjetlosnih godina rijetkog plina i sjaj se zbraja. Oko 99 posto mase je plin, uglavnom vodik i helij. Samo 1 posto je prašina, ali ona obilježava mnoge slike.
+Izbliza maglica jedva da bi izgledala sjajnije. Tvoj aparat vidi je bolje od svakog prozora svemirskog broda, jer može skupljati.
+Crvene maglice: svijetli vodik
+Vruće zvijezde rastave plin. Kad se opet sastavi, nastane crveno svjetlo.
+Zvijezde s više od oko 25.000 do 30.000 kelvina odašilju jako ultraljubičasto. Ono u vodiku odvoji elektron od jezgre, za to treba 13,6 elektronvolta. Kad jezgra opet nađe elektron, on se spušta stubu po stubu. Pri skoku s razine 3 na 2 nastaje crvena H-alfa od 656 nanometara.
+Atom u takvoj maglici često stotinama godina ostane rastavljen, a samo nekoliko mjeseci spojen. Poznati ciljevi su Orionova maglica, Laguna i Sjeverna Amerika. Sve pokazuju mjesta gdje upravo nastaju zvijezde.
+Orionova maglica i Laguna uspijevaju i s običnim aparatom. Za Sjevernu Ameriku isplati se astro prilagodba.
+Plave maglice: prašina pod reflektorom
+Refleksijske maglice ne svijetle same, raspršuju svjetlo zvijezda.
+Ako energija zvijezde nije dovoljna da rastavi plin, osvijetli samo prašinu u blizini. Zrnca prašine plavu raspršuju jače od crvene, zato maglica izgleda plavo. Najpoznatiji primjer su Plejade.
+Ovdje uskopojasni filtar ne pomaže. Svjetlo je raspršeno svjetlo zvijezda sa svim bojama. Filtar koji propušta samo pojedine linije izbrisao bi većinu. Takvi ciljevi trebaju prije svega tamno nebo.
+Plejade, M78 i maglica Iris: bez filtra, za mladog Mjeseca, daleko od grada.
+Tamne maglice: siluete
+Tamne maglice nisu rupe, nego prašina ispred svijetle pozadine.
+Gusti oblaci prašine gutaju svjetlo zvijezda iza sebe. Vide se samo zato što iza njih nešto svijetli. Velika pukotina u ljetnoj Mliječnoj stazi takav je oblak, kao i Konjska glava u Orionu.
+Unutra je iznimno hladno, oko 10 do 20 kelvina. Upravo se ondje nakupine stežu i postaju nove zvijezde. Svjetlo koje jedva prođe kroz prašinu pocrveni, jer se plava prva izgubi.
+Tamne maglice žive od kontrasta. Ne podiži cijelo nebo, ostavi ga tamnim i radi na svijetlim zvjezdanim oblacima pokraj njih.
+Prsteni i koprene: ostaci zvijezda
+Planetarne maglice i ostaci supernova svijetle crveno i tirkizno.
+Planetarne maglice nemaju veze s planetima. To su odbačeni omotači koje osvjetljava vrlo vruć ostatak zvijezde. Unutra, gdje je zračenje najjače, kisik svijetli tirkizno na 501 nanometar, vani vodik i dušik crveno.
+Ostaci supernova poput Koprenaste maglice izgledaju kao nježne niti. Ondje udarni val juri kroz plin i zagrijava ga. Rakova maglica u Biku ostatak je eksplozije koju su ljudi na nebu promatrali 1054. godine.
+Obje vrste čine gotovo samo linije. S dvopojasnim filtrom za H-alfa i O III uspijevaju čak i iz grada.
+Koji filtar kada?
+Filtri ništa ne posvijetle. Oni potamne ostalo.
+Uskopojasni filtar širok 7 nanometara liniju maglice propusti gotovo cijelu, a zaustavi daleko više od 90 posto gradskog svjetla. Kontrast silno poraste. Zato oslabe i zvijezde pa trebaš dulje pojedine snimke.
+Za galaksije, zvjezdane skupove i plave maglice takvi filtri nisu prikladni, jer im je svjetlo raspoređeno po svim bojama. Slike u takozvanoj Hubbleovoj paleti sumpor, vodik i kisik pridružuju crvenoj, zelenoj i plavoj. To je prikaz, a ne stvarni pogled.
+Jednostavno pravilo: crveno ili tirkizno, onda filtar. Plavo, bijelo ili tamno, onda tamno nebo.
+Crvena svijetli sama, plava je osvijetljena.
+Crno je prašina ispred.
+Filtar samo kod plinskih maglica.
+Tamno nebo uvijek pomaže.
+Tri maglice, jedna slika
+Zimi su u Orionu sve vrste jedna uz drugu: crvena Orionova maglica, plavi Trkač odmah iznad nje i tamna prašina uokolo. Snimi područje sa 135 do 200 mm i mnogo ukupnog vremena. Zatim na slici označi što samo svijetli, što je osvijetljeno i što zaklanja.
+Zašto emisijske maglice svijetle crveno?|Jer vruća prašina u njima žari kao ugljen|Zbog skokova elektrona u vodiku|Jer zrak rasprši plavu|Skok s razine 3 na 2 daje 656 nanometara.
+Koji filtar odgovara Plejadama?|Nijedan, ali tamno nebo|Uski filtar za H-alfa|Dvopojasni filtar za grad|Njihova maglica raspršeno je svjetlo zvijezda sa svim bojama.
+Što je maglica Konjska glava?|Prazno područje bez plina i zvijezda|Vrlo stara, ugasla divovska zvijezda|Oblak prašine ispred svijetlog plina|Zaklanja crvenu maglicu iza sebe.
+Što uskopojasni filtar radi s maglicom?|Pojačava svjetlo maglice|Potamni nebo|Naknadno je oboji u crveno|Maglica ostane gotovo ista, tuđe svjetlo nestane.
+Što vidiš kod Rakove maglice?|Ostatak eksplozije zvijezde|Galaksiju u nastajanju|Komet|Supernova je opažena 1054. godine.
+Emisijska maglica|Plin koji sam svijetli, uglavnom crveno.
+Refleksijska maglica|Prašina koja raspršuje svjetlo zvijezda, uglavnom plavo.
+Ionizirati|Atomu otrgnuti elektron.
+Uski pojas|Filtar koji propušta samo nekoliko nanometara.
+# milchstrasse-und-galaxien
+Mliječna staza i galaksije
+Gdje živimo, zašto je središte skriveno i koliko daleko u prošlost vidi tvoj aparat.
+Znaš koji dio galaksije upravo snimaš.
+Nađeš pravi cilj za svako godišnje doba.
+Razumiješ udaljenost, crveni pomak i tamnu tvar.
+Naša adresa
+Sjedimo u plosnatom disku, 26.000 do 27.000 svjetlosnih godina od središta.
+Mliječna staza ima disk promjera više od 100.000 svjetlosnih godina, ali debeo samo oko 1.000 svjetlosnih godina. U sredini je zadebljanje s prečkom od starih zvijezda. Uokolo je kuglasti halo s kuglastim skupovima.
+Budući da smo usred diska, vidimo ga sa strane: kao pojas koji ide oko cijelog neba. Pogledamo li van iz diska, zvijezda je manje. Ondje je pogled na druge galaksije slobodan.
+Galaksije snimaj ondje gdje nema Mliječne staze. Proljeće je za to najbolje doba.
+Ljetna i zimska strana
+Ljeti gledaš prema unutra, zimi prema van.
+U ljetnim noćima gledamo prema Strijelcu, prema središtu. Ondje je najviše zvijezda jedna iza druge, pojas je širok i sjajan. Zimi gledamo prema rubu galaksije. Pojas je nježniji, ali su ondje sjajne zvijezde i maglice u našoj blizini, primjerice u Orionu.
+Zimska strana nije loša zamjena. Maglica Rozeta, Orion i Plejade blizu su jedno drugom i stoje visoko. U jesen je pojas između Labuda i Kasiopeje strmo iznad tebe, daleko od izmaglice na obzoru.
+Središte: svibanj do kolovoz. Labud: srpanj do listopad. Zimska strana: studeni do veljača.
+Prašina ispred središta
+Samo središte još nitko nije vidio u vidljivom svjetlu.
+Između nas i središta toliko je prašine da vidljivo svjetlo oslabi za 25 do 30 magnituda. Od deset milijardi fotona stigne u najboljem slučaju jedan. Tamna pukotina u pojasu takvi su oblaci, mnogi udaljeni samo nekoliko stotina do nekoliko tisuća svjetlosnih godina.
+Svijetli zvjezdani oblaci na tvojim slikama dakle su ispred središta ili vire kroz rupe u prašini. Infracrveno svjetlo i radiovalovi prolaze. Tako je u središtu nađena crna rupa od oko četiri milijuna Sunčevih masa.
+Pod sliku slobodno napiši „prema središtu“. Točno je i svejedno dobro zvuči.
+Spiralni krakovi su zastoji
+Krakovi nisu čvrste tvorevine, nego valovi gušćeg plina.
+Zvijezde i plin kruže oko središta, Suncu za jedan krug treba oko 220 milijuna godina. Prema uobičajenoj teoriji krakovi se kreću drukčije od zvijezda. Kao u prometnom zastoju zvijezde ulaze i izlaze, a zastoj ostaje.
+U kraku se plin stisne i nastaju nove zvijezde. Zato se ondje crvene maglice i plave zvijezde nižu kao biseri. U našoj galaksiji i u Andromedi krakove prepoznaješ upravo po tim biserima.
+Sa 135 mm i mnogo ukupnog vremena kod Andromede pokažeš plave krakove i dva mala pratioca.
+Druge galaksije
+Andromeda je najdalje što većina ljudi vidi golim okom.
+Galaksija Andromeda M31 udaljena je oko 2,5 milijuna svjetlosnih godina i na nebu duga više od 3 stupnja, to je šest punih Mjeseca jedan do drugog. To se lako previdi, jer se ističe samo svijetla jezgra. Ostalo je vrlo slabo i pokaže se tek s dužom ekspozicijom.
+Izmjeri li se kako brzo galaksije rotiraju, nešto se ne slaže: vani zvijezde jure prebrzo za vidljivu masu. Najveći dio mora biti nevidljiv. Zove se tamna tvar. Od čega je, zasad nitko ne zna.
+M31 dobro stane u 200 do 300 mm. Jezgru i vanjske dijelove eksponiraj zasebno i spoji ih.
+Crveni pomak i pogled unatrag
+Što je galaksija dalje, to je njezino svjetlo više rastegnuto.
+Edwin Hubble pokazao je 1929.: gotovo sve galaksije udaljavaju se, i što su dalje, to brže. Sam se prostor širi i pritom rasteže svjetlosne valove. Plavo svjetlo postaje crvenije. Na svakih 3,26 milijuna svjetlosnih godina udaljenosti dođe oko 70 kilometara u sekundi.
+Andromeda je iznimka. Tako je blizu da gravitacija pobjeđuje i ona nam se približava. Sjajnije daleke galaksije magnitude 12 do 14 dosežeš malim teleskopom. Njihovo je svjetlo često na putu 50 milijuna godina ili dulje, iz vremena kratko nakon dinosaura.
+U proljeće pretraži Djevicu: ondje je najbliži velik skup galaksija, deseci ciljeva u jednom vidnom polju.
+Ljeto: prema središtu. Zima: prema rubu.
+Proljeće: van prema galaksijama.
+Tamna pukotina je prašina.
+Daleko znači davno.
+Tvoja karta galaksije
+Tijekom godine snimaj triput istim širokokutnim objektivom: ljeti prema Strijelcu, u jesen prema Labudu, zimi prema Orionu. Slike stavi jednu uz drugu. Tako si svoju galaksiju izmjerio iznutra prema van.
+U kojem smjeru Mliječne staze gledaš u ljetnim noćima?|Prema središtu|Prema vanjskom rubu|Van iz diska|Središte je prema Strijelcu i ljeti je noću na nebu.
+Što je tamna pukotina u svijetlom pojasu?|Područje bez zvijezda|Prašina koja guta svjetlo iza sebe|Greška slike|Ondje je jednako mnogo zvijezda, ali je ispred prašina.
+Kada je najbolje doba za daleke galaksije?|Ljeti|Zimi|U proljeće|Tada navečer gledamo van iz prašnjavog diska.
+Koliko je staro svjetlo galaksije Andromede na tvojoj slici?|Oko 2.500 godina|Oko 2,5 milijuna godina|Oko 2,5 milijardi godina|Udaljena je oko 2,5 milijuna svjetlosnih godina.
+Po čemu se vidjelo da mora postojati tamna tvar?|Vanjske zvijezde kruže prebrzo|Noćno je nebo tamno|Galaksije imaju crne mrlje|Vidljiva masa nije dovoljna da ih zadrži na putanji.
+Svjetlosna godina|Put koji svjetlo prijeđe u godini, oko 9,5 bilijuna kilometara.
+Spiralni krak|Gušće područje s mnogo mladih zvijezda.
+Crveni pomak|Rastezanje svjetlosnih valova, prije svega zbog širenja prostora.
+Tamna tvar|Nevidljiva masa koju odaje samo njezina gravitacija.

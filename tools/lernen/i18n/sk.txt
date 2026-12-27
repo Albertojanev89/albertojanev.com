@@ -1,0 +1,510 @@
+# licht
+Pochopiť svetlo
+Čo je fotón, prečo farba znamená energiu a ako málo svetla z hviezdy k nám naozaj dorazí.
+Vieš, čo tvoj snímač vlastne počíta.
+Dokážeš čítať farby ako vlnové dĺžky.
+Rozumieš, prečo o všetkom rozhoduje otvor a čas.
+Svetlo prichádza po dávkach
+Svetlo sa skladá z jednotlivých balíčkov, fotónov. Tvoja fotka je spočítavanie.
+Svetlo netečie ako voda. Prichádza v najmenších možných dávkach a polovičné dávky neexistujú. Taká dávka sa volá fotón. Cez deň ich je toľko, že si to nevšimneš. V noci to už cítiť.
+Hviezda 6. magnitúdy, ktorú ešte vidíš okom, pošle otvorom s priemerom 10 milimetrov len asi 2 700 zelených fotónov za sekundu. Taký veľký je otvor pri 20 mm a f/2. Z hviezdy 15. magnitúdy prejde tým istým otvorom menej než jeden fotón za sekundu. Preto astrofotografia potrebuje čas: čakáš na každú jednu časticu svetla.
+Nerozmýšľaj v jase, ale v nazbieraných fotónoch. Dvojnásobný čas prinesie dvojnásobok.
+Farba je vlnová dĺžka
+Modrá má krátke vlny, červená dlhé. Viditeľný je len úzky pásik.
+Svetlo je zároveň vlna. Vzdialenosť od hrebeňa k hrebeňu sa volá vlnová dĺžka a meria sa v nanometroch, teda v milióntinách milimetra. Tvoje oko vidí asi 400 až 700 nanometrov: fialovú pri 400, zelenú okolo 530, červenú od približne 620.
+Tvoj snímač vidí viac než ty. Kremík reaguje až do asi 1 100 nanometrov, teda ďaleko v infračervenej oblasti. Aby denné fotky vyzerali prirodzene, bežné fotoaparáty majú pred snímačom blokovací filter. Ten, žiaľ, pohltí aj časť tmavočerveného svetla, v ktorom žiari mnoho hmlovín.
+Sú červené hmloviny s bežným fotoaparátom bledé? Často za to môže blokovací filter, nie ty. Fotoaparáty upravené na astrofotografiu túto červenú prepustia.
+Farba je aj energia
+Modrý fotón nesie viac energie než červený.
+Súvislosť našli Max Planck a Albert Einstein: čím kratšia vlna, tým viac energie má fotón. Meria sa v elektrónvoltoch. Fialová pri 400 nanometroch má 3,1 elektrónvoltu, červená vodíkových hmlovín pri 656 nanometroch 1,9.
+Táto energia rozhoduje, čo fotón dokáže. Ultrafialové svetlo horúcich hviezd vytrháva elektróny z atómov a rozžiari hmloviny. Viditeľné svetlo dokáže v snímači uvoľniť elektrón. Infračervené svetlo nad 1 100 nanometrov nezvládne ani to, nech ho príde akokoľvek veľa.
+Viac svetla nenahradí chýbajúcu energiu. Preto proti nesprávnemu filtru nepomôže ani dlhšia expozícia.
+Svetlo sa rozrieďuje
+Dvojnásobná vzdialenosť znamená už len štvrtinu svetla.
+Hviezda žiari do všetkých smerov. Jej svetlo sa rozloží na čoraz väčšiu guľu. Ak je hviezda dvakrát ďalej, na tvoj objektív dopadne len štvrtina, pri desaťnásobnej vzdialenosti stotina.
+Pri plochách, ako sú hmloviny a galaxie, platí niečo prekvapivé: keď je hmlovina ďalej, príde síce menej svetla, ale javí sa aj menšia. Oboje sa vyrovná. Jas na plochu zostáva rovnaký, pokiaľ medzi nami nie je prach a vzdialenosť nie je kozmicky veľká.
+Pri plochách rozhoduje clonové číslo objektívu, pri jednotlivých hviezdach priemer otvoru v milimetroch.
+Magnitúdy hviezd
+Malé číslo znamená jasná. Päť magnitúd rozdielu je stonásobok.
+Už pred vyše 2 000 rokmi delili ľudia hviezdy do tried: najjasnejšie do triedy 1, najslabšie do triedy 6. Dnes je to presne určené. Jedna magnitúda rozdielu znamená 2,5-násobok svetla, päť magnitúd 100-násobok.
+Zodpovedá to nášmu oku, ktoré vníma jas v pomeroch, nie v rovnakých krokoch. Mesiac v splne má asi mínus 12,7, Sírius mínus 1,5, Polárka okolo 2. Pod tmavou oblohou vidíš hviezdy približne do 6. Už krátky stack so svetelným širokouhlým objektívom siahne oveľa hlbšie.
+Jeden clonový stupeň zodpovedá asi 0,75 magnitúdy. Tak si v hlave prepočítaš, o koľko hlbšie tvoja snímka dosiahne.
+Každé svetlo je staré
+Nočná fotka ukazuje naraz mnoho časov.
+Svetlo prejde takmer 300 000 kilometrov za sekundu. Z Mesiaca letí 1,3 sekundy, zo Slnka vyše 8 minút. Z Hmloviny Orión je to asi 1 350 rokov, z galaxie Andromeda približne 2,5 milióna rokov.
+Na jedinej snímke teda vedľa seba ležia okamihy, ktoré delia tisícročia. Mnohé častice svetla z Mliečnej cesty boli na ceste už vtedy, keď na Zemi ešte neboli mestá. Ich cesta sa končí na tvojom snímači.
+Povedz to k svojej fotke. Letopočet pri svetle urobí z fotografie príbeh.
+Fotka je spočítavanie fotónov.
+Modrá má viac energie než červená.
+Magnitúda: malé číslo, veľký jas.
+Plochy potrebujú svetelnú clonu, hviezdy veľký otvor.
+Spočítaj svetlo
+Odfoť to isté miesto oblohy s časom 2, 4 a 8 sekúnd pri rovnakej clone a ISO. V RAW porovnaj, od ktorej snímky vidíš najslabšie hviezdy. Priamo uvidíš, ako sa nazbierané fotóny vyplatia.
+Čo počíta tvoj snímač pri snímaní?|Jednotlivé fotóny|Hrebene svetelných vĺn|Teplotu hviezd|Každý pixel zbiera fotóny a počíta elektróny, ktoré uvoľnia.
+Ktorý fotón nesie najviac energie?|Červený s 656 nanometrami|Zelený s 530 nanometrami|Fialový so 400 nanometrami|Čím kratšia vlnová dĺžka, tým vyššia energia.
+Hviezda 1. magnitúdy je oproti 6. magnitúde ...|päťkrát jasnejšia|stokrát jasnejšia|päťkrát slabšia|Päť magnitúd je presne stonásobok.
+Rovnaká hviezda je dvakrát ďalej. Koľko svetla dorazí?|Štvrtina|Polovica|Rovnako veľa|Svetlo sa rozloží na štvornásobnú plochu.
+Prečo sú červené hmloviny v bežných fotoaparátoch často bledé?|Lebo červené fotóny prichádzajú pomalšie|Lebo kremík nerozpozná červené svetlo|Lebo blokovací filter oslabuje tmavočervenú|Filter pred snímačom uberie časť svetla pri 656 nanometroch.
+Fotón|Najmenšia dávka svetla.
+Nanometer|Milióntina milimetra, miera vlnovej dĺžky.
+Elektrónvolt|Drobná jednotka energie pre fotóny a elektróny.
+Magnitúda|Miera jasnosti hviezd, skratka mag.
+# himmel-in-bewegung
+Obloha v pohybe
+Prečo hviezdy putujú, kedy je cieľ najvyššie a ako dlho smieš exponovať.
+Najvyššiu polohu cieľa vypočítaš z hlavy.
+Rozumieš, odkiaľ sa berú stopy hviezd.
+Plánuješ podľa ročného obdobia a Mesiaca.
+Neotáča sa obloha
+Otáča sa Zem a tvoj fotoaparát s ňou.
+Zem sa otočí raz okolo seba za 23 hodín a 56 minút. Pre nás preto všetky hviezdy putujú z východu na západ, o 15 stupňov za hodinu. To je 15 oblúkových sekúnd každú sekundu.
+Len jeden bod stojí: nebeský pól. Na severe stojí Polárka takmer presne tam. Jej výška nad obzorom zodpovedá tvojej zemepisnej šírke, v Rakúsku teda 46 až 49 stupňov.
+Pred každou nocou nájdi Polárku. Ukáže ti sever aj tvoju šírku, celkom bez mobilu.
+Adresy na oblohe
+Rektascenzia a deklinácia sú dĺžka a šírka oblohy.
+Každý objekt má pevnú adresu. Deklinácia hovorí, ako ďaleko na sever alebo juh od nebeského rovníka stojí, od plus 90 stupňov na severnom póle po mínus 90. Rektascenzia je nebeská dĺžka a udáva sa v hodinách.
+S touto adresou nájdeš každý cieľ v atlase, aplikácii aj ďalekohľade. Pre fotku je najdôležitejšia deklinácia. Prezradí, ako vysoko cieľ u teba vystúpi a ako rýchlo prejde po snímači.
+Zapamätaj si tri hodnoty: stred Mliečnej cesty mínus 29 stupňov, Hmlovina Orión mínus 5, Andromeda plus 41.
+Ako vysoko vystúpi môj cieľ?
+Najväčšia výška = 90 stupňov mínus tvoja šírka plus deklinácia.
+Najvyššie je cieľ vtedy, keď stojí presne na juhu. Vtedy platí jednoduchý vzorec hore. V Schärdingu so šírkou 48,5 stupňa sa stred Mliečnej cesty dostane len na asi 12,5 stupňa. Hmlovina Orión dosiahne 36 stupňov, galaxia Andromeda 83, teda takmer nadhlavník.
+Cieľ s deklináciou nad 41,5 stupňa v Schärdingu nikdy nezapadne. Celú noc krúži okolo pólu. Naopak, všetko pod mínus 41,5 stupňa zostáva navždy za obzorom.
+Chceš mať stred Mliečnej cesty vyššie? Cestuj na juh. Každý stupeň šírky pridá stupeň výšky.
+Hviezdy vychádzajú každý deň skôr
+Za deň sú to 4 minúty, za mesiac 2 hodiny.
+Kým sa Zem otáča, obieha aj okolo Slnka. Preto je hviezdny deň takmer o 4 minúty kratší než slnečný. Každá hviezda bude zajtra na tom istom mieste o 4 minúty skôr, o mesiac o 2 hodiny skôr.
+Tak vznikajú ročné obdobia oblohy. V lete sa v noci pozeráš k stredu Mliečnej cesty, v zime opačným smerom, k Oriónu. Cieľ, ktorý je v apríli o 4. hodine ráno na juhu, tam je v júni už o polnoci.
+Nestihol si to? O mesiac dostaneš tú istú polohu večer o dve hodiny skôr.
+Prečo sú z hviezd čiarky
+Čím dlhšie ohnisko, tým kratší dovolený čas.
+Na snímači sa z otáčania stane pohyb v pixeloch. Pri pixeloch 4,5 mikrometra sa hviezda na nebeskom rovníku s ohniskom 20 mm posunie za 10 sekúnd o vyše 3 pixely. S 200 mm je to viac než 30.
+Pri póle je pohyb menší, lebo kruhy sú užšie. Staré poučky ako „500 delené ohniskom“ pochádzajú z čias filmu a pre dnešné snímače sú príliš veľkorysé. Presnejšie počíta pravidlo NPF s clonou, veľkosťou pixela, ohniskom a deklináciou. Je zabudované v plánovači tejto stránky.
+Prvú snímku vždy skontroluj pri 100 percentách v rohu. Ak sú hviezdy pretiahnuté, skráť čas na polovicu a urob viac snímok.
+Sledovanie a Mesiac
+Montáž so sledovaním podrží hviezdy na mieste. Mesiac nepodrží nič.
+Montáž otočí fotoaparát raz za 23 hodín 56 minút proti otáčaniu Zeme. Jej os musí mieriť na nebeský pól. Potom sú možné minúty namiesto sekúnd, popredie sa však rozmaže. To odfotíš zvlášť.
+Mesiac sa každý deň posunie asi o 12 stupňov na východ, a preto vychádza v priemere asi o 50 minút neskôr. Od novu po nov trvá 29,5 dňa. Pre Mliečnu cestu sú najlepšie dni okolo novu.
+Plánuj okolo novu: približne päť nocí pred ním až päť nocí po ňom máš dlhé tmavé hodiny.
+Obloha sa posunie o 15 stupňov za hodinu.
+Výška na juhu: 90 mínus šírka plus deklinácia.
+Každý mesiac o dve hodiny skôr.
+Dlhšie ohnisko, kratší čas.
+Zmeraj otáčanie
+Postav fotoaparát na statív a namier ho na juh. Urob po jednej snímke s časom 5, 10, 20 a 40 sekúnd. Potom to isté smerom k Polárke. Porovnaj dĺžku čiarok. Hneď uvidíš, čo robí deklinácia.
+Ako rýchlo putujú hviezdy po oblohe?|1 stupeň za hodinu|15 stupňov za hodinu|50 stupňov za hodinu|360 stupňov za necelých 24 hodín je asi 15 stupňov za hodinu.
+Stojíš na 48 stupňoch severnej šírky. Ako vysoko vystúpi cieľ s deklináciou 0?|42 stupňov|48 stupňov|90 stupňov|90 mínus 48 plus 0 je 42 stupňov.
+Dnes je Orión o 23. hodine na juhu. A o mesiac?|O 1. hodine|Znova o 23. hodine|O 21. hodine|Hviezdy sú každý mesiac na tom istom mieste asi o dve hodiny skôr.
+Kde sa hviezdy menia na čiarky najpomalšie?|Blízko nebeského pólu|Na nebeskom rovníku|Všade rovnako|Pri póle sú kruhy najmenšie.
+Čo sa stane s popredím, keď fotoaparát sleduje oblohu?|Zosvetlie|Rozmaže sa|Nič|Fotoaparát ide za hviezdami, krajina stojí, a preto sa rozmaže.
+Deklinácia|Vzdialenosť od nebeského rovníka v stupňoch.
+Rektascenzia|Nebeská dĺžka, počítaná v hodinách.
+Kulminácia|Najvyššia poloha objektu.
+Cirkumpolárny|Na tvojom mieste nikdy nezapadá.
+# optik
+Optika pre noc
+Otvor, ohnisko, ohyb a pixely: čo tvoj objektív naozaj dokáže ukázať.
+Clonu a ohnisko si vyberáš s dôvodom.
+Vieš, kedy sú pixely príliš hrubé alebo príliš jemné.
+Spoznáš najčastejšie chyby obrazu.
+Otvor je vedro
+Dvojnásobný priemer nazbiera štyrikrát viac svetla.
+Predstav si dážď, ktorý padá do vedra. Široké vedro zachytí viac. Pri objektívoch rozhoduje priemer otvoru: ohnisko delené clonovým číslom. 20 mm pri f/2 je 10 milimetrov, 135 mm pri f/2 už 67,5 milimetra.
+Záleží na ploche. Dvojnásobný priemer prinesie štvornásobné množstvo svetla. Preto 135 mm pri f/2 ukáže oveľa slabšie hviezdy než 20 mm pri f/2, hoci clonové číslo je rovnaké.
+Pre množstvo jemných hviezd rozhoduje priemer. Pre jasné plochy, ako je Mliečna cesta, rozhoduje clonové číslo.
+Clonové číslo a svetlo na plochu
+f/2 prinesie dvakrát viac svetla na pixel než f/2,8.
+Clonové číslo opisuje, ako husto svetlo dopadá na snímač. Otvorenie o jeden stupeň ho zdvojnásobí: z f/4 na f/2,8, z f/2,8 na f/2. Zo štyroch minút pri f/4 je tak jedna minúta pri f/2.
+Úplne otvorené majú však mnohé objektívy chyby na okraji. Z hviezd sú malé vtáčiky alebo čiarky a rohy stmavnú. Jedno priclonenie často hviezdy viditeľne zaoblí. Vymieňaš svetlo za ostrosť.
+Raz svoj objektív dôkladne otestuj: to isté miesto oblohy pri plnom otvore, o jeden a o dva stupne priclonené. Potom poznáš svoju najlepšiu hodnotu.
+Ohyb: hranica prírody
+Hviezda nikdy nie je bod, ale maličký kotúčik.
+Svetlo je vlna a za každým otvorom sa trochu rozšíri. Preto aj dokonalý objektív zobrazí hviezdu ako kotúčik s jemnými krúžkami. Asi 84 percent svetla leží v strede. Čím väčší otvor, tým menší kotúčik na oblohe.
+Na snímači závisí veľkosť len od clonového čísla. Pri f/2,8 sú to necelé 4 mikrometre, pri f/8 asi 11. S pixelmi 4 mikrometre ťa teda silné clonenie raz začne zneostrovať.
+V noci fotíš väčšinou s otvorenou clonou, tam ohyb neprekáža. Pri Mesiaci je dobrý rozsah f/5,6 až f/8, f/16 stojí detaily.
+Koľko oblohy vidí jeden pixel?
+Oblúkové sekundy na pixel = 206 krát veľkosť pixela delené ohniskom.
+Dosaď veľkosť pixela v mikrometroch a ohnisko v milimetroch. Pri 4,5 mikrometra a 20 mm vidí jeden pixel 46 oblúkových sekúnd oblohy. Pri 500 mm sú to necelé 2. Mesiac má šírku asi 1 900 oblúkových sekúnd.
+Vzduch v strednej Európe rozmaže hviezdy zväčša na 2 až 4 oblúkové sekundy. Ideálna je asi tretina až polovica z toho na pixel. Jemnejšie pixely už neprinesú detaily, len menej svetla na pixel.
+So širokouhlým objektívom obmedzujú ostrosť pixely, s dlhým ohniskom vzduch. Preto drahý ďalekohľad v nepokojnom vzduchu málo pomôže.
+Ostrosť na nekonečno
+Doraz na krúžku takmer nikdy nie je skutočné nekonečno.
+Hviezdy sú tak ďaleko, že ich svetlo prichádza úplne rovnobežne. Už nepatrná chyba zaostrenia urobí z bodov kotúčiky. Pri otvorenej clone je tolerancia na snímači len asi stotina milimetra.
+Nájdi jasnú hviezdu, zapni lupu na displeji a pomaly otáčaj krúžkom, kým nie je najmenšia. Keď sa ochladí, zaostrenie sa posunie, lebo kov a sklo sa stiahnu. V noci ho preto ešte raz skontroluj.
+Zaostri ručne a krúžok zaisti kúskom lepiacej pásky. Po hodine skontroluj.
+Čítať chyby obrazu
+Každá chyba má tvar. Kto ho pozná, nájde príčinu.
+Malé vtáčiky v rohoch sa volajú kóma. Krížiky alebo čiarky smerujúce von naznačujú astigmatizmus. Modré či fialové lemy vznikajú preto, že sklo láme farby rôzne silno. Všetky tri sa zlepšia priclonením o jeden stupeň.
+Ak sú všetky hviezdy na snímke pretiahnuté rovnako, spôsobilo to otáčanie Zeme alebo náraz. Ak sú zlé len na jednej strane, je šikmo šošovka alebo bajonet. Lúče okolo jasných hviezd vznikajú na hranách lamiel clony.
+Vždy sa pozri do všetkých štyroch rohov. Vzor ti povie, či máš zmeniť čas, clonu alebo objektív.
+Priemer pre hviezdy, clonové číslo pre plochy.
+O stupeň otvorenejšie je dvojnásobok svetla.
+Pri dlhých ohniskách rozhoduje vzduch.
+Zaostruj vždy na hviezdu, nikdy na doraz.
+Test rohov
+Odfoť hviezdnu oblohu pri troch clonách: úplne otvorená, o stupeň a o dva stupne priclonená. Z každej vyrež jeden roh pri 100 percentách a polož ich vedľa seba. Zapíš si, odkedy sú hviezdy okrúhle. To je tvoja štandardná clona.
+Ktorý objektív nazbiera z jednej hviezdy viac svetla?|20 mm pri f/2|135 mm pri f/2|Oba rovnako|Otvor má 67,5 namiesto 10 milimetrov. To je asi 45-násobná plocha.
+Z f/2,8 na f/2: čo sa stane so svetlom na pixel?|Zdvojnásobí sa|Zoštvornásobí sa|Klesne na polovicu|Celý clonový stupeň je vždy násobok 2.
+Čo zväčša obmedzuje ostrosť pri ohnisku 1 000 mm?|Farba oblohy|Pamäť|Nepokojný vzduch|Vzduch rozmazáva na 2 až 4 oblúkové sekundy, zväčša viac než ohyb a pixely.
+Všetky hviezdy sú pretiahnuté rovnakým smerom. Čo je pravdepodobná príčina?|Kóma|Príliš dlhá expozícia|Ohyb|Rovnaké čiarky všade spôsobuje otáčanie Zeme alebo náraz.
+Kde je zaostrenie na hviezdy?|Presne na doraze krúžku|V hyperfokálnej vzdialenosti|Tam, kde je hviezda v lupe najmenšia|Doraz zväčša presahuje nekonečno.
+Oblúková sekunda|Jedna 3 600-tina stupňa.
+Airyho kotúčik|Najmenší možný obraz hviezdy daný ohybom.
+Kóma|Chyba obrazu, ktorá hviezdy na okraji zmení na vtáčiky.
+Seeing|Neostrosť spôsobená pohybom vzduchu.
+# atmosphaere
+Cez vzduch
+Súmrak, opar, chvenie, svetelné kupoly: čo robí atmosféra s tvojou snímkou.
+Dobrú noc spoznáš skôr, než vyrazíš.
+Vieš, prečo sú nízke ciele červené a matné.
+Rozlíšiš svetlo Mesiaca, mesta a žiaru oblohy.
+Vzduch je filter
+Čím nižšie cieľ stojí, tým viac vzduchu je medzi vami.
+Kolmo nahor sa pozeráš cez jednu vrstvu vzduchu, volá sa vzdušná hmota 1. Pri výške 30 stupňov sú to už dve, pri 10 stupňoch viac než päť. Každá vrstva svetlo pohlcuje a rozptyľuje.
+V čistom horskom vzduchu dorazí kolmo zhora asi 90 percent svetla. Zo stredu Mliečnej cesty, ktorý v Rakúsku vystúpi len niečo nad 12 stupňov, zostane zo zelenej asi polovica a z modrej iba tretina. To je celý clonový stupeň a viac, len kvôli vzduchu.
+Počkaj na najvyššiu polohu a choď vysoko. Každý výškový meter ušetrí vzduch, a to ten najšpinavší.
+Prečo je obloha modrá
+Malé častice rozptyľujú modrú vyše štyrikrát silnejšie než červenú.
+Molekuly vzduchu sú oveľa menšie než svetelná vlna. Krátke, modré svetlo odkláňajú oveľa silnejšie než dlhé, červené: 450 nanometrov vyše štyrikrát silnejšie než 650. Preto cez deň prichádza modré svetlo zo všetkých strán.
+Na priamej ceste potom modrá chýba. Nízke Slnko tak sčervenie a aj hviezdy a Mliečna cesta sú pri obzore žltkasté. Kvapôčky vody v oblakoch sú oveľa väčšie. Rozptyľujú všetky farby podobne, a preto sú sivé alebo biele.
+Žltý nádych pri obzore nie je chyba fotoaparátu. Oprav ho prechodom, nie v celej snímke.
+Chvenie a seeing
+Blikajúce hviezdy sú pekné na pohľad a zlé pre jemné detaily.
+Vzduch s rôznou teplotou láme svetlo rôzne silno. Malé bunky vzduchu veľké asi 10 centimetrov pôsobia ako putujúce šošovky. Hviezda tancuje a bliká, pri expozícii sa rozšíri.
+Planéty takmer neblikajú, lebo sú to malé kotúčiky. Kým jedna časť zosvetlie, iná stmavne, a to sa vyrovná. Pri širokouhlých snímkach Mliečnej cesty seeing nehrá rolu. Pri Mesiaci a planétach s dlhým ohniskom rozhoduje o všetkom.
+Pre Mesiac: veľa veľmi krátkych snímok alebo video, potom zlož len najostrejšie. Tak využiješ pokojné chvíle.
+Kedy je naozaj tma?
+Až keď je Slnko 18 stupňov pod obzorom.
+Po západe Slnko ešte dlho osvetľuje vysoký vzduch. Do 6 stupňov pod obzorom trvá občiansky súmrak, do 12 stupňov nautický, do 18 stupňov astronomický. Až potom je obloha úplne tmavá.
+V lete to môže byť neskoro. Severne od približne 48,5 stupňa šírky sa okolo 21. júna vôbec úplne nezotmie. Schärding leží presne na tejto hranici. Modrá hodinka je zato ideálna pre popredie.
+Popredie odfoť za súmraku a oblohu neskôr, bez pohnutia statívom. Spolu dajú čistú snímku.
+Obloha žiari sama
+Aj bez mesta a Mesiaca nie je noc nikdy celkom čierna.
+Vo výške asi 100 kilometrov dosvitajú atómy, ktoré cez deň načerpali energiu. Kyslík vydáva zelené svetlo pri 558 nanometroch, vyššie aj červené. Táto žiara oblohy sa na fotkách často ukáže ako zelené alebo červenkasté pásy.
+Polárne žiary svietia rovnakými farbami, len oveľa silnejšie. Pri nich atómy budia častice zo Slnka. K tomu patrí zodiakálne svetlo, slabý kužeľ slnečného svetla rozptýleného na prachu medzi planétami.
+Zelené pásy na snímke sú väčšinou skutočné. Môžeš ich ukázať alebo upokojiť trochu menšou zelenou na oblohe.
+Svetlo mesta a Mesiaca
+Cudzie svetlo ti nezoberie motív, ale kontrast.
+Pod svetlom mesta tvoja hmlovina neslabne. Obloha pred ňou však zosvetlie a motív sa v nej stratí. Dlhšia expozícia potom takmer nepomôže, lebo obloha aj motív zosvetlejú spolu. Pomôže tmavšie miesto, viac celkového času a pri plynných hmlovinách filter.
+Mesiac v splne rozjasní vidiecku oblohu asi 30-krát oproti jasnej noci v nove. Polmesiac nedáva polovicu, ale len asi desatinu svetla splnu, lebo povrch Mesiaca vracia šikmé svetlo s množstvom tieňov.
+Trochu svetla Mesiaca je užitočné: kosáčik jemne osvetlí hory a Mliečnu cestu nezotrie.
+Pod výškou 30 stupňov strácaš veľa svetla.
+Modrá sa vo vzduchu stratí prvá.
+Úplná tma je od 18 stupňov pod obzorom.
+Svetlo mesta žerie kontrast, nie hviezdy.
+Schody k obzoru
+Za jasnej noci s pevným nastavením odfoť tú istú jasnú hviezdu alebo podobne jasné hviezdy vo výške 60, 30 a 10 stupňov. Zmeraj farbu a jas v RAW. Uvidíš, ako modrá mizne a červená zostáva.
+Cez koľko vrstiev vzduchu sa pozeráš pri výške 30 stupňov?|Jednu|Dve|Desať|Pri 30 stupňoch je cesta vzduchom dvakrát dlhšia než kolmo nahor.
+Prečo je Mliečna cesta pri obzore žltkastá?|Modré svetlo sa rozptýli silnejšie|Hviezdy tam sú staršie a chladnejšie|Vyváženie bielej v tme zlyhá|Rozptyl uberie z priameho svetla najprv modrú.
+Prečo planéty takmer neblikajú?|Sú jasnejšie než všetky hviezdy okolo|Nesvietia samy, len odrážajú|Pri kotúčiku sa blikanie vyrovná|Pri malom kotúčiku sa svetlé a tmavé miesta spriemerujú.
+Odkedy je noc astronomicky tmavá?|Hneď po západe Slnka|Keď je Slnko 18 stupňov pod obzorom|Od polnoci|Predtým vysoký vzduch ešte rozptyľuje slnečné svetlo.
+Aký jasný je polmesiac oproti splnu?|Asi desatina|Presne polovica|Tri štvrtiny|Tiene a šikmo dopadajúce svetlo ho veľmi oslabia.
+Vzdušná hmota|Cez koľko kolmých vrstiev vzduchu sa pozeráš.
+Extinkcia|Strata svetla pohltením a rozptylom.
+Žiara oblohy|Vlastné svetlo vysokej atmosféry, po anglicky airglow.
+Astronomický súmrak|Slnko medzi 12 a 18 stupňami pod obzorom.
+# quantenphysik
+Kvantová fyzika pre fotografov
+Náhoda, vlny a energetické hladiny: pravidlá za každým pixelom a každou hmlovinou.
+Rozumieš, prečo je šum prírodný zákon.
+Vieš, prečo plyny vydávajú len určité farby.
+Dokážeš rozlíšiť vlnu a časticu.
+Vlna aj častica naraz
+Cestou sa svetlo správa ako vlna, pri dopade ako častica.
+Keď pošleš svetlo cez dve úzke štrbiny, vznikne za nimi vzor zo svetlých a tmavých pruhov. To dokážu len vlny, ktoré sa zosilňujú a rušia. Ak však svetlo posielaš fotón po fotóne, každý dopadne ako jeden bod na určité miesto.
+Zvláštne je toto: po tisíckach bodov je pruhovaný vzor späť. Každý jednotlivý fotón teda nesie vlnu v sebe, ukáže sa však len ako bod. Presne to sa deje aj v tvojom fotoaparáte. Kotúčik hviezdy z kurzu o optike sa skladá bod po bode.
+Veľmi krátka expozícia slabej hviezdy ukáže len jednotlivé zásahy. Až súčet z nich urobí okrúhlu hviezdu.
+Príroda hádže kockou
+Dá sa vypočítať, kam fotón pravdepodobne dopadne, nie však, kam dopadne naozaj.
+Max Born v roku 1926 rozpoznal: vlna opisuje pravdepodobnosť. Kde je silná, dopadne veľa fotónov, kde je slabá, málo. Pre jeden fotón neexistuje predpoveď. Nie je to zlými prístrojmi, podľa všetkého, čo vieme, je príroda taká.
+Pre teba to znamená: dve rovnaké snímky nie sú nikdy rovnaké. Ak do pixela príde priemerne 100 fotónov, raz ich je 93 a inokedy 108. Toto kolísanie vidíš ako šum. Je v samotnom svetle, nie v tvojom fotoaparáte.
+Žiadny snímač na svete tento šum neodstráni. Len viac nazbieraného svetla ho urobí nepodstatným.
+Pravidlo odmocniny
+Z N fotónov vyplýva kolísanie o odmocninu z N.
+Pri 100 fotónoch kolíše počet asi o 10, to je 10 percent. Pri 10 000 fotónoch kolíše o 100, teda už len o 1 percento. Šum síce rastie tiež, ale oveľa pomalšie než signál.
+Z toho plynie najdôležitejšie pravidlo nočnej fotografie: štyrikrát viac svetla zníži viditeľný šum na polovicu. Či svetlo pochádza z jednej dlhej expozície alebo z mnohých krátkych, je takmer jedno. Viac v kurze o šume a stackingu.
+Ak chceš dvakrát čistejšiu snímku, potrebuješ štyrikrát viac záberov. Zo 4 na 16 sa teda oplatí viac než zo 60 na 72.
+Energia po stupňoch
+Atóm je ako schodisko: medzistupne neexistujú.
+Elektrón v atóme môže mať len určité energie. Keď skočí na nižšiu hladinu, rozdiel vydá ako jeden fotón. Pretože hladiny sú pevné, je pevná aj farba. Každý prvok má tak vlastný odtlačok z čiar.
+Pri vodíku dáva skok z hladiny 3 na 2 červené svetlo s 656 nanometrami, volá sa H-alfa. Zo 4 na 2 vzniká modrozelená pri 486 nanometroch, H-beta. Tieto farby sú vo vesmíre všade rovnaké. Tak vieme, z čoho sú hviezdy a hmloviny.
+Úzkopásmové filtre využívajú presne toto: prepustia jednu čiaru a takmer všetko svetlo mesta zadržia.
+Neurčitosť prírody
+Čím tesnejšie svetlo uzavrieš, tým viac sa potom rozšíri.
+Werner Heisenberg ukázal: polohu a smer častice nemožno určiť oboje ľubovoľne presne. Keď fotón pretlačíš cez malý otvor, jeho poloha je tam dobre známa. Jeho smer je zato neistejší a svetlo sa rozbehne do vejára.
+Je to ten istý ohyb, ktorý poznáš z optiky, len videný z kvantovej strany. Veľký otvor dá fotónu veľa miesta, smer zostane presný, hviezda malá. Preto vedci stavajú zrkadlá s priemerom mnohých metrov.
+Clona 16 svetlo uväzní. Pri jemných kráteroch Mesiaca hneď uvidíš výsledok ako mäkký obraz.
+Zakázané farby
+Niektoré skoky svetla sú také vzácne, že sa dejú takmer len vo vesmíre.
+Niektoré skoky v atóme sú veľmi nepravdepodobné. Ión kyslíka na ne čaká v priemere dlhšie než pol minúty. Vo vzduchu sa za ten čas nespočetnekrát zrazí s inými časticami a energiu stratí bez svetla. V takmer prázdnej hmlovine má času dosť.
+Tak vzniká tyrkysové svetlo pri 501 nanometroch, nazývané O III. Dlho ho považovali za neznámy prvok a volali ho nebulium. V roku 1927 Ira Bowen objasnil, že pochádza z kyslíka, ktorému chýbajú dva elektróny.
+Tyrkysové oblasti v planetárnych hmlovinách sú teda pravé kvantové farby z takmer prázdneho priestoru. S filtrom O III ich vytiahneš.
+Cestou vlna, na snímači bod.
+Šum je prírodný zákon.
+Štyrikrát viac svetla, polovičný šum.
+Každý prvok má pevné farby.
+Zviditeľni náhodu
+Odfoť rovnomerne sivú stenu dvakrát s úplne rovnakým nastavením, raz svetlo a raz veľmi podexponovane. Polož obe dvojice na seba ako vrstvy a zobraz len rozdiel. V tmavej dvojici je rozdiel v pomere k obrazu oveľa väčší: vidíš, ako fotóny hádžu kockou.
+Čo sa stane, keď fotóny idú cez dve štrbiny po jednom?|Vzniknú dva ostré pruhy|Po mnohých fotónoch vznikne pruhovaný vzor|Nepríde žiadne svetlo|Každý dopadne ako bod, spolu vytvoria vlnový vzor.
+Pixel očakáva 400 fotónov. Približne o koľko počet kolíše?|O 20|O 200|Vôbec|Odmocnina zo 400 je 20.
+Odkiaľ je červená mnohých hmlovín?|Z rozžeraveného železa|Z prachu vo vzduchu|Zo skoku elektrónu vo vodíku|Skok z hladiny 3 na 2 dáva svetlo s 656 nanometrami.
+Chceš šum znížiť na polovicu. Koľko viac svetla potrebuješ?|Dvakrát toľko|Štyrikrát toľko|Desaťkrát toľko|Šum v pomere k signálu klesá s odmocninou.
+Prečo na Zemi takmer nevidno tyrkysové svetlo O III?|Lebo atómy v hustom vzduchu sa skôr zrazia|Lebo na Zemi nie je kyslík|Lebo tyrkysová je neviditeľná|Vzácny skok potrebuje pokoj, aký je len v extrémne riedkom plyne.
+Vlnová funkcia|Opisuje, kde sa častica pravdepodobne nachádza.
+Energetická hladina|Dovolená energia elektrónu v atóme.
+H-alfa|Červené svetlo vodíka pri 656 nanometroch.
+O III|Tyrkysové svetlo dvakrát ionizovaného kyslíka pri 501 nanometroch.
+# sensor
+Vnútri snímača
+Ako sa z fotónov stanú elektróny, čo naozaj robí ISO a prečo pomáha chlad.
+Vieš, čo ISO dokáže a čo nie.
+Exponuješ tak, aby si hviezdy udržali farbu.
+Poznáš všetky zdroje šumu svojho fotoaparátu.
+Fotón vyrazí elektrón
+Snímač využíva fotoelektrický jav: svetlo dnu, elektrón von.
+Tvoj snímač je z kremíka. Elektróny v ňom držia pevne. Keď dopadne fotón s dostatočnou energiou, zdvihne elektrón na vyššiu hladinu, kde sa voľne pohybuje. Albert Einstein vysvetlil príbuzný jav na kovoch v roku 1905 a dostal zaň Nobelovu cenu.
+Potrebná energia sa volá zakázaný pás. Pri kremíku je to 1,12 elektrónvoltu. Zodpovedá svetlu s asi 1 100 nanometrami. Všetko s dlhšou vlnou prejde bez stopy. Každý viditeľný fotón má dosť energie, uvoľní však vždy len jeden elektrón, či je červený alebo modrý.
+Snímač nepozná farby, len elektróny. Farba vzniká až vďaka malým filtrom pred ním.
+Pixel ako vedro
+Každý pixel zbiera elektróny, kým nie je plný.
+Počas expozície sa pixely plnia ako malé vedrá. Do veľkého pixela sa podľa fotoaparátu zmestí asi 20 000 až 100 000 elektrónov. Potom pretečie a hviezda je biela. Jej farba je stratená a nedá sa vrátiť.
+Dovtedy pracuje snímač veľmi poctivo: dvakrát viac fotónov dá dvakrát viac elektrónov. Táto rovnomernosť je veľká výhoda oproti filmu. Len vďaka nej možno snímky neskôr čisto sčítať.
+Na histograme sleduj jasné hviezdy. Radšej exponuj kratšie a urob viac snímok, potom zostanú modré a oranžové.
+Koľko fotónov sa stratí?
+Dobré snímače zachytia v najlepšom farebnom rozsahu viac než polovicu až vyše 80 percent.
+Podiel zachytených fotónov sa volá kvantová účinnosť. Fotografický film zvládol len pár percent. Moderné snímače dosahujú v najlepšom rozsahu 50 až vyše 80 percent, chladené astrokamery miestami viac než 90.
+Pred pixelmi leží vzor z červených, zelených a modrých filtrov: dva zelené, jeden červený, jeden modrý. Každý pixel teda vidí len jednu farbu, ostatné sa dopočítajú zo susedov. Pri červenom svetle hmlovín pracuje v podstate len každý štvrtý pixel.
+Kamery bez farebného filtra, takzvané mono kamery, využijú pre H-alfa každý pixel. Na farbu zato potrebuješ viac prechodov.
+Čo naozaj robí ISO
+ISO nezbiera svetlo. Len zosilní to, čo už tam je.
+Pri ISO 1600 dopadá na snímač presne toľko fotónov ako pri ISO 100. Vyššie je len zosilnenie pred čítaním. Obraz na displeji je jasnejší, ale z oblohy nepribudne žiadna nová informácia.
+Stredné ISO sa v noci napriek tomu oplatí. Mnohé fotoaparáty majú pri vyššom zosilnení menší čítací šum. Do vedra sa zato zmestí menej: každé zdvojnásobenie zmenší rezervu hore na polovicu. Najlepší rozsah býva medzi ISO 800 a 3200, podľa modelu.
+Tmavá snímka s ISO 800 a snímka s ISO 6400 nazbierali rovnako veľa svetla. Len pri prvej sú jasné hviezdy ešte v poriadku.
+Šum z fotoaparátu
+Dva zdroje: čítanie a teplo.
+Pri čítaní vzniká v každej snímke malá chyba, čítací šum. Pri dnešných fotoaparátoch je to často len 1 až 4 elektróny na pixel. Vznikne raz pri každej snímke, nech je akokoľvek dlhá. Preto nemožno čas deliť na ľubovoľne krátke kúsky.
+K tomu sa pridá teplo. Aj bez svetla sa uvoľňujú jednotlivé elektróny, to je temný prúd. Zhruba platí: s každými 5 až 8 stupňami navyše sa zdvojnásobí. V letnej noci ho vidíš ako farebné svetlé body, horúce pixely.
+Dopraj fotoaparátu medzi dlhými expozíciami krátke prestávky a odklop displej od tela. Oboje drží snímač chladnejší.
+RAW je negatív
+Len RAW obsahuje spočítané elektróny. JPG je už názor.
+RAW ukladá 12 alebo 14 bitov, to je 4 096 alebo 16 384 stupňov jasu. JPG má len 256 stupňov na farbu a tiene sú už zmenené. Pri nočných snímkach však leží v tieňoch takmer všetko.
+Keď JPG silno zosvetlíš, prechody sa rozpadnú na pruhy. RAW znesie oveľa viac. Daj tiež pozor, aby redukcia šumu vo fotoaparáte nezmazala jemné hviezdy. Pri RAW o tom rozhoduješ sám.
+RAW zapni, redukciu šumu pri dlhých časoch vypni, ak skladáš veľa snímok. Inak stratíš polovicu noci čakaním.
+Jeden fotón, najviac jeden elektrón.
+ISO zosilňuje, nezbiera.
+Plné pixely už nemajú farbu.
+Chladný snímač, čistá snímka.
+Nájdi svoje najlepšie ISO
+Odfoť veľmi tmavú scénu s rovnakým časom a clonou pri ISO 200, 400, 800, 1600, 3200 a 6400. Všetky RAW zosvetli na rovnakú úroveň. Od určitej hodnoty sa šum prestane zmenšovať. To je tvoje ISO pre noc.
+Čo spôsobí vyššie číslo ISO?|Na snímač dopadne viac fotónov|Signál sa viac zosilní|Snímač sa ochladí|Svetlo zbiera len otvor a čas.
+Hviezda na snímke je čisto biela bez farby. Čo sa stalo?|Pixely pretiekli|Hviezda nemá farbu|ISO bolo príliš nízke|Keď sú všetky farebné kanály plné, zostane len biela.
+Prečo kremík nevidí svetlo s 1 500 nanometrami?|Je príliš jasné|Snímač je príliš pomalý|Energia fotónov je príliš malá|Pod 1,12 elektrónvoltu sa neuvoľní žiadny elektrón.
+Čo pomáha proti horúcim pixelom?|Vyššie ISO|Chladnejší snímač|Menší otvor clony|Horúce pixely spôsobuje teplo v snímači.
+Koľko pixelov zo štyroch vidí pri farebnom fotoaparáte červenú?|Jeden|Dva|Všetky štyri|Bežný vzor má dva zelené, jeden červený, jeden modrý.
+Zakázaný pás|Minimálna energia na uvoľnenie elektrónu v kremíku.
+Kvantová účinnosť|Podiel fotónov, ktoré uvoľnia elektrón.
+Čítací šum|Malá chyba pri čítaní každej snímky.
+Temný prúd|Elektróny, ktoré uvoľní teplo namiesto svetla.
+# rauschen-und-stacking
+Šum a stacking
+Prečo je veľa snímok lepších než jedna, aká dlhá musí byť jedna snímka a načo sú darky a flaty.
+S rozumom plánuješ dĺžku a počet snímok.
+Vieš, ktoré korekčné snímky potrebuješ.
+Spoznáš, kedy ďalšie snímky už nič neprinesú.
+Signál proti šumu
+Nerozhoduje množstvo šumu, ale jeho pomer k motívu.
+Snímka je dobrá, keď motív jasne vystupuje nad náhodu. Odborníci to volajú pomer signálu a šumu. Pri hodnote 3 niečo tušíš, asi od 10 je to zreteľné, od 30 vyzerá hladko.
+Viac svetla zvýši oboje, signál však rastie rýchlejšie. Štyrikrát viac svetla dá štyrikrát väčší signál a len dvakrát väčší šum. Pomer je dvakrát lepší.
+Šum posudzuj vždy v tmavých častiach motívu, nie v jasnom jadre.
+Aj obloha šumí
+Kolíše aj svetlo oblohy a toto kolísanie v snímke zostane.
+Svetlé pozadie môžeš neskôr jednoducho odčítať. Jeho šum však nie. Pod mestskou oblohou prichádza z oblohy často stokrát viac fotónov než z hmloviny. Ich kolísanie potom slabý motív prekryje.
+Preto je tmavé miesto také cenné. Ak je obloha o jednu magnitúdu tmavšia, na slabé ciele potrebuješ len asi 40 percent času. Hodina na hore môže priniesť viac než celá noc na okraji mesta.
+Najlepšia investícia často nie je nový objektív, ale hodina cesty autom.
+Stacking: náhoda proti náhode
+Motív je v každej snímke rovnaký, šum zakaždým iný.
+Pri stackingu program zarovná všetky snímky podľa hviezd a vypočíta priemer. Motív zostane. Náhodné výkyvy nahor a nadol sa vyrušia. So 4 snímkami klesne šum na polovicu, so 16 na štvrtinu, so 100 na desatinu.
+Vedľajší prínos: satelity, lietadlá a zásahy kozmických častíc sú vždy len na jednej snímke. Moderné postupy také výkyvy rozpoznajú a vynechajú. Pri jedinej dlhej expozícii by tam zostali navždy.
+Pre Mliečnu cestu s krajinou často stačí 10 až 20 snímok. Pri hmlovinách rátaš celkový čas v hodinách.
+Aká dlhá musí byť jedna snímka?
+Taká dlhá, aby bola obloha hlasnejšia než fotoaparát.
+Každé čítanie pridá malú chybu. Ak jedna snímka nazbiera dosť svetla oblohy, táto chyba sa v ňom stratí. Potom je jedno, či urobíš 10 krát 60 alebo 20 krát 30 sekúnd. Pod svetlou oblohou to dosiahneš rýchlo, pod tmavou to trvá dlhšie.
+Jednoduchou kontrolou je histogram: kopec oblohy sa má jasne oddeliť od ľavého okraja, asi do štvrtiny šírky. Viac vpravo už len mrháš miestom pre jasné hviezdy.
+Keď sa kopec oddelí od okraja, neexponuj dlhšie. Radšej urob viac snímok.
+Darky, flaty a bias
+Korekčné snímky odstránia chyby, ktoré sú v každej snímke rovnaké.
+Stacking pomáha proti náhode, nie proti pevným chybám. Darky sú snímky s krytkou, s rovnakým časom, ISO a teplotou. Ukážu horúce pixely a teplé škvrny. Flaty sú snímky rovnomerne jasnej plochy. Ukážu tmavé rohy a prach.
+Bias snímky majú najkratší možný čas a ukážu základnú úroveň elektroniky. Program darky odčíta a flatmi vydelí. Potom je pole rovnomerné a slabé oblasti môžeš zosvetliť oveľa silnejšie.
+Flaty rob bez zmeny na fotoaparáte: rovnaká clona, rovnaké zaostrenie. Stačí biela látka pred objektívom a súmraková obloha.
+Posúvať a skončiť
+Malé posuny medzi snímkami stack zlepšia.
+Ak je fotoaparát vždy namierený úplne rovnako, pevné vzory snímača ležia na sebe a ukážu sa ako pruhy. Ak každých pár snímok posunieš výrez o niekoľko pixelov, dopadnú zakaždým inam. Volá sa to dithering.
+Prínos je s každou snímkou menší. Z 1 na 4 je skok obrovský, z 50 na 60 ho takmer nevidno. Raz je múdrejšie odfotiť druhý motív alebo pokračovať ďalšiu tmavú noc. Noci sa smú sčítať.
+Bez sledovania sa obloha posúva sama. Výrez napriek tomu každých 10 až 15 minút uprav.
+16 snímok: šum na štvrtinu.
+Tmavá obloha porazí dlhý čas.
+Jedna snímka: kopec sa oddelí od ľavého okraja.
+Darky proti horúcim pixelom, flaty proti tmavým rohom.
+Od jednej snímky k stacku
+Urob 16 rovnakých snímok hviezdnej oblohy. Zlož najprv 1, potom 4, potom všetkých 16 a každý výsledok rovnako zosvetli. Tri výrezy polož vedľa seba. Dvakrát uvidíš pokles šumu na polovicu.
+Skladáš 25 snímok. Na akú časť klesne šum?|Na pätinu|Na polovicu|Na dvadsaťpätinu|Odmocnina z 25 je 5.
+Prečo stacking nepomáha proti horúcim pixelom, ak sa nič neposúva?|Sú príliš malé|Zasvietia len raz|Sú v každej snímke na tom istom mieste|Pevné chyby v priemere zostanú. Na to sú darky a dithering.
+Ktoré korekčné snímky odstránia tmavé rohy a prach?|Darky|Flaty|Bias|Flaty ukážu, ako nerovnomerne dopadá svetlo na snímač.
+Kedy je jedna snímka dosť dlhá?|Keď sa kopec oblohy oddelí od ľavého okraja|Keď je snímka takmer biela|Vždy po 30 sekundách|Vtedy svetlo oblohy prehluší čítací šum.
+Prečo je mestská obloha pre hmloviny taká zlá?|Lebo tam hmloviny nežiaria|Lebo šum svetlej oblohy motív prekryje|Lebo sa fotoaparát zohreje|Jas sa dá odčítať, jeho šum nie.
+Pomer signálu a šumu|Ako zreteľne motív vystupuje nad náhodu.
+Dark|Snímka s krytkou, ukáže teplo a horúce pixely.
+Flat|Snímka rovnomerne jasnej plochy.
+Dithering|Malé posuny medzi snímkami.
+# sterne
+Hviezdy a ich farby
+Čo farba prezradí o teplote, ako hviezdy žijú a prečo má Orión také rozdielne rameno a nohu.
+Z farby hviezdy odčítaš jej teplotu.
+Rozumieš, ako hviezdy žijú a zomierajú.
+Farby hviezd upravuješ vierohodne.
+Farba znamená teplotu
+Modré hviezdy sú horúce, červené chladné.
+Horúci kus železa žiari najprv červeno, potom žlto, potom bielo. S hviezdami je to podobné. Čím horúcejší povrch, tým kratšia je vlna, pri ktorej žiaria najsilnejšie. Pravidlo našiel Wilhelm Wien: 2,9 milióna delené teplotou v kelvinoch dá vlnovú dĺžku v nanometroch.
+Slnko s asi 5 800 kelvinmi žiari najsilnejšie pri 500 nanometroch. Keďže obsahuje všetky farby, z vesmíru vyzerá biele. Betelgeuze s 3 500 kelvinmi má maximum už v infračervenej a pôsobí oranžovo. Rigel s približne 12 000 kelvinmi žiari najmä v ultrafialovej a pôsobí modrobielo.
+Orión je najlepšia škola farieb hviezd: Betelgeuze oranžová na ramene, Rigel modrastý na nohe.
+Abeceda hviezd
+O, B, A, F, G, K, M: od horúcich po chladné.
+Odborníci delia hviezdy do tried. Hviezdy O majú vyše 30 000 kelvinov a sú veľmi vzácne. Hviezdy A ako Vega majú necelých 10 000 kelvinov a javia sa biele. Naše Slnko je hviezda G, Arktúr hviezda K, Betelgeuze hviezda M.
+Triedy sa poznajú podľa tmavých čiar vo svetle. Atómy vo vonkajšom obale hviezdy pohltia presne svoje vlastné farby. Vidíme teda ten istý odtlačok ako pri hmlovinách, len ako medzeru namiesto žiarenia.
+Dobré farebné ciele sú tesné dvojice: Albireo v Labuti ukazuje vedľa seba oranžovú a modrú hviezdu.
+Hviezdy žijú podľa hmotnosti
+Veľké hviezdy mohutne žiaria a zomierajú mladé.
+V jadre hviezdy sa vodík zlučuje na hélium. Slnko má paliva asi na 10 miliárd rokov, takmer polovica už uplynula. Hviezda s desaťnásobnou hmotnosťou minie zásobu oveľa rýchlejšie a žije len niekoľko desiatok miliónov rokov.
+Malé červené hviezdy sú naopak šetrné. Dožijú sa viac, než má dnes vesmír. Keď zakreslíš žiarivý výkon a teplotu všetkých hviezd do diagramu, väčšina leží na šikmom páse, hlavnej postupnosti. Diagram sa volá podľa Hertzsprunga a Russella.
+Modré hviezdy sú takmer vždy mladé. Kde ich vidíš veľa, plyn a hmloviny zväčša nie sú ďaleko.
+Ako hviezdy končia
+Malé končia ticho ako bieli trpaslíci, veľké výbuchom.
+Keď dôjde palivo, hviezda sa nafúkne na červeného obra. Hviezdy asi do osemnásobku hmotnosti Slnka potom odhodia obal. Zostane biely trpaslík, veľký približne ako Zem. Obal žiari niekoľko desaťtisíc rokov ako planetárna hmlovina.
+Ťažšie hviezdy sa na konci zrútia a vybuchnú ako supernova. Zostane neutrónová hviezda alebo čierna diera. Vyvrhnuté látky putujú do nových hviezd a planét. Železo v tvojej krvi pochádza z výbuchov hviezd.
+Pre oba konce sú pekné ciele: Prstencová hmlovina M57 v Lýre a Riasová hmlovina v Labuti.
+Hviezdokopy: hviezdy rovnakého veku
+Otvorené hviezdokopy sú mladé a modré, guľové prastaré a žltkasté.
+Hviezdy vznikajú v skupinách z jedného oblaku. V otvorenej hviezdokope, ako sú Plejády, ich je niekoľko stoviek až tisíc, zväčša mladších než miliarda rokov. Plejády majú len asi 100 miliónov rokov, preto ich chladná modrá.
+Guľové hviezdokopy obsahujú státisíce hviezd a majú vyše 10 miliárd rokov. Všetky veľké modré hviezdy v nich dávno zanikli. Zostali žlté a červené. M13 v Herkulovi vystúpi v Rakúsku na 78 stupňov a v lete je ukážkový cieľ.
+Plejády už od 85 mm, guľové hviezdokopy asi od 400 mm. Guľové exponuj krátko, inak sa stred zaplní.
+Zachrániť farby hviezd
+Preexponované znamená biele. Prisilno roztiahnuté tiež.
+Hviezdy sú oveľa jasnejšie než všetko ostatné na snímke. Už pár sekúnd naplní stredné pixely a farba sa stratí. Zachová sa na okraji kotúčika hviezdy a v kratšie exponovaných snímkach.
+Vyváženie bielej nastav tak, aby biela hviezda ako Vega pôsobila neutrálne, alebo použi denné svetlo okolo 5 500 kelvinov. Potom sú modrá a oranžová v správnom pomere. Nastavenie na umelé svetlo urobí všetko modré a rozdiel zničí.
+Urob navyše pár krátkych snímok so štvrtinovým časom a primiešaj ich len do jasných hviezd.
+Modrá je horúca, červená chladná.
+Veľké hviezdy zomierajú mladé.
+Modré hviezdy ukazujú mladé oblasti.
+Vyváženie bielej na denné svetlo.
+Farebná mapa Orióna
+Odfoť Orión s 35 až 85 mm. Potom zámerne celkom mierne rozostri a urob druhú snímku. Z hviezd budú kotúčiky s jasnou farbou. Zoraď sedem hviezd podľa teploty a výsledok skontroluj v atlase.
+Ktorá hviezda je najhorúcejšia?|Oranžová|Žltá|Modrá|Čím kratšia vlna najsilnejšieho žiarenia, tým horúcejšia.
+Kde žiari najsilnejšie hviezda s 2 900 kelvinmi?|Pri 1 000 nanometroch|Pri 500 nanometroch|Pri 290 nanometroch|2,9 milióna delené 2 900 je 1 000 nanometrov, teda infračervená.
+Ktoré hviezdy žijú najdlhšie?|Veľké modré|Malé červené|Všetky rovnako|S palivom hospodária veľmi šetrne.
+Čo zostane z hviezdy ako Slnko?|Biely trpaslík|Čierna diera|Neutrónová hviezda|Čierne diery a neutrónové hviezdy vznikajú z oveľa ťažších hviezd.
+Prečo sú guľové hviezdokopy skôr žltkasté?|Kvôli vzduchu|Lebo sú veľmi mladé|Lebo ich modré hviezdy dávno zanikli|Po 10 miliardách rokov žijú už len menšie, chladnejšie hviezdy.
+Kelvin|Teplota od absolútnej nuly. 0 stupňov Celzia je 273 kelvinov.
+Hlavná postupnosť|Pás v diagrame, na ktorom hviezdy strávia väčšinu života.
+Biely trpaslík|Horúci zvyšok hviezdy veľký ako Zem.
+Supernova|Výbuch hviezdy.
+# nebel
+Fotografovanie hmlovín
+Červená, modrá, tyrkysová a čierna: prečo hmloviny žiaria a ktorý filter kedy pomôže.
+Spoznáš päť druhov hmlovín.
+Vyberieš vhodný filter alebo ho vynecháš.
+Vieš, ktoré farby sú skutočné.
+Prázdno medzi hviezdami
+Medzi hviezdami leží riedky plyn a trocha prachu.
+Priestor medzi hviezdami je takmer prázdny. V priemere je tam asi jeden atóm na kubický centimeter. V jasnej hmlovine sú to stovky až tisíce. Tak riedko je na Zemi len v tých najlepších vákuových komorách.
+Hmlovina žiari len preto, že je obrovská. Tvoj pohľad prechádza mnohými svetelnými rokmi riedkeho plynu a žiarenie sa sčíta. Asi 99 percent hmoty je plyn, najmä vodík a hélium. Len 1 percento je prach, no ten určuje mnohé snímky.
+Zblízka by hmlovina nebola takmer jasnejšia. Tvoj fotoaparát ju vidí lepšie než každé okno vesmírnej lode, lebo dokáže zbierať.
+Červené hmloviny: žiari vodík
+Horúce hviezdy plyn rozložia. Keď sa znovu spojí, vznikne červené svetlo.
+Hviezdy s viac než asi 25 000 až 30 000 kelvinmi vysielajú silné ultrafialové žiarenie. To vo vodíku oddelí elektrón od jadra, treba na to 13,6 elektrónvoltu. Keď jadro znovu nájde elektrón, ten padá po stupňoch nadol. Pri skoku z hladiny 3 na 2 vznikne červená H-alfa s 656 nanometrami.
+Atóm v takej hmlovine zostáva často stovky rokov rozdelený a len niekoľko mesiacov spojený. Známe ciele sú Hmlovina Orión, Lagúna a Severná Amerika. Všetky ukazujú miesta, kde práve vznikajú hviezdy.
+Hmlovina Orión a Lagúna sa podaria aj s bežným fotoaparátom. Pre Severnú Ameriku sa oplatí astro úprava.
+Modré hmloviny: prach v reflektore
+Reflexné hmloviny samy nežiaria, rozptyľujú svetlo hviezd.
+Ak energia hviezdy nestačí na rozloženie plynu, osvetlí len prach v okolí. Prachové zrnká rozptyľujú modrú silnejšie než červenú, preto hmlovina pôsobí modro. Najznámejším príkladom sú Plejády.
+Tu nepomôže úzkopásmový filter. Svetlo je rozptýlené svetlo hviezd so všetkými farbami. Filter, ktorý prepustí len jednotlivé čiary, by väčšinu z neho vymazal. Také ciele potrebujú predovšetkým tmavú oblohu.
+Plejády, M78 a hmlovina Iris: bez filtra, v nove, ďaleko od mesta.
+Tmavé hmloviny: siluety
+Tmavé hmloviny nie sú diery, ale prach pred jasným pozadím.
+Husté oblaky prachu pohltia svetlo hviezd za nimi. Vidno ich len preto, že za nimi niečo žiari. Veľká trhlina v letnej Mliečnej ceste je taký oblak, rovnako ako Konská hlava v Orióne.
+Vnútri je mimoriadne chladno, asi 10 až 20 kelvinov. Práve tam sa zhluky sťahujú a menia na nové hviezdy. Svetlo, ktoré prachom ledva prenikne, sčervenie, lebo modrá sa stratí prvá.
+Tmavé hmloviny žijú z kontrastu. Nezosvetľuj celú oblohu, nechaj ju tmavú a pracuj na jasných hviezdnych oblakoch vedľa.
+Prstence a závoje: zvyšky hviezd
+Planetárne hmloviny a zvyšky supernov žiaria červeno a tyrkysovo.
+Planetárne hmloviny nemajú nič spoločné s planétami. Sú to odhodené obaly osvetlené veľmi horúcim zvyškom hviezdy. Vnútri, kde je žiarenie najsilnejšie, svieti kyslík tyrkysovo pri 501 nanometroch, vonku vodík a dusík červeno.
+Zvyšky supernov, ako Riasová hmlovina, vyzerajú ako jemné vlákna. Tam sa plynom ženie rázová vlna a zohrieva ho. Krabia hmlovina v Býkovi je zvyšok výbuchu, ktorý ľudia pozorovali na oblohe v roku 1054.
+Oba druhy tvoria takmer len čiary. S dvojpásmovým filtrom pre H-alfa a O III sa podaria aj z mesta.
+Ktorý filter kedy?
+Filtre nič nezosvetlia. Stmavia zvyšok.
+Úzkopásmový filter široký 7 nanometrov prepustí čiaru hmloviny takmer celú a zadrží vysoko nad 90 percent svetla mesta. Kontrast obrovsky stúpne. Zoslabnú však aj hviezdy a potrebuješ dlhšie snímky.
+Pre galaxie, hviezdokopy a modré hmloviny sú také filtre nevhodné, lebo ich svetlo je rozložené do všetkých farieb. Snímky v takzvanej Hubblovej palete priraďujú síru, vodík a kyslík k červenej, zelenej a modrej. Je to zobrazenie, nie skutočný pohľad.
+Jednoduché pravidlo: červená alebo tyrkysová, potom filter. Modrá, biela alebo tmavá, potom tmavá obloha.
+Červená žiari sama, modrá je osvetlená.
+Čierna je prach vpredu.
+Filter len pri plynných hmlovinách.
+Tmavá obloha pomôže vždy.
+Tri hmloviny, jedna snímka
+V zime ležia v Orióne všetky druhy vedľa seba: červená Hmlovina Orión, modrý Bežiaci muž tesne nad ňou a tmavý prach dookola. Odfoť oblasť so 135 až 200 mm a veľkým celkovým časom. Potom v snímke popíš, čo žiari samo, čo je osvetlené a čo zakrýva.
+Prečo emisné hmloviny žiaria červeno?|Lebo v nich horúci prach žeraví ako uhlie|Kvôli skokom elektrónov vo vodíku|Lebo vzduch rozptýli modrú|Skok z hladiny 3 na 2 dáva 656 nanometrov.
+Ktorý filter sa hodí na Plejády?|Žiadny, zato tmavá obloha|Úzky filter pre H-alfa|Dvojpásmový filter do mesta|Ich hmlovina je rozptýlené svetlo hviezd so všetkými farbami.
+Čo je hmlovina Konská hlava?|Prázdna oblasť bez plynu a hviezd|Veľmi stará, vyhasnutá obria hviezda|Oblak prachu pred žiariacim plynom|Zakrýva červenú hmlovinu za sebou.
+Čo robí úzkopásmový filter s hmlovinou?|Zosilní svetlo hmloviny|Stmaví oblohu|Dodatočne ju zafarbí na červeno|Hmlovina zostane takmer rovnaká, cudzie svetlo zmizne.
+Čo vidíš pri Krabej hmlovine?|Zvyšok výbuchu hviezdy|Vznikajúcu galaxiu|Kométu|Supernovu pozorovali v roku 1054.
+Emisná hmlovina|Plyn, ktorý sám žiari, zväčša červeno.
+Reflexná hmlovina|Prach, ktorý rozptyľuje svetlo hviezd, zväčša modro.
+Ionizovať|Vytrhnúť atómu elektrón.
+Úzke pásmo|Filter, ktorý prepustí len niekoľko nanometrov.
+# milchstrasse-und-galaxien
+Mliečna cesta a galaxie
+Kde bývame, prečo je stred skrytý a ako ďaleko do minulosti vidí tvoj fotoaparát.
+Vieš, ktorú časť galaxie práve fotíš.
+Nájdeš správny cieľ pre každé ročné obdobie.
+Rozumieš vzdialenosti, červenému posunu a tmavej hmote.
+Naša adresa
+Sedíme v plochom disku, 26 000 až 27 000 svetelných rokov od stredu.
+Mliečna cesta má disk s priemerom vyše 100 000 svetelných rokov, hrubý však len asi 1 000 svetelných rokov. V strede je vydutina s priečkou zo starých hviezd. Okolo je guľové halo s guľovými hviezdokopami.
+Keďže sme uprostred disku, vidíme ho zboku: ako pás, ktorý obopína celú oblohu. Keď sa pozeráme von z disku, hviezd ubúda. Tam je voľný výhľad na iné galaxie.
+Galaxie foť tam, kde nie je Mliečna cesta. Najlepší čas je na jar.
+Letná a zimná strana
+V lete sa pozeráš dovnútra, v zime von.
+Za letných nocí hľadíme smerom k Strelcovi, k stredu. Tam stojí za sebou najviac hviezd, pás je široký a jasný. V zime sa pozeráme k okraju galaxie. Pás je jemnejší, zato sú tam jasné hviezdy a hmloviny v našej blízkosti, napríklad v Orióne.
+Zimná strana nie je zlá náhrada. Hmlovina Rozeta, Orión a Plejády sú blízko seba a stoja vysoko. Na jeseň je pás medzi Labuťou a Kasiopejou strmo nad tebou, ďaleko od oparu pri obzore.
+Stred: máj až august. Labuť: júl až október. Zimná strana: november až február.
+Prach pred stredom
+Skutočný stred ešte nikto vo viditeľnom svetle nevidel.
+Medzi nami a stredom je toľko prachu, že viditeľné svetlo zoslabne o 25 až 30 magnitúd. Z desiatich miliárd fotónov dorazí nanajvýš jeden. Tmavú trhlinu v páse tvoria také oblaky, mnohé vzdialené len niekoľko sto až niekoľko tisíc svetelných rokov.
+Jasné hviezdne oblaky na tvojich snímkach teda ležia pred stredom alebo vykúkajú cez medzery v prachu. Infračervené a rádiové svetlo prejde. Tak sa v strede našla čierna diera s asi štyrmi miliónmi hmotností Slnka.
+Pod snímku pokojne napíš „smerom k stredu“. Je to presné a stále to znie dobre.
+Špirálové ramená sú zápchy
+Ramená nie sú pevné útvary, ale vlny hustejšieho plynu.
+Hviezdy a plyn obiehajú okolo stredu, Slnko potrebuje na jeden obeh asi 220 miliónov rokov. Podľa bežnej teórie sa ramená pohybujú inak než hviezdy. Podobne ako v dopravnej zápche hviezdy vchádzajú dnu a vychádzajú von, zápcha však zostáva.
+V ramene sa plyn stlačí a vznikajú nové hviezdy. Preto sú tam červené hmloviny a modré hviezdy navlečené ako perly. V našej galaxii aj v Andromede spoznáš ramená práve podľa týchto perál.
+So 135 mm a veľkým celkovým časom ukážeš pri Andromede modré ramená a dvoch malých sprievodcov.
+Iné galaxie
+Andromeda je to najvzdialenejšie, čo väčšina ľudí vidí voľným okom.
+Galaxia Andromeda M31 je vzdialená asi 2,5 milióna svetelných rokov a na oblohe má dĺžku vyše 3 stupne, to je šesť splnov vedľa seba. Ľahko to prehliadneš, lebo vidno len jasné jadro. Zvyšok je veľmi slabý a ukáže sa až dlhšou expozíciou.
+Keď zmeriaš, ako rýchlo sa galaxie otáčajú, niečo nesedí: vonku obiehajú hviezdy príliš rýchlo na viditeľnú hmotu. Väčšina musí byť neviditeľná. Volá sa tmavá hmota. Z čoho je, zatiaľ nikto nevie.
+M31 sa dobre zmestí pri 200 až 300 mm. Jadro a vonkajšie časti exponuj zvlášť a spoj ich.
+Červený posun a pohľad späť
+Čím je galaxia ďalej, tým viac je jej svetlo natiahnuté.
+Edwin Hubble ukázal v roku 1929: takmer všetky galaxie sa vzďaľujú, a čím ďalej sú, tým rýchlejšie. Rozpína sa samotný priestor a naťahuje pritom svetelné vlny. Modré svetlo sčervenie. Na každých 3,26 milióna svetelných rokov pribudne asi 70 kilometrov za sekundu.
+Andromeda je výnimka. Je tak blízko, že vyhráva gravitácia, a približuje sa k nám. Jasnejšie vzdialené galaxie s magnitúdou 12 až 14 dosiahneš malým ďalekohľadom. Ich svetlo je často na ceste 50 miliónov rokov alebo dlhšie, z čias krátko po dinosauroch.
+Na jar prehľadaj Pannu: je tam najbližšia veľká kopa galaxií, desiatky cieľov v jednom zornom poli.
+Leto: k stredu. Zima: k okraju.
+Jar: von ku galaxiám.
+Tmavá trhlina je prach.
+Ďaleko znamená dávno.
+Tvoja mapa galaxie
+Počas roka foť trikrát s tým istým širokouhlým objektívom: v lete smerom k Strelcovi, na jeseň k Labuti, v zime k Oriónu. Snímky polož vedľa seba. Zmeral si tak svoju galaxiu zvnútra von.
+Ktorým smerom sa v lete v noci pozeráš v Mliečnej ceste?|K stredu|K vonkajšiemu okraju|Von z disku|Stred leží smerom k Strelcovi a v lete je v noci na oblohe.
+Čo je tmavá trhlina v jasnom páse?|Oblasť bez hviezd|Prach, ktorý pohltí svetlo za ním|Chyba obrazu|Je tam rovnako veľa hviezd, ale pred nimi leží prach.
+Kedy je najlepší čas na vzdialené galaxie?|V lete|V zime|Na jar|Vtedy sa večer pozeráme von z prašného disku.
+Aké staré je svetlo galaxie Andromeda na tvojej snímke?|Asi 2 500 rokov|Asi 2,5 milióna rokov|Asi 2,5 miliardy rokov|Je vzdialená asi 2,5 milióna svetelných rokov.
+Podľa čoho sa zistilo, že musí existovať tmavá hmota?|Hviezdy vonku obiehajú príliš rýchlo|Nočná obloha je tmavá|Galaxie majú čierne škvrny|Viditeľná hmota nestačí, aby ich udržala na dráhe.
+Svetelný rok|Vzdialenosť, ktorú svetlo prejde za rok, asi 9,5 bilióna kilometrov.
+Špirálové rameno|Hustejšia oblasť s množstvom mladých hviezd.
+Červený posun|Natiahnutie svetelných vĺn, najmä rozpínaním priestoru.
+Tmavá hmota|Neviditeľná hmota, ktorú prezradí len jej gravitácia.

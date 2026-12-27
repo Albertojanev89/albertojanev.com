@@ -268,7 +268,7 @@ addEventListener('hashchange',route);
 /* Principium-Seite: außer auf Deutsch die englische Fassung */
 if(LQ)[].forEach.call(document.querySelectorAll('a[href="/principium/"]'),function(a){a.setAttribute('href','/en/principium/')});
 /* Interne Links behalten die Sprache (?lang=en) – auch beim Öffnen in neuem Tab */
-function langLink(a){var h=a.getAttribute('href');if(LQ&&h.charAt(0)==='/'&&h.charAt(1)!=='/'&&pageOf(a.pathname)!==null&&!a.search)a.setAttribute('href',a.pathname+LQ+a.hash)}
+function langLink(a){var h=a.getAttribute('href');if(LQ&&h.indexOf('/astro/lernen/')===0){a.setAttribute('href','/'+LANG+h);return}if(LQ&&h.charAt(0)==='/'&&h.charAt(1)!=='/'&&pageOf(a.pathname)!==null&&!a.search)a.setAttribute('href',a.pathname+LQ+a.hash)}
 [].forEach.call(document.querySelectorAll('a[href^="/"]'),langLink);
 /* Menü: aktuelle Seite markieren, ihre Gruppe aufklappen */
 [].forEach.call(dr.querySelectorAll('nav a[href^="/"]'),function(a){if(pageOf(a.pathname)!==HIER)return;a.setAttribute('aria-current','page');var d=a.closest('details');if(d)d.open=true});
