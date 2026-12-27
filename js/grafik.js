@@ -568,9 +568,9 @@ function _t(s){try{return (typeof L==='function')?L(s):s}catch(e){return s}}
     ctx.stroke();
   }
   function bgGlow(ctx, Wd, Hd, x, y) {
-    ctx.fillStyle = '#080808'; ctx.fillRect(0, 0, Wd, Hd);
+    ctx.fillStyle = '#000'; ctx.fillRect(0, 0, Wd, Hd);
     var g = ctx.createRadialGradient(x, y, 0, x, y, Math.max(Wd, Hd) * 0.7);
-    g.addColorStop(0, 'rgba(58,46,24,0.55)'); g.addColorStop(0.45, 'rgba(24,21,16,0.5)'); g.addColorStop(1, 'rgba(8,8,8,0)');
+    g.addColorStop(0, 'rgba(40,30,10,0.4)'); g.addColorStop(0.45, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0)');
     ctx.fillStyle = g; ctx.fillRect(0, 0, Wd, Hd);
   }
   /* Sensor-Oberfläche: irisierendes Silizium mit Pixelraster + wanderndem Reflex */
@@ -862,7 +862,7 @@ function _t(s){try{return (typeof L==='function')?L(s):s}catch(e){return s}}
       } else exp = 1;
       var stack = Wd / r < 640;
       if (!bgc) {
-        bgc = canvasOf(Wd, Hd); var bx = bgc.getContext('2d'); bx.fillStyle = '#080808'; bx.fillRect(0, 0, Wd, Hd);
+        bgc = canvasOf(Wd, Hd); var bx = bgc.getContext('2d'); bx.fillStyle = '#000'; bx.fillRect(0, 0, Wd, Hd);
         var sv = ctx; ctx = bx;
         for (var kk = 0; kk < PAN.length; kk++) panelBg(kk, stack ? 0 : kk * Wd / 2, stack ? kk * Hd / 2 : 0, stack ? Wd : Wd / 2, stack ? Hd / 2 : Hd);
         ctx = sv;
@@ -895,7 +895,7 @@ function _t(s){try{return (typeof L==='function')?L(s):s}catch(e){return s}}
       ctx.save();
       ctx.beginPath(); ctx.rect(x0, y0, pw, ph); ctx.clip();
       var g = ctx.createRadialGradient(x0 + pw / 2, y0 + ph * 0.62, 0, x0 + pw / 2, y0 + ph * 0.62, pw * 0.6);
-      g.addColorStop(0, k ? 'rgba(60,46,20,0.5)' : 'rgba(40,40,46,0.5)'); g.addColorStop(1, 'rgba(8,8,8,0)');
+      g.addColorStop(0, k ? 'rgba(60,46,20,0.5)' : 'rgba(40,40,46,0.5)'); g.addColorStop(1, 'rgba(0,0,0,0)');
       ctx.fillStyle = g; ctx.fillRect(x0, y0, pw, ph);
       var V = panelView(x0, y0, pw, ph);
       var base = [project(V, -0.53, 0, -0.53), project(V, 0.53, 0, -0.53), project(V, 0.53, 0, 0.53), project(V, -0.53, 0, 0.53)];
@@ -972,7 +972,7 @@ function _t(s){try{return (typeof L==='function')?L(s):s}catch(e){return s}}
       /* Texte */
       var fs = Math.round((Wd / r < 640 ? 11 : 12.5) * r), tx = x0 + 14 * r, ty = y0 + 14 * r;
       var tg = ctx.createLinearGradient(0, y0, 0, y0 + fs * 5.5);
-      tg.addColorStop(0, 'rgba(8,8,8,0.85)'); tg.addColorStop(0.7, 'rgba(8,8,8,0.6)'); tg.addColorStop(1, 'rgba(8,8,8,0)');
+      tg.addColorStop(0, 'rgba(8,8,8,0.85)'); tg.addColorStop(0.7, 'rgba(8,8,8,0.6)'); tg.addColorStop(1, 'rgba(0,0,0,0)');
       ctx.fillStyle = tg; ctx.fillRect(x0, y0, pw, fs * 5.5);
       ctx.textAlign = 'left'; ctx.textBaseline = 'top';
       ctx.font = '600 ' + fs + 'px ' + FONT; ctx.fillStyle = '#ececec'; ctx.fillText(_t(P.name), tx, ty);
@@ -1196,7 +1196,7 @@ function _t(s){try{return (typeof L==='function')?L(s):s}catch(e){return s}}
       subj = canvasOf(IW, IH);
       var c = subj.getContext('2d');
       var grd = c.createLinearGradient(0, g.by - 84 * g.u, 0, g.by);
-      grd.addColorStop(0, '#100d0a'); grd.addColorStop(0.5, '#0a0908'); grd.addColorStop(1, '#040404');
+      grd.addColorStop(0, '#080604'); grd.addColorStop(0.5, '#030302'); grd.addColorStop(1, '#000');
       c.save();
       silhouette(c, g); c.fillStyle = grd; c.fill();
       hairCap(c, g); c.fillStyle = '#0c0a08'; c.fill();

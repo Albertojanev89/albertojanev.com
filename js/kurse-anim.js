@@ -282,15 +282,15 @@
     c.setTransform(k, 0, 0, k, 0, 0);
     var r = makeRnd(20261225), i, x, y, s;
     var g = c.createLinearGradient(0, 0, 0, L.FY);
-    g.addColorStop(0, '#010208'); g.addColorStop(0.5, '#050b1f'); g.addColorStop(1, '#0d1a3c');
+    g.addColorStop(0, '#000'); g.addColorStop(0.7, '#000'); g.addColorStop(1, '#0a0803');
     c.fillStyle = g; c.fillRect(0, 0, w, WORLD_H);
     var neb = function (nx, ny, rad, col) {
       var ng = c.createRadialGradient(nx, ny, 0, nx, ny, rad);
       ng.addColorStop(0, col); ng.addColorStop(1, 'rgba(0,0,0,0)');
       c.fillStyle = ng; c.fillRect(nx - rad, ny - rad, rad * 2, rad * 2);
     };
-    neb(w * 0.22, 140, 260, 'rgba(40,70,160,.20)');
-    neb(w * 0.78, 90, 220, 'rgba(90,60,160,.13)');
+    neb(w * 0.22, 140, 260, 'rgba(40,70,160,.06)');
+    neb(w * 0.78, 90, 220, 'rgba(90,60,160,.05)');
     neb(L.cx, L.camT + 60, 340, 'rgba(242,181,68,.06)');
     for (i = 0; i < w * 1.3; i++) {
       var tt = r(); x = tt * w; y = 40 + tt * 260 + (r() - 0.5) * 120 * (0.6 + r());
@@ -327,7 +327,7 @@
     x = -10;
     while (x < w + 10) {
       var bw = 14 + rs() * 40, bh = 12 + rs() * 70, kind = rs();
-      c.fillStyle = '#0a1431';
+      c.fillStyle = '#0b0a08';
       if (kind < 0.18) { c.fillRect(x + bw * 0.45, hz - bh - 40, 2, 40); lights.push([x + bw * 0.45 + 1, hz - bh - 40, 1]); }
       if (kind > 0.8) { c.beginPath(); c.arc(x + bw / 2, hz - bh * 0.4, bw / 2, Math.PI, TAU); c.fill(); }
       else c.fillRect(x, hz - bh, bw, bh);
@@ -343,7 +343,7 @@
     }
     /* Boden */
     g = c.createLinearGradient(0, L.FY, 0, WORLD_H);
-    g.addColorStop(0, '#111c3a'); g.addColorStop(0.35, '#0a1128'); g.addColorStop(1, '#04060e');
+    g.addColorStop(0, '#0d0b07'); g.addColorStop(0.35, '#050403'); g.addColorStop(1, '#000');
     c.fillStyle = g; c.fillRect(0, L.FY, w, WORLD_H - L.FY);
     c.save(); c.beginPath(); c.rect(0, L.FY, w, WORLD_H - L.FY); c.clip();
     var vx = L.cx;

@@ -49,7 +49,7 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="author" content="Alberto Janev">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#000000">
 {a}<link rel="canonical" href="{u}">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
