@@ -66,9 +66,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 ::selection{background:var(--gold);color:#111}
 .hm-lk{margin:22px 0 0}.hm-javm .hm-lk{margin:22px auto 0;text-align:center}
 </style>
-<link rel="stylesheet" href="/css/astro.css?v=043f5aa2">
-<link rel="stylesheet" href="/css/observatorium.css?v=2aa10acb">
-<link rel="stylesheet" href="/css/heute.css?v=1aad920d">
+<link rel="stylesheet" href="/css/astro.css?v=b7a29b11">
+<link rel="stylesheet" href="/css/observatorium.css?v=292e4c4a">
+<link rel="stylesheet" href="/css/heute.css?v=73e19248">
+<link rel="stylesheet" href="/css/pult.css?v=58d1e583">
 <link rel="stylesheet" href="/css/seite.css?v=d496f7cd">
 </head><body data-seiten="home: bilder:bilder produkte:produkte kurse:kurse luminar:luminar marken:marken quiz:quiz dreieck:belichtungsdreieck astro:astro vergleich:smartphone-vs-kamera youtube:youtube instagram:instagram datenschutz:datenschutz impressum:impressum">
 
@@ -118,15 +119,18 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 
 <!-- ================= HOME ================= -->
 <section class="page astro" id="astro" data-page="astro" data-slug="astro" data-title="Intergalaktisches Observatorium für Astrofotografen · Alberto Janev">
-  <div class="bu" id="buehne" data-pano="/bilder/astro/pano-nachher.jpg" data-farbe="/bilder/astro/mond-farbe.jpg" data-hoehe="/bilder/astro/mond-hoehe.jpg"><img src="/bilder/astro/pano-nachher.jpg" width="2000" height="1020" alt="Milchstraßenbogen über einem Waldstück, fotografiert von Alberto Janev" fetchpriority="high" decoding="async"></div>
   <nav class="as-nav" aria-label="Astrofotografie"><a href="/astro/" aria-current="page">Heute</a><a href="/astro/milchstrassen-planer/">Milchstraße</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/#werkzeuge">Alles</a></nav>
   <div class="ck" id="cockpit">
-  <dl class="tm" id="h-tm" hidden><div><dt data-t="tOrt"></dt><dd id="tm-o"></dd></div><div><dt>UTC</dt><dd id="tm-u"></dd></div><div><dt data-t="tSt"></dt><dd id="tm-s"></dd></div><div><dt data-t="tSo"></dt><dd id="tm-h"></dd></div><div><dt data-t="mond"></dt><dd id="tm-m"></dd></div><div><dt data-t="tHi"></dt><dd id="tm-l"></dd></div></dl>
+  <div class="fen" aria-hidden="true"><svg viewBox="0 0 220 90"><path d="M20 90V52a62 50 0 0 1 124 0V90Z"/><path d="M74 3h16v49H74z" class="sp"/><path d="M10 88h146v4H10z"/></svg></div>
+  <div class="ins il" id="p-l"><dl class="tm" id="h-tm" hidden><div><dt data-t="tOrt"></dt><dd id="tm-o"></dd></div><div><dt>UTC</dt><dd id="tm-u"></dd></div><div><dt data-t="tSt"></dt><dd id="tm-s"></dd></div><div><dt data-t="tSo"></dt><dd id="tm-h"></dd></div><div><dt data-t="mond"></dt><dd id="tm-m"></dd></div><div><dt data-t="tHi"></dt><dd id="tm-l"></dd></div></dl></div>
   <div class="bo">
+  <div class="bu" id="buehne" data-pano="/bilder/astro/pano-nachher.jpg" data-farbe="/bilder/astro/mond-farbe.jpg" data-hoehe="/bilder/astro/mond-hoehe.jpg"><img src="/bilder/astro/pano-nachher.jpg" width="2000" height="1020" alt="Milchstraßenbogen über einem Waldstück, fotografiert von Alberto Janev" fetchpriority="high" decoding="async"></div>
+    <svg class="netz" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-20 90Q400 40 820 90M-20 190Q400 150 820 190M-20 290Q400 270 820 290M-20 390Q400 395 820 390M120 -10Q90 220 60 460M270 -10Q255 220 235 460M420 -10V460M570 -10Q585 220 605 460M720 -10Q750 220 780 460"/></svg><span class="fkr" aria-hidden="true"></span>
       <h1 class="as-t" id="axTitle" data-h1>Intergalaktisches Observatorium <span>für Astrofotografen</span></h1>
       <p class="as-sub">Ort, Motiv und Kamera wählen. Du liest sofort, ob es klappt, wann du losgehst und wie du die Kamera einstellst.</p>
       <div class="zl" id="h-zl" hidden><p id="h-zn"></p><p id="h-zw"></p><p id="h-tz"></p><p id="h-tt"></p></div>
   </div>
+  <div class="ins ir" id="p-r"></div>
   <div class="hn wrap ob" id="heute" data-orte="/js/orte.js?v=a67a5a2f" data-gear="/js/ausruestung.js?v=f8a77732" data-objekte="/js/objekte.js?v=552614de" data-planer="/astro/milchstrassen-planer/" data-live="/astro/live/" data-atlas="/astro/atlas/" data-ereignisse="/astro/ereignisse/" hidden>
     <h3 class="as-h" data-t="sOrt">Wo fotografierst du?</h3>
     <p class="as-p" id="h-tipp0" data-t="tipp"></p>
@@ -344,15 +348,16 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
   </div>
 </footer>
 
-<script src="/js/sprachen/laden.js?v=9c97c667" data-v="9c97c667"></script>
+<script src="/js/sprachen/laden.js?v=2e65f7de" data-v="2e65f7de"></script>
 <script src="/js/app.js?v=84d304ab"></script>
 <button type="button" class="snd-hint" id="sndHint" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><span>Ton aktivieren</span></button>
 <script src="/js/himmel.js?v=c7d25183"></script>
 <script src="/js/belichtung.js?v=ff3400fe"></script>
+<script src="/js/pult.js?v=e3aff3bb"></script>
 <script src="/js/warum.js?v=17c6d452"></script>
 <script src="/js/buehne.js?v=76859290"></script>
 <script src="/js/ton.js?v=2d36276e"></script>
-<script src="/js/heute.js?v=6f21c2b7"></script>
+<script src="/js/heute.js?v=939d7d98"></script>
 <script src="/js/instrument.js?v=db45cc4b"></script>
 <script src="/js/bewegung.js?v=ea64999e"></script>
 <script src="/js/astro.js?v=db5f4eac"></script>

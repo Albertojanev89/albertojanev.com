@@ -1315,7 +1315,8 @@ window.SPRACHE={
 "wKrat": "Za mnogo oštrih kratera s ovim fotoaparatom trebaš žarišnu duljinu od najmanje {n} mm.",
 "probeT": "Ovako će Mjesec izgledati na tvojoj fotografiji pri punom povećanju (izračunato).",
 "probeA": "Isječak na granici sjene pri punom povećanju (izračunato).",
-"probeV": "Isječak na granici sjene, umanjen (izračunato). Tvoja fotografija pokazat će još sitnije kratere."
+"probeV": "Isječak na granici sjene, umanjen (izračunato). Tvoja fotografija pokazat će još sitnije kratere.",
+"pHoe": "Visina"
 },
 "warum": {
 "knopf": "Zašto baš ovaj rezultat?",

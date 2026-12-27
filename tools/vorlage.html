@@ -69,6 +69,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 <link rel="stylesheet" href="/css/astro.css?v=8488ba7b">
 <link rel="stylesheet" href="/css/observatorium.css?v=8488ba7b">
 <link rel="stylesheet" href="/css/heute.css?v=8488ba7b">
+<link rel="stylesheet" href="/css/pult.css">
 <link rel="stylesheet" href="/css/home.css?v=88b08b42">
 <link rel="stylesheet" href="/css/geschenk.css?v=45a6bb94">
 <link rel="stylesheet" href="/css/kurse.css?v=54c9249c">
@@ -1794,15 +1795,18 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 </section>
 
 <section class="page astro" id="astro" data-page="astro" data-slug="astro" data-title="Intergalaktisches Observatorium für Astrofotografen · Alberto Janev" hidden>
-  <div class="bu" id="buehne" data-pano="/bilder/astro/pano-nachher.jpg" data-farbe="/bilder/astro/mond-farbe.jpg" data-hoehe="/bilder/astro/mond-hoehe.jpg"><img src="/bilder/astro/pano-nachher.jpg" width="2000" height="1020" alt="Milchstraßenbogen über einem Waldstück, fotografiert von Alberto Janev" fetchpriority="high" decoding="async"></div>
   <nav class="as-nav" aria-label="Astrofotografie"><a href="/astro/" aria-current="page">Heute</a><a href="/astro/milchstrassen-planer/">Milchstraße</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/#werkzeuge">Alles</a></nav>
   <div class="ck" id="cockpit">
-  <dl class="tm" id="h-tm" hidden><div><dt data-t="tOrt"></dt><dd id="tm-o"></dd></div><div><dt>UTC</dt><dd id="tm-u"></dd></div><div><dt data-t="tSt"></dt><dd id="tm-s"></dd></div><div><dt data-t="tSo"></dt><dd id="tm-h"></dd></div><div><dt data-t="mond"></dt><dd id="tm-m"></dd></div><div><dt data-t="tHi"></dt><dd id="tm-l"></dd></div></dl>
+  <div class="fen" aria-hidden="true"><svg viewBox="0 0 220 90"><path d="M20 90V52a62 50 0 0 1 124 0V90Z"/><path d="M74 3h16v49H74z" class="sp"/><path d="M10 88h146v4H10z"/></svg></div>
+  <div class="ins il" id="p-l"><dl class="tm" id="h-tm" hidden><div><dt data-t="tOrt"></dt><dd id="tm-o"></dd></div><div><dt>UTC</dt><dd id="tm-u"></dd></div><div><dt data-t="tSt"></dt><dd id="tm-s"></dd></div><div><dt data-t="tSo"></dt><dd id="tm-h"></dd></div><div><dt data-t="mond"></dt><dd id="tm-m"></dd></div><div><dt data-t="tHi"></dt><dd id="tm-l"></dd></div></dl></div>
   <div class="bo">
+  <div class="bu" id="buehne" data-pano="/bilder/astro/pano-nachher.jpg" data-farbe="/bilder/astro/mond-farbe.jpg" data-hoehe="/bilder/astro/mond-hoehe.jpg"><img src="/bilder/astro/pano-nachher.jpg" width="2000" height="1020" alt="Milchstraßenbogen über einem Waldstück, fotografiert von Alberto Janev" fetchpriority="high" decoding="async"></div>
+    <svg class="netz" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-20 90Q400 40 820 90M-20 190Q400 150 820 190M-20 290Q400 270 820 290M-20 390Q400 395 820 390M120 -10Q90 220 60 460M270 -10Q255 220 235 460M420 -10V460M570 -10Q585 220 605 460M720 -10Q750 220 780 460"/></svg><span class="fkr" aria-hidden="true"></span>
       <h2 class="as-t" id="axTitle" data-h1>Intergalaktisches Observatorium <span>für Astrofotografen</span></h2>
       <p class="as-sub">Ort, Motiv und Kamera wählen. Du liest sofort, ob es klappt, wann du losgehst und wie du die Kamera einstellst.</p>
       <div class="zl" id="h-zl" hidden><p id="h-zn"></p><p id="h-zw"></p><p id="h-tz"></p><p id="h-tt"></p></div>
   </div>
+  <div class="ins ir" id="p-r"></div>
   <div class="hn wrap ob" id="heute" data-orte="/js/orte.js" data-gear="/js/ausruestung.js" data-objekte="/js/objekte.js" data-planer="/astro/milchstrassen-planer/" data-live="/astro/live/" data-atlas="/astro/atlas/" data-ereignisse="/astro/ereignisse/" hidden>
     <h3 class="as-h" data-t="sOrt">Wo fotografierst du?</h3>
     <p class="as-p" id="h-tipp0" data-t="tipp"></p>
@@ -2545,6 +2549,7 @@ footer .legalnote{flex-basis:100%;margin:0;max-width:none;font-size:.74rem;color
 <script src="/js/vergleich.js?v=291381e2"></script>
 <script src="/js/himmel.js?v=0"></script>
 <script src="/js/belichtung.js?v=0"></script>
+<script src="/js/pult.js"></script>
 <script src="/js/warum.js"></script>
 <script src="/js/buehne.js"></script>
 <script src="/js/ton.js?v=0"></script>

@@ -1315,7 +1315,8 @@ window.SPRACHE={
 "wKrat": "Para captar muchos cráteres nítidos, esta cámara necesita al menos {n} mm de focal.",
 "probeT": "Así se verá la Luna en tu foto al máximo aumento (calculado).",
 "probeA": "Detalle en el límite de la sombra al máximo aumento (calculado).",
-"probeV": "Detalle en el límite de la sombra, reducido (calculado). Tu foto mostrará cráteres aún más finos."
+"probeV": "Detalle en el límite de la sombra, reducido (calculado). Tu foto mostrará cráteres aún más finos.",
+"pHoe": "Altura"
 },
 "warum": {
 "knopf": "¿Por qué este resultado?",
