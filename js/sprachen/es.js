@@ -1302,7 +1302,13 @@ window.SPRACHE={
 "gut": "bien",
 "mittel": "regular",
 "schlecht": "no se puede",
-"balken": "Noche desde la puesta hasta la salida del Sol; en dorado, el mejor momento"
+"balken": "Noche desde la puesta hasta la salida del Sol; en dorado, el mejor momento",
+"bEmp": "Recomendado: f/{n}",
+"bMond": "Aquí casi cualquier objetivo es muy nítido, y la Luna brilla lo suficiente.",
+"bStern": "Capta mucha luz y mantiene las estrellas redondas también en los bordes.",
+"bOffen": "Abierto del todo: aquí cuenta cada pizca de luz.",
+"bMax": "Esta óptica no se abre más. Para la Luna es suficiente.",
+"wUntO": "Incluso con el diafragma abierto del todo falta luz ({n} EV). Aclara después el archivo RAW."
 },
 "warum": {
 "knopf": "¿Por qué este resultado?",

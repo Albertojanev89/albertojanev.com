@@ -541,7 +541,7 @@
       var gut = n.sun[j] <= -18 && n.gc[j] >= MINALT && n.moon[j] <= 0, u = uhr(n.t + j * 300000), voll = j > S.von && u.slice(0, 2) !== uhr(n.t + j * 300000 - 300000).slice(0, 2);
       if (n.gc[j] < huegelhoch(enu(gg, lst(n.t + j * 300000, S.ort.lon), la))) { continue; }
       cx.fillStyle = gut ? '#efd0fe' : 'rgba(255,255,255,.5)'; cx.beginPath(); cx.arc(p[0], p[1], voll ? 3.6 : gut ? 1.7 : 1.1, 0, 7); cx.fill();
-      if (voll && p[1] < boden - 30 && p[0] > 24 && p[0] < w - 24 && !(pz && n.gc[ri] > 0 && Math.abs(p[0] - pz[0]) < 46 && Math.abs(p[1] - pz[1]) < 60)) { cx.fillStyle = gut ? '#dd9efc' : 'rgba(255,255,255,.72)'; var pn = pr(enu(gg, lst(n.t + (j + 3) * 300000, S.ort.lon), la)) || p, steil = Math.abs(pn[1] - p[1]) > Math.abs(pn[0] - p[0]); if (steil) { cx.textAlign = 'left'; cx.fillText(+u.slice(0, 2) + ' Uhr', p[0] + 12, p[1] + 5); cx.textAlign = 'center'; } else { cx.fillText(+u.slice(0, 2) + ' Uhr', p[0], p[1] + (p[1] > boden - 60 ? -11 : 20)); } }
+      if (voll && p[1] < boden - 30 && p[0] > 24 && p[0] < w - 24 && !(pz && n.gc[ri] > 0 && Math.abs(p[0] - pz[0]) < 46 && Math.abs(p[1] - pz[1]) < 60)) { cx.fillStyle = gut ? '#f2b0c4' : 'rgba(255,255,255,.72)'; var pn = pr(enu(gg, lst(n.t + (j + 3) * 300000, S.ort.lon), la)) || p, steil = Math.abs(pn[1] - p[1]) > Math.abs(pn[0] - p[0]); if (steil) { cx.textAlign = 'left'; cx.fillText(+u.slice(0, 2) + ' Uhr', p[0] + 12, p[1] + 5); cx.textAlign = 'center'; } else { cx.fillText(+u.slice(0, 2) + ' Uhr', p[0], p[1] + (p[1] > boden - 60 ? -11 : 20)); } }
     }
     if (!gl) {
     /* Hügel */
@@ -565,8 +565,8 @@
     /* Zentrum */
     p = pr(enu(gc(T), th, la));
     if (p && n.gc[ri] > 0) {
-      cx.strokeStyle = '#da8df6'; cx.lineWidth = 1.5; [0, 1, 2, 3].forEach(function (v) { cx.beginPath(); cx.arc(p[0], p[1], 19, (v + 0.14) * Math.PI / 2, (v + 0.86) * Math.PI / 2); cx.stroke(); cx.beginPath(); cx.moveTo(p[0] + 14 * cos(v * Math.PI / 2), p[1] + 14 * sin(v * Math.PI / 2)); cx.lineTo(p[0] + 26 * cos(v * Math.PI / 2), p[1] + 26 * sin(v * Math.PI / 2)); cx.stroke(); });
-      var pv = pr(enu(gc(T), lst(ms + 900000, S.ort.lon), la)) || p, st2 = Math.abs(pv[1] - p[1]) > Math.abs(pv[0] - p[0]); cx.textAlign = st2 ? 'right' : 'center'; cx.fillStyle = '#dd9efc'; cx.shadowColor = '#000'; cx.shadowBlur = 6; cx.fillText('Zentrum, ' + Math.round(n.gc[ri]) + '° ' + kurzR(n.gaz[ri]), p[0] - (st2 ? 26 : 0), p[1] - (st2 ? -5 : 27)); cx.shadowBlur = 0;
+      cx.strokeStyle = '#ee9fb8'; cx.lineWidth = 1.5; [0, 1, 2, 3].forEach(function (v) { cx.beginPath(); cx.arc(p[0], p[1], 19, (v + 0.14) * Math.PI / 2, (v + 0.86) * Math.PI / 2); cx.stroke(); cx.beginPath(); cx.moveTo(p[0] + 14 * cos(v * Math.PI / 2), p[1] + 14 * sin(v * Math.PI / 2)); cx.lineTo(p[0] + 26 * cos(v * Math.PI / 2), p[1] + 26 * sin(v * Math.PI / 2)); cx.stroke(); });
+      var pv = pr(enu(gc(T), lst(ms + 900000, S.ort.lon), la)) || p, st2 = Math.abs(pv[1] - p[1]) > Math.abs(pv[0] - p[0]); cx.textAlign = st2 ? 'right' : 'center'; cx.fillStyle = '#f2b0c4'; cx.shadowColor = '#000'; cx.shadowBlur = 6; cx.fillText('Zentrum, ' + Math.round(n.gc[ri]) + '° ' + kurzR(n.gaz[ri]), p[0] - (st2 ? 26 : 0), p[1] - (st2 ? -5 : 27)); cx.shadowBlur = 0;
     }
   }
 

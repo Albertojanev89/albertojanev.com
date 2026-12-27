@@ -39,6 +39,7 @@
     e.eHim = E * o.himmel * p * p * qe; e.eZiel = E * lz * p * p * qe; e.lux = E * (o.himmel + lz);
     var max = Math.min(k.iso || 12800, 25600), t, soll, I, cosd = Math.max(0.03, Math.cos(o.de * R));
     if (o.art === 'mond' || o.art === 'scheibe') {
+      if (o.spitze) { lz *= o.spitze; e.lux = E * (o.himmel + lz); }      /* auf die helle Seite belichten, nicht auf den Mittelwert mit der dunklen Schattengrenze */
       soll = o.art === 'mond' ? 25 : 12; var tm = Math.min(o.nachf ? 1 : s * 0.7 / 15.04, o.art === 'mond' ? 1 / 30 : 1 / 60); I = 100; t = soll / 100 / (E * lz);
       if (t > tm) { t = tm; I = soll / (E * lz * t); } t = unten(t); I = k.astro ? null : iso(soll / (E * lz * t), max); e.grenze = tm; e.v = [{ t: t, iso: I, n: 0 }]; e.unter = I ? lg(soll / (E * lz * t) / I) / lg(2) : 0; return e;
     }

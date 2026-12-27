@@ -260,7 +260,7 @@
         cx.beginPath(); cx.strokeStyle = 'rgba(120,200,255,.55)'; grosskreis([1, 0, 0, 0, 1, 0, 0, 0, 1], 0, pxg); cx.stroke(); cx.setLineDash([]);
       }
       if (A.an.mitte) { cx.beginPath(); cx.strokeStyle = 'rgba(140,215,255,.8)'; cx.lineWidth = 1.4; cx.setLineDash([3, 7]); grosskreis(GAL, 0, pxg); cx.stroke(); cx.setLineDash([]); }
-      if (A.an.linien) { cx.lineWidth = 1; cx.strokeStyle = 'rgba(218,141,246,' + 0.5 * sicht + ')'; cx.beginPath(); K.bilder.forEach(function (b) { linie(b.l); }); cx.stroke(); }
+      if (A.an.linien) { cx.lineWidth = 1; cx.strokeStyle = 'rgba(238,159,184,' + 0.5 * sicht + ')'; cx.beginPath(); K.bilder.forEach(function (b) { linie(b.l); }); cx.stroke(); }
       if (A.an.muster) { cx.lineWidth = 1.6; cx.strokeStyle = 'rgba(120,235,170,.75)'; cx.beginPath(); K.muster.forEach(function (b) { linie(b.l); }); cx.stroke(); }
       var gr = pt ? (pxg < 3.2 ? 5.2 : 6) - tag * 3.4 : pxg < 2.2 ? 4.6 : pxg < 5 ? 5.4 : 6.6, sk = Math.min(1.7, 0.62 + pxg * 0.05), letzte = -1; st = K.sterne;
       for (i = 0; i < st.length; i++) {
@@ -275,7 +275,7 @@
         p = pr(sv); if (drin(p, 10)) { cx.fillStyle = '#eaf6ff'; cx.beginPath(); cx.arc(p[0], p[1], Math.max(8, pxg * 0.27), 0, 7); cx.fill(); text('Sonne', p[0] + 14, p[1] + 5, '#c3ebff', SK); A.treffer.push([p[0], p[1], { sonne: 1 }]); }
         p = pr(mv); if (drin(p, 10)) { mondbild(p[0], p[1], Math.max(8, pxg * 0.26), sv, mv); text('Mond', p[0] + 14, p[1] + 5, '#fff', SK); A.treffer.push([p[0], p[1], { mond: 1 }]); }
       }
-      p = pr(GC); if (p && A.an.zentrum !== false && drin(p, 0)) { cx.strokeStyle = '#ffc45c'; cx.lineWidth = 1.5; cx.beginPath(); cx.arc(p[0], p[1], 11, 0, 7); cx.moveTo(p[0] - 17, p[1]); cx.lineTo(p[0] - 7, p[1]); cx.moveTo(p[0] + 7, p[1]); cx.lineTo(p[0] + 17, p[1]); cx.moveTo(p[0], p[1] - 17); cx.lineTo(p[0], p[1] - 7); cx.moveTo(p[0], p[1] + 7); cx.lineTo(p[0], p[1] + 17); cx.stroke(); text('Zentrum', p[0], p[1] + 31, '#e2abfd', SK, true); }
+      p = pr(GC); if (p && A.an.zentrum !== false && drin(p, 0)) { cx.strokeStyle = '#ffc45c'; cx.lineWidth = 1.5; cx.beginPath(); cx.arc(p[0], p[1], 11, 0, 7); cx.moveTo(p[0] - 17, p[1]); cx.lineTo(p[0] - 7, p[1]); cx.moveTo(p[0] + 7, p[1]); cx.lineTo(p[0] + 17, p[1]); cx.moveTo(p[0], p[1] - 17); cx.lineTo(p[0], p[1] - 7); cx.moveTo(p[0], p[1] + 7); cx.lineTo(p[0], p[1] + 17); cx.stroke(); text('Zentrum', p[0], p[1] + 31, '#f5c0cf', SK, true); }
       if (A.an.objekte) {
         var ob = H.objekte(), grenze = pxg < 3 ? 1 : pxg < 8.5 ? 2 : pxg < 14 ? 3 : 9; ob.forEach(function (b) {
           if (A.filter ? !A.filter(b) : (b.rang > grenze && b !== A.wahl)) { return; } p = pr(b.v); if (!drin(p, 4)) { return; } var r = Math.max(5, Math.min(900, (b.gr || 0) / 120 * pxg)); cx.strokeStyle = (H.TYP[b.typ] || H.TYP.AST)[1]; cx.globalAlpha = 0.95 * Math.max(0.5, sicht); cx.lineWidth = 1.3; zeichen(cx, b.typ, p[0], p[1], r); cx.globalAlpha = 1; A.treffer.push([p[0], p[1], { objekt: b }, r]);

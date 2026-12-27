@@ -1302,7 +1302,13 @@ window.SPRACHE={
 "gut": "dobro",
 "mittel": "uvjetno",
 "schlecht": "ne može",
-"balken": "Noć od zalaska do izlaska Sunca, zlatno je najbolje vrijeme"
+"balken": "Noć od zalaska do izlaska Sunca, zlatno je najbolje vrijeme",
+"bEmp": "Preporučeno: f/{n}",
+"bMond": "Ovdje je gotovo svaki objektiv doista oštar, a sjajan Mjesec daje dovoljno svjetla.",
+"bStern": "Hvata puno svjetla, a zvijezde ostaju okrugle i na rubu slike.",
+"bOffen": "Potpuno otvoreno: ovdje je važan svaki tračak svjetla.",
+"bMax": "Ova se optika ne može više otvoriti. Za Mjesec je to dovoljno.",
+"wUntO": "I uz potpuno otvorenu blendu nedostaje svjetla ({n} EV). Poslije posvijetli RAW."
 },
 "warum": {
 "knopf": "Zašto baš ovaj rezultat?",

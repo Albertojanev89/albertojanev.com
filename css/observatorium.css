@@ -4,8 +4,8 @@
 .ob h2{margin:44px 0 6px}.ob .hi{margin:0 0 16px;max-width:none;color:var(--mut)}
 .ob label{display:block;margin:0 0 6px;color:var(--mut);font-size:.92rem}
 .ob input,.ob select{width:100%;min-height:48px;padding:8px 13px;border:1px solid #452f61;border-radius:5px;background:#0c0615;color:#fff;font:500 1rem/1.2 var(--sans)}
-.ob input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--bl)}.ob input[type=range]{padding:0;border:0;background:none;accent-color:#da8df6}
-.ob select{appearance:none;-webkit-appearance:none;padding-right:34px;background:#0c0615 linear-gradient(45deg,transparent 50%,#da8df6 50%) calc(100% - 19px) 21px/6px 6px no-repeat;background-image:linear-gradient(45deg,transparent 50%,#da8df6 50%),linear-gradient(-45deg,transparent 50%,#da8df6 50%);background-position:calc(100% - 19px) 21px,calc(100% - 13px) 21px;background-size:6px 6px;background-repeat:no-repeat}
+.ob input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--bl)}.ob input[type=range]{padding:0;border:0;background:none;accent-color:#ee9fb8}
+.ob select{appearance:none;-webkit-appearance:none;padding-right:34px;background:#0c0615 linear-gradient(45deg,transparent 50%,#ee9fb8 50%) calc(100% - 19px) 21px/6px 6px no-repeat;background-image:linear-gradient(45deg,transparent 50%,#ee9fb8 50%),linear-gradient(-45deg,transparent 50%,#ee9fb8 50%);background-position:calc(100% - 19px) 21px,calc(100% - 13px) 21px;background-size:6px 6px;background-repeat:no-repeat}
 .ok{color:var(--ok)!important}.g{color:var(--ge)!important}.r{color:var(--ro)!important}
 /* Ort */
 .ob-ort{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;position:relative;max-width:560px}.ob-ort label{grid-column:1/3;margin:0}
@@ -65,7 +65,7 @@
 #e-liste li{display:grid;grid-template-columns:130px 150px minmax(0,1fr) 190px;gap:4px 18px;padding:14px 16px;border-bottom:1px solid var(--line)}#e-liste li:last-child{border:0}#e-liste p{margin:0;max-width:none}#e-liste .dt{color:#fff;font-weight:600}#e-liste .zt{font-family:var(--mo);font-size:.96rem;color:#c6bcd1}#e-liste h4{margin:0 0 2px;color:#fff;font:600 1.05rem/1.4 var(--sans)}#e-liste span{font-size:.96rem;text-align:right}#e-liste .n{color:var(--mut)}
 /* Rechner */
 .re{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.re .ein{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:16px}.re dl{border-top:1px solid var(--line)}
-#b-bild{padding:6px 16px 0}#b-bild svg{display:block;max-height:240px;width:100%}#b-bild .ra{fill:#0c0615;stroke:#da8df6;stroke-width:1.5}#b-bild .ob{fill:rgba(218,141,246,.3);stroke:#da8df6;stroke-width:1.5}
+#b-bild{padding:6px 16px 0}#b-bild svg{display:block;max-height:240px;width:100%}#b-bild .ra{fill:#0c0615;stroke:#ee9fb8;stroke-width:1.5}#b-bild .ob{fill:rgba(238,159,184,.3);stroke:#ee9fb8;stroke-width:1.5}
 /* Arten und Wissen */
 .ar-l{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}.ar-l .fe{display:flex;flex-direction:column;scroll-margin-top:80px}.ar-l dl dd{font-family:var(--sans);max-width:62%}.ar-l .as-mehr{margin:auto 0 0;padding:4px 16px 18px}
 .warn{margin:0 16px 12px;padding:12px 14px;border:1px solid var(--ro);color:#fff;font-weight:600;font-size:1rem}
