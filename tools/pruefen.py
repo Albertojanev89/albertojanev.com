@@ -63,6 +63,8 @@ for p, s in sorted(seiten.items()):
 # Bilder und Dateien, die in CSS/JS genannt werden
 for ordner in ('js', 'css'):
     for n in sorted(os.listdir(os.path.join(ROOT, ordner))):
+        if os.path.isdir(os.path.join(ROOT, ordner, n)):
+            continue
         t = open(os.path.join(ROOT, ordner, n), encoding='utf-8').read()
         for r in sorted(set(re.findall(r'/(?:bilder|galerie)/[\w./-]+\.(?:jpe?g|png|webp|svg|mp4|webm)', t))):
             if not os.path.isfile(datei(r)):

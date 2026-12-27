@@ -66,9 +66,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 ::selection{background:var(--gold);color:#111}
 .hm-lk{margin:22px 0 0}.hm-javm .hm-lk{margin:22px auto 0;text-align:center}
 </style>
-<link rel="stylesheet" href="/css/astro.css?v=57642a21">
+<link rel="stylesheet" href="/css/astro.css?v=390c5c5e">
 <link rel="stylesheet" href="/css/observatorium.css?v=69b40bd2">
-<link rel="stylesheet" href="/css/heute.css?v=f744fd76">
+<link rel="stylesheet" href="/css/heute.css?v=a2689f07">
 <link rel="stylesheet" href="/css/seite.css?v=c7705091">
 </head><body data-seiten="home: bilder:bilder produkte:produkte kurse:kurse luminar:luminar marken:marken quiz:quiz dreieck:belichtungsdreieck astro:astro vergleich:smartphone-vs-kamera youtube:youtube instagram:instagram datenschutz:datenschutz impressum:impressum">
 
@@ -80,7 +80,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
     </div>
     <a class="logo" href="/" aria-label="Alberto Janev – Startseite"><img src="/logo.png" alt="Alberto Janev"></a>
     <div class="tools">
-      <div class="lang" role="group" aria-label="Sprache"><button type="button" data-lang="de" aria-pressed="true">DE</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="sk" aria-pressed="false">SK</button><button type="button" data-lang="it" aria-pressed="false">IT</button></div>
+      <div class="lang" role="group" aria-label="Sprache"><button type="button" data-lang="de" aria-pressed="true">DE</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="sk" aria-pressed="false">SK</button><button type="button" data-lang="it" aria-pressed="false">IT</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="hr" aria-pressed="false">HR</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div>
       <a class="coop" href="/marken/">Kooperation</a>
       <a class="ico yt-out" href="#" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8Z" fill="currentColor"/></svg></a>
       <a class="ico ig-out" href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a>
@@ -109,7 +109,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <li><a href="#kontakt">Kontakt</a></li>
     </ul>
     <p class="mn-x"><a href="/">Home</a><a href="/youtube/">YouTube</a><a href="/instagram/">Instagram</a></p>
-    <div class="lang dl" role="group" aria-label="Sprache"><button type="button" data-lang="de" aria-pressed="true">Deutsch</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="sk" aria-pressed="false">Slovenčina</button><button type="button" data-lang="it" aria-pressed="false">Italiano</button></div>
+    <div class="lang dl" role="group" aria-label="Sprache"><button type="button" data-lang="de" aria-pressed="true">Deutsch</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="sk" aria-pressed="false">Slovenčina</button><button type="button" data-lang="it" aria-pressed="false">Italiano</button><button type="button" data-lang="es" aria-pressed="false">Español</button><button type="button" data-lang="hr" aria-pressed="false">Hrvatski</button><button type="button" data-lang="ru" aria-pressed="false">Русский</button></div>
     <small>© 2026 Alberto Janev</small>
   </nav>
 </div>
@@ -151,7 +151,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <button type="button" id="h-next" class="haupt" hidden></button>
       <div id="h-da" hidden>
         <div class="he"><h4 data-t="wie"></h4><button type="button" class="haupt" id="h-cta" hidden></button>
-          <div id="h-erg" hidden><div class="he-g" id="h-gross"></div><p id="h-hinw"></p>
+          <div id="h-erg" hidden><div class="he-g" id="h-gross"></div><p id="h-hinw"></p><button type="button" class="haupt" id="h-warum"></button>
             <div class="he-z"><div id="h-bild"></div><dl id="h-werte"></dl></div>
             <table id="h-var"><tbody></tbody></table>
             <details class="mehr"><summary data-t="rechenweg"></summary><dl id="h-weg"></dl><p class="hkl" data-t="wegT"></p></details></div></div>
@@ -344,13 +344,15 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
   </div>
 </footer>
 
-<script src="/js/app.js?v=cf3c008c"></script>
+<script src="/js/sprachen/laden.js?v=f4dad74d" data-v="f4dad74d"></script>
+<script src="/js/app.js?v=84d304ab"></script>
 <button type="button" class="snd-hint" id="sndHint" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><span>Ton aktivieren</span></button>
 <script src="/js/himmel.js?v=2b631ca8"></script>
 <script src="/js/belichtung.js?v=b571304b"></script>
+<script src="/js/warum.js?v=815cc2be"></script>
 <script src="/js/buehne.js?v=226c56c9"></script>
-<script src="/js/ton.js?v=3061995e"></script>
-<script src="/js/heute.js?v=9eb65f7a"></script>
+<script src="/js/ton.js?v=2d36276e"></script>
+<script src="/js/heute.js?v=af3785db"></script>
 <script src="/js/instrument.js?v=132bceed"></script>
 <script src="/js/bewegung.js?v=ea64999e"></script>
 <script src="/js/astro.js?v=db5f4eac"></script>

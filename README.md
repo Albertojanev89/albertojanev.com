@@ -37,6 +37,8 @@ python3 tools/pruefen.py        # findet kaputte Links und fehlende Bilder
 
 ## Intergalaktisches Observatorium für Astrofotografen (/astro/)
 - **Heute-Planer** auf der Übersicht: `js/heute.js` (Rechnung, Texte in vier Sprachen), `css/heute.css`. Motiv, Ort und Nacht wählen, Antwort lesen. Belichtung, ISO, Himmelshelligkeit: `js/belichtung.js`. Kameras, Objektive, Teleskope: `tools/observatorium/ausruestung.py` erzeugt `js/ausruestung.js` (Objektive teils Lensfun, CC BY-SA 3.0, Nennung nicht entfernen). Milchstraßen-Regeln müssen gleich bleiben wie in `js/planer.js`.
+- `js/buehne.js`: Fenster ins All (WebGL, eine Szene je Motiv). `js/warum.js`: Erklärung „Warum dieses Ergebnis?“ mit den eigenen Zahlen.
+- **Sprachen** DE, EN, SK, IT, ES, HR, RU: Wörterbücher in `js/sprachen/<sprache>.js` (Teile `seite`, `heute`, `warum`, `namen`), geladen von `js/sprachen/laden.js`. Schlüssel in `seite` = deutscher Text; wer Deutsch ändert, ändert den Schlüssel in allen sechs Dateien mit. EN/SK/IT des Planers stehen direkt in `js/heute.js`.
 - `js/ton.js`: Klang im Astro-Bereich (nur Schalter-Klick bei Tasten, kein Hintergrundgeräusch), vollständig im Browser erzeugt, keine Aufnahmen. Ausschalter unten rechts, Zustand nur in der Adresse (`ton=0`).
 - Übersicht: `tools/vorlage.html` (Section `astro`). Unterseiten live, atlas, objekte, ereignisse, rechner, arten, wissen: `tools/build_extra.py`, Funktion `ob()`.
 - `js/himmel.js`: Rechnung (Sonne, Mond, Planeten), Ortswahl, Himmelsansicht (WebGL + Canvas), Wetterabruf. Darauf bauen `live.js`, `atlas.js`, `objektliste.js` auf. `ereignisliste.js` und `rechner.js` sind eigenständig.

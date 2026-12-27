@@ -183,6 +183,9 @@ def slim(s, show):
             s = re.sub(r'<link rel="stylesheet" href="/%s(?:\?[^"]*)?">\n|<script src="/%s(?:\?[^"]*)?"></script>\n' % (re.escape(f), re.escape(f)), '', s)
     if show == 'astro':  # Wetter nur nach Tipp auf „Wolken prüfen“
         s = s.replace("connect-src 'none'", 'connect-src https://api.met.no https://api.brightsky.dev', 1)
+    # Wörterbücher: gemeinsame Versionsnummer aus allen Sprachdateien
+    sv = hashlib.sha1(''.join(sha8('js/sprachen/' + n) for n in sorted(os.listdir(os.path.join(ROOT, 'js/sprachen')))).encode()).hexdigest()[:8]
+    s = re.sub(r'<script src="/js/sprachen/laden\.js[^"]*" data-v="[^"]*">', '<script src="/js/sprachen/laden.js?v=%s" data-v="%s">' % (sv, sv), s)
     # Ortsliste mit Versionsnummer
     s = re.sub(r'(data-(?:orte|gear|objekte))="(/js/\w+\.js)"', lambda m: '%s="%s?v=%s"' % (m.group(1), m.group(2), sha8(m.group(2))), s)
     return re.sub(r'\n{3,}', '\n\n', s)

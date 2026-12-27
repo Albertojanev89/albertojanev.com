@@ -2,7 +2,7 @@
    Er wird im Browser erzeugt (Web Audio), keine Aufnahmen, keine fremden Dateien, nichts wird gespeichert. */
 (function () {
   'use strict';
-  var AC = window.AudioContext || window.webkitAudioContext, c = null, an = !/[#&]ton=0\b/.test(location.hash), rausch = null, LG = (/[?&]lang=(en|sk|it)\b/.exec(location.search) || [0, 'de'])[1], TX = { de: ['Tastenton ausschalten', 'Tastenton einschalten'], en: ['Turn sound off', 'Turn sound on'], sk: ['Vypnúť zvuk', 'Zapnúť zvuk'], it: ['Disattiva audio', 'Attiva audio'] }[LG], T = window.TON = { klick: function () { return; } };
+  var AC = window.AudioContext || window.webkitAudioContext, c = null, an = !/[#&]ton=0\b/.test(location.hash), rausch = null, TX = (window.SPRACHE && window.SPRACHE.ton) || ['Tastenton ausschalten', 'Tastenton einschalten'], T = window.TON = { klick: function () { return; } };
   if (!AC) { return; }
   function lauf(sek) { var n = Math.floor(c.sampleRate * sek), b = c.createBuffer(1, n, c.sampleRate), d = b.getChannelData(0), i; for (i = 0; i < n; i++) { d[i] = Math.random() * 2 - 1; } return b; }
   function filter(typ, f, q) { var x = c.createBiquadFilter(); x.type = typ; x.frequency.value = f; x.Q.value = q || 0.7; return x; }

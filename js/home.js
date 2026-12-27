@@ -127,7 +127,7 @@
 })();
 ;(function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-hm-go]');if(!a)return;var t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;t.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'})})})();
 ;(function(){var lg=typeof LANG==='string'?LANG:'de';if(lg==='de')return;
-var M={en:{N:'N',O:'E',S:'S',W:'W'},it:{N:'N',O:'E',S:'S',W:'O'},sk:{N:'S',O:'V',S:'J',W:'Z'}}[lg];if(!M)return;
+var M={en:{N:'N',O:'E',S:'S',W:'W'},it:{N:'N',O:'E',S:'S',W:'O'},sk:{N:'S',O:'V',S:'J',W:'Z'},es:{N:'N',O:'E',S:'S',W:'O'},ru:{N:'С',O:'В',S:'Ю',W:'З'},hr:{N:'S',O:'I',S:'J',W:'Z'}}[lg];if(!M)return;
 function tr(t){return t.split('-').map(function(c){return M[c]||c}).join('')}
 var sv=document.querySelector('[data-hm-compass]');if(sv)[].forEach.call(sv.querySelectorAll('text'),function(t){t.textContent=M[t.textContent]||t.textContent});
 [].forEach.call(document.querySelectorAll('[data-hm-dir]'),function(b){b.textContent=tr(b.textContent)})})();
