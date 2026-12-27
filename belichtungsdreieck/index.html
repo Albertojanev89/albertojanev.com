@@ -26,7 +26,7 @@
 <meta name="geo.placename" content="Schärding">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://albertojanev.com/#person", "name": "Alberto Janev", "jobTitle": "Fotografie-Mentor, Skylum Partner und Luminar-Pädagoge", "url": "https://albertojanev.com/", "image": "https://albertojanev.com/bilder/me.jpg", "address": {"@type": "PostalAddress", "addressLocality": "Schärding", "postalCode": "4780", "addressRegion": "Oberösterreich", "addressCountry": "AT"}, "sameAs": ["https://www.youtube.com/@AlbertoJanevofficial", "https://www.instagram.com/albertojanev/", "https://marketplace.skylum.com/de/artists/alberto-janev"], "knowsAbout": ["Fotografie", "Bildbearbeitung", "Luminar Neo", "Stadtfotografie", "Landschaftsfotografie", "Astrofotografie"]}, {"@type": "WebSite", "@id": "https://albertojanev.com/#website", "url": "https://albertojanev.com/", "name": "Alberto Janev", "inLanguage": "de-AT", "publisher": {"@id": "https://albertojanev.com/#person"}}, {"@type": "WebPage", "@id": "https://albertojanev.com/belichtungsdreieck/#webpage", "url": "https://albertojanev.com/belichtungsdreieck/", "name": "Das Belichtungsdreieck einfach erklärt · Alberto Janev", "description": "Blende, Belichtungszeit und ISO interaktiv erklärt: Dreh an den Reglern und sieh, wie sich das Dreieck und das Foto verändern.", "inLanguage": "de-AT", "isPartOf": {"@id": "https://albertojanev.com/#website"}, "breadcrumb": {"@id": "https://albertojanev.com/belichtungsdreieck/#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://albertojanev.com/belichtungsdreieck/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://albertojanev.com/"}, {"@type": "ListItem", "position": 2, "name": "Belichtungsdreieck", "item": "https://albertojanev.com/belichtungsdreieck/"}]}]}</script>
 <style>
-:root{--ink:#ececec;--bg:#0b0b0b;--grey:#111111;--mut:#9a9a9a;--line:#262626;--black:#060606;--card:#141414;--gold:#f2b544;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--max:1240px;--hh:96px;color-scheme:dark}
+:root{--ink:#ececec;--bg:#06090d;--grey:#0a0e15;--mut:#92a1b6;--line:#161f2f;--black:#030507;--card:#0c1018;--gold:#fbbf24;--sans:Mulish,"Avenir Next",Avenir,"Segoe UI",Arial,sans-serif;--max:1240px;--hh:96px;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;background:var(--black)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
@@ -36,37 +36,38 @@ img{max-width:100%;display:block}
 h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 p{max-width:64ch}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 max(24px,env(safe-area-inset-right,0px)) 0 max(24px,env(safe-area-inset-left,0px))}
-.cap{font:400 clamp(1.5rem,3vw,2.15rem)/1.2 var(--sans);letter-spacing:.24em;text-transform:uppercase;text-align:center}
+.cap{font:400 clamp(1.84rem,3vw,2.15rem)/1.2 var(--sans);letter-spacing:.015em;text-transform:none;text-align:center}
 .sub{color:var(--mut);text-align:center;margin:18px auto 0}
 .band{padding:clamp(64px,8vw,104px) 0}
 .grey{background:var(--grey)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 28px;border:1px solid var(--ink);background:var(--gold);color:#111;text-decoration:none;font:500 .74rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:background .25s,color .25s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 28px;border:1px solid var(--ink);background:var(--gold);color:#0a0e15;text-decoration:none;font:500 .9rem/1 var(--sans);letter-spacing:.015em;text-transform:none;cursor:pointer;transition:background .25s,color .25s}
 .btn:hover{background:transparent;color:var(--gold)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:rgba(255,255,255,.35)}
 .btn.ghost:hover{background:transparent;border-color:var(--gold);color:var(--gold)}
-.btn.light{background:var(--gold);color:#111;border-color:var(--gold)}
+.btn.light{background:var(--gold);color:#0a0e15;border-color:var(--gold)}
 .btn.light:hover{background:transparent;color:var(--gold)}
 .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
-a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid #7c8fa8;outline-offset:3px}
 .page{animation:pin .6s ease both}
 @keyframes pin{from{opacity:.001}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 /* Einheitliches dunkles Design */
-.grey{background:linear-gradient(180deg,#0e0e0e,#121212)}
+.grey{background:linear-gradient(180deg,#080c11,#0a0f16)}
 .cap{color:#fff}
 .intro{color:var(--gold)!important}
-.band+.band{border-top:1px solid #161616}
-.pt,.gcat,.step,.card{border:1px solid #1f1f1f}
-.pt:hover,.card:hover{border-color:rgba(242,181,68,.35)}
-.loc-list li{border-color:#2c2c2c!important;color:#ddd}
+.band+.band{border-top:1px solid #0d121b}
+.pt,.gcat,.step,.card{border:1px solid #121a26}
+.pt:hover,.card:hover{border-color:rgba(251,191,36,.35)}
+.loc-list li{border-color:#1c2533!important;color:#ddd}
 .loc-note{color:#7d7d7d!important}
-.drawer .panel{background:#0e0e0e;color:#ececec}
+.drawer .panel{background:#080c11;color:#ececec}
 .drawer li a:hover{color:var(--gold)}
-::selection{background:var(--gold);color:#111}
+::selection{background:var(--gold);color:#0a0e15}
 .hm-lk{margin:22px 0 0}.hm-javm .hm-lk{margin:22px auto 0;text-align:center}
 </style>
-<link rel="stylesheet" href="/css/seite.css?v=d496f7cd">
+<link rel="stylesheet" href="/css/neu.css?v=6762b144">
+<link rel="stylesheet" href="/css/seite.css?v=b1444f3d">
 </head><body data-seiten="home: bilder:bilder produkte:produkte kurse:kurse luminar:luminar marken:marken quiz:quiz dreieck:belichtungsdreieck astro:astro vergleich:smartphone-vs-kamera youtube:youtube instagram:instagram datenschutz:datenschutz impressum:impressum">
 
 <!-- ================= KOPF ================= -->

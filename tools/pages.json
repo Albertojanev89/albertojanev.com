@@ -4,6 +4,7 @@
   "assets": {
     "css/vergleich.css": ["vergleich"], "css/grafik.css": ["vergleich"],
     "js/vergleich.js": ["vergleich"], "js/grafik.js": ["vergleich"],
+    "css/neu.css": ["home", "bilder", "produkte", "kurse", "luminar", "marken", "quiz", "dreieck", "vergleich", "youtube", "instagram", "datenschutz", "impressum"], "js/karten.js": ["home", "bilder"],
     "css/home.css": ["home"], "js/home.js": ["home"],
     "css/geschenk.css": ["home"], "js/geschenk.js": ["home"],
     "css/kurse.css": ["kurse"], "css/kurse-anim.css": ["kurse"], "js/kurse-anim.js": ["kurse"],

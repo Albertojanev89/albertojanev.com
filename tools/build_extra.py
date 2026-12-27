@@ -28,6 +28,8 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
     if astro:
         js = (js + ' js/ton.js js/befehl.js').strip()
         css = css + ' css/hud.css'
+    else:
+        css = css + ' css/neu.css'
     zus = ''.join(f'<link rel="stylesheet" href="/{x}?v={VER(x)}">\n' for x in css.split()) + ''.join(f'<script src="/{x}?v={VER(x)}" defer></script>\n' for x in js.split())
     a = ''.join('<link rel="alternate" hreflang="%s" href="%s">\n' % (l, SITE + p) for l, p in alts)
     n = ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (astro and h == '/astro/') else '', t) for h, t in nav)
