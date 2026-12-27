@@ -14,7 +14,7 @@ window.SPRACHE={
 "Wann und wo klappt dein Foto?": "When and where will your photo work?",
 "Entdecken": "Explore",
 "Was gibt es am Himmel zu sehen?": "What is there to see in the sky?",
-"Milchstraße in Echtzeit": "Milky Way in real time",
+"10 Lernkurse": "10 courses","Astronomie und Quantenphysik leicht erklärt, damit deine Nachtfotos besser werden. Mit Versuchen, Quiz und PDF.": "Astronomy and quantum physics made easy, so your night photos get better. With experiments, a quiz and PDFs. In German.","Lernen starten": "Start learning","Milchstraße in Echtzeit": "Milky Way in real time",
 "Flieg durch Galaxie und Sonnensystem, dreh die Zeit zurück und sieh jede Mission der NASA.": "Fly through the galaxy and the Solar System, turn back time and watch every NASA mission.",
 "Reise starten": "Start the journey",
 "Verstehen und selbst rechnen.": "Understand it and do the maths.",

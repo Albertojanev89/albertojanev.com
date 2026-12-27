@@ -17,7 +17,7 @@ window.SPRACHE={
 "Wann und wo klappt dein Foto?": "Quando e dove riesce la tua foto?",
 "Entdecken": "Scoprire",
 "Was gibt es am Himmel zu sehen?": "Che cosa si vede in cielo?",
-"Milchstraße in Echtzeit": "Via Lattea in tempo reale",
+"10 Lernkurse": "10 corsi","Astronomie und Quantenphysik leicht erklärt, damit deine Nachtfotos besser werden. Mit Versuchen, Quiz und PDF.": "Astronomia e fisica quantistica spiegate in modo semplice, per foto notturne migliori. Con esperimenti, quiz e PDF. In tedesco.","Lernen starten": "Inizia a imparare","Milchstraße in Echtzeit": "Via Lattea in tempo reale",
 "Flieg durch Galaxie und Sonnensystem, dreh die Zeit zurück und sieh jede Mission der NASA.": "Vola nella galassia e nel Sistema solare, torna indietro nel tempo e guarda ogni missione della NASA.",
 "Reise starten": "Inizia il viaggio",
 "Verstehen und selbst rechnen.": "Capire e calcolare.",

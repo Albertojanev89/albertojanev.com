@@ -57,7 +57,7 @@
      "title": "Impressum · Alberto Janev",
      "description": "Impressum und Offenlegung nach § 5 ECG und § 25 MedienG: Alberto Janev, Schärding, Österreich."}
   ],
-  "extra_urls": ["/principium/", "/en/principium/", "/milchstrassen-kalender-2027/", "/astro/milchstrasse/", "/astro/milchstrassen-planer/", "/astro/live/", "/astro/atlas/", "/astro/objekte/", "/astro/ereignisse/", "/astro/rechner/", "/astro/arten/", "/astro/wissen/"],
+  "extra_urls": ["/principium/", "/en/principium/", "/milchstrassen-kalender-2027/", "/astro/milchstrasse/", "/astro/lernen/", "/astro/lernen/licht/", "/astro/lernen/himmel-in-bewegung/", "/astro/lernen/optik/", "/astro/lernen/atmosphaere/", "/astro/lernen/quantenphysik/", "/astro/lernen/sensor/", "/astro/lernen/rauschen-und-stacking/", "/astro/lernen/sterne/", "/astro/lernen/nebel/", "/astro/lernen/milchstrasse-und-galaxien/", "/astro/milchstrassen-planer/", "/astro/live/", "/astro/atlas/", "/astro/objekte/", "/astro/ereignisse/", "/astro/rechner/", "/astro/arten/", "/astro/wissen/"],
   "anchors": {"kontakt": "/#kontakt", "principium": "/principium/", "milchstrasse": "/milchstrassen-kalender-2027/"},
   "book": {
     "name": "Principium",

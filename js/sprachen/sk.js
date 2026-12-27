@@ -17,7 +17,7 @@ window.SPRACHE={
 "Wann und wo klappt dein Foto?": "Kedy a kde sa ti fotka podarí?",
 "Entdecken": "Objavovať",
 "Was gibt es am Himmel zu sehen?": "Čo sa dá vidieť na oblohe?",
-"Milchstraße in Echtzeit": "Mliečna cesta naživo",
+"10 Lernkurse": "10 kurzov","Astronomie und Quantenphysik leicht erklärt, damit deine Nachtfotos besser werden. Mit Versuchen, Quiz und PDF.": "Astronómia a kvantová fyzika jednoducho, aby boli tvoje nočné fotky lepšie. S pokusmi, kvízom a PDF. V nemčine.","Lernen starten": "Začať sa učiť","Milchstraße in Echtzeit": "Mliečna cesta naživo",
 "Flieg durch Galaxie und Sonnensystem, dreh die Zeit zurück und sieh jede Mission der NASA.": "Preleť galaxiou a Slnečnou sústavou, vráť čas a pozri si každú misiu NASA.",
 "Reise starten": "Začať cestu",
 "Verstehen und selbst rechnen.": "Pochopiť a vypočítať si.",

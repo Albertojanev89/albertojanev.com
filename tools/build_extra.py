@@ -300,7 +300,7 @@ ob('milchstrasse', 'Milchstraße in Echtzeit: Planeten, Satelliten und Sonden de
 <aside class="vo-i" id="welt-i"></aside><aside class="ms" id="welt-m"></aside>
 <section class="vz" id="welt-z"></section></div>
 <div class="w ob"><details class="fe mehr"><summary>Wie genau ist das?</summary><p>Die Planeten stehen auf Bogenminuten genau, gerechnet mit den Bahndaten der NASA (JPL) für die Jahre 1800 bis 2050. Tag und Nacht auf der Erde und die Mondphase stimmen zu jedem Zeitpunkt.</p><p>Start, Ende, Höhe und Neigung der Satelliten stammen aus dem Satellitenkatalog von Jonathan McDowell. Für die aktiven Satelliten kommen aktuelle Bahndaten dazu, sie stehen heute an der richtigen Stelle. Für frühere Jahre gibt es frei nur die Bahn, nicht den genauen Punkt darauf: Er ist geschätzt, und das steht bei jedem Satelliten dabei.</p><p>Die Wege der Sonden sind aus den echten Tagen von Start, Vorbeiflügen und Ankunft berechnet. Kleine Kurskorrekturen fehlen. Gezeigt sind Missionen, die die NASA selbst betreibt oder mitbetreibt.</p></details>
-<p class="as-mehr"><a href="/astro/milchstrassen-planer/">Milchstraße fotografieren: zum Planer</a><a href="/astro/wissen/">Milchstraße verstehen</a><a href="/astro/atlas/">Atlas öffnen</a></p><p class="sm">{WELT_Q}</p></div>''', 'Milchstraße in Echtzeit', 'js/leiste.js js/himmel.js js/raumfahrt.js js/welten.js')
+<p class="as-mehr"><a href="/astro/milchstrassen-planer/">Milchstraße fotografieren: zum Planer</a><a href="/astro/lernen/">Lernkurse</a><a href="/astro/atlas/">Atlas öffnen</a></p><p class="sm">{WELT_Q}</p></div>''', 'Milchstraße in Echtzeit', 'js/leiste.js js/himmel.js js/raumfahrt.js js/welten.js')
 
 ob('live', 'Live-Himmel: Milchstraße, Mond und Planeten in Echtzeit · Alberto Janev', 'Der Himmel über deinem Ort in Echtzeit: Sonne, Mond, Planeten, Milchstraße, Sternzeit, Dämmerung und Wetter. Alle Werte laufen im Sekundentakt.', f'''
 <div class="w ob ob-kopf"><h1>Live-Himmel</h1><p class="lead">Was gerade über dir am Himmel steht.</p></div>{NOJS}
@@ -395,6 +395,11 @@ ART = [
 ob('arten', 'Alle Arten der Astrofotografie: Einstellungen und Ausrüstung · Alberto Janev', 'Zehn Arten der Astrofotografie mit Ausrüstung, Startwerten und bester Zeit: Milchstraße, Sternspuren, Deep-Sky, Mond, Planeten, Sonne und mehr.', '<div class="w ob ob-kopf"><h1>Alle Arten der Astrofotografie</h1><p class="lead">Zehn Wege zum Nachthimmel. Nimm die Werte als Start und passe sie an deine Kamera und deinen Himmel an.</p><div class="chips">' + ''.join(f'<a class="kn" href="#{i}">{t}</a>' for i, t, *_ in ART) + '</div><div class="ar-l">' + ''.join(f'<section class="fe" id="{i}"><h2>{t}</h2><p class="tx">{p}</p>{"<p class=warn>" + w + "</p>" if w else ""}<dl>{"".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in d)}</dl><p class="as-mehr">{"".join(f"<a href={chr(34)}{u}{chr(34)}>{n}</a>" for u, n in l)}</p></section>' for i, t, p, d, w, l in ART) + '</div></div>', 'Alle Arten', 'js/leiste.js js/bewegung.js', app=False)
 
 FARB = [('f1', 'O', 'über 30.000 K', 'Alnitak'), ('f2', 'B', '10.000 bis 30.000 K', 'Rigel'), ('f3', 'A', '7.500 bis 10.000 K', 'Wega'), ('f4', 'F', '6.000 bis 7.500 K', 'Prokyon'), ('f5', 'G', '5.300 bis 6.000 K', 'Sonne'), ('f6', 'K', '3.900 bis 5.300 K', 'Arktur'), ('f7', 'M', 'unter 3.900 K', 'Beteigeuze')]
+import sys as _s
+_s.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lernen'))
+from bauen import seiten as _lernen
+_lernen(ob)
+
 ob('wissen', 'Milchstraße verstehen: Aufbau, Farben und Nebel · Alberto Janev', 'Wie die Milchstraße aufgebaut ist, warum Nebel rot oder blau leuchten, was Sternfarben verraten und warum die Luft Licht schluckt. Einfach erklärt.', f'''
 <div class="w ob ob-kopf wi"><h1>Milchstraße verstehen</h1><p class="lead">Was du auf deinen Fotos siehst und warum es so aussieht.</p>
 <figure><img src="/bilder/astro/band.webp" width="2048" height="560" alt="Berechnete Karte der ganzen Milchstraße, in der Mitte das Zentrum, außen die Winterseite"><figcaption>Die ganze Milchstraße, berechnet aus rund 2,5 Millionen Sternen. In der Mitte liegt das Zentrum.</figcaption></figure>
