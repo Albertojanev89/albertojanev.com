@@ -8,7 +8,7 @@
     "css/home.css": ["home"], "js/home.js": ["home"],
     "css/geschenk.css": ["home"], "js/geschenk.js": ["home"],
     "css/kurse.css": ["kurse"], "css/kurse-anim.css": ["kurse"], "js/kurse-anim.js": ["kurse"],
-    "css/astro.css": ["astro"], "css/observatorium.css": ["astro"], "css/heute.css": ["astro"], "css/hud.css": ["astro"], "js/pult.js": ["astro"], "js/heute.js": ["astro"], "js/ton.js": ["astro"], "js/befehl.js": ["astro"], "js/buehne.js": ["astro"], "js/warum.js": ["astro"], "js/belichtung.js": ["astro"], "js/astro.js": ["astro"], "js/himmel.js": ["astro"], "js/instrument.js": ["astro"], "js/welten.js": ["astro"], "js/bewegung.js": ["astro"],
+    "css/astro.css": ["astro"], "css/observatorium.css": ["astro"], "css/heute.css": ["astro"], "css/hud.css": ["astro"], "js/pult.js": ["astro"], "js/heute.js": ["astro"], "js/ton.js": ["astro"], "js/befehl.js": ["astro"], "js/buehne.js": ["astro"], "js/warum.js": ["astro"], "js/belichtung.js": ["astro"], "js/astro.js": ["astro"], "js/himmel.js": ["astro"], "js/bewegung.js": ["astro"],
     "js/aufrufe.js": ["youtube"]
   },
   "pages": [
@@ -57,7 +57,7 @@
      "title": "Impressum · Alberto Janev",
      "description": "Impressum und Offenlegung nach § 5 ECG und § 25 MedienG: Alberto Janev, Schärding, Österreich."}
   ],
-  "extra_urls": ["/principium/", "/en/principium/", "/milchstrassen-kalender-2027/", "/astro/milchstrassen-planer/", "/astro/live/", "/astro/atlas/", "/astro/objekte/", "/astro/ereignisse/", "/astro/rechner/", "/astro/arten/", "/astro/wissen/"],
+  "extra_urls": ["/principium/", "/en/principium/", "/milchstrassen-kalender-2027/", "/astro/milchstrasse/", "/astro/milchstrassen-planer/", "/astro/live/", "/astro/atlas/", "/astro/objekte/", "/astro/ereignisse/", "/astro/rechner/", "/astro/arten/", "/astro/wissen/"],
   "anchors": {"kontakt": "/#kontakt", "principium": "/principium/", "milchstrasse": "/milchstrassen-kalender-2027/"},
   "book": {
     "name": "Principium",

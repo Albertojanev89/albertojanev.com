@@ -17,8 +17,15 @@ window.SPRACHE={
 "Включить звук кнопок"
 ],
 "seite": {
-"Unsere Galaxie und unsere Planeten": "Наша галактика и наши планеты",
-"Flieg von der Milchstraße zur Erde, zum Mond und zu allen Planeten. Ziehen dreht die Ansicht, Tippen bringt dich hin.": "Лети от Млечного Пути к Земле, Луне и всем планетам. Потяни, чтобы повернуть вид, нажми, чтобы подлететь.",
+"Planen": "Планирование",
+"Wann und wo klappt dein Foto?": "Когда и где получится твоё фото?",
+"Entdecken": "Открытия",
+"Was gibt es am Himmel zu sehen?": "Что можно увидеть на небе?",
+"Milchstraße in Echtzeit": "Млечный Путь в реальном времени",
+"Flieg durch Galaxie und Sonnensystem, dreh die Zeit zurück und sieh jede Mission der NASA.": "Лети сквозь галактику и Солнечную систему, верни время назад и посмотри каждую миссию NASA.",
+"Reise starten": "Начать путешествие",
+"Verstehen und selbst rechnen.": "Понять и посчитать.",
+"<strong>Satelliten und Raumfahrt:</strong> Daten aus <a href=\"https://planet4589.org/space/gcat\" target=\"_blank\" rel=\"noopener noreferrer\">GCAT</a> (Jonathan McDowell, planet4589.org/space/gcat), <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, Auswahl und gekürzt. Aktuelle Bahnelemente: CelesTrak. Flugbahnen der Sonden: eigene Berechnung.": "<strong>Спутники и космонавтика:</strong> данные из <a href=\"https://planet4589.org/space/gcat\" target=\"_blank\" rel=\"noopener noreferrer\">GCAT</a> (Jonathan McDowell, planet4589.org/space/gcat), <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, выборка и сокращение. Текущие элементы орбит: CelesTrak. Траектории зондов: собственный расчёт.",
 "<strong>Planeten, Erde und Sonne:</strong> Karten von <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, erstellt aus Bilddaten der NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Größe und Farben angepasst, die Wolken der Venus selbst berechnet. Auch das Modell der Milchstraße ist eine eigene Berechnung.": "<strong>Планеты, Земля и Солнце:</strong> карты <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, созданные на основе снимков NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Размер и цвета изменены, облака Венеры рассчитаны самостоятельно. Модель Млечного Пути тоже собственный расчёт.",
 "Planetenkarten: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, angepasst.": "Карты планет: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, изменено.",
 "<i></i>ganz dunkel <i class=\"m\"></i>Mond am Himmel <i class=\"j\"></i>jetzt": "<i></i>полная темнота <i class=\"m\"></i>Луна на небе <i class=\"j\"></i>сейчас",

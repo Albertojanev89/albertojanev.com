@@ -13,8 +13,15 @@ window.SPRACHE={
 "Dobrý deň, Alberto,\n\nmáme záujem o spoluprácu.\n\nFirma:\nProdukt:\nDruh spolupráce (produktové video, test softvéru, tutoriál):\nObdobie:\n\nS pozdravom\n"
 ],
 "seite": {
-"Unsere Galaxie und unsere Planeten": "Naša galaxia a naše planéty",
-"Flieg von der Milchstraße zur Erde, zum Mond und zu allen Planeten. Ziehen dreht die Ansicht, Tippen bringt dich hin.": "Preleť z Mliečnej cesty k Zemi, Mesiacu a všetkým planétam. Ťahaním pohľad otáčaš, ťuknutím priletíš bližšie.",
+"Planen": "Plánovať",
+"Wann und wo klappt dein Foto?": "Kedy a kde sa ti fotka podarí?",
+"Entdecken": "Objavovať",
+"Was gibt es am Himmel zu sehen?": "Čo sa dá vidieť na oblohe?",
+"Milchstraße in Echtzeit": "Mliečna cesta naživo",
+"Flieg durch Galaxie und Sonnensystem, dreh die Zeit zurück und sieh jede Mission der NASA.": "Preleť galaxiou a Slnečnou sústavou, vráť čas a pozri si každú misiu NASA.",
+"Reise starten": "Začať cestu",
+"Verstehen und selbst rechnen.": "Pochopiť a vypočítať si.",
+"<strong>Satelliten und Raumfahrt:</strong> Daten aus <a href=\"https://planet4589.org/space/gcat\" target=\"_blank\" rel=\"noopener noreferrer\">GCAT</a> (Jonathan McDowell, planet4589.org/space/gcat), <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, Auswahl und gekürzt. Aktuelle Bahnelemente: CelesTrak. Flugbahnen der Sonden: eigene Berechnung.": "<strong>Satelity a kozmonautika:</strong> údaje z <a href=\"https://planet4589.org/space/gcat\" target=\"_blank\" rel=\"noopener noreferrer\">GCAT</a> (Jonathan McDowell, planet4589.org/space/gcat), <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, výber a skrátené. Aktuálne dráhové prvky: CelesTrak. Dráhy sond: vlastný výpočet.",
 "<strong>Planeten, Erde und Sonne:</strong> Karten von <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, erstellt aus Bilddaten der NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Größe und Farben angepasst, die Wolken der Venus selbst berechnet. Auch das Modell der Milchstraße ist eine eigene Berechnung.": "<strong>Planéty, Zem a Slnko:</strong> mapy od <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, vytvorené z obrazových údajov NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Veľkosť a farby upravené, oblaky Venuše vlastný výpočet. Aj model Mliečnej cesty je vlastný výpočet.",
 "Planetenkarten: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, angepasst.": "Mapy planét: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, upravené.",
 "<i></i>ganz dunkel <i class=\"m\"></i>Mond am Himmel <i class=\"j\"></i>jetzt": "<i></i>úplná tma <i class=\"m\"></i>Mesiac na oblohe <i class=\"j\"></i>teraz",

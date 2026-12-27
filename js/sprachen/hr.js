@@ -17,8 +17,15 @@ window.SPRACHE={
 "Uključi zvuk tipki"
 ],
 "seite": {
-"Unsere Galaxie und unsere Planeten": "Naša galaksija i naši planeti",
-"Flieg von der Milchstraße zur Erde, zum Mond und zu allen Planeten. Ziehen dreht die Ansicht, Tippen bringt dich hin.": "Leti od Mliječne staze do Zemlje, Mjeseca i svih planeta. Povlačenjem okrećeš prikaz, dodirom stižeš onamo.",
+"Planen": "Planiranje",
+"Wann und wo klappt dein Foto?": "Kada i gdje uspijeva tvoja fotografija?",
+"Entdecken": "Istraži",
+"Was gibt es am Himmel zu sehen?": "Što se može vidjeti na nebu?",
+"Milchstraße in Echtzeit": "Mliječna staza uživo",
+"Flieg durch Galaxie und Sonnensystem, dreh die Zeit zurück und sieh jede Mission der NASA.": "Leti kroz galaksiju i Sunčev sustav, vrati vrijeme i pogledaj svaku NASA-inu misiju.",
+"Reise starten": "Započni putovanje",
+"Verstehen und selbst rechnen.": "Razumij i izračunaj.",
+"<strong>Satelliten und Raumfahrt:</strong> Daten aus <a href=\"https://planet4589.org/space/gcat\" target=\"_blank\" rel=\"noopener noreferrer\">GCAT</a> (Jonathan McDowell, planet4589.org/space/gcat), <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, Auswahl und gekürzt. Aktuelle Bahnelemente: CelesTrak. Flugbahnen der Sonden: eigene Berechnung.": "<strong>Sateliti i svemirski letovi:</strong> podaci iz <a href=\"https://planet4589.org/space/gcat\" target=\"_blank\" rel=\"noopener noreferrer\">GCAT</a> (Jonathan McDowell, planet4589.org/space/gcat), <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, odabrano i skraćeno. Trenutačni elementi putanja: CelesTrak. Putanje sondi: vlastiti izračun.",
 "<strong>Planeten, Erde und Sonne:</strong> Karten von <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, erstellt aus Bilddaten der NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Größe und Farben angepasst, die Wolken der Venus selbst berechnet. Auch das Modell der Milchstraße ist eine eigene Berechnung.": "<strong>Planeti, Zemlja i Sunce:</strong> karte <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, izrađene iz NASA-inih slikovnih podataka, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Veličina i boje prilagođene, oblaci Venere vlastiti su izračun. I model Mliječne staze vlastiti je izračun.",
 "Planetenkarten: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, angepasst.": "Karte planeta: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, prilagođeno.",
 "<i></i>ganz dunkel <i class=\"m\"></i>Mond am Himmel <i class=\"j\"></i>jetzt": "<i></i>potpuni mrak <i class=\"m\"></i>Mjesec na nebu <i class=\"j\"></i>sada",
