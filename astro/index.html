@@ -68,8 +68,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
 </style>
 <link rel="stylesheet" href="/css/astro.css?v=8c55fbbb">
 <link rel="stylesheet" href="/css/observatorium.css?v=784a5ba6">
-<link rel="stylesheet" href="/css/heute.css?v=0df56038">
-<link rel="stylesheet" href="/css/seite.css?v=bb8ee308">
+<link rel="stylesheet" href="/css/heute.css?v=47c54c59">
+<link rel="stylesheet" href="/css/seite.css?v=6e5e46db">
 </head><body data-seiten="home: bilder:bilder produkte:produkte kurse:kurse luminar:luminar marken:marken quiz:quiz dreieck:belichtungsdreieck astro:astro vergleich:smartphone-vs-kamera youtube:youtube instagram:instagram datenschutz:datenschutz impressum:impressum">
 
 <!-- ================= KOPF ================= -->
@@ -99,19 +99,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
         <li><a href="/belichtungsdreieck/">Belichtung</a></li>
         <li><a href="/smartphone-vs-kamera/">Smartphone vs. Kamera</a></li>
       </ul></details></li>
-      <li><details><summary>Astrofotografie</summary><ul>
-        <li><a href="/astro/">Übersicht</a></li>
-        <li><a href="/astro/live/">Live-Himmel</a></li>
-        <li><a href="/astro/milchstrassen-planer/">Milchstraßen-Planer</a></li>
-        <li><a href="/astro/atlas/">Milchstraßen-Atlas</a></li>
-        <li><a href="/astro/objekte/">Deep-Sky-Objekte</a></li>
-        <li><a href="/astro/ereignisse/">Himmelsereignisse</a></li>
-        <li><a href="/astro/rechner/">Rechner</a></li>
-        <li><a href="/astro/arten/">Alle Arten</a></li>
-        <li><a href="/astro/wissen/">Milchstraße verstehen</a></li>
-        <li><a href="/milchstrassen-kalender-2027/">Milchstraße 2027</a></li>
-        <li><a href="/astro/#labor">Astro-Labor</a></li>
-      </ul></details></li>
+      <li class="mn-as"><a href="/astro/"><img src="/bilder/astro/band.webp" width="2048" height="560" alt="" loading="lazy" decoding="async"><b>Astrofotografie</b><span>Planer, Live-Himmel, Atlas</span></a></li>
       <li><details><summary>Principium &amp; Produkte</summary><ul>
         <li><a href="/principium/">Principium</a></li>
         <li><a href="/produkte/">Produkte</a></li>
@@ -136,25 +124,41 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
       <p class="as-sub">Motiv, Ort und Nacht wählen. Du liest sofort, ob es klappt, wann du losgehst und wie du die Kamera einstellst.</p>
     </div></div></div>
   <nav class="as-nav" aria-label="Astrofotografie"><a href="/astro/" aria-current="page">Heute</a><a href="/astro/milchstrassen-planer/">Milchstraße</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/#werkzeuge">Alles</a></nav>
-  <div class="hn wrap ob" id="heute" data-orte="/js/orte.js?v=a67a5a2f" data-planer="/astro/milchstrassen-planer/" data-live="/astro/live/" data-atlas="/astro/atlas/" data-ereignisse="/astro/ereignisse/" hidden>
+  <div class="hn wrap ob" id="heute" data-orte="/js/orte.js?v=a67a5a2f" data-gear="/js/ausruestung.js?v=f8a77732" data-objekte="/js/objekte.js?v=552614de" data-planer="/astro/milchstrassen-planer/" data-live="/astro/live/" data-atlas="/astro/atlas/" data-ereignisse="/astro/ereignisse/" hidden>
     <h3 class="as-h">Was willst du fotografieren?</h3>
-    <div class="hms" role="group" aria-label="Motiv"><button type="button" class="hm" id="hm-milch" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20C8 17 16 8 21 3M7 21c5-3 11-10 14-14M3 15C7 12 12 7 15 3"/></svg><b>Milchstraße</b><small></small></button><button type="button" class="hm" id="hm-mond" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A8 8 0 1 1 10 4.5a6.5 6.5 0 0 0 9 10z"/></svg><b>Mond</b><small></small></button><button type="button" class="hm" id="hm-sterne" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><b>Sternenhimmel</b><small></small></button><button type="button" class="hm" id="hm-nebel" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-28 12 12)"/><circle cx="12" cy="12" r="2"/></svg><b>Nebel und Galaxien</b><small></small></button><button type="button" class="hm" id="hm-planet" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><ellipse cx="12" cy="12" rx="11" ry="3.5" transform="rotate(-20 12 12)"/></svg><b>Planeten</b><small></small></button><button type="button" class="hm" id="hm-meteor" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21L14 10M3 14l6-6M10 21l6-6"/><circle cx="17.5" cy="6.5" r="3"/></svg><b>Sternschnuppen</b><small></small></button></div>
-    <div class="ob-ort"><label for="o-ort">Wo bist du?</label><input id="o-ort" type="text" role="combobox" aria-expanded="false" aria-controls="o-liste" aria-autocomplete="list" autocomplete="off" spellcheck="false"><button type="button" id="o-gps">Mein Standort</button><ul id="o-liste" role="listbox" aria-label="Gefundene Orte" hidden></ul></div><p id="o-info" role="status"></p>
-    <p class="hl">Welche Nacht?</p>
-    <div id="hn-tage" role="group" aria-label="Nacht wählen"></div>
+    <div class="hg"><div class="hs">
+      <div class="hms" role="group" aria-label="Motiv"><button type="button" class="hm" id="hm-milch" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20C8 17 16 8 21 3M7 21c5-3 11-10 14-14M3 15C7 12 12 7 15 3"/></svg><b>Milchstraße</b><small></small></button><button type="button" class="hm" id="hm-mond" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A8 8 0 1 1 10 4.5a6.5 6.5 0 0 0 9 10z"/></svg><b>Mond</b><small></small></button><button type="button" class="hm" id="hm-sterne" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><b>Sternenhimmel</b><small></small></button><button type="button" class="hm" id="hm-nebel" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-28 12 12)"/><circle cx="12" cy="12" r="2"/></svg><b>Nebel und Galaxien</b><small></small></button><button type="button" class="hm" id="hm-planet" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><ellipse cx="12" cy="12" rx="11" ry="3.5" transform="rotate(-20 12 12)"/></svg><b>Planeten</b><small></small></button><button type="button" class="hm" id="hm-meteor" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21L14 10M3 14l6-6M10 21l6-6"/><circle cx="17.5" cy="6.5" r="3"/></svg><b>Sternschnuppen</b><small></small></button></div>
+      <button type="button" class="hw" id="h-ziel" hidden><span data-t="ziel"></span><b></b></button>
+      <button type="button" class="hw" id="h-kam"><span data-t="kamera"></span><b></b></button>
+      <button type="button" class="hw" id="h-obj" disabled><span data-t="objektiv"></span><b></b></button>
+      <div class="hf" id="h-fw" hidden><label for="h-f"><span data-t="brenn"></span><b id="h-fz"></b></label><input type="range" id="h-f" step="1"></div>
+      <div class="hf" id="h-rw" hidden><label for="h-r" data-t="reducer"></label><select id="h-r"></select></div>
+      <div class="hf" id="h-bw" hidden><p class="hl" data-t="blende"></p><div class="hb-l" id="h-bl" role="group"></div></div>
+      <div class="hf" id="h-nw" hidden><p class="hl" data-t="montierung"></p><div class="h2" id="h-nf"><button type="button" data-n="0" data-t="stativ"></button><button type="button" data-n="1" data-t="nachf"></button></div></div>
+      <div class="ob-ort"><label for="o-ort">Wo bist du?</label><input id="o-ort" type="text" role="combobox" aria-expanded="false" aria-controls="o-liste" aria-autocomplete="list" autocomplete="off" spellcheck="false"><button type="button" id="o-gps">Mein Standort</button><ul id="o-liste" role="listbox" aria-label="Gefundene Orte" hidden></ul></div><p id="o-info" role="status"></p>
+      <div class="hf"><label for="h-hi" data-t="dunkel"></label><select id="h-hi"><option value="18.5" data-t="dStadt"></option><option value="20" data-t="dVor"></option><option value="21" data-t="dLand" selected></option><option value="21.7" data-t="dBerg"></option></select></div>
+      <p class="hl">Welche Nacht?</p>
+      <div id="hn-tage" role="group" aria-label="Nacht wählen"></div>
+    </div>
     <div class="ha" id="h-antwort" tabindex="-1">
       <div class="ha-k" aria-live="polite"><p id="h-nacht"></p><p id="h-wort"></p><p id="h-grund"></p></div>
       <div id="h-statt" hidden></div>
       <button type="button" id="h-next" class="haupt" hidden></button>
-      <div class="ha-f" id="h-da" hidden>
-        <div><h4>Wann</h4><p class="gr" id="h-zeit"></p><p id="h-best"></p><div id="h-balken"></div></div>
-        <div><h4>Wohin schauen</h4><div class="ha-r"><div id="h-komp"></div><div><p class="gr" id="h-richt"></p><p id="h-hoch"></p></div></div><p class="hkl" id="h-hilf"></p></div>
-        <div><h4>Kamera einstellen</h4><div class="ha-w"><div><label for="h-kam">Kamera</label><select id="h-kam"><option value="voll">Vollformat</option><option value="apsc">APS-C</option><option value="handy">Handy</option></select></div><div id="h-objw"><label for="h-obj">Objektiv</label><select id="h-obj"><option value="12">12 mm</option><option value="14">14 mm</option><option value="20" selected>20 mm</option><option value="24">24 mm</option><option value="35">35 mm</option><option value="50">50 mm</option></select></div></div><dl id="h-werte"></dl><p class="hkl" id="h-tip"></p></div>
+      <div id="h-da" hidden>
+        <div class="he"><h4 data-t="wie"></h4><button type="button" class="haupt" id="h-cta" hidden></button>
+          <div id="h-erg" hidden><div class="he-g" id="h-gross"></div><p id="h-hinw"></p>
+            <div class="he-z"><div id="h-bild"></div><dl id="h-werte"></dl></div>
+            <table id="h-var"><tbody></tbody></table>
+            <details class="mehr"><summary data-t="rechenweg"></summary><dl id="h-weg"></dl><p class="hkl" data-t="wegT"></p></details></div></div>
+        <div class="ha-f"><div><h4>Wann</h4><p class="gr" id="h-zeit"></p><p id="h-best"></p><div id="h-balken"></div></div>
+        <div><h4>Wohin schauen</h4><div class="ha-r"><div id="h-komp"></div><div><p class="gr" id="h-richt"></p><p id="h-hoch"></p></div></div><p class="hkl" id="h-hilf"></p></div></div>
       </div>
       <div class="ha-u"><p id="h-wtext" role="status"></p><button type="button" id="h-wknopf">Wolken prüfen</button><p class="hkl">Beim Prüfen gehen deine IP-Adresse und der gerundete Ort an MET Norway und Bright Sky. Mehr dazu im <a href="/datenschutz/">Datenschutz</a>.</p></div>
       <div class="ha-m"><a class="btn ghost" id="h-mehr" href="/astro/milchstrassen-planer/">Himmel für diese Nacht ansehen</a><button type="button" id="h-teil">Plan teilen</button></div>
-    </div>
+    </div></div>
     <p class="hkl hq">Berge, Bäume und Stadtlicht sind nicht eingerechnet. Ortsdaten: <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, gekürzt. Wetterdaten: <a href="https://api.met.no/" target="_blank" rel="noopener noreferrer">MET Norway</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</p>
+    <p class="hkl hq"><span data-t="quelle"></span> <a href="https://lensfun.github.io/" target="_blank" rel="noopener noreferrer">Lensfun</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.</p>
+    <dialog class="hd-l" id="h-blatt" aria-labelledby="hb-t"><div class="hd-k"><h4 id="hb-t"></h4><button type="button" id="hb-zu">✕</button></div><div class="hd-s"><input type="search" id="hb-s" autocomplete="off" spellcheck="false"></div><div class="hd-c" id="hb-c"></div><ul id="hb-l"></ul></dialog>
   </div>
   <noscript><div class="wrap"><p>Dieser Planer rechnet in deinem Browser und braucht dafür JavaScript.</p></div></noscript>
 
@@ -329,10 +333,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #888;outline-offset:3px}
   </div>
 </footer>
 
-<script src="/js/app.js?v=fdf33af1"></script>
+<script src="/js/app.js?v=3d339a89"></script>
 <button type="button" class="snd-hint" id="sndHint" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><span>Ton aktivieren</span></button>
 <script src="/js/himmel.js?v=94139222"></script>
-<script src="/js/heute.js?v=f03377f0"></script>
+<script src="/js/belichtung.js?v=b571304b"></script>
+<script src="/js/heute.js?v=c589172f"></script>
 <script src="/js/instrument.js?v=609799d1"></script>
 <script src="/js/bewegung.js?v=ea64999e"></script>
 <script src="/js/astro.js?v=db5f4eac"></script>

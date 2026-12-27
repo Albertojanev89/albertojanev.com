@@ -184,7 +184,7 @@ def slim(s, show):
     if show == 'astro':  # Wetter nur nach Tipp auf „Wolken prüfen“
         s = s.replace("connect-src 'none'", 'connect-src https://api.met.no https://api.brightsky.dev', 1)
     # Ortsliste mit Versionsnummer
-    s = re.sub(r'data-orte="(/js/orte\.js)"', lambda m: 'data-orte="%s?v=%s"' % (m.group(1), sha8(m.group(1))), s)
+    s = re.sub(r'(data-(?:orte|gear|objekte))="(/js/\w+\.js)"', lambda m: '%s="%s?v=%s"' % (m.group(1), m.group(2), sha8(m.group(2))), s)
     return re.sub(r'\n{3,}', '\n\n', s)
 
 
