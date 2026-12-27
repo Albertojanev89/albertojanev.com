@@ -340,5 +340,5 @@
 
   var nav = document.querySelector && document.querySelector('.as-nav'), akt = nav && nav.querySelector('[aria-current]'); if (akt) { nav.scrollLeft = akt.offsetLeft - 16; }
   if (document.fonts && document.fonts.load) { H.schrift = document.fonts.load('400 14px Mulish'); }
-  H.R = R; H.mod = mod; H.vec = vec; H.mal = mal; H.tt = tt; H.jd = jd; H.phase = phase; H.lst = lst; H.praez = praez; H.hoehe = hoehe; H.azimut = azimut; H.planet = planet; H.GC = GC; H.GAL = GAL; H.tr = tr; H.sonneLon = sonneLon; H.ekl = ekl; H.mondEkl = mondEkl;
+  H.R = R; H.mod = mod; H.vec = vec; H.mal = mal; H.tt = tt; H.jd = jd; H.phase = phase; H.lst = lst; H.praez = praez; H.hoehe = hoehe; H.azimut = azimut; H.planet = planet; H.GC = GC; H.GAL = GAL; H.tr = tr; H.sonneLon = sonneLon; H.ekl = ekl; H.mondEkl = mondEkl; H.bahn = bahn; H.umlauf = function (i) { return 360 / EL[i][9]; };
 })();

@@ -6,7 +6,6 @@
   function wo(w, ms) { var u = H.wo(w, ms, o); return z(H.hoehe(u), 1) + '° ' + H.richtung(H.azimut(u)); }
   function tick() { if (!document.hidden) { var ms = Date.now(); t('hT', H.uhr(ms, o.tz, true)); t('hA', wo('sonne', ms)); t('hM', wo('mond', ms) + ', ' + Math.round(H.phase(ms).k * 100) + ' %'); t('hG', wo(H.GC, ms)); } setTimeout(tick, 1000 - Date.now() % 1000); }
   tick(); new H.Mond(k, { farbe: k.getAttribute('data-farbe'), hoehe: k.getAttribute('data-hoehe') });
-  var gx = document.getElementById('asGalaxie'); if (gx) { new H.Galaxie(gx, { sonne: gx.getAttribute('data-sonne'), zentrum: gx.getAttribute('data-zentrum') }); }
   /* Linie, die die Module wie ein Sternbild verbindet */
   var g = document.querySelector('.as-mods'), l = document.querySelector('.as-lin');
   function linie() { var r = g.getBoundingClientRect(), p = [].map.call(g.querySelectorAll('.as-auge'), function (e) { var q = e.getBoundingClientRect(); return [q.left - r.left + q.width / 2, q.top - r.top + q.height / 2, q.width / 2 + 5]; }), d = ''; if (!r.width || !p.length) { return; } l.setAttribute('viewBox', '0 0 ' + r.width + ' ' + r.height); p.forEach(function (b, i) { if (!i || i === 4) { return; } var a = p[i - 1], x = b[0] - a[0], y = b[1] - a[1], n = Math.sqrt(x * x + y * y); d += 'M' + (a[0] + x / n * a[2]).toFixed(1) + ' ' + (a[1] + y / n * a[2]).toFixed(1) + 'L' + (b[0] - x / n * b[2]).toFixed(1) + ' ' + (b[1] - y / n * b[2]).toFixed(1); }); l.firstChild.setAttribute('d', d); }

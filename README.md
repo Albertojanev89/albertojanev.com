@@ -47,3 +47,8 @@ python3 tools/pruefen.py        # findet kaputte Links und fehlende Bilder
 - Der gewählte Ort wandert in der Adresse mit (`#o=…`), es wird nichts gespeichert.
 - Look: Kontrollraum in kühlem Dunkelblau (#05080d) mit Eisblau (#6fcbff), kein Gold; Grün, Gelb und Rot nur für Status. Kein NASA-Logo. Schriften Mulish und B612 für Werte (SIL Open Font License, liegen lokal). Auftakt ist Albertos Panorama `pano-nachher.jpg`.
 - Bewegung: `js/instrument.js` (Mond im Messring mit echter Lage und Beleuchtung, 3D-Modell der Milchstraße), `js/bewegung.js` (Einblenden), funkelnde Sterne und Sternschnuppe im Auftakt in `js/astro.js`. Alles respektiert `prefers-reduced-motion`. Mondkarte `mond-farbe.jpg`/`mond-hoehe.jpg`: NASA/GSFC/Arizona State University, gemeinfrei.
+
+## Reise durch Galaxie und Sonnensystem
+- `js/welten.js` (Übersicht und /astro/wissen/), Planetenszene im Planer in `js/buehne.js`.
+- Planetenkarten `bilder/astro/p-*.webp`, `p-ring.png`, `planeten.webp`: Solar System Scope (aus NASA-Bilddaten), CC BY 4.0, Größe und Farben angepasst. Nennung muss auf den Seiten bleiben. Venuswolken selbst berechnet. Mond: NASA/LRO, gemeinfrei.
+- Galaxie: `tools/szene/galaxie.c` erzeugt `galaxie.webp` und `galaxie-staub.webp`.

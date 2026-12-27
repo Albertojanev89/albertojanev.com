@@ -1,4 +1,4 @@
-/* Mond im Messring (echte Lage und Beleuchtung) und 3D-Modell der Milchstraße. Braucht js/himmel.js.
+/* Mond im Messring (echte Lage und Beleuchtung). Braucht js/himmel.js.
    Mondkarte und Höhen: NASA/GSFC/Arizona State University (LRO), gemeinfrei. */
 (function () {
   'use strict';
@@ -75,36 +75,5 @@
     function lauf(t) { if (!an) { return; } if (!document.hidden && (t - v > 32 || ein < 1 || zieh)) { v = t; malen(t); } if (ruhig && ein === 1 && da === 2) { setTimeout(function () { requestAnimationFrame(lauf); }, 1000); return; } requestAnimationFrame(lauf); }
     sichtbar(el, function (x) { var alt = an; an = x; if (x && !alt) { requestAnimationFrame(lauf); } });
     cv.addEventListener('pointerdown', function (e) { zieh = [e.clientX, dreh]; try { cv.setPointerCapture(e.pointerId); } catch (x) { zieh = [e.clientX, dreh]; } }); cv.addEventListener('pointermove', function (e) { if (zieh) { dreh = Math.max(-3, Math.min(3, zieh[1] - (e.clientX - zieh[0]) / 130)); neu = true; } }); ['pointerup', 'pointercancel'].forEach(function (n) { cv.addEventListener(n, function () { zieh = null; }); });
-  };
-
-  /* ---------- Modell der Milchstraße: Balken, vier Arme, Lage der Sonne ---------- */
-  H.Galaxie = function (el, o) {
-    var gv = leinwand(el, 'in-gl voll'), cv = leinwand(el, 'in-2d'), cx = cv.getContext('2d'), gl = null, U = {}, an = false, dreh = 0.6, kipp = 1.03, zieh = null, N, da, i, seed = 7, w = 0, h = 0, d = 1, letzt = 0, start = 0;
-    cv.setAttribute('role', 'img'); cv.setAttribute('aria-label', 'Drehbares Modell der Milchstraße mit der Lage der Sonne'); try { gl = gv.getContext('webgl', { alpha: true, antialias: false }); } catch (e) { gl = null; }
-    N = gl ? (window.innerWidth < 760 ? 32000 : 62000) : 7000; da = new Float32Array(N * 7);
-    function z() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; } function g() { return (z() + z() + z() + z() - 2) * 0.87; }
-    for (i = 0; i < N; i++) {
-      var q = i / N, r, a, x, y, zz, c, s = 1, j = i * 7;   /* Einheit: 1 = 50.000 Lichtjahre */
-      if (q < 0.2) { x = g() * 0.2; y = g() * 0.085; zz = g() * 0.045; a = 0.47; c = x; x = c * cos(a) - y * sin(a); y = c * sin(a) + y * cos(a); c = [1, 0.80, 0.55]; s = 0.7 + z() * 0.5; if (i % 9 === 0) { s = 26; } }
-      else if (q < 0.8) { var arm = i % 4; r = 0.24 + Math.pow(z(), 0.8) * 0.72; a = Math.log(r / 0.24) / Math.tan(12.5 * R) + arm * Math.PI / 2 + 0.55; c = g() * (0.06 + r * 0.06) * (arm % 2 ? 1.25 : 0.9); x = r * cos(a) + g() * 0.03 + c; y = r * sin(a) + g() * 0.03 + g() * 0.04; zz = g() * 0.012; c = z(); c = c < 0.05 ? [1, 0.38, 0.45] : c < 0.42 ? [0.62, 0.74, 1] : [1, 0.93, 0.82]; s = c[1] < 0.5 ? 1.8 : 0.72 + z() * 0.5; if (arm % 2) { s *= 0.82; } if (i % 13 < 2) { s = 20; c = c[1] < 0.5 ? [0.9, 0.55, 0.62] : c; } }
-      else { r = Math.sqrt(z()) * 0.98; a = z() * 6.283; x = r * cos(a); y = r * sin(a); zz = g() * 0.025; c = [1, 0.85, 0.68]; s = i % 11 ? 0.5 : 22; }
-      da[j] = x; da[j + 1] = y; da[j + 2] = zz; if (q < 0.2) { c = [c[0] * 0.36, c[1] * 0.36, c[2] * 0.36]; } da[j + 3] = c[0]; da[j + 4] = c[1]; da[j + 5] = c[2]; da[j + 6] = s;
-    }
-    if (gl) {
-      var P = gl.createProgram(); [[gl.VERTEX_SHADER, 'attribute vec3 p;attribute vec4 c;uniform vec4 k;uniform vec3 m;uniform float g;varying vec3 f;void main(){float x=p.x*k.x-p.y*k.y,y=p.x*k.y+p.y*k.x;vec3 v=vec3(x,y*k.z+p.z*k.w,p.z*k.z-y*k.w);float e=1./(1.-v.z*.32);gl_Position=vec4(v.x*m.x*e,v.y*m.y*e,0.,1.);gl_PointSize=max(1.,c.a*m.z*e);f=c.rgb*g*(c.a>9.?.042:min(1.,c.a*m.z*e));}'], [gl.FRAGMENT_SHADER, 'precision mediump float;varying vec3 f;void main(){float r=length(gl_PointCoord-.5)*2.;gl_FragColor=vec4(f*max(0.,1.-r*r),0.);}']].forEach(function (x) { var s = gl.createShader(x[0]); gl.shaderSource(s, x[1]); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS) && window.console) { console.warn(gl.getShaderInfoLog(s)); } gl.attachShader(P, s); }); gl.linkProgram(P); gl.useProgram(P);
-      gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, da, gl.STATIC_DRAW); var a1 = gl.getAttribLocation(P, 'p'), a2 = gl.getAttribLocation(P, 'c'); gl.enableVertexAttribArray(a1); gl.enableVertexAttribArray(a2); gl.vertexAttribPointer(a1, 3, gl.FLOAT, false, 28, 0); gl.vertexAttribPointer(a2, 4, gl.FLOAT, false, 28, 12); ['k', 'm', 'g'].forEach(function (x) { U[x] = gl.getUniformLocation(P, x); }); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE);
-    }
-    function malen() {
-      var r = el.getBoundingClientRect(); if (!r.width) { return; } w = r.width; h = r.height; d = gross(cv, w, h); var gr = Math.min(w * 0.44, h * 0.74), K = [cos(dreh), sin(dreh), cos(kipp), sin(kipp)], i, j, p, auf = ruhig ? 1 : Math.min(1, (Date.now() - start) / 2200); auf = 1 - Math.pow(1 - auf, 3); gr *= 0.7 + 0.3 * auf;
-      function pr(x, y, z) { var a = x * K[0] - y * K[1], b = x * K[1] + y * K[0], c = b * K[2] + z * K[3], t = z * K[2] - b * K[3], e = 1 / (1 - t * 0.32); return [w / 2 + a * gr * e, h / 2 - c * gr * e, e]; }
-      cx.setTransform(d, 0, 0, d, 0, 0); cx.clearRect(0, 0, w, h);
-      if (gl) { gross(gv, w, h); gl.viewport(0, 0, gv.width, gv.height); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.uniform4f(U.k, K[0], K[1], K[2], K[3]); gl.uniform3f(U.m, gr / w * 2, gr / h * 2, gr / 260 * d); gl.uniform1f(U.g, (N > 40000 ? 0.5 : 0.62) * auf); gl.drawArrays(gl.POINTS, 0, N); }
-      else { cx.globalCompositeOperation = 'lighter'; for (i = 0; i < N; i++) { j = i * 7; p = pr(da[j], da[j + 1], da[j + 2]); cx.fillStyle = 'rgba(' + Math.round(da[j + 3] * 255) + ',' + Math.round(da[j + 4] * 255) + ',' + Math.round(da[j + 5] * 255) + ',.6)'; cx.fillRect(p[0], p[1], 1.2, 1.2); } cx.globalCompositeOperation = 'source-over'; }
-      function marke(p, t, f, seite, ab) { var x = p[0] + seite * (w < 600 ? 34 : 74), y = p[1] + (ab ? 1 : -1) * (w < 600 ? 62 : 92); [['rgba(5,8,13,.75)', 5], [f, 1.8]].forEach(function (z) { cx.strokeStyle = z[0]; cx.lineWidth = z[1]; cx.beginPath(); cx.arc(p[0], p[1], 5.5, 0, 7); cx.moveTo(p[0] + seite * 4, p[1] + (ab ? 5 : -5)); cx.lineTo(x, y); cx.lineTo(x + seite * 16, y); cx.stroke(); }); cx.fillStyle = f; cx.beginPath(); cx.arc(p[0], p[1], 2.2, 0, 7); cx.fill(); cx.font = schrift(w < 600 ? 15 : 17, 600); cx.textAlign = seite > 0 ? 'left' : 'right'; cx.textBaseline = 'middle'; cx.lineWidth = 5; cx.lineJoin = 'round'; cx.strokeStyle = 'rgba(5,8,13,.8)'; cx.strokeText(t, x + seite * 23, y); cx.fillStyle = '#fff'; cx.fillText(t, x + seite * 23, y); }
-      if (auf > 0.6) { cx.globalAlpha = (auf - 0.6) / 0.4; p = pr(0, 0, 0); var q = pr(0.03, -0.53, 0); var se = q[0] < w / 2 ? -1 : 1; if (w < 600) { se = -se; } marke(q, o.sonne || 'Hier sind wir', '#58d68d', se, 1); marke(p, o.zentrum || 'Zentrum', '#f3e0b1', -se); cx.globalAlpha = 1; }
-    }
-    function lauf(t) { if (!an) { return; } if (!document.hidden && t - letzt > (gl ? 30 : 120)) { if (!zieh && !ruhig) { dreh -= Math.min(60, t - letzt) * 0.00006; } letzt = t; malen(); } requestAnimationFrame(lauf); }
-    sichtbar(el, function (x) { var alt = an; an = x; if (x && !alt) { if (!start) { start = Date.now(); } requestAnimationFrame(lauf); } });
-    cv.addEventListener('pointerdown', function (e) { zieh = [e.clientX, e.clientY]; try { cv.setPointerCapture(e.pointerId); } catch (x) { zieh = [e.clientX, e.clientY]; } }); cv.addEventListener('pointermove', function (e) { if (!zieh) { return; } dreh += (e.clientX - zieh[0]) * 0.006; if (e.pointerType !== 'touch') { kipp = Math.max(0.15, Math.min(1.5, kipp - (e.clientY - zieh[1]) * 0.005)); } zieh = [e.clientX, e.clientY]; }); ['pointerup', 'pointercancel'].forEach(function (n) { cv.addEventListener(n, function () { zieh = null; }); });
   };
 })();

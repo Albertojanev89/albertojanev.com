@@ -10,8 +10,10 @@ window.SPRACHE={
 ],
 "mail": null,
 "seite": {
-"Unsere Milchstraße von außen": "Our Milky Way from outside",
-"So sähe sie ungefähr aus, wenn du über ihr schweben könntest. Zieh am Modell, um es zu drehen.": "Roughly what it would look like if you could float above it. Drag the model to turn it.",
+"Unsere Galaxie und unsere Planeten": "Our galaxy and our planets",
+"Flieg von der Milchstraße zur Erde, zum Mond und zu allen Planeten. Ziehen dreht die Ansicht, Tippen bringt dich hin.": "Fly from the Milky Way to Earth, the Moon and all the planets. Drag to turn the view, tap to go there.",
+"<strong>Planeten, Erde und Sonne:</strong> Karten von <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, erstellt aus Bilddaten der NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Größe und Farben angepasst, die Wolken der Venus selbst berechnet. Auch das Modell der Milchstraße ist eine eigene Berechnung.": "<strong>Planets, Earth and Sun:</strong> maps by <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, made from NASA image data, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Size and colours adjusted, the clouds of Venus are our own computation. The Milky Way model is also our own computation.",
+"Planetenkarten: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, angepasst.": "Planet maps: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, adapted.",
 "<i></i>ganz dunkel <i class=\"m\"></i>Mond am Himmel <i class=\"j\"></i>jetzt": "<i></i>fully dark <i class=\"m\"></i>Moon in the sky <i class=\"j\"></i>now",
 "Der Himmel in diesem Moment": "The sky at this moment",
 "Eigenen Ort wählen": "Choose your place",

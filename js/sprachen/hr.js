@@ -17,8 +17,10 @@ window.SPRACHE={
 "Uključi zvuk tipki"
 ],
 "seite": {
-"Unsere Milchstraße von außen": "Naša Mliječna staza izvana",
-"So sähe sie ungefähr aus, wenn du über ihr schweben könntest. Zieh am Modell, um es zu drehen.": "Otprilike bi ovako izgledala kad bi se moglo lebdjeti iznad nje. Povuci model da ga okreneš.",
+"Unsere Galaxie und unsere Planeten": "Naša galaksija i naši planeti",
+"Flieg von der Milchstraße zur Erde, zum Mond und zu allen Planeten. Ziehen dreht die Ansicht, Tippen bringt dich hin.": "Leti od Mliječne staze do Zemlje, Mjeseca i svih planeta. Povlačenjem okrećeš prikaz, dodirom stižeš onamo.",
+"<strong>Planeten, Erde und Sonne:</strong> Karten von <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, erstellt aus Bilddaten der NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Größe und Farben angepasst, die Wolken der Venus selbst berechnet. Auch das Modell der Milchstraße ist eine eigene Berechnung.": "<strong>Planeti, Zemlja i Sunce:</strong> karte <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, izrađene iz NASA-inih slikovnih podataka, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Veličina i boje prilagođene, oblaci Venere vlastiti su izračun. I model Mliječne staze vlastiti je izračun.",
+"Planetenkarten: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, angepasst.": "Karte planeta: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, prilagođeno.",
 "<i></i>ganz dunkel <i class=\"m\"></i>Mond am Himmel <i class=\"j\"></i>jetzt": "<i></i>potpuni mrak <i class=\"m\"></i>Mjesec na nebu <i class=\"j\"></i>sada",
 "Der Himmel in diesem Moment": "Nebo u ovom trenutku",
 "Eigenen Ort wählen": "Odaberi svoje mjesto",
@@ -1202,7 +1204,7 @@ window.SPRACHE={
 "rNau": "Potpuni mrak",
 "ortZ": "Promijeni mjesto: {o}",
 "zlW": "{h}° visoko, {r}, u {a}",
-"szene": "Prozor prikazuje izračunate animacije, a ne fotografije. Iznimke: Mliječnu stazu fotografirao je Alberto, a karta Mjeseca potječe od NASA-e.",
+"szene": "Prozor prikazuje izračunate animacije, ne fotografije. Iznimke: Mliječnu stazu snimio je Alberto, a Mjesec i planeti koriste karte iz NASA-inih podataka.",
 "schritt": "Korak {a} od {b}",
 "zur": "Natrag",
 "sBl": "Koja blenda?",

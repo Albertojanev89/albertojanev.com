@@ -13,8 +13,10 @@ window.SPRACHE={
 "Ciao Alberto,\n\nsiamo interessati a una collaborazione.\n\nAzienda:\nProdotto:\nTipo di collaborazione (video prodotto, test software, tutorial):\nPeriodo:\n\nCordiali saluti\n"
 ],
 "seite": {
-"Unsere Milchstraße von außen": "La nostra Via Lattea da fuori",
-"So sähe sie ungefähr aus, wenn du über ihr schweben könntest. Zieh am Modell, um es zu drehen.": "Ecco più o meno come apparirebbe se potessi fluttuarci sopra. Trascina il modello per girarlo.",
+"Unsere Galaxie und unsere Planeten": "La nostra galassia e i nostri pianeti",
+"Flieg von der Milchstraße zur Erde, zum Mond und zu allen Planeten. Ziehen dreht die Ansicht, Tippen bringt dich hin.": "Vola dalla Via Lattea alla Terra, alla Luna e a tutti i pianeti. Trascina per girare la vista, tocca per arrivarci.",
+"<strong>Planeten, Erde und Sonne:</strong> Karten von <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, erstellt aus Bilddaten der NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Größe und Farben angepasst, die Wolken der Venus selbst berechnet. Auch das Modell der Milchstraße ist eine eigene Berechnung.": "<strong>Pianeti, Terra e Sole:</strong> mappe di <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, create da dati fotografici della NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Dimensioni e colori adattati, le nubi di Venere sono un calcolo proprio. Anche il modello della Via Lattea è un calcolo proprio.",
+"Planetenkarten: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, angepasst.": "Mappe dei pianeti: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, adattate.",
 "<i></i>ganz dunkel <i class=\"m\"></i>Mond am Himmel <i class=\"j\"></i>jetzt": "<i></i>buio completo <i class=\"m\"></i>Luna in cielo <i class=\"j\"></i>adesso",
 "Der Himmel in diesem Moment": "Il cielo in questo momento",
 "Eigenen Ort wählen": "Scegli il tuo luogo",

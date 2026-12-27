@@ -17,8 +17,10 @@ window.SPRACHE={
 "Activar el sonido de las teclas"
 ],
 "seite": {
-"Unsere Milchstraße von außen": "Nuestra Vía Láctea desde fuera",
-"So sähe sie ungefähr aus, wenn du über ihr schweben könntest. Zieh am Modell, um es zu drehen.": "Así se vería, más o menos, si pudieras flotar por encima de ella. Arrastra el modelo para girarlo.",
+"Unsere Galaxie und unsere Planeten": "Nuestra galaxia y nuestros planetas",
+"Flieg von der Milchstraße zur Erde, zum Mond und zu allen Planeten. Ziehen dreht die Ansicht, Tippen bringt dich hin.": "Vuela desde la Vía Láctea hasta la Tierra, la Luna y todos los planetas. Arrastra para girar la vista, toca para acercarte.",
+"<strong>Planeten, Erde und Sonne:</strong> Karten von <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, erstellt aus Bilddaten der NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Größe und Farben angepasst, die Wolken der Venus selbst berechnet. Auch das Modell der Milchstraße ist eine eigene Berechnung.": "<strong>Planetas, Tierra y Sol:</strong> mapas de <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, creados con datos de imagen de la NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Tamaño y colores adaptados; las nubes de Venus son un cálculo propio. El modelo de la Vía Láctea también es un cálculo propio.",
+"Planetenkarten: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, angepasst.": "Mapas de los planetas: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, adaptados.",
 "<i></i>ganz dunkel <i class=\"m\"></i>Mond am Himmel <i class=\"j\"></i>jetzt": "<i></i>oscuridad total <i class=\"m\"></i>Luna en el cielo <i class=\"j\"></i>ahora",
 "Der Himmel in diesem Moment": "El cielo en este momento",
 "Eigenen Ort wählen": "Elegir tu lugar",
@@ -1202,7 +1204,7 @@ window.SPRACHE={
 "rNau": "Oscuridad total",
 "ortZ": "Cambiar lugar: {o}",
 "zlW": "{h}° de altura, {r}, {a}",
-"szene": "La ventana muestra animaciones calculadas, no fotos. Excepciones: la Vía Láctea la fotografió Alberto y el mapa de la Luna es de la NASA.",
+"szene": "La ventana muestra animaciones calculadas, no fotos. Excepciones: Alberto fotografió la Vía Láctea, y la Luna y los planetas usan mapas hechos con datos de la NASA.",
 "schritt": "Paso {a} de {b}",
 "zur": "Atrás",
 "sBl": "¿Qué diafragma?",

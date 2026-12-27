@@ -17,8 +17,10 @@ window.SPRACHE={
 "Включить звук кнопок"
 ],
 "seite": {
-"Unsere Milchstraße von außen": "Наш Млечный Путь со стороны",
-"So sähe sie ungefähr aus, wenn du über ihr schweben könntest. Zieh am Modell, um es zu drehen.": "Примерно так он выглядел бы, если бы можно было парить над ним. Потяни модель, чтобы повернуть её.",
+"Unsere Galaxie und unsere Planeten": "Наша галактика и наши планеты",
+"Flieg von der Milchstraße zur Erde, zum Mond und zu allen Planeten. Ziehen dreht die Ansicht, Tippen bringt dich hin.": "Лети от Млечного Пути к Земле, Луне и всем планетам. Потяни, чтобы повернуть вид, нажми, чтобы подлететь.",
+"<strong>Planeten, Erde und Sonne:</strong> Karten von <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, erstellt aus Bilddaten der NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Größe und Farben angepasst, die Wolken der Venus selbst berechnet. Auch das Modell der Milchstraße ist eine eigene Berechnung.": "<strong>Планеты, Земля и Солнце:</strong> карты <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, созданные на основе снимков NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Размер и цвета изменены, облака Венеры рассчитаны самостоятельно. Модель Млечного Пути тоже собственный расчёт.",
+"Planetenkarten: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, angepasst.": "Карты планет: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, изменено.",
 "<i></i>ganz dunkel <i class=\"m\"></i>Mond am Himmel <i class=\"j\"></i>jetzt": "<i></i>полная темнота <i class=\"m\"></i>Луна на небе <i class=\"j\"></i>сейчас",
 "Der Himmel in diesem Moment": "Небо прямо сейчас",
 "Eigenen Ort wählen": "Выбрать своё место",
@@ -1202,7 +1204,7 @@ window.SPRACHE={
 "rNau": "Полная темнота",
 "ortZ": "Сменить место: {o}",
 "zlW": "{r}, {h}° над горизонтом, в {a}",
-"szene": "В окне показана расчётная анимация, а не фото. Исключения: Млечный Путь снял Alberto, карта Луны предоставлена NASA.",
+"szene": "В окне показаны рассчитанные анимации, а не фотографии. Исключения: Млечный Путь снял Альберто, а для Луны и планет взяты карты на основе данных NASA.",
 "schritt": "Шаг {a} из {b}",
 "zur": "Назад",
 "sBl": "Какая диафрагма?",

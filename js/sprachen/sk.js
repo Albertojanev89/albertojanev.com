@@ -13,8 +13,10 @@ window.SPRACHE={
 "Dobrý deň, Alberto,\n\nmáme záujem o spoluprácu.\n\nFirma:\nProdukt:\nDruh spolupráce (produktové video, test softvéru, tutoriál):\nObdobie:\n\nS pozdravom\n"
 ],
 "seite": {
-"Unsere Milchstraße von außen": "Naša Mliečna cesta zvonku",
-"So sähe sie ungefähr aus, wenn du über ihr schweben könntest. Zieh am Modell, um es zu drehen.": "Približne takto by vyzerala, keby si sa mohol vznášať nad ňou. Potiahni model a otoč ho.",
+"Unsere Galaxie und unsere Planeten": "Naša galaxia a naše planéty",
+"Flieg von der Milchstraße zur Erde, zum Mond und zu allen Planeten. Ziehen dreht die Ansicht, Tippen bringt dich hin.": "Preleť z Mliečnej cesty k Zemi, Mesiacu a všetkým planétam. Ťahaním pohľad otáčaš, ťuknutím priletíš bližšie.",
+"<strong>Planeten, Erde und Sonne:</strong> Karten von <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, erstellt aus Bilddaten der NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Größe und Farben angepasst, die Wolken der Venus selbst berechnet. Auch das Modell der Milchstraße ist eine eigene Berechnung.": "<strong>Planéty, Zem a Slnko:</strong> mapy od <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, vytvorené z obrazových údajov NASA, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>. Veľkosť a farby upravené, oblaky Venuše vlastný výpočet. Aj model Mliečnej cesty je vlastný výpočet.",
+"Planetenkarten: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, angepasst.": "Mapy planét: <a href=\"https://www.solarsystemscope.com/textures/\" target=\"_blank\" rel=\"noopener noreferrer\">Solar System Scope</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, upravené.",
 "<i></i>ganz dunkel <i class=\"m\"></i>Mond am Himmel <i class=\"j\"></i>jetzt": "<i></i>úplná tma <i class=\"m\"></i>Mesiac na oblohe <i class=\"j\"></i>teraz",
 "Der Himmel in diesem Moment": "Obloha v tejto chvíli",
 "Eigenen Ort wählen": "Vybrať vlastné miesto",
