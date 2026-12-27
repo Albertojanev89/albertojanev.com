@@ -106,3 +106,4 @@ body #home .hm-auf>:not(summary){margin-left:clamp(16px,3vw,40px);margin-right:c
 body #home .hm-auf>:last-child{padding-bottom:28px}
 body #home .hm-q2{margin-top:clamp(40px,5vw,64px)}
 @media (prefers-reduced-motion:reduce){body #home .hm-auf>summary::after{transition:none}}
+@media (max-width:600px){#arten button:last-child:nth-child(even){grid-column:1/-1}}
