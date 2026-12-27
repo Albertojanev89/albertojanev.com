@@ -7,7 +7,7 @@
     "css/home.css": ["home"], "js/home.js": ["home"],
     "css/geschenk.css": ["home"], "js/geschenk.js": ["home"],
     "css/kurse.css": ["kurse"], "css/kurse-anim.css": ["kurse"], "js/kurse-anim.js": ["kurse"],
-    "css/astro.css": ["astro"], "css/observatorium.css": ["astro"], "css/heute.css": ["astro"], "css/pult.css": ["astro"], "js/pult.js": ["astro"], "js/heute.js": ["astro"], "js/ton.js": ["astro"], "js/buehne.js": ["astro"], "js/warum.js": ["astro"], "js/pult.js": ["astro"], "css/pult.css": ["astro"], "js/belichtung.js": ["astro"], "js/astro.js": ["astro"], "js/himmel.js": ["astro"], "js/instrument.js": ["astro"], "js/bewegung.js": ["astro"],
+    "css/astro.css": ["astro"], "css/observatorium.css": ["astro"], "css/heute.css": ["astro"], "css/hud.css": ["astro"], "js/pult.js": ["astro"], "js/heute.js": ["astro"], "js/ton.js": ["astro"], "js/befehl.js": ["astro"], "js/buehne.js": ["astro"], "js/warum.js": ["astro"], "js/belichtung.js": ["astro"], "js/astro.js": ["astro"], "js/himmel.js": ["astro"], "js/instrument.js": ["astro"], "js/bewegung.js": ["astro"],
     "js/aufrufe.js": ["youtube"]
   },
   "pages": [
