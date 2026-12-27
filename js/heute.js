@@ -303,7 +303,7 @@
   function instrumente() {         /* Pult: Koordinaten und Stand des Ziels in diesem Augenblick */
     var n = W.n; if (!n) { return; } var z = bahnZiel(n), ms = Date.now(), o = S.ort, u, h, a, f = o.lat * H.R, d, st, de; if (z === null) { h = n.h === undefined ? Math.abs(o.lat) : n.h; a = n.az === undefined ? (o.lat < 0 ? 180 : 0) : n.az; } else { u = H.wo(z, ms, o); h = H.hoehe(u); a = H.azimut(u); }
     d = Math.asin(Math.sin(f) * Math.sin(h * H.R) + Math.cos(f) * Math.cos(h * H.R) * Math.cos(a * H.R)) / H.R; st = Math.atan2(-Math.cos(h * H.R) * Math.sin(a * H.R), Math.cos(f) * Math.sin(h * H.R) - Math.sin(f) * Math.cos(h * H.R) * Math.cos(a * H.R)); st = H.mod((H.lst(ms, o.lon) - st) / H.R, 360);
-    de = Math.round(Math.abs(d) * 60); $('tm-k').textContent = 'RA ' + (z === null && !n.frei ? '–' : H.hms(st)) + ' / DEC ' + (d < 0 ? '−' : '+') + Math.floor(de / 60) + '° ' + ('0' + de % 60).slice(-2) + '′';
+    de = Math.round(Math.abs(d) * 60); $('tm-k').parentNode.hidden = z === null && !n.frei || $('h-hg').classList.contains('start'); $('tm-k').textContent = 'RA ' + (z === null && !n.frei ? '–' : H.hms(st)) + ' / DEC ' + (d < 0 ? '−' : '+') + Math.floor(de / 60) + '° ' + ('0' + de % 60).slice(-2) + '′';
   }
   /* ---------- Telemetrie: Höhe über Nacht, Uhrzeit-Regler, CSV ---------- */
   var TE = { q: 'mond', u: null, zug: false };

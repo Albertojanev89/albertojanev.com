@@ -424,6 +424,7 @@ var igg=document.getElementById('ig-grid');if(igg)igg.innerHTML=[13,47,60,66,29,
 var dr=document.getElementById('drawer'),bu=document.getElementById('burger');
 function drawer(o){dr.classList.toggle('open',o);dr.setAttribute('aria-hidden',o?'false':'true');bu.setAttribute('aria-expanded',o?'true':'false');document.body.classList.toggle('lock',o)}
 bu.addEventListener('click',function(){drawer(true)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&dr.classList.contains('open')){drawer(false);bu.focus()}});
 dr.addEventListener('click',function(e){if(e.target.closest('[data-close]')||e.target.closest('a'))drawer(false)});
 /* Seiten – jede Adresse (/astro/ …) ist eine eigene Datei mit nur ihrem eigenen Inhalt.
    Welche Adresse zu welcher Seite gehört, steht in <body data-seiten="dreieck:belichtungsdreieck …"> (von tools/build_pages.py).

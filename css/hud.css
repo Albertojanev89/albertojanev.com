@@ -6,7 +6,7 @@
 @font-face{font-family:"JetBrains Mono";src:url(/schrift/jbm-ext.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA}
 @font-face{font-family:"JetBrains Mono";src:url(/schrift/jbm-kyr.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+2116}
 :root{--grund:#05080f;--grund2:#0a101b;--cy:#38bdf8;--cy2:#00e5ff;--gd:#fbbf24;--gd2:#f59e0b;--wei:#f1f5f9;--txt:#cbd5e1;--mu:#94a3b8;--ok:#34d399;--ge:#fbbf24;--ro:#fb7185;
---glas:rgba(13,21,34,.72);--glas2:rgba(20,31,48,.62);--feld:rgba(5,9,16,.7);--linie:rgba(148,175,205,.2);--linie2:rgba(148,190,225,.42);--rad:8px;--rad2:5px;
+--glas:rgba(13,21,34,.72);--glas2:rgba(20,31,48,.62);--feld:rgba(5,9,16,.7);--linie:rgba(148,175,205,.2);--linie2:rgba(148,190,225,.42);--rad:3px;--rad2:3px;
 --schein-c:0 0 18px rgba(56,189,248,.28);--schein-g:0 0 18px rgba(251,191,36,.26);--lauf:linear-gradient(90deg,var(--cy),#a9d3d8 50%,var(--gd));--ab:16px;
 --ds:"Exo 2","Avenir Next","Segoe UI",Arial,sans-serif;--mn:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;--dat:var(--mn);--gold:var(--gd);--schein:none;--schein2:none}
 html{background:var(--grund)}
@@ -133,11 +133,11 @@ body .as-nav a:not(.hm-k){flex:1 1 auto;justify-content:center;padding:0 4px!imp
 /* ---------- Feinschliff nach der Design-Prüfung ---------- */
 #astro #cockpit .hn .kappe{grid-template-columns:minmax(0,1fr)!important;justify-content:stretch!important;justify-items:center!important;gap:8px;text-align:center}
 #astro #cockpit .hn .kappe>*{margin-left:auto!important;margin-right:auto!important}
-#cockpit:is(.c-ort,.c-mot):not(.c-flug) .bu{filter:saturate(1.45) brightness(.8)}
+#cockpit:is(.c-ort,.c-mot):not(.c-flug) .bu{filter:saturate(1.4) brightness(.64)}
 #astro #cockpit .as-t{background-image:linear-gradient(95deg,#7fdcff 4%,#e2f5fc 34%,#fdf3d8 62%,#ffc53d 96%)!important;filter:drop-shadow(0 2px 10px rgba(5,8,15,.9))}
 @media (min-width:1101px){
 #astro #cockpit .hn.ob .hd-l{inset:114px 26px 22px auto!important}
-#astro #cockpit.c-auf #p-r{position:sticky;top:80px}
+#astro #cockpit.c-auf #p-r{position:sticky;top:114px}
 body.as .top .w.wide{max-width:none;padding-left:26px;padding-right:26px}
 body .as-nav .tonk{margin-left:8px!important}}
 @media (min-width:1101px) and (max-width:1560px){#astro #cockpit.c-flug .zl{transform:translateX(-56px)}}
@@ -164,6 +164,15 @@ body.as .ob label.ck{padding:0 14px 0 10px!important}
 body.as .fe>.at-w{border:0!important;background:none!important;box-shadow:none!important}
 #astro :is(.pan-h,.hn .as-h,.hn .h-mot h3,.ha h4),body.as :is(.fe>h2,.fe>summary){text-transform:uppercase;letter-spacing:.05em!important;font-size:.9rem!important}
 #astro #cockpit:is(.c-ort,.c-mot):not(.c-flug) .hn.wrap,#astro #cockpit .pan,#astro #cockpit .hg:not(.start) .hs,#astro #cockpit .hg>.ha{background:linear-gradient(var(--cy) 0 0) 0 0/22px 2px no-repeat,linear-gradient(var(--cy) 0 0) 0 0/2px 22px no-repeat,linear-gradient(var(--gd) 0 0) 100% 100%/22px 2px no-repeat,linear-gradient(var(--gd) 0 0) 100% 100%/2px 22px no-repeat,linear-gradient(180deg,rgba(22,34,52,.86),rgba(10,16,27,.88) 90px)!important;border-radius:2px!important}
+/* Zweite Runde der Design-Prüfung */
+body.as main h2:not(.fe h2){display:flex;align-items:center;gap:14px;font-size:1.15rem!important;letter-spacing:.05em;text-transform:uppercase}body.as main h2:not(.fe h2)::before{content:"✦";flex:none;color:var(--gd)}body.as main h2:not(.fe h2)::after{content:"";flex:1 1 24px;height:1px;background:linear-gradient(90deg,var(--linie2),transparent)}
+#astro .as-mods .as-mod:nth-of-type(n),body.as .ob .fe,body.as.as :is(.pl-w,#e-next,.ob-filter){background:linear-gradient(var(--cy) 0 0) 0 0/16px 1px no-repeat,linear-gradient(var(--cy) 0 0) 0 0/1px 16px no-repeat,linear-gradient(var(--gd) 0 0) 100% 100%/16px 1px no-repeat,linear-gradient(var(--gd) 0 0) 100% 100%/1px 16px no-repeat,linear-gradient(180deg,rgba(22,34,52,.7),rgba(8,13,22,.8) 100px)!important}
+@media (min-width:1101px){#astro #cockpit .hn.ob .hd-l:not(.gross){bottom:auto!important;max-height:calc(100dvh - 136px)!important}#astro #cockpit.c-flug #p-r{visibility:hidden}}
+body.as.as :is(.ob-leiste,.pl-buehne){border-radius:3px 3px 0 0!important}body.as.as :is(.ob-zeit,.pl-leiste){border-radius:0 0 3px 3px!important}body.as.as :is(#d-liste,#e-liste ul,#e-next,.ob-filter,.pl-w,#p-checks li,#o-liste,#a-treffer,#p-play,#l-play,.at-zoom button){border-radius:3px!important}
+#astro #cockpit #hb-l li>button:hover:not(.an):not([aria-current]){background:rgba(148,190,225,.07)!important;border-color:transparent transparent var(--linie2)!important}
+#astro #cockpit.c-flug .fkr{opacity:0}#astro #cockpit .hn :is(.vier,.zwei) .kap{margin-bottom:10px!important}#astro #cockpit .hn .hd b{font-size:.8rem!important;letter-spacing:-.02em}
+body #drawer .lang.dl button[aria-pressed=true]{background:rgba(56,189,248,.16)!important;color:#fff!important;box-shadow:inset 0 0 0 1px var(--cy)}
+body.as .foot{background:none;border-top-color:var(--linie)}body.as main :is(#a-art,#e-next){color:var(--txt)!important}body.as main table.cal thead th{color:var(--mu)!important}
 @media (max-width:1100px) and (max-height:520px) and (orientation:landscape){
 /* Handy quer: eine Leiste, Bühne links, Bedienung rechts */
 .head,.head .wrap{height:44px!important}.head .wrap{padding:0 8px!important;gap:2px}.head .logo img{height:32px!important}.head .burger{width:40px;height:40px}
@@ -181,3 +190,4 @@ body.as .fe>.at-w{border:0!important;background:none!important;box-shadow:none!i
 #cockpit .rech-b svg{max-height:112px}#cockpit .rech dl>div{padding:4px 0!important}#cockpit .rech dd{font-size:1.1rem!important}#cockpit .he-g{grid-template-columns:1fr 1fr}#astro #cockpit.c-auf .hg>.ha{padding:14px!important}#cockpit .wa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 18px;align-items:start;padding:4px 0}#cockpit .wa-b{grid-row:1/4}#cockpit .wa-b :is(svg,canvas){width:100%;height:auto;max-height:none}#cockpit .wa :is(.wa-x,.wa-z){grid-column:2;margin:0;font-size:.95rem;line-height:1.45}#cockpit .wa :is(dl,.wa-q){grid-column:1/-1}#cockpit .wa-k{padding:8px 8px 10px}#cockpit .wa-k :is(.haupt,.breit){min-height:42px!important}#astro .hn .vier{grid-template-columns:repeat(4,minmax(0,1fr))!important}#astro .hn .vier .kap,#astro .hn .vier .kap svg{width:44px!important;height:44px!important}#astro .hn .kappe{font-size:.84rem;min-height:80px;padding:8px 3px}#cockpit #hb-e{padding:6px 12px 16px!important}#cockpit .bl-r .hblende{max-width:92px}#cockpit .dreh-r{max-width:124px}}
 @media (max-width:500px){body.as .as-nav a:not(.hm-k){font-size:.8rem!important;padding:0 2px!important;white-space:nowrap}body.as .as-nav .bf{flex-basis:34px}body.as .as-nav a.hm-k{flex-basis:36px!important;width:36px!important}}
 @media (prefers-reduced-motion:reduce){.kn1,.kn1::after,.bf,#astro *{transition:none!important}}
+#astro .tm div[hidden]{display:none!important}
