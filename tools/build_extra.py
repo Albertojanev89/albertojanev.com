@@ -34,7 +34,7 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
         n += '<a href="/en/principium/" lang="en">English</a>'
     unter = ''
     if astro:
-        unter = '<nav class="as-nav" aria-label="Astrofotografie">' + ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (h.endswith('#werkzeuge') and path not in [x for x, _ in ASNAV]) else '', t) for h, t in ASNAV) + '</nav>\n'
+        unter = '<nav class="as-nav" aria-label="Astrofotografie"><a class="hm-k" href="/" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 9.800V20h4.5v-5.5h3V20H18V9.800"/></svg></a>' + ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (h.endswith('#werkzeuge') and path not in [x for x, _ in ASNAV]) else '', t) for h, t in ASNAV) + '</nav>\n'
     crumb = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start" if de else "Home", "item": SITE + "/"}, *([{"@type": "ListItem", "position": 2, "name": "Astrofotografie", "item": SITE + "/astro/"}] if astro else []), {"@type": "ListItem", "position": 3 if astro else 2, "name": cur, "item": u}]}
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph + [PERSON, crumb]}, ensure_ascii=False).replace('</', '<\\/')
     out = f'''<!DOCTYPE html>

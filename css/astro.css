@@ -252,3 +252,5 @@ html{overscroll-behavior-y:none;color-scheme:dark}body{overscroll-behavior-y:non
 .head{position:relative!important;background:#080910!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .astro>.as-nav,body .as-nav{top:0!important;padding-top:max(8px,env(safe-area-inset-top,0px));-webkit-transform:translateZ(0);transform:translateZ(0)}
 #werkzeuge,.astro .ax-panel,.astro #labor{scroll-margin-top:78px!important}
+body .as-nav a.hm-k{flex:0 0 44px;width:44px;padding:0}.hm-k svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:900px){body .as-nav{gap:7px;padding-left:8px}body .as-nav a.hm-k{flex-basis:40px;width:40px}body .as-nav a:not(.hm-k){padding:0 3px;font-size:.84rem;text-align:center}body .as-nav .tonk{width:34px}}
