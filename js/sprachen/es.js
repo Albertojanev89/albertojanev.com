@@ -1308,7 +1308,14 @@ window.SPRACHE={
 "bStern": "Capta mucha luz y mantiene las estrellas redondas también en los bordes.",
 "bOffen": "Abierto del todo: aquí cuenta cada pizca de luz.",
 "bMax": "Esta óptica no se abre más. Para la Luna es suficiente.",
-"wUntO": "Incluso con el diafragma abierto del todo falta luz ({n} EV). Aclara después el archivo RAW."
+"wUntO": "Incluso con el diafragma abierto del todo falta luz ({n} EV). Aclara después el archivo RAW.",
+"krater": "Cráteres visibles",
+"kraterV": "desde unos {n} km, p. ej. {o}",
+"kraterO": "solo desde unos {n} km",
+"wKrat": "Para captar muchos cráteres nítidos, esta cámara necesita al menos {n} mm de focal.",
+"probeT": "Así se verá la Luna en tu foto al máximo aumento (calculado).",
+"probeA": "Detalle en el límite de la sombra al máximo aumento (calculado).",
+"probeV": "Detalle en el límite de la sombra, reducido (calculado). Tu foto mostrará cráteres aún más finos."
 },
 "warum": {
 "knopf": "¿Por qué este resultado?",
