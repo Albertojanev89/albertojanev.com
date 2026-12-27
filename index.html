@@ -67,7 +67,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
 .hm-lk{margin:22px 0 0}.hm-javm .hm-lk{margin:22px auto 0;text-align:center}
 </style>
 <link rel="stylesheet" href="/css/home.css?v=c88d3214">
-<link rel="stylesheet" href="/css/neu.css?v=59ab8754">
+<link rel="stylesheet" href="/css/neu.css?v=7c655b2d">
 <link rel="stylesheet" href="/css/geschenk.css?v=45a6bb94">
 <link rel="stylesheet" href="/css/seite.css?v=f707f0ee">
 </head><body data-seiten="home: bilder:bilder produkte:produkte kurse:kurse luminar:luminar marken:marken quiz:quiz dreieck:belichtungsdreieck astro:astro vergleich:smartphone-vs-kamera youtube:youtube instagram:instagram datenschutz:datenschutz impressum:impressum">
@@ -140,6 +140,29 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
   </div>
   <!-- GESCHENK ENDE -->
 
+  <div class="hm-block hm-sel" id="hmSel" aria-labelledby="hmSelH">
+  <div class="wrap">
+    <div class="hm-head">
+      <div>
+        <p class="hm-k" data-hm-r><i></i><span>Ausgewählte Fotos</span></p>
+        <h2 class="hm-h" id="hmSelH" data-hm-r>Gesehen, nicht geknipst</h2>
+      </div>
+      <a class="hm-lk" href="/bilder/" data-hm-r>Alle Bilder ansehen <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="k3" data-quelle=".hm-mosaic .hm-ph"></div>
+    <div class="hm-mosaic">
+      <figure class="hm-ph" data-hm-r><img src="/galerie/t/austria-DSC46861.jpg" alt="Bergsee mit Felswand im Morgenlicht" width="480" height="600" loading="lazy" decoding="async"><figcaption>Österreich</figcaption></figure>
+      <figure class="hm-ph" data-hm-r data-hm-col="1"><img src="/galerie/t/new-york-DSC0551.jpg" alt="Empire State Building bei Nacht" width="480" height="600" loading="lazy" decoding="async"><figcaption>New York</figcaption></figure>
+      <figure class="hm-ph" data-hm-r><img src="/galerie/t/polignano-ALB1904.jpg" alt="Klippen und Boote in Polignano a Mare" width="480" height="600" loading="lazy" decoding="async"><figcaption>Polignano a Mare</figcaption></figure>
+      <figure class="hm-ph" data-hm-r data-hm-col="1"><img src="/galerie/t/austria-DSC6240.jpg" alt="Wasserfall in Langzeitbelichtung" width="480" height="600" loading="lazy" decoding="async"><figcaption>Österreich</figcaption></figure>
+      <figure class="hm-ph" data-hm-r><img src="/galerie/t/budapest-SFT0561.jpg" alt="Parlament in Budapest" width="480" height="600" loading="lazy" decoding="async"><figcaption>Budapest</figcaption></figure>
+      <figure class="hm-ph" data-hm-r data-hm-col="1"><img src="/galerie/t/florenz-ALB1059.jpg" alt="Dom und Dächer von Florenz von oben" width="480" height="600" loading="lazy" decoding="async"><figcaption>Florenz</figcaption></figure>
+      <figure class="hm-ph" data-hm-r><img src="/galerie/t/new-york-DSC0494.jpg" alt="Manhattan von oben" width="480" height="600" loading="lazy" decoding="async"><figcaption>New York</figcaption></figure>
+      <figure class="hm-ph" data-hm-r data-hm-col="1"><img src="/galerie/t/austria-SFT0193.jpg" alt="Bergsee mit Felsen und Gipfeln" width="480" height="600" loading="lazy" decoding="async"><figcaption>Österreich</figcaption></figure>
+    </div>
+  </div>
+</div>
+
   <div class="hm-block hm-book-sec" id="hmBookSec" aria-labelledby="hmBookH">
   <div class="hm-book-bg" aria-hidden="true"><i></i></div>
   <div class="wrap hm-book-in">
@@ -177,17 +200,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
         <li><b data-hm-count="13" data-noi18n>13</b><span>Presets in drei Sets: Landschaft, Dunst &amp; Nebel, Astro</span></li>
         <li><b data-hm-count="8" data-noi18n>8</b><span>RAW-Fotos zum Üben</span></li>
       </ul>
-      <div class="hm-topics" data-hm-r>
-        <p class="hm-topics-h">Unter anderem in den Videos</p>
-        <ul>
-          <li>Einführung</li>
-          <li>RAW-Dateien und Presets</li>
-          <li>Die richtige Kamera wählen</li>
-          <li>Die beste Zeit für Aufnahmen draußen</li>
-          <li>Das Belichtungsdreieck</li>
-          <li>Bearbeitung eines Milchstraßenfotos</li>
-        </ul>
-      </div>
       <p class="hm-lk" data-hm-r><a class="btn-s" href="/principium/">Alles über das Buch</a></p>
       <p class="hm-buy-h" data-hm-r>Zwei Wege zum Buch</p>
       <div class="hm-buy" data-hm-r>
@@ -205,10 +217,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
   <!-- JAVM: Neuzeichnung nach Principium, Seite 95 -->
   <div class="wrap">
     <div class="hm-javm" id="hmJavm" data-phase="jun" data-hm-r>
-      <div class="hm-javm-head">
-        <p class="hm-k"><i></i><span>Aus dem Buch: Janev Astronomical Visibility Model</span></p>
-        <h3 class="hm-javm-t">Sichtbarkeit der Milchstraße</h3>
-      </div>
+      <details class="hm-auf"><summary>
+        <span class="hm-k"><i></i><span>Aus dem Buch: Janev Astronomical Visibility Model</span></span>
+        <b class="hm-javm-t">Sichtbarkeit der Milchstraße</b>
+      </summary>
 
       <div class="hm-javm-grid">
         <div class="hm-tl-wrap">
@@ -263,63 +275,12 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
       </div>
       <p class="hm-javm-note">Nach Principium, Seite 95. Die Uhrzeiten gelten für Schärding, die Zeit für Ende Januar ist neu berechnet.</p>
       <p class="hm-lk"><a class="btn-s" href="/astro/milchstrassen-planer/">Milchstraßen-Planer</a> <a class="btn-s" href="/milchstrassen-kalender-2027/">Milchstraßen-Kalender 2027</a></p>
+      </details>
     </div>
   </div>
 
   <div class="wrap">
     <blockquote class="hm-q2" data-hm-r><p>Das wichtigste Werkzeug, das du je benutzen wirst, ist nicht deine Kamera, sondern deine Art zu sehen.</p><span class="hm-q2-by">Alberto Janev</span></blockquote>
-  </div>
-</div>
-
-<div class="band local">
-    <div class="wrap">
-      <p class="intro">Worum es hier geht</p>
-      <h2 class="cap">Mentor der Fotografie</h2>
-      <p class="loc-text">Ich bin Alberto Janev aus Schärding in Oberösterreich. Ich zeige Menschen, wie sie bessere Fotos machen und sie mit Luminar bearbeiten: auf YouTube, mit eigenen Kursen und Presets im Skylum Marketplace und hier auf dieser Seite.</p>
-      <p class="loc-text">Beruflich bin ich Handelsagent für Marken aus der Fotobranche. Als Skylum Partner und Ambassador stelle ich Luminar vor, für Rollei habe ich ein Produkt im Video präsentiert, und Noatanga aus Paris unterstütze ich als Ambassador, unter anderem bei der Gestaltung der Webseite.</p>
-      <ul class="loc-list"><li>Fotografie-Mentor</li><li>Skylum Partner &amp; Ambassador</li><li>Luminar-Pädagoge</li><li>Kurse und Presets</li><li>Handelsagent</li></ul>
-      <p class="loc-note">Fotoaufträge wie Hochzeiten oder Shootings biete ich nicht an. Die Fotos auf dieser Seite sind meine eigenen Reise- und Landschaftsbilder.</p>
-      <a class="coop-btn" href="/marken/"><span>Kooperation anfragen</span><i aria-hidden="true">→</i></a>
-    </div>
-  </div>
-
-<div class="essay">
-    <div class="wrap">
-      <p class="intro">Gedanken zur Fotografie</p>
-      <h2 class="cap">Fotografie ist keine Gewohnheit.<br>Sie ist Kunst.</h2>
-      <div class="ess-body">
-        <p>Heute drücken wir auf den Auslöser, ohne nachzudenken. Ein Moment, zwanzig Fotos, weiter zum nächsten. Am Ende liegen Tausende Bilder auf dem Smartphone, und kaum eines davon bedeutet uns noch etwas.</p>
-        <p>Ein professionelles Foto entsteht anders. Man wartet, beobachtet, liest das Licht und löst erst dann aus. Genau so verstehe ich Fotografie: als bewusste Entscheidung für einen Moment. Lieber wenige Bilder, die bleiben, als viele, die vergessen werden.</p>
-      </div>
-      <div class="choice" role="group" aria-label="Die Wahl">
-        <div><b>5</b><span>professionelle<br>Fotos</span></div>
-        <i aria-hidden="true">oder</i>
-        <div><b>200</b><span>Fotos mit dem Smartphone,<br>die nach einem Jahr keiner mehr anschaut</span></div>
-      </div>
-      <p class="ess-think">Du hast die Wahl. Denk mal darüber nach.</p>
-      <p class="ess-sig">Alberto Janev</p>
-    </div>
-  </div>
-  <div class="hm-block hm-sel" id="hmSel" aria-labelledby="hmSelH">
-  <div class="wrap">
-    <div class="hm-head">
-      <div>
-        <p class="hm-k" data-hm-r><i></i><span>Ausgewählte Fotos</span></p>
-        <h2 class="hm-h" id="hmSelH" data-hm-r>Gesehen, nicht geknipst</h2>
-      </div>
-      <a class="hm-lk" href="/bilder/" data-hm-r>Alle Bilder ansehen <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="k3" data-quelle=".hm-mosaic .hm-ph"></div>
-    <div class="hm-mosaic">
-      <figure class="hm-ph" data-hm-r><img src="/galerie/t/austria-DSC46861.jpg" alt="Bergsee mit Felswand im Morgenlicht" width="480" height="600" loading="lazy" decoding="async"><figcaption>Österreich</figcaption></figure>
-      <figure class="hm-ph" data-hm-r data-hm-col="1"><img src="/galerie/t/new-york-DSC0551.jpg" alt="Empire State Building bei Nacht" width="480" height="600" loading="lazy" decoding="async"><figcaption>New York</figcaption></figure>
-      <figure class="hm-ph" data-hm-r><img src="/galerie/t/polignano-ALB1904.jpg" alt="Klippen und Boote in Polignano a Mare" width="480" height="600" loading="lazy" decoding="async"><figcaption>Polignano a Mare</figcaption></figure>
-      <figure class="hm-ph" data-hm-r data-hm-col="1"><img src="/galerie/t/austria-DSC6240.jpg" alt="Wasserfall in Langzeitbelichtung" width="480" height="600" loading="lazy" decoding="async"><figcaption>Österreich</figcaption></figure>
-      <figure class="hm-ph" data-hm-r><img src="/galerie/t/budapest-SFT0561.jpg" alt="Parlament in Budapest" width="480" height="600" loading="lazy" decoding="async"><figcaption>Budapest</figcaption></figure>
-      <figure class="hm-ph" data-hm-r data-hm-col="1"><img src="/galerie/t/florenz-ALB1059.jpg" alt="Dom und Dächer von Florenz von oben" width="480" height="600" loading="lazy" decoding="async"><figcaption>Florenz</figcaption></figure>
-      <figure class="hm-ph" data-hm-r><img src="/galerie/t/new-york-DSC0494.jpg" alt="Manhattan von oben" width="480" height="600" loading="lazy" decoding="async"><figcaption>New York</figcaption></figure>
-      <figure class="hm-ph" data-hm-r data-hm-col="1"><img src="/galerie/t/austria-SFT0193.jpg" alt="Bergsee mit Felsen und Gipfeln" width="480" height="600" loading="lazy" decoding="async"><figcaption>Österreich</figcaption></figure>
-    </div>
   </div>
 </div>
 
@@ -383,6 +344,35 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
   </div>
 </div>
 
+<div class="band local">
+    <div class="wrap">
+      <p class="intro">Worum es hier geht</p>
+      <h2 class="cap">Mentor der Fotografie</h2>
+      <p class="loc-text">Ich bin Alberto Janev aus Schärding in Oberösterreich. Ich zeige Menschen, wie sie bessere Fotos machen und sie mit Luminar bearbeiten: auf YouTube, mit eigenen Kursen und Presets im Skylum Marketplace und hier auf dieser Seite.</p>
+      <p class="loc-text">Beruflich bin ich Handelsagent für Marken aus der Fotobranche. Als Skylum Partner und Ambassador stelle ich Luminar vor, für Rollei habe ich ein Produkt im Video präsentiert, und Noatanga aus Paris unterstütze ich als Ambassador, unter anderem bei der Gestaltung der Webseite.</p>
+      <ul class="loc-list"><li>Fotografie-Mentor</li><li>Skylum Partner &amp; Ambassador</li><li>Luminar-Pädagoge</li><li>Kurse und Presets</li><li>Handelsagent</li></ul>
+      <p class="loc-note">Fotoaufträge wie Hochzeiten oder Shootings biete ich nicht an. Die Fotos auf dieser Seite sind meine eigenen Reise- und Landschaftsbilder.</p>
+      <a class="coop-btn" href="/marken/"><span>Kooperation anfragen</span><i aria-hidden="true">→</i></a>
+    </div>
+  </div>
+
+<div class="essay">
+    <div class="wrap">
+      <p class="intro">Gedanken zur Fotografie</p>
+      <h2 class="cap">Fotografie ist keine Gewohnheit.<br>Sie ist Kunst.</h2>
+      <div class="ess-body">
+        <p>Heute drücken wir auf den Auslöser, ohne nachzudenken. Ein Moment, zwanzig Fotos, weiter zum nächsten. Am Ende liegen Tausende Bilder auf dem Smartphone, und kaum eines davon bedeutet uns noch etwas.</p>
+        <p>Ein professionelles Foto entsteht anders. Man wartet, beobachtet, liest das Licht und löst erst dann aus. Genau so verstehe ich Fotografie: als bewusste Entscheidung für einen Moment. Lieber wenige Bilder, die bleiben, als viele, die vergessen werden.</p>
+      </div>
+      <div class="choice" role="group" aria-label="Die Wahl">
+        <div><b>5</b><span>professionelle<br>Fotos</span></div>
+        <i aria-hidden="true">oder</i>
+        <div><b>200</b><span>Fotos mit dem Smartphone,<br>die nach einem Jahr keiner mehr anschaut</span></div>
+      </div>
+      <p class="ess-think">Du hast die Wahl. Denk mal darüber nach.</p>
+      <p class="ess-sig">Alberto Janev</p>
+    </div>
+  </div>
   <div class="band grey partners">
     <div class="wrap">
       <p class="intro">Zusammenarbeit</p>

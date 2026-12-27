@@ -50,5 +50,6 @@ python3 tools/pruefen.py        # findet kaputte Links und fehlende Bilder
 
 ## Reise durch Galaxie und Sonnensystem
 - `js/welten.js` (Übersicht und /astro/wissen/), Planetenszene im Planer in `js/buehne.js`.
+- Raumfahrtdaten `js/raumfahrt.js`: GCAT (Jonathan McDowell), CC BY 4.0, Auswahl und gekürzt; Bahnelemente von CelesTrak (Stand steht in der Datei). Nennung muss auf `/astro/milchstrasse/` bleiben. Neu erzeugen: `tools/observatorium/sonden.py` (Sondenbahnen nach Lambert), danach `tools/observatorium/raumfahrt.py`.
 - Planetenkarten `bilder/astro/p-*.webp`, `p-ring.png`, `planeten.webp`: Solar System Scope (aus NASA-Bilddaten), CC BY 4.0, Größe und Farben angepasst. Nennung muss auf den Seiten bleiben. Venuswolken selbst berechnet. Mond: NASA/LRO, gemeinfrei.
 - Galaxie: `tools/szene/galaxie.c` erzeugt `galaxie.webp` und `galaxie-staub.webp`.

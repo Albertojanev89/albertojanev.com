@@ -12,6 +12,7 @@ Ausgenommen sind freie Quellen, für die ihre eigenen Lizenzen gelten
   (Quellen: ATHYG/astronexus, OpenNGC/Mattia Verga; geändert)
 - Sternbilddaten in js/katalog.js: d3-celestial, (c) 2015 Olaf Frohn, BSD
 - js/orte.js: GeoNames, CC BY 4.0, gekürzt
+- js/raumfahrt.js: Daten aus GCAT (J. McDowell, planet4589.org/space/gcat), CC BY 4.0, Auswahl und gekürzt; Bahnelemente: CelesTrak; Sondenbahnen: eigene Berechnung
 - bilder/astro/p-*.webp, p-ring.png, planeten.webp: Solar System Scope, CC BY 4.0, angepasst (p-venus.webp: eigene Berechnung)
 - bilder/astro/mond-farbe.jpg, mond-hoehe.jpg: NASA/GSFC/ASU, gemeinfrei
 - schrift/: Mulish, SIL Open Font License 1.1
