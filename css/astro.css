@@ -200,3 +200,15 @@ body.as::before,.astro::before{content:"";position:absolute;inset:0;pointer-even
 @media (max-width:760px){.bo-b{height:auto;min-height:0}.bo-b::after{background:linear-gradient(transparent 45%,#05080d 98%)}.bo-b img{height:56vw}.bo-t{bottom:auto;margin-top:-52px;padding:0 16px 18px}.as-t{font-size:1.75rem}.as-sub{font-size:1rem;margin-top:8px}.tm div,.tm div:first-child{padding:9px 10px 10px 16px}.tm dd{font-size:.94rem}}
 .coop{border-color:#2f4a61!important;color:#a9e2ff!important;background:#0d1822!important;box-shadow:none!important}.coop::before{background:#6fcbff!important;box-shadow:0 0 8px #6fcbff!important}.coop:hover{background:#6fcbff!important;color:#03121c!important}
 .head{background:#070c12!important}
+
+.tonk{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:60;display:grid;place-items:center;width:52px;height:52px;padding:0;border:0;border-radius:50%;background:linear-gradient(180deg,#22384a,#101d29 58%,#0c1620);box-shadow:inset 0 1px 0 rgba(190,228,255,.28),inset 0 -3px 6px rgba(0,0,0,.55),0 0 0 4px #060b11,0 0 0 5px #24394c,0 6px 16px #000;cursor:pointer}.tonk svg{width:24px;height:24px;fill:none;stroke:#96a9bb;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.tonk.an svg{stroke:#a9e2ff}.tonk:active{transform:translateY(2px)}.tonk:focus-visible{outline:3px solid #fff;outline-offset:7px}
+/* Runde Cockpit-Tasten im ganzen Astro-Bereich */
+.as-nav a,.as-mehr a,.astro .btn,.contact .btn,.as .b1,.as .b2,.astro .ax-close,.as .pl button,.astro .lab-tog button,.astro .cine-tabs button,.ob button,.ob .kn,.as #p-weiter,.as #w-knopf{border-radius:999px}
+.as-nav a,.as-mehr a,.astro .btn.ghost,.astro .as-mod .btn,.contact .btn.ghost,.ob .ob-leiste button,.ob .chips button,.as .pl-wahl button,.astro .lab-tog button{border-color:#2f4a61;background:linear-gradient(180deg,#22384a,#101d29 58%,#0c1620);box-shadow:inset 0 1px 0 rgba(190,228,255,.25),inset 0 -3px 5px rgba(0,0,0,.45),0 3px 8px rgba(0,0,0,.45);color:#fff}
+.as-nav a:active,.astro .btn:active,.ob button:active{transform:translateY(2px)}
+.as-nav a[aria-current],.ob .ob-leiste button[aria-pressed=true],.ob .chips button[aria-pressed=true],.astro .lab-tog button[aria-pressed=true]{background:linear-gradient(180deg,#5cbdf2,#1a6697 72%);border-color:#8fd8ff;color:#fff;box-shadow:inset 0 0 14px rgba(190,232,255,.45),0 0 18px rgba(111,203,255,.4)}
+.as-nav{background:linear-gradient(180deg,#0d1721,#070c12)}
+.ob input:not([type=checkbox]):not([type=range]),.ob select,.as .pl-wahl input{border-radius:999px;padding-left:20px}
+.ob .fe,.ob-filter,.as .pl-w,.as #p-checks li,#d-liste,#e-liste ul,#e-next,.ob-zeit,.as #o-liste,.as #a-treffer{border-radius:20px}.ob .fe{overflow:hidden}.as .pl-buehne{border-radius:22px 22px 0 0;overflow:hidden}.as .pl-leiste{border-radius:0 0 22px 22px}.ob-leiste{border-radius:22px 22px 0 0}.ob-zeit{border-radius:0 0 22px 22px}
+.as #k-tage button,.as #w-tage button{border-radius:18px}.astro .ax-tile b{border-radius:999px}#o-liste,#a-treffer{border-radius:20px!important;overflow:hidden}
+.as #p-play,.ob #l-play,.ob .at-zoom button{border-radius:50%}
