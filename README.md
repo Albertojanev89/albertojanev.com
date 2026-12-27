@@ -37,7 +37,7 @@ python3 tools/pruefen.py        # findet kaputte Links und fehlende Bilder
 
 ## Intergalaktisches Observatorium für Astrofotografen (/astro/)
 - **Heute-Planer** auf der Übersicht: `js/heute.js` (Rechnung, Texte in vier Sprachen), `css/heute.css`. Motiv, Ort und Nacht wählen, Antwort lesen. Belichtung, ISO, Himmelshelligkeit: `js/belichtung.js`. Kameras, Objektive, Teleskope: `tools/observatorium/ausruestung.py` erzeugt `js/ausruestung.js` (Objektive teils Lensfun, CC BY-SA 3.0, Nennung nicht entfernen). Milchstraßen-Regeln müssen gleich bleiben wie in `js/planer.js`.
-- `js/ton.js`: Klang im Astro-Bereich (Kontrollraum, Schalter-Klick), vollständig im Browser erzeugt, keine Aufnahmen. Ausschalter unten rechts, Zustand nur in der Adresse (`ton=0`).
+- `js/ton.js`: Klang im Astro-Bereich (nur Schalter-Klick bei Tasten, kein Hintergrundgeräusch), vollständig im Browser erzeugt, keine Aufnahmen. Ausschalter unten rechts, Zustand nur in der Adresse (`ton=0`).
 - Übersicht: `tools/vorlage.html` (Section `astro`). Unterseiten live, atlas, objekte, ereignisse, rechner, arten, wissen: `tools/build_extra.py`, Funktion `ob()`.
 - `js/himmel.js`: Rechnung (Sonne, Mond, Planeten), Ortswahl, Himmelsansicht (WebGL + Canvas), Wetterabruf. Darauf bauen `live.js`, `atlas.js`, `objektliste.js` auf. `ereignisliste.js` und `rechner.js` sind eigenständig.
 - Daten: `js/katalog.js` (`tools/observatorium/katalog.py`), `js/objekte.js` und `js/ereignisse.js` (`tools/observatorium/listen.py` aus `daten/*.json`), `bilder/astro/himmelskarte.jpg` (`tools/observatorium/karte_*.py`, aus dem ATHYG-Sternkatalog).
