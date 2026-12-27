@@ -191,3 +191,8 @@ body.as .foot{background:none;border-top-color:var(--linie)}body.as main :is(#a-
 @media (max-width:500px){body.as .as-nav a:not(.hm-k){font-size:.8rem!important;padding:0 2px!important;white-space:nowrap}body.as .as-nav .bf{flex-basis:34px}body.as .as-nav a.hm-k{flex-basis:36px!important;width:36px!important}}
 @media (prefers-reduced-motion:reduce){.kn1,.kn1::after,.bf,#astro *{transition:none!important}}
 #astro .tm div[hidden]{display:none!important}
+
+/* Mondwarnung bei allen Motiven außer dem Mond */
+.mw{display:flex;gap:14px;align-items:flex-start;margin:16px 0 0;padding:14px 16px;border:1px solid var(--linie);border-left:3px solid var(--cy);border-radius:3px;background:rgba(56,189,248,.07)}.mw[hidden]{display:none}.mw svg{flex:none;width:34px;height:34px}#cockpit .mw p{margin:0;color:var(--txt);font-size:.98rem;line-height:1.5}.mw b{display:block;color:var(--wei);font:600 1.02rem/1.35 var(--ds)}
+.mw1,.mw2,.mw3{border-color:rgba(251,191,36,.45);border-left-color:var(--gd);background:rgba(251,191,36,.1)}:is(.mw1,.mw2,.mw3) b{color:var(--gd)}
+.rech dl .mwz :is(dt,dd){color:var(--gd)!important}

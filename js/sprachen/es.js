@@ -1176,6 +1176,7 @@ window.SPRACHE={
 "fWol": "Nubes",
 "fAus": "Equipo",
 "fMu": "bajo el horizonte",
+"mwT": "Atención, hay Luna", "mwH": "Esta noche hay Luna", "mwA": "Está iluminada al {k} % y hace el cielo junto al objetivo hasta {x} veces más brillante. Las estrellas débiles y las nebulosas se pierden. La Luna está en el cielo oscuro: {z}.", "mwB": "Está iluminada al {k} % y molesta en este horario: {z}. Quédate en la franja horaria de abajo, cuando está bajo el horizonte.", "mwC": "Está iluminada al {k} % y tapa los objetivos débiles: {z}.", "mwM": "Está iluminada al {k} %, pero apenas aclara el cielo junto al objetivo: {z}.", "mwP": "Está iluminada al {k} %. Los planetas son lo bastante brillantes, apenas molesta.", "mwS": "Luz de la Luna", "mwX": "Cielo hasta {x} veces más brillante", "mwU": "sin Luna en la franja horaria", "mwK": "apenas molesta",
 "fMk": "iluminada al {k} %",
 "f2": "Permiso para despegar",
 "f1": "Despegue con reservas",

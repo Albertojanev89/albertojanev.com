@@ -1176,6 +1176,7 @@ window.SPRACHE={
 "fWol": "Oblaci",
 "fAus": "Oprema",
 "fMu": "ispod horizonta",
+"mwT": "Pozor, sja Mjesec", "mwH": "Ove noći sja Mjesec", "mwA": "Osvijetljen je {k} % i nebo kod cilja čini do {x} puta svjetlijim. Slabe zvijezde i maglice nestaju u njemu. Mjesec je na tamnom nebu: {z}.", "mwB": "Osvijetljen je {k} % i smeta u ovom vremenu: {z}. Drži se vremenskog prozora ispod, tada je ispod horizonta.", "mwC": "Osvijetljen je {k} % i nadjačava slabe ciljeve: {z}.", "mwM": "Osvijetljen je {k} %, ali jedva posvjetljuje nebo kod cilja: {z}.", "mwP": "Osvijetljen je {k} %. Planeti su dovoljno sjajni, jedva smeta.", "mwS": "Mjesečina", "mwX": "Nebo do {x} puta svjetlije", "mwU": "u vremenskom prozoru nema Mjeseca", "mwK": "jedva smeta",
 "fMk": "osvijetljeno {k} %",
 "f2": "Polijetanje odobreno",
 "f1": "Odobreno uz oprez",
