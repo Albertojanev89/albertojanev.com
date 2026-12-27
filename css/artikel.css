@@ -1,13 +1,13 @@
 /* Eigenständige Seiten: /principium/, /en/principium/, /milchstrassen-kalender-JAHR/ */
-:root{--gold:#fbbf24;--mut:#9daabe;--line:#161f2f;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color-scheme:dark}
+:root{--gold:#fbbf24;--mut:#b6b0a5;--line:#24201b;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{background:#030507;scroll-behavior:smooth}
-body{margin:0;background:#06090d;color:#dcdcdc;font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+html{background:#050504;scroll-behavior:smooth}
+body{margin:0;background:#0a0907;color:#dcdcdc;font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--gold)}a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 img{max-width:100%;height:auto;display:block}
 .w{max-width:860px;margin:0 auto;padding:0 24px}
 .w.wide{max-width:1080px}
-.top{background:#030507;border-bottom:1px solid #0f1520}
+.top{background:#050504;border-bottom:1px solid #191612}
 .top .w{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
 .top img{height:46px;width:auto}
 .top nav{display:flex;flex-wrap:wrap;gap:2px 20px}
@@ -23,7 +23,7 @@ p{margin:0 0 16px;max-width:66ch}
 .two{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,60px);align-items:center}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
 .b1,.b2{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:999px;border:1px solid var(--gold);font-weight:600;font-size:.92rem;line-height:1.3;text-decoration:none}
-.b1{background:var(--gold);color:#0a0e15}.b1:hover{background:#ffd27a}
+.b1{background:var(--gold);color:#110f0c}.b1:hover{background:#ffd27a}
 .b2{color:#fff;border-color:#5a5a5a}.b2:hover{border-color:var(--gold);color:var(--gold)}
 ul.l{margin:0 0 16px;padding-left:20px}ul.l li{margin:0 0 8px}ul.l li::marker{color:var(--gold)}
 .tbl{overflow-x:auto;margin:20px 0 10px}
@@ -35,7 +35,7 @@ tbody th{color:#fff;font-weight:600;white-space:nowrap}
 tr.top3 th{color:var(--gold)}
 .sm{color:var(--mut);font-size:.88rem}
 figure{margin:32px 0}figcaption{color:var(--mut);font-size:.86rem;margin-top:10px}
-.foot{margin-top:80px;border-top:1px solid #121a26;background:#030507;padding:26px 0;font-size:.86rem;color:var(--mut)}
+.foot{margin-top:80px;border-top:1px solid #1e1a16;background:#050504;padding:26px 0;font-size:.86rem;color:var(--mut)}
 .foot .w{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
 @media (max-width:700px){body{font-size:16px}th,td{padding:11px 8px 11px 0}.cal caption{display:block}.two{grid-template-columns:1fr}
 .cal thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
