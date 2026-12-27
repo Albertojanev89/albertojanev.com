@@ -1079,6 +1079,8 @@ window.SPRACHE={
 "rMeteor": "Una stella cadente è vicinissima. Un granello di polvere, di solito più piccolo di un chicco di riso, entra nell’atmosfera terrestre a tutta velocità. Così si scalda tanto da evaporare. Il vapore e l’aria intorno brillano.",
 "rMeteorZ": "Brilla a circa 100 chilometri di altezza.",
 "f0": "Da dove viene il colore",
+"fOiii": "In una nebulosa planetaria una vecchia stella ha espulso il suo involucro. Il nucleo caldo lo illumina e strappa elettroni agli atomi. L’ossigeno a cui mancano due elettroni emette poi luce verde-azzurra.",
+"fOiiiZ": "Questa luce ha 501 nanometri. Spesso al bordo si aggiunge il rosso dell’idrogeno.",
 "fRot": "In un atomo gli elettroni possono stare solo su livelli fissi, come sui pioli di una scala. Nella nebulosa, la luce ricca di energia delle stelle calde strappa elettroni agli atomi di idrogeno. Quando un atomo cattura di nuovo un elettrone, spesso questo scende di più livelli, uno dopo l’altro.",
 "fRotZ": "Il salto dal livello 3 al livello 2 emette sempre la stessa luce rossa: 656 nanometri. Per questo molte nebulose brillano di rosso.",
 "fBlau": "Questa nebulosa non brilla di luce propria. Una polvere sottile riflette la luce di stelle luminose e diffonde il blu più del rosso.",

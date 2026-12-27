@@ -1079,6 +1079,8 @@ window.SPRACHE={
 "rMeteor": "Padajúca hviezda je celkom blízko. Do ovzdušia Zeme vletí zrnko prachu, zvyčajne menšie ako zrnko ryže. Rozpáli sa pritom tak, že sa vyparí. Para a vzduch okolo nej svietia.",
 "rMeteorZ": "Svieti vo výške asi 100 kilometrov.",
 "f0": "Odkiaľ sa berie farba",
+"fOiii": "V planetárnej hmlovine stará hviezda odvrhla svoj obal. Horúce jadro ho ožaruje a vyráža z atómov elektróny. Kyslík, ktorému chýbajú dva elektróny, potom vyžaruje modrozelené svetlo.",
+"fOiiiZ": "Toto svetlo má 501 nanometrov. Na okraji sa často pridáva červená farba vodíka.",
 "fRot": "Elektróny v atóme môžu byť len na pevných stupňoch, ako na rebríku. Svetlo horúcich hviezd má veľa energie a v hmlovine vytrháva elektróny z atómov vodíka. Keď atóm znova zachytí elektrón, ten často padá nadol cez viacero stupňov.",
 "fRotZ": "Skok zo stupňa 3 na stupeň 2 vyžiari vždy to isté červené svetlo: 656 nanometrov. Preto veľa hmlovín svieti načerveno.",
 "fBlau": "Táto hmlovina sama nesvieti. Svetlo jasných hviezd odráža jemný prach. Modré svetlo rozptyľuje viac ako červené.",

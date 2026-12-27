@@ -7,7 +7,7 @@
   var falsch = false;
   function z(x, k) { return !isFinite(x) ? '–' : x.toFixed(k).replace('.', ','); }
   function t(i, x) { $(i).textContent = x; }
-  function zeit(s) { if (!isFinite(s)) { return '–'; } s = Math.round(s); return s < 90 ? s + ' s' : s < 5400 ? Math.floor(s / 60) + ' Min. ' + (s % 60 ? s % 60 + ' s' : '') : Math.floor(s / 3600) + ' Std. ' + Math.round(s % 3600 / 60) + ' Min.'; }
+  function zeit(s) { if (!isFinite(s)) { return '–'; } if (s < 10) { return z(s, s < 1 ? 2 : 1) + ' s'; } s = Math.round(s); return s < 90 ? s + ' s' : s < 5400 ? Math.floor(s / 60) + ' Min. ' + (s % 60 ? s % 60 + ' s' : '') : Math.floor(s / 3600) + ' Std. ' + Math.round(s % 3600 / 60) + ' Min.'; }
   var R = Math.PI / 180;
   function rechne() {
     falsch = false;

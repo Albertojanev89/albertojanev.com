@@ -36,20 +36,20 @@
     e.D = o.f / N; e.airy = 1.22 * 550e-9 / (e.D / 1000) / R * 3600; e.beugung = 2.44 * 0.55 * N;           /* Radius in ″, Durchmesser in µm */
     e.hyp = o.f * o.f / (N * Math.sqrt(w * w + h * h) / 1500) / 1000;                                         /* Hyperfokale Entfernung in m */
     var qe = (k.farbe === false ? 7500 : 2500) * (!k.astro && k.r >= 2.6 ? 0.8 : 1), E = Math.PI / 4 * T / N / N, lz = o.S === null || o.S === undefined ? 0 : B.dicht(o.S + K * o.X);
-    e.eHim = E * o.himmel * p * p * qe; e.eZiel = E * lz * p * p * qe; e.lux = E * (o.himmel + lz);
-    var max = Math.min(k.iso || 12800, 25600), t, soll, I, cosd = Math.max(0.03, Math.cos(o.de * R));
+    e.eHim = E * o.himmel * p * p * qe; e.eZiel = E * lz * p * p * qe * (o.ha || 1); e.lux = E * (o.himmel + lz);
+    var max = Math.min(k.iso || 12800, o.max || 25600), t, soll, I, cosd = Math.max(0.03, Math.cos(o.de * R));
     if (o.art === 'mond' || o.art === 'scheibe') {
       if (o.spitze) { lz *= o.spitze; e.lux = E * (o.himmel + lz); }      /* auf die helle Seite belichten, nicht auf den Mittelwert mit der dunklen Schattengrenze */
       soll = o.art === 'mond' ? 25 : 12; var tm = o.art === 'mond' ? Math.min(o.nachf ? 1 : s * 0.5 / 15.04, 1 / 125) : Math.min(o.nachf ? 1 : s * 0.7 / 15.04, 1 / 60);   /* Mond: höchstens ein halber Pixel Bewegung, damit Krater scharf bleiben */ I = 100; t = soll / 100 / (E * lz);
       if (t > tm) { t = tm; I = soll / (E * lz * t); } t = unten(t); I = k.astro ? null : iso(soll / (E * lz * t), max); e.grenze = tm; e.v = [{ t: t, iso: I, n: 0 }]; e.unter = I ? lg(soll / (E * lz * t) / I) / lg(2) : 0; return e;
     }
     e.npf = (16.856 * N + 0.0997 * o.f + 13.713 * p) / (o.f * cosd); e.r500 = 500 / (o.f * 36 / w); soll = 2.5; e.v = [];
-    function eine(t, art) { var x = soll / (e.lux * t), u; if (!k.astro && !k.smart && x < 80) { t = unten(soll / (e.lux * 100)); x = soll / (e.lux * t); } u = { art: art, t: t, iso: k.astro || k.smart ? null : iso(x, max) }; u.unter = u.iso ? lg(x / u.iso) / lg(2) : 0; u.spur = art === 'nach' ? 0 : 15.041 * cosd * t / s;
-      if (o.S !== null && o.S !== undefined) { var bin = Math.max(1, mp / 2), zi = k.smart ? 15 : o.ziel || 40; u.n = Math.max(1, Math.ceil(zi * zi * ((e.eZiel + e.eHim) * t + k.r * k.r) / (Math.pow(e.eZiel * t, 2) * bin))); u.snr = Math.sqrt(bin) * e.eZiel * t / Math.sqrt((e.eZiel + e.eHim) * t + k.r * k.r); }
+    function eine(t, art) { var x = soll / (e.lux * t), u; if (!k.astro && !k.smart && x < 80) { t = unten(soll / (e.lux * 100)); x = soll / (e.lux * t); } if (art === 'netz' && e.v.length && t <= e.v[0].t) { return; } u = { art: art, t: t, iso: k.astro || k.smart ? null : iso(o.tief && art === 'nach' ? Math.min(x, 1600) : x, max) }; u.unter = u.iso && !(o.tief && art === 'nach') ? lg(x / u.iso) / lg(2) : 0; u.spur = art === 'nach' ? 0 : 15.041 * cosd * t / s;
+      if (o.S !== null && o.S !== undefined) { var bin = Math.max(1, mp / 2), zi = k.smart ? 15 : o.ziel || 40; u.n = Math.max(1, Math.ceil(zi * zi * ((e.eZiel + e.eHim) * t + k.r * k.r) / (Math.pow(e.eZiel * t, 2) * bin))); u.n = Math.max(u.n, o.mind || 1, o.minz ? Math.ceil(o.minz / t) : 1); u.snr = Math.sqrt(bin) * e.eZiel * t / Math.sqrt((e.eZiel + e.eHim) * t + k.r * k.r); }
       e.v.push(u); }
-    e.schwamm = 10 * k.r * k.r / (e.eHim + e.eZiel);     /* ab hier zählt das Ausleserauschen kaum noch (unter 5 %) */
+    e.schwamm = 10 * k.r * k.r / (e.eHim + (o.tief ? 0 : e.eZiel));     /* ab hier zählt das Ausleserauschen gegen das Himmelslicht kaum noch (unter 5 %); bei Nebeln zählt nur der Himmel, sonst gehen schwache Ränder verloren */
     if (!o.nachf) { eine(unten(e.npf), 'fest'); eine(unten(e.npf * 2), 'netz'); }
-    t = e.schwamm; if (!k.astro && !k.smart) { t = Math.max(t, soll / (e.lux * 400)); } t = Math.max(k.astro || k.smart ? 5 : 1, Math.min(t, o.tmax)); if (o.nachf || t > e.npf * 2.2) { eine(unten(t), 'nach'); }
+    t = e.schwamm; if (!k.astro && !k.smart) { t = Math.max(t, o.tief ? Math.min(30, soll / (e.lux * 800)) : soll / (e.lux * 400)); } t = Math.max(k.astro || k.smart ? 5 : 1, Math.min(t, o.tmax)); if (o.nachf || t > e.npf * 2.2) { eine(unten(t), 'nach'); }
     if (o.nachf) { e.v = [e.v[e.v.length - 1]]; } return e;
   };
   B.K = K;

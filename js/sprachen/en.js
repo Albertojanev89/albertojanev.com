@@ -1076,6 +1076,8 @@ window.SPRACHE={
 "rMeteor": "A shooting star is very close. A speck of dust, usually smaller than a grain of rice, races into the Earth’s atmosphere. It gets so hot that it vaporises. The vapour and the air around it glow.",
 "rMeteorZ": "It glows about 100 kilometres up.",
 "f0": "Where the colour comes from",
+"fOiii": "In a planetary nebula, an old star has shed its outer layers. The hot core lights them up and knocks electrons out of the atoms. Oxygen that is missing two electrons then gives off blue-green light.",
+"fOiiiZ": "This light has a wavelength of 501 nanometres. The red of hydrogen often joins it at the edge.",
 "fRot": "In an atom, electrons can only sit on fixed levels, like the rungs of a ladder. In the nebula, the energetic light of hot stars tears electrons away from hydrogen atoms. When an atom catches an electron again, it often drops down over several levels.",
 "fRotZ": "The jump from level 3 to level 2 always gives off the same red light: 656 nanometres. That is why many nebulae glow red.",
 "fBlau": "This nebula doesn’t shine by itself. Fine dust reflects the light of bright stars. It scatters blue light more strongly than red.",
