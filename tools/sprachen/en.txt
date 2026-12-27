@@ -1,0 +1,1111 @@
+1 Live sky: Milky Way, Moon and planets in real time · Alberto Janev
+2 The sky above your location in real time: Sun, Moon, planets, Milky Way, sidereal time, twilight and weather.
+3 All values update every second.
+4 Menu
+5 Home
+6 Photos
+7 Astrophotography
+8 Home
+9 Tonight
+10 Milky Way
+11 Live sky
+12 Everything
+13 What is above you in the sky right now.
+14 This page calculates in your browser and needs JavaScript for that.
+15 Place or coordinates
+16 My location
+17 Places found
+18 Times for telescope and technology
+19 Local time (<1>Live<2>)
+20 Universal time UTC
+21 Local sidereal time
+22 Julian date
+23 Sky
+24 The sky above you
+25 Whole sky
+26 Milky Way arch
+27 Constellations
+28 Names
+29 Nebulae and galaxies
+30 Grid
+31 Now
+32 Play time-lapse
+33 Shift time, up to 12 hours back or forward
+34 Date
+35 Exact values
+36 Tap a topic to open it.
+37 Sun
+38 Altitude
+39 Direction
+40 Sets
+41 Fully dark from
+42 Fully dark until
+43 Rises
+44 Moon
+45 <1><2>fully dark <3><4>Moon in the sky <5><6>now
+46 Phase
+47 Illuminated
+48 Distance
+49 Size in the sky
+50 Age since new moon
+51 Next new moon
+52 Next full moon
+53 Centre of the Milky Way
+54 Path through the air
+55 Highest position
+56 Path through the air: 1 is straight up.
+57 The larger the number, the fainter the image.
+58 Plan a night
+59 Altitude over 24 hours
+63 <1><2>selected time
+64 Planets
+65 Planet
+66 Brightness
+67 Size
+68 Highlighted in white: the planet is above the horizon.
+69 Brightness in magnitudes: the smaller the number, the brighter.
+70 Distance: 1 is the distance from Earth to the Sun.
+71 Weather at the location
+72 Clouds, visibility, dew and wind.
+73 After that, the weather updates itself every 15 minutes.
+74 Turn on weather
+75 Clouds in the next hours
+76 This sends your IP address and the rounded location to MET Norway and Bright Sky.
+77 More in the <1>privacy policy<2>.
+78 Weather data: <1>MET Norway<2>, <3>CC BY 4.0<4>.
+79 Measurements: German Weather Service via <1>Bright Sky<2>.
+80 Worth shooting tonight
+81 Object
+82 Type
+83 Focal length
+84 Set up Polaris
+85 Position of Polaris in the polar scope
+86 Yellow: this is where Polaris stands to the naked eye relative to the celestial pole (green).
+87 Many polar scopes rotate the image by 180 degrees.
+88 Hour angle
+89 How accurate is this?
+90 Your browser calculates the Sun, Moon and planets itself.
+91 Checked against NASA orbital data (JPL DE421), Sun and Moon differ by at most 0.05°, the planets by at most 0.14°.
+92 Altitude is given without atmospheric refraction, which lifts objects on the horizon by about half a degree.
+93 Rise and set times take it into account.
+94 The planet calculation is valid for the years 1950 to 2050.
+95 The Milky Way is calculated from around 2.5 million stars.
+96 Stars: <1>ATHYG catalogue<2> (Gaia, Hipparcos, Tycho-2), <3>CC BY-SA 4.0<4>.
+97 Constellations: <1>d3-celestial<2> by Olaf Frohn, BSD licence.
+98 Objects: <1>OpenNGC<2> by Mattia Verga, <3>CC BY-SA 4.0<4>, extended.
+99 Distances are rounded; for nebulae in particular the figures vary.
+100 Place data: <1>GeoNames<2>, <3>CC BY 4.0<4>, shortened.
+101 Moon map: NASA/GSFC/Arizona State University.
+102 Privacy
+103 Legal notice
+104 Contact
+105 Milky Way planner: is it a good night? · Alberto Janev
+106 Choose place and date and see at once whether you can photograph the centre of the Milky Way: with animation, weather and moon calendar.
+107 Free of charge.
+108 Milky Way planner
+109 Choose place and date.
+110 You see at once whether the night works for the Milky Way.
+111 The planner needs JavaScript.
+112 Without it, use the <1>Milky Way calendar 2027<2>.
+113 Where and when?
+114 Date of the evening
+115 One day back
+116 One day ahead
+117 Your sky this night
+118 Simplified view of the sky: path of the Milky Way, Moon and compass directions at the selected time
+119 Play the night
+120 Time
+121 Fully dark
+122 Centre high enough
+123 Moon is gone
+124 Weather good
+125 Everything fits
+126 Time during the night
+127 Play the night or drag the slider.
+128 The dotted line shows the path of the centre; gold is the best time.
+129 View the whole Milky Way arch
+130 What works, what gets in the way?
+131 For a good photo all four points have to be right.
+132 Weather, air and visibility
+133 Load weather
+134 Loading sends your IP address and the rounded location to MET Norway and Bright Sky.
+135 A forecast, not a guarantee.
+136 Check again shortly before you leave.
+137 Visibility: German Weather Service via <1>Bright Sky<2>.
+138 Values averaged.
+139 Moon calendar
+140 Previous month
+141 Next month
+142 Gold means: the Milky Way works that night.
+143 Tap a day.
+144 Weather is not included here.
+145 Mon
+146 Tue
+147 Wed
+148 Thu
+149 Fri
+150 Sat
+151 Sun
+152 good
+153 good with limits
+154 not suitable
+155 When a night works
+156 Three things have to come together: the centre of the Milky Way is at least 5° above the horizon, the Sun at least 18° below it, and the Moon is not in the sky.
+157 If you have loaded the weather, it counts towards the overall verdict: from 60 % cloud, in fog or precipitation the night is not suitable; from 26 % cloud or in haze only with limits.
+158 <1>Good:<2> The time window lasts at least one hour.
+159 <1>Good with limits:<2> The time window is shorter, but at least 20 minutes long.
+160 Or only a thin crescent Moon is shining, up to 25 % illuminated.
+161 <1>Not suitable:<2> Too bright, too low or too short.
+162 The planner tells you the reason.
+163 Why altitude matters so much
+164 The lower the centre stands, the longer the light travels through the air.
+165 At 12° the path is almost five times as long as straight up.
+166 That is why the Milky Way looks fainter and warmer near the horizon, in the animation too.
+167 If you can, shoot it when it is at its highest.
+168 What the planner doesn't know
+169 It doesn't know about mountains, trees and city lights.
+170 Find a dark spot with a clear view of the centre.
+171 In Austria that means: to the south.
+172 Keep planning
+173 Calendar 2027
+174 Milky Way atlas
+175 Book Principium
+176 The sky is calculated in your browser in steps of 5 minutes.
+177 Times apply to the selected place.
+178 The Milky Way in the animation comes from my own photos and sits in the right place among the stars.
+179 Parts that never rise in Austria have been added.
+180 To the naked eye it is never as bright as in the photo.
+181 Stars: Hipparcos catalogue (ESA).
+182 Milky Way atlas: summer and winter side with constellations · Alberto Janev
+183 Interactive map of the whole Milky Way: summer side, winter side, 88 constellations, 8,892 stars and 335 nebulae, star clusters and galaxies.
+184 The whole Milky Way with all 88 constellations, 8,892 stars and 335 targets for your camera.
+185 Search for an object, star or constellation
+186 M42, Orion, Vega
+187 Summer side
+188 Winter side
+189 Southern side
+190 Zoom in
+191 Zoom out
+192 Objects
+193 Asterisms
+194 Centre line
+195 Object data
+196 Tap a symbol on the map or search for a name above.
+197 Map settings
+198 Which objects?
+199 Automatic, more when you zoom in
+200 All nebulae
+201 All star clusters
+202 All galaxies
+203 All Messier objects
+204 Your camera
+205 Full frame
+209 1/1.2 inch
+210 Focal length in mm
+211 for example 200
+220 How to use the map
+221 On a phone: one finger turns the map sideways.
+222 Two fingers zoom and move it.
+223 On a computer, drag with the mouse.
+224 Tap a symbol to see the object's data.
+225 Enter your focal length and choose an object.
+226 The green frame shows what fits in your photo.
+227 Summer and winter side
+228 We sit inside the disc of the Milky Way, around 26,000 light-years from the centre.
+229 On summer nights we look inwards, through the densest part of the disc.
+230 In winter we look outwards.
+231 There are fewer stars there, so the band is fainter.
+232 What the map is made of
+233 The band is not a photo.
+234 It is calculated from the position, brightness and colour of around 2.5 million stars.
+235 The faint glow of countless distant stars has been added following the outline of the Milky Way, and the colours are enhanced.
+236 Find objects
+237 Sky live
+238 Deep-sky objects: 335 nebulae, clusters and galaxies · Alberto Janev
+239 Database of 335 nebulae, star clusters and galaxies: all Messier and Caldwell objects with altitude tonight, best season and matching focal length.
+240 Deep-sky objects
+241 335 targets for your camera, including all Messier and Caldwell objects.
+242 The altitude applies to your place and date.
+243 Search
+244 Name, number or constellation
+245 All
+246 Emission nebula
+247 Reflection nebula
+248 Dark nebula
+249 Planetary nebulae
+250 Supernova remnants
+251 Open clusters
+252 Globular cluster
+253 Galaxies
+254 Galaxy cluster
+255 Double stars
+256 Altitude this night
+257 Any
+258 at least 15°
+259 at least 30°
+260 at least 50°
+261 Your focal length
+262 up to 35 mm
+266 over 800 mm
+267 Difficulty
+268 easy only
+269 easy and medium
+270 Sort
+271 Best known first
+272 Brightest first
+273 Largest first
+274 Nothing found.
+275 Change the altitude or the type.
+276 Show more
+277 Good to know
+278 The higher an object stands, the less air is in the way.
+279 From 30° it gets good.
+280 The column “Best months” tells you when it is highest around midnight.
+281 Sky events 2027 to 2035: eclipses and meteors · Alberto Janev
+282 All eclipses, shooting stars, planets and supermoons until 2035 with times for Austria.
+283 Calculated with NASA orbital data.
+284 Sky events
+285 Eclipses, shooting stars and planets from 2027 to 2035. All times apply to Austria.
+286 Next event visible in Austria<1><2><3><4>
+287 Solar eclipses
+288 Lunar eclipses
+289 Shooting stars
+290 Planets at their best
+291 Close encounters
+292 Mercury and Venus
+293 Super and mini moon
+294 Year
+295 <1>Hide what can't be seen in Austria
+296 There is nothing more of this kind this year.
+297 Choose another year.
+298 Never look at the Sun without a certified solar filter, not even through the viewfinder.
+299 The filter belongs in front of the lens.
+300 Where the times come from
+301 The times are calculated with NASA (JPL) orbital data.
+302 Altitudes and visibility apply to Upper Austria; the rest of Austria is almost the same.
+303 Nobody can predict exactly how many shooting stars will appear.
+304 All types of astrophotography
+305 Astrophotography calculators: field of view, exposure, star trails · Alberto Janev
+306 Six calculators for astrophotography: field of view, longest exposure (NPF and 500 rule), star trails, time-lapse, stacking and telescope.
+307 Astrophotography calculators
+308 Enter your camera.
+309 The results change immediately.
+310 Please enter a number greater than 0 everywhere.
+311 Your camera and field of view
+312 Sensor
+313 Megapixels
+314 Aperture f/
+315 Field of view
+316 Pixel size
+317 Image scale
+318 The Moon on the sensor
+319 How long can you expose without trails?
+320 Part of the sky
+321 Celestial equator (Orion)
+322 Cygnus, Andromeda
+323 close to Polaris
+324 Your exposure in seconds
+325 Sharp stars (NPF rule)
+326 Rough 500 rule
+327 How far the stars move
+328 The NPF rule uses aperture and pixel size.
+329 It is stricter and suits modern cameras better.
+330 Sensor, focal length and aperture come from the first box.
+331 Star trails
+332 Duration in hours
+333 Exposure per frame in seconds
+334 Pause between frames in seconds
+335 Length of the arcs
+336 Number
+337 Gap caused by the pause
+338 Earth turns by 15 degrees in one hour.
+339 Keep the pause short, otherwise you'll see gaps in the arcs.
+340 Time-lapse
+341 Length of the film in seconds
+342 Frames per second
+343 Interval between two frames in seconds
+344 Size of one frame in MB
+345 How long you stand outside
+346 Storage space
+347 Stacking
+348 Number of frames
+349 Total exposure
+350 Noise drops
+351 For half the noise
+352 Noise drops with the square root of the number of frames.
+353 Four times as many frames halve it.
+354 Telescope
+355 Aperture in mm
+356 Pixel size in µm
+357 Seeing in arcseconds
+358 Focal ratio
+359 Smallest detail
+360 Pixels versus seeing
+361 Light gathering
+362 How it is calculated
+363 Field of view: 2 × arctan(sensor side ÷ 2 ÷ focal length), for subjects at infinity.
+364 NPF rule by Frédéric Michaud, in the full version with aperture, focal length, pixel size and part of the sky.
+365 Smallest detail: Rayleigh limit for green light.
+366 In practice the seeing is almost always the limit.
+367 Comparison with the eye: pupil of 7 mm diameter.
+368 Exposure triangle
+369 All types of astrophotography: settings and equipment · Alberto Janev
+370 Ten types of astrophotography with equipment, starting values and best time: Milky Way, star trails, deep sky, Moon, planets, Sun and more.
+371 Ten ways into the night sky.
+372 Take the values as a start and adapt them to your camera and your sky.
+373 Milky Way with landscape
+374 Milky Way arch as a panorama
+375 With tracking
+376 Sun and solar eclipse
+377 Night time-lapse
+378 The best way to start.
+379 All you need is a camera, a tripod and a dark spot.
+380 Equipment
+381 Fast wide-angle lens, tripod
+383 Starting values
+384 f/2 to f/2.8, 10 to 20 s, ISO 1600 to 6400
+385 Best time
+386 New moon, March to September
+387 Important
+388 For sharp stars, focus manually on a bright star
+389 Calculate the exposure
+390 The whole arch doesn't fit into a single frame.
+391 You take several frames side by side and join them.
+392 Panoramic head or a well-levelled tripod
+393 14 to 35 mm, vertical
+394 as for the Milky Way, the same for every frame
+395 March to May, while the arch lies flat
+396 One third overlap between the frames
+397 See the arch live
+398 The camera stays still while Earth turns.
+399 That turns stars into arcs.
+400 Tripod, remote release, full battery
+402 f/2.8 to f/4, 30 s, ISO 400 to 1600, many frames without a pause
+403 any clear night, some moonlight is fine
+404 Towards Polaris you get circles
+405 Calculate the arc length
+406 A small mount turns the camera with the sky.
+407 You expose for minutes instead of seconds.
+408 Travel mount, stable tripod
+410 f/2.8 to f/4, 1 to 3 min, ISO 400 to 1600
+411 New moon, all year round
+412 Align the axis exactly with the celestial pole.
+413 The foreground needs its own frame without tracking
+414 Small, faint targets with a lot of total exposure.
+415 Every hour counts here.
+416 Telephoto lens or small telescope, mount, stacking
+418 many frames of 1 to 5 min, several hours in total
+419 New moon, target at least 30° high
+420 Take dark frames and flat frames as well
+421 Find a target
+422 View in the atlas
+423 The Moon is bright.
+424 Expose briefly, almost as in daylight.
+425 Telephoto lens, tripod, remote release
+426 from 300 mm
+427 f/8, 1/125 to 1/250 s, ISO 100 to 200
+428 around half moon, when craters cast shadows
+429 Stacking many short frames makes details sharper
+430 Moon now
+431 Planets are tiny.
+432 You film them and keep only the sharpest frames.
+433 Telescope with a large aperture, planetary camera
+434 from 2000 mm
+435 Video, 1 to 3 min, very short single frames
+436 When the planet is opposite the Sun (opposition), stands high and the air is steady
+437 Steady air matters more than darkness
+438 Best times
+439 Planets now
+440 Sunspots work with any telephoto lens, but only with a filter.
+441 Never point at the Sun without a filter in front of the lens.
+442 The eye can go blind within seconds, the sensor can burn.
+443 A neutral density filter is not enough.
+444 Telephoto lens and certified solar filter in front of the lens
+445 from 400 mm
+446 f/8, ISO 100, test the exposure time for your filter
+447 in the morning, when the air is steadier
+448 The filter may only come off during a total eclipse, and only while the Sun is completely covered
+449 Pure patience: the camera takes frame after frame until one crosses the field.
+450 Fast wide-angle lens, tripod, intervalometer
+452 f/1.8 to f/2.8, 10 to 20 s, ISO 3200 to 6400, without a pause
+453 after midnight on the night of the maximum
+454 Aim about 45° away from the radiant, the trails are longer there
+455 Next shooting stars
+456 Hundreds of frames become a short film in which the Milky Way moves.
+457 Tripod, intervalometer, power for the whole night
+459 as for the Milky Way, one frame every 15 to 30 s
+460 New moon, no clouds for hours
+461 Set everything manually, otherwise the film flickers
+462 Calculate the time-lapse
+463 Understanding the Milky Way: structure, colours and nebulae · Alberto Janev
+464 How the Milky Way is built, why nebulae glow red or blue, what star colours reveal and why air swallows light.
+465 Simply explained.
+466 Understanding the Milky Way
+467 What you see in your photos and why it looks that way.
+468 Calculated map of the whole Milky Way, the centre in the middle, the winter side at the edges
+469 The whole Milky Way, calculated from around 2.5 million stars.
+470 The centre lies in the middle.
+471 The structure
+472 This is roughly how the Milky Way would look from outside.
+473 Calculated image of the Milky Way seen at an angle from above, with bar and spiral arms
+474 My own calculation, not a photo.
+475 Fly through the galaxy in real time
+476 The Milky Way is a flat disc of stars, gas and dust with a bar in the middle and spiral arms.
+477 Diameter
+478 around 100,000 light-years
+479 Thickness of the thin disc
+480 around 1,000 light-years
+481 Distance from the Sun to the centre
+482 around 26,000 light-years
+483 One orbit of the Sun
+484 220 to 250 million years
+485 Stars
+486 100 to 400 billion
+487 Black hole in the centre
+488 around 4 million solar masses
+489 Exact numbers are difficult because we sit inside the disc ourselves.
+490 Our Sun lies in the Orion Arm.
+491 Experts do not agree on how many large arms there are.
+492 Why you can't see the centre itself
+493 There is so much dust between us and the centre that visible light is almost completely absorbed.
+494 What you photograph are the bright star clouds in front of it.
+495 The dark lane in the middle is not a hole but dust.
+496 Why nebulae have different colours
+497 <1>Red, emission nebulae:<2> Very hot young stars make hydrogen glow, above all at 656 nanometres.
+498 Normal cameras filter out much of this red.
+499 <1>Blue, reflection nebulae:<2> Dust reflects the light of nearby stars, blue more strongly than red.
+500 Example: the Pleiades.
+501 <1>Teal, planetary nebulae:<2> Shells of dying stars.
+502 Oxygen glows at around 500 nanometres.
+503 They have nothing to do with planets, they only look like them in a telescope.
+504 <1>Dark, dark nebulae:<2> Cold dust that hides the stars behind it.
+505 <1>Filaments, supernova remnants:<2> Debris of exploded stars racing out into space.
+506 What a star's colour reveals
+507 Blue stars are hot, red ones cool.
+508 Experts sort them by letters.
+509 <1><2><3>O<4>over 30,000 K<5>Alnitak
+510 <1><2><3>B<4>10,000 to 30,000 K<5>Rigel
+511 <1><2><3>A<4>7,500 to 10,000 K<5>Vega
+512 <1><2><3>F<4>6,000 to 7,500 K<5>Procyon
+513 <1><2><3>G<4>5,300 to 6,000 K<5>Sun
+514 <1><2><3>K<4>3,900 to 5,300 K<5>Arcturus
+515 <1><2><3>M<4>under 3,900 K<5>Betelgeuse
+516 Young and old star clusters
+517 Open clusters contain a few dozen to a few thousand stars, lie in the disc and are mostly young.
+518 Globular clusters contain a hundred thousand stars and more, are very old and surround the disc like a swarm.
+519 Their blue stars vanished long ago, so they look yellowish.
+520 What “mag” means
+521 Brightness is given in magnitudes.
+522 The smaller the number, the brighter.
+523 A difference of five magnitudes is a hundred times the light.
+524 Under a dark sky you can see stars down to about 6 mag with the naked eye.
+525 Why altitude counts
+526 When an object is low, its light passes through more air.
+527 Straight up it is one air mass, at 30° altitude two, at 12° almost five.
+528 Under a clear sky each extra air mass costs about a sixth of the light, blue more than red.
+529 Why stars twinkle
+530 Warm and cold air mix and constantly distort the image.
+531 This is called seeing.
+532 In our region it blurs stars to about 2 to 4 arcseconds.
+533 That is why more magnification stops helping at some point.
+534 Open the atlas
+535 The image of the Milky Way is my own calculation.
+536 Milky Way in real time: planets, satellites and NASA probes · Alberto Janev
+537 From the galaxy to the space station: planets at their exact positions, all NASA satellites and probes since 1958 with their paths.
+538 Run time forwards and backwards.
+539 Milky Way in real time
+540 From the galaxy to the space station.
+541 Turn back time and watch every NASA mission launch.
+542 The planets are accurate to arcminutes, calculated with NASA (JPL) orbital data for the years 1800 to 2050. Day and night on Earth and the phase of the Moon are right at every moment.
+543 Start, end, altitude and inclination of the satellites come from Jonathan McDowell's satellite catalogue.
+544 For active satellites there is current orbital data, so today they are in the right place.
+545 For earlier years only the orbit is freely available, not the exact point on it: it is estimated, and every satellite says so.
+546 The paths of the probes are calculated from the real dates of launch, flybys and arrival.
+547 Small course corrections are missing.
+548 Shown are missions that NASA runs itself or takes part in.
+549 Photograph the Milky Way: to the planner
+550 Courses
+551 Satellites: data from <1>GCAT<2> (J. McDowell, planet4589.org/space/gcat), <3>CC BY 4.0<4>, selected and shortened.
+552 Orbital elements: <1>CelesTrak<2>.
+553 Planet maps: <1>Solar System Scope<2>, <3>CC BY 4.0<4>, adapted.
+554 Moon map: NASA/LRO, public domain.
+555 Galaxy and paths of the probes: my own calculation.
+556 This website is not affiliated with NASA.
+557 Milky Way calendar 2027 for Austria: the best nights
+558 When is the best time to photograph the Milky Way in Austria in 2027?
+559 All new moon nights with time, direction and altitude, calculated for Upper Austria.
+560 Plan astrophotography
+561 Milky Way calendar 2027 for Austria
+562 In 2027 the bright centre of the Milky Way can be photographed in Austria from March to September.
+563 The nights of 6/7 May, 3/4 June and 6/7 July have the longest dark windows.
+564 Check your own place
+565 The best night around each new moon, calculated for Schärding.
+566 Local time, daylight saving included.
+567 Gold: the three longest windows.
+568 Night 2027
+569 New moon
+570 Good evenings
+573 Southeast
+574 up to 8°
+578 Southeast to south
+579 up to 11°
+583 up to 12°
+590 South to southwest
+597 up to 10°
+601 Southwest
+602 up to 7°
+604 In mid-March and late September the window is shorter than one hour.
+605 The planner calls this “Good with limits”.
+606 “Good evenings” gives the date of the evening.
+607 So if the time is after midnight, you shoot on the next calendar day.
+608 In January, February, October, November and December there is no dark window in which the centre stands high enough.
+609 How to read the table
+610 A window only counts if three things come together: the centre of the Milky Way is at least 5° above the horizon, the Sun at least 18° below it, and the Moon is not in the sky.
+611 No table can predict clouds, mountains and light pollution.
+612 Does this apply to all of Austria?
+613 Yes, with small differences.
+614 In the far east the Milky Way reaches the same position about a quarter of an hour earlier, in Vorarlberg about a quarter of an hour later.
+615 The further south you are, the higher the centre climbs: to around 12° in Schärding, 13° at Lake Attersee and a good 14° in Klagenfurt.
+616 Milky Way, photographed by Alberto Janev
+617 My own photo.
+618 Photo: Alberto Janev
+619 Which month suits you?
+620 <1>March and April:<2> You have to get up early.
+621 The centre only rises in the southeast at the end of the night.
+622 <1>May and June:<2> The longest windows, in the middle of the night.
+623 In June it is fully dark only briefly.
+624 <1>July and August:<2> The Milky Way stands steeper, the centre moves to the southwest.
+625 In August it starts soon after nightfall.
+626 <1>September:<2> The centre is only briefly visible in the southwest in the evening.
+627 Before you set off
+628 Find a spot with a clear view to the south.
+629 At 12° altitude even a nearby hill hides the centre.
+630 Avoid places with a city to the south, because light on the horizon disturbs most there.
+631 Check for clouds and high fog on the same day.
+632 Set up your framing while it is still twilight.
+633 Other places and days
+634 The planner works out every night for any place, with weather, moon calendar and animation.
+635 Start the planner
+636 Keep practising
+637 The astro lab shows you why several frames have less noise than one.
+638 The exposure triangle explains aperture, time and ISO.
+639 My book covers planning in detail.
+640 Astro lab
+641 How the calendar is calculated
+642 Calculated with the open astronomy library Astropy in steps of 5 minutes for Schärding (48.46° N, 13.43° E).
+643 For each new moon it shows the night with a long window that is closest to the new moon.
+644 “Good evenings” reach at least 80 % of the longest window.
+645 As of December 2026.
+646 Principium: a photography book about light by Alberto Janev
+647 Principium explains light, aperture, time and ISO in plain words, from physics to the Milky Way photo. eBook in German and English by Alberto Janev.
+648 eBook by Alberto Janev
+649 Principium: light as a creative element in photography
+650 My guide for everyone who wants to leave automatic mode behind.
+651 You learn how light works, then decide for yourself what your photo looks like.
+652 German at Apple Books, €29.99 <1>&nbsp;↗<2>
+653 English bundle, $99 <1>&nbsp;↗<2>
+654 Principium bundle: eBook, presets and video tutorials by Alberto Janev
+655 What Principium covers
+656 Photography is drawing with light.
+657 So the book starts with light itself, not with the camera, and follows it all the way to the sensor.
+658 Great pictures depend more on knowledge, preparation and seeing than on expensive gear.
+659 The physics of light in plain words
+660 How aperture, shutter speed and ISO work together
+661 Planning landscape and astrophotography, with a moon calendar
+662 The Janev Astronomical Visibility Model: when and where the Milky Way appears
+663 Original illustrations that show the difficult parts instead of just describing them
+664 German edition or English bundle?
+665 German edition
+666 Language
+667 German
+668 English
+669 Book
+670 eBook, 161 pages
+671 eBook, 168 pages
+672 Also included
+673 the book only
+674 7 videos (about 70 minutes), 13 presets, 8 RAW photos to practise with
+675 Where
+676 Price
+677 Shop prices as of December 2026. The price shown in the shop applies.
+678 Alberto Janev is the author of the book and a Skylum Partner &amp; Ambassador.
+679 Common questions
+680 Is Principium suitable for beginners?
+681 Yes.
+682 The book is written for everyone who no longer wants to shoot in automatic mode.
+683 Basics such as aperture, time and ISO are explained from the start.
+684 Do I need an expensive camera?
+685 No.
+686 Knowledge, preparation and seeing matter more than expensive gear.
+687 What are the videos in the bundle about?
+688 Among other things RAW files and presets, choosing a camera, the best time to shoot outdoors, the exposure triangle and editing a Milky Way photo.
+689 Try it for free first
+690 <1>Exposure triangle<2>: three dials, one photo
+691 <1>Photo quiz<2>: what would Alberto have set?
+692 <1>Astro lab<2>: from photon to pixel
+693 Daytime
+694 Bright twilight
+695 Twilight
+696 Almost dark
+697 Full moon
+698 Waxing crescent
+699 First quarter
+700 Waxing gibbous
+701 Waning gibbous
+702 Last quarter
+703 Waning crescent
+704 {n} days
+705 below the horizon
+706 Below the horizon
+707 Sky still too bright
+708 Too low
+709 The Moon is shining
+710 The sky is right. Now check the clouds
+711 Too cloudy
+712 Partly cloudy
+713 Shoot now
+714 never visible here
+715 stays up
+716 stays down
+717 not today
+718 already dark
+719 never today
+720 never
+721 {a} at {b}
+722 {a}, in daylight
+723 stays below the horizon
+724 It is fully dark, until {a}.
+725 It is fully dark.
+726 It is daytime.
+727 It is twilight.
+728 It gets fully dark at {a}.
+729 It does not get fully dark today.
+730 The Moon is in the sky and sets at {a}.
+731 The Moon is in the sky.
+732 The Moon rises at {a}.
+733 With the naked eye you can see {a}.
+734 {a} and {b}
+735 Altitude of the Sun, Moon and Milky Way centre over 24 hours
+736 Sky above the selected place: Milky Way, stars, constellations, planets and Moon
+737 Move with the arrow keys, zoom with plus and minus.
+738 Tonight it does not get dark enough here for nebulae and galaxies.
+739 As of now, sorted by popularity and altitude.
+740 As soon as it is dark, at {a}.
+741 The Moon is shining ({n} % illuminated): {b}
+742 faint nebulae and galaxies hardly work now, star clusters do better.
+743 Loading weather …
+744 The weather is not available right now.
+745 All other values are still correct.
+746 Try again
+747 Clouds
+748 low {n} %
+749 middle {n} %
+750 high {n} %
+751 Visibility
+752 over 50 km
+753 under 1 km
+754 measured
+755 Temperature
+756 dew point {n} °C
+757 Dew on the lens
+758 Yes, expect it
+759 Possible
+760 Unlikely
+761 Humidity
+762 Wind
+763 gusts up to {n} km/h
+764 Air pressure
+765 Precipitation
+766 None
+767 this hour
+768 Sample values, not real weather.
+769 Measured at {a} at station {b} ({n} km away), the rest from the forecast.
+770 Current forecast for {a}.
+771 There is no freely available weather station nearby.
+772 Next update in 15 minutes.
+773 Live
+774 Selected time
+775 This is the whole sky as you see it lying down: the middle is right above you, the edge is the horizon.
+776 East is on the left.
+777 A 360-degree view: this is how the whole Milky Way arch lies above the landscape.
+778 Drag the image sideways to turn around.
+779 {a}: {n} mag, {m}″ across, {k} AU away.
+780 Moon: {a}, {b} illuminated.
+781 Sun. Never photograph it without a solar filter in front of the lens.
+782 Centre
+783 The Moon, lit as it is at this moment.
+784 The ring around it shows the 24 hours of the day; gold is the dark time.
+785 Copernicus
+786 Coordinates
+787 Coordinates {a}
+788 near {a}
+789 near {a}
+790 Upper Austria, Austria
+791 Times in your time zone
+792 Your browser cannot determine your location.
+793 Please type in a place.
+794 The list of places is not loading right now.
+795 The list of places could not be loaded.
+796 Coordinates work too, for example 48.46 13.43.
+797 You can enter coordinates, for example 48.46 13.43.
+798 No place found.
+799 Use the nearest larger town or enter coordinates, for example 48.46 13.43.
+800 Location not shared.
+801 Finding your location …
+802 Selected place
+803 Times in time zone {a}.
+804 Supernova remnant
+805 Double star
+806 Planetary nebula
+807 Star cloud
+808 Map of the Milky Way with stars, constellations and objects
+809 We look inwards, towards the centre.
+810 Summer side: we look inwards, towards the centre.
+811 That is why the band is brightest and widest here.
+812 Winter side: we look outwards, away from the centre.
+813 The band is fainter, but there are many bright stars and nebulae here.
+814 The whole sky, unrolled along the Milky Way.
+815 The centre is in the middle, the winter side at the far left and right.
+816 Tap a spot to zoom in.
+817 Southern side: the band between Carina and Scorpius.
+818 Most of it never rises from Central Europe.
+819 Longitude {n}° latitude {m}° near: {a}
+820 around {n} million light-years
+821 around {n} light-years
+822 {n} million ly
+823 {n} ly
+824 not dark enough tonight
+825 does not rise in the dark tonight
+826 {n}° high at {a}
+827 {a} in {b}
+828 {a} in {b}
+829 Tonight above {a}
+830 East–west coordinate (right ascension)
+831 North–south coordinate (declination)
+832 easy
+833 medium
+834 hard
+835 Tip
+836 A dual-band or Hα filter helps
+837 Needs a dark sky
+838 Other names
+839 You will find data and focal length below the map.
+840 Constellation
+841 Star, {n} mag
+842 Nothing found. Try M42, Orion or Vega.
+843 Your field of view: {a}
+844 1 object
+845 {n} objects
+846 This night
+847 not dark
+848 not visible
+849 Best months
+850 not specified
+851 unknown
+852 Show in atlas
+853 Show {a} in atlas
+854 It does not get dark here that night.
+855 Choose another date.
+856 {a} to {b}
+857 for several days
+858 best at {a}
+859 Not visible in Austria
+860 Visible in Austria
+861 Partly visible in Austria
+862 Lunar eclipse
+863 Solar eclipse
+864 Opposition
+865 Encounter
+866 Distance from the Sun
+867 Season
+868 {n} days {m}
+869 {n}″ per pixel
+870 {n} mm, that is {m} pixels
+871 {n} pixels
+872 {a} in the field of view
+873 For comparison: this is how large the Moon is in your photo.
+874 For comparison: this is how large the Andromeda Galaxy is in your photo.
+875 For comparison: this is how large the Orion Nebula is in your photo.
+876 For comparison: this is how large the Pleiades field is in your photo.
+877 For comparison: this is how large the Big Dipper is in your photo.
+878 This rule is strict.
+879 For pictures on the web it is usually enough to stay below {a}.
+880 {n} frames
+881 {n} pixel gap at the celestial equator
+882 {n} minutes
+883 to {n} %
+884 pixels too coarse, details are lost
+885 good match
+886 very fine, you can combine 4 pixels into one
+887 {n} times as much light as the eye
+888 all day
+889 north
+890 northeast
+891 east
+892 southeast
+893 southwest
+894 west
+895 northwest
+896 From here the centre of the Milky Way climbs only {n}° above the horizon.
+897 From here the centre of the Milky Way never rises.
+898 You need a place further south.
+899 The centre stands in a dark, moonless sky for {a}.
+900 The window lasts only {n} minutes.
+901 The Moon interferes the rest of the time.
+902 Prepare everything in advance.
+903 The Moon is in the sky, but only {n} % illuminated.
+904 The centre stays visible, with less contrast.
+905 It never gets fully dark here this night.
+906 The Sun does not sink 18° below the horizon.
+907 The Moon is {n} % illuminated and in the sky while the centre would be visible.
+908 It outshines the Milky Way.
+909 The window is too short.
+910 The centre is high enough only briefly while it is dark.
+911 While it is dark, the centre is too low or below the horizon.
+912 Tonight does not work.
+913 Next suitable night is tonight: {b}
+914 Next suitable night is tomorrow: {b}
+915 Next suitable night in {n} days: {b}
+916 Tonight: {b}
+917 Tomorrow: {b}
+918 In {n} days: {b}
+919 Already over: {b}
+920 The Milky Way would be in the right place, but the weather does not cooperate: {a}.
+921 The Milky Way is in the right place, but the weather is not ideal: {a}.
+922 The weather adds to that: {a}.
+923 The weather is good too.
+924 Window without weather: {a}
+925 Best time: {a}
+926 Next night with good weather: {a}
+927 Next suitable night: {a}
+928 Up to {n}° high
+929 Look {a}.
+930 This low, the air swallows light: under a clear sky about {n} % gets through.
+931 Centre not visible
+932 In the dark it never reaches 5°.
+933 Darkness
+934 That is how long it is fully dark.
+935 Never fully dark
+936 The Sun does not sink low enough.
+937 Does not matter this night.
+938 It does not interfere.
+939 At the best time it is gone.
+940 It interferes part of the time.
+941 It is in the sky the whole time.
+942 Weather
+943 Night is over
+944 Choose an upcoming night.
+945 No forecast yet
+946 Available from {a}.
+947 Loading
+948 One moment.
+949 Not available
+950 Try again below.
+951 No values
+952 There is no forecast for this night.
+953 Not loaded yet
+954 Tap “Load weather” below.
+955 n/a
+956 open
+957 bad
+958 so-so
+959 good
+960 Clear at times
+961 Overcast
+962 Very cloudy
+963 Fog or haze
+964 Slightly hazy
+965 Almost clear
+966 Clear
+967 {n} % cloud.
+968 {n} % cloud
+969 {n} % cloud, visibility {a}.
+970 {n} % cloud on average, but clear at times
+971 precipitation is forecast
+972 fog or haze is forecast
+973 the air is slightly hazy
+974 {a}, {n} km away
+975 Everything else is still correct.
+976 Clouds, air and visibility for {a}, for the next {n} nights.
+977 {a}, night {b}, average from {c}
+978 Very clear
+979 Hazy
+980 Murky
+981 of which low cloud: {n} %
+982 at most per hour
+983 station {a}
+984 loading
+985 Service not available right now
+986 No station within 60 km
+987 not available for this night
+988 Air
+989 Humid
+990 Moderately humid
+991 Dry
+992 {n} % humidity
+993 Fog
+994 of the area in fog
+995 only available for the first days
+996 Bring a lens heater.
+997 Weigh down your tripod.
+998 No problem for the tripod.
+999 This night is over.
+1000 Tap one of the next nights.
+1001 There are no values for this night.
+1002 There is no forecast yet for the night {a}.
+1003 It arrives about 9 days before, so from {a}.
+1004 Here are the next nights.
+1005 Milky Way good
+1006 Milky Way partly
+1007 Milky Way no
+1008 Sunset {a}
+1009 Sunrise {a}
+1010 Centre {n}° high in the {a}
+1011 Centre below the horizon
+1012 Centre, {n}° {a}
+1013 daylight
+1014 Pause animation
+1015 New<1> moon<2>
+1016 Full<1> moon<2>
+1017 Choose language
+1018 Mercury
+1019 Venus
+1020 Mars
+1021 Jupiter
+1022 Saturn
+1023 Uranus
+1024 Neptune
+1025 Vega
+1026 Arcturus
+1027 Capella
+1028 Procyon
+1029 Betelgeuse
+1030 Altair
+1031 Castor
+1032 Polaris
+1033 Big Dipper
+1034 Little Dipper
+1035 Cassiopeia W
+1036 Orion's Belt
+1037 Winter Hexagon
+1038 Winter Triangle
+1039 Great Diamond
+1040 Sickle of Leo
+1041 Summer Triangle
+1042 Great Square of Pegasus
+1043 Teapot
+1044 False Cross
+1045 Keystone of Hercules
+1046 Circlet of Pisces
+1047 Orion Nebula
+1048 Andromeda Galaxy
+1049 Pleiades
+1050 {a} maximum
+1051 Quadrantids
+1052 Lyrids
+1053 Eta Aquariids
+1054 Delta Aquariids
+1055 Perseids
+1056 Orionids
+1057 Leonids
+1058 Geminids
+1059 Ursids
+1060 Spring equinox
+1061 Autumn equinox
+1062 Summer solstice
+1063 Winter solstice
+1064 Penumbral lunar eclipse
+1065 Partial lunar eclipse
+1066 Total lunar eclipse
+1067 Partial solar eclipse
+1068 Annular solar eclipse
+1069 Hybrid solar eclipse
+1070 Total solar eclipse
+1071 {a} at its best (opposition)
+1072 {a} meets {b}
+1073 {a} farthest from the Sun (evening sky)
+1074 {a} farthest from the Sun (morning sky)
+1075 Mini moon
+1076 Supermoon
+1077 Moon covers Jupiter
+1078 Moon near {a}
+1079 Moon near the Pleiades
+1080 Moon in the Pleiades
+1081 Evening sky, {n}° from the Sun; in Upper Austria {m}° high about half an hour after sunset ({a}).
+1082 Evening sky, {n}° from the Sun; in Upper Austria on the horizon about half an hour after sunset ({a}).
+1083 Morning sky, {n}° from the Sun; in Upper Austria {m}° high about half an hour before sunrise ({a}).
+1084 Morning sky, {n}° from the Sun; in Upper Austria on the horizon about half an hour before sunrise ({a}).
+1085 favourable
+1086 moderate
+1087 unfavourable
+1088 The Moon ({n} % illuminated) moves in front of Jupiter, {m}° high in the {a}.
+1089 The Moon rises already eclipsed: a short window for a landscape photo with a clear horizon.
+1090 The Moon rises during the eclipse, totality is fully visible: a chance for a photo with landscape.
+1091 The Moon sets during the eclipse, totality is only partly visible: a chance for a photo with landscape.
+1092 In Austria the Moon is below the horizon during the whole eclipse.
+1093 The nights become longer than the days again; summer Milky Way in the southwest early in the evening.
+1094 The Sun rises eclipsed: at the horizon at most {n} % of its area covered (Vienna), Schärding {m} %; solar filter and clear horizon needed.
+1095 The Sun sets eclipsed: at the horizon at most {n} % of its area covered (Bregenz), Schärding {m} %; solar filter and clear horizon needed.
+1096 Visible all night in {a}, up to {n}° high: {b}
+1097 rings with a long focal length, especially bright around opposition.
+1098 only with a telephoto lens or telescope, as a bluish dot.
+1099 surface and polar cap with a long focal length and video stacking.
+1100 cloud bands, Great Red Spot and moons with video stacking.
+1101 a greenish point of light in a telephoto lens, a small disc in a telescope.
+1102 {a}, radiant then {n}° high; up to {m} meteors per hour under ideal conditions.
+1103 Some moonlight brightens the sky
+1104 Bright moonlight drowns faint meteors
+1105 No disturbing moonlight at the best time
+1106 Moon ({n} % illuminated) is below the horizon at the best time
+1107 Moonlight interferes for most of the night
+1108 Moonlight shortens the dark window
+1109 Largest full moon of the year, {n} km away; best at moonrise with a long focal length.
+1110 Smallest full moon of the year, {n} km away; at the same focal length a nice comparison with the supermoon.
+1111 Partial in Austria, {n} to {m} % of the Sun's area covered depending on the place; photograph only with a solar filter.
+1112 In Austria the Moon is above the horizon only for an unnoticeable remainder of the penumbral phase: practically not visible.
+1113 Earth's umbra covers {n} % of the Moon's diameter, Moon {m}° high at mid-eclipse.
+1114 Shortest night: in Schärding it hardly gets astronomically dark, a good time for noctilucent clouds.
+1115 Longest night of the year, ideal for Orion and long exposure series.
+1116 Moon ({n} % illuminated) only {m}° from {a}, {k}° high in the {b}.
+1117 Moon ({n} % illuminated) only {m}° from the centre of the cluster, {k}° high in the {b}.
+1118 Only {n}° apart, {m}° high in the {a}; Uranus needs a telephoto lens or binoculars.
+1119 Only {n}° apart, {m}° high in the {a}; Neptune needs a telephoto lens or binoculars.
+1120 Only {n}° apart, {m}° high in the {a}; both fit in one telescope image.
+1121 Partial zone: {a}; not visible in Austria.
+1122 Central line: {a}; not visible in Austria.
+1123 Antarctica and the southern tip of South America
+1124 Asia
+1125 North America
+1126 southern Chile, southern Argentina
+1127 southern South America, Antarctica
+1128 Alaska, Bering Strait
+1129 Angola, Zambia, Tanzania, southern India and Indonesia
+1130 Australia including Sydney and southern New Zealand
+1131 Chile, Argentina, South Atlantic
+1132 Chile, Bolivia, Argentina and Brazil
+1133 China, North Korea and Japan
+1134 Namibia, Botswana, South Africa and Australia
+1135 New Zealand, Pacific
+1136 Pacific to Panama
+1137 South Atlantic
+1138 Day and night are almost equal; the Sun rises almost exactly in the east, the season of the Milky Way in the morning sky begins.
+1139 Deep penumbral eclipse: only a delicate grey veil at the Moon's edge, best seen by comparing two frames with the same exposure.
+1140 Deep penumbral eclipse: only a delicate grey veil at the Moon's edge, best seen by comparing two frames with the same exposure; in Austria only partly above the horizon.
+1141 Totality fully visible, Moon {n}° high at mid-eclipse: ideal for the copper-red Moon with stars.
+1142 Open cluster
+1143 Galaxy
+1144 Bavaria
+1145 Lower Austria
+1146 Upper Austria
+1147 Styria
+1148 Carinthia
+1149 Tyrol
+1150 Vienna
+1151 Lower Saxony
+1152 Saxony
+1153 Saxony-Anhalt
+1154 Thuringia
+1155 Rhineland-Palatinate
+1156 North Rhine-Westphalia
+1157 Mecklenburg-Western Pomerania
+1158 USA

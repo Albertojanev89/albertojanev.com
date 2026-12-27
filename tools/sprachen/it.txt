@@ -1,0 +1,1111 @@
+1 Cielo dal vivo: Via Lattea, Luna e pianeti in tempo reale · Alberto Janev
+2 Il cielo sopra il tuo luogo in tempo reale: Sole, Luna, pianeti, Via Lattea, tempo siderale, crepuscolo e meteo.
+3 Tutti i valori si aggiornano ogni secondo.
+4 Menu
+5 Home
+6 Foto
+7 Astrofotografia
+8 Home
+9 Stanotte
+10 Via Lattea
+11 Cielo dal vivo
+12 Tutto
+13 Che cosa c’è adesso in cielo sopra di te.
+14 Questa pagina calcola nel tuo browser e per farlo ha bisogno di JavaScript.
+15 Luogo o coordinate
+16 La mia posizione
+17 Luoghi trovati
+18 Orari per telescopio e tecnica
+19 Ora locale (<1>Live<2>)
+20 Tempo universale UTC
+21 Tempo siderale locale
+22 Data giuliana
+23 Cielo
+24 Il cielo sopra di te
+25 Tutto il cielo
+26 Arco della Via Lattea
+27 Costellazioni
+28 Nomi
+29 Nebulose e galassie
+30 Griglia
+31 Ora
+32 Avvia time-lapse
+33 Sposta l’ora, fino a 12 ore indietro o avanti
+34 Data
+35 Valori esatti
+36 Tocca un tema per aprirlo.
+37 Sole
+38 Altezza
+39 Direzione
+40 Tramonto
+41 Buio completo dalle
+42 Buio completo fino alle
+43 Sorge
+44 Luna
+45 <1><2>buio completo <3><4>Luna in cielo <5><6>adesso
+46 Fase
+47 Illuminata
+48 Distanza
+49 Dimensione in cielo
+50 Età dalla Luna nuova
+51 Prossima Luna nuova
+52 Prossima Luna piena
+53 Centro della Via Lattea
+54 Percorso nell’aria
+55 Punto più alto
+56 Percorso nell’aria: 1 è in verticale verso l’alto.
+57 Più grande è il numero, più debole è l’immagine.
+58 Pianifica una notte
+59 Altezza nelle 24 ore
+63 <1><2>momento scelto
+64 Pianeti
+65 Pianeta
+66 Luminosità
+67 Dimensione
+68 In bianco: il pianeta è sopra l’orizzonte.
+69 Luminosità in magnitudini: più piccolo è il numero, più è luminoso.
+70 Distanza: 1 è la distanza della Terra dal Sole.
+71 Meteo sul posto
+72 Nuvole, visibilità, rugiada e vento.
+73 Poi il meteo si aggiorna da solo ogni 15 minuti.
+74 Attiva il meteo
+75 Nuvole nelle prossime ore
+76 Il tuo indirizzo IP e il luogo arrotondato vengono inviati a MET Norway e Bright Sky.
+77 Altro nella <1>privacy<2>.
+78 Dati meteo: <1>MET Norway<2>, <3>CC BY 4.0<4>.
+79 Misure: Servizio meteorologico tedesco tramite <1>Bright Sky<2>.
+80 Che cosa vale la pena oggi
+81 Oggetto
+82 Tipo
+83 Focale
+84 Allineare la Polare
+85 Posizione della Polare nel cannocchiale polare
+86 Giallo: così vedi la Polare a occhio nudo rispetto al polo celeste (verde).
+87 Molti cannocchiali polari ruotano l’immagine di 180 gradi.
+88 Angolo orario
+89 Quanto è preciso?
+90 Sole, Luna e pianeti li calcola il tuo browser.
+91 Confrontati con i dati orbitali della NASA (JPL DE421), Sole e Luna si discostano al massimo di 0,05°, i pianeti al massimo di 0,14°.
+92 L’altezza è indicata senza la rifrazione dell’aria, che all’orizzonte solleva gli oggetti di circa mezzo grado.
+93 Gli orari di levata e tramonto ne tengono conto.
+94 Il calcolo dei pianeti vale per gli anni dal 1950 al 2050.
+95 La Via Lattea è calcolata da circa 2,5 milioni di stelle.
+96 Stelle: <1>catalogo ATHYG<2> (Gaia, Hipparcos, Tycho-2), <3>CC BY-SA 4.0<4>.
+97 Costellazioni: <1>d3-celestial<2> di Olaf Frohn, licenza BSD.
+98 Oggetti: <1>OpenNGC<2> di Mattia Verga, <3>CC BY-SA 4.0<4>, integrato.
+99 Le distanze sono arrotondate; soprattutto per le nebulose i dati variano.
+100 Dati dei luoghi: <1>GeoNames<2>, <3>CC BY 4.0<4>, ridotti.
+101 Mappa della Luna: NASA/GSFC/Arizona State University.
+102 Privacy
+103 Note legali
+104 Contatti
+105 Pianificatore Via Lattea: è la notte giusta? · Alberto Janev
+106 Scegli luogo e data e vedi subito se si può fotografare il centro della Via Lattea: con animazione, meteo e calendario lunare.
+107 Gratis.
+108 Pianificatore Via Lattea
+109 Scegli luogo e data.
+110 Vedi subito se la notte è adatta alla Via Lattea.
+111 Il pianificatore ha bisogno di JavaScript.
+112 Senza, usa il <1>calendario Via Lattea 2027<2>.
+113 Dove e quando?
+114 Data della sera
+115 Un giorno indietro
+116 Un giorno avanti
+117 Il tuo cielo in questa notte
+118 Vista semplificata del cielo: percorso della Via Lattea, Luna e punti cardinali all’ora scelta
+119 Riproduci la notte
+120 Ora
+121 Buio completo
+122 Centro abbastanza alto
+123 Luna assente
+124 Meteo buono
+125 Tutto a posto
+126 Ora della notte
+127 Riproduci la notte o trascina il cursore.
+128 La linea punteggiata mostra il percorso del centro, l’oro è il momento migliore.
+129 Guarda tutto l’arco della Via Lattea
+130 Che cosa va bene, che cosa disturba?
+131 Per una buona foto devono andare bene tutti e quattro i punti.
+132 Meteo, aria e visibilità
+133 Carica il meteo
+134 Caricando, il tuo indirizzo IP e il luogo arrotondato vengono inviati a MET Norway e Bright Sky.
+135 È una previsione, non una garanzia.
+136 Ricontrolla poco prima di partire.
+137 Visibilità: Servizio meteorologico tedesco tramite <1>Bright Sky<2>.
+138 Valori medi.
+139 Calendario lunare
+140 Mese precedente
+141 Mese successivo
+142 Oro significa: in quella notte la Via Lattea va bene.
+143 Tocca un giorno.
+144 Il meteo qui non è compreso.
+145 Lun
+146 Mar
+147 Mer
+148 Gio
+149 Ven
+150 Sab
+151 Dom
+152 adatta
+153 adatta con riserve
+154 non adatta
+155 Quando una notte è adatta
+156 Tre cose devono valere insieme: il centro della Via Lattea è almeno 5° sopra l’orizzonte, il Sole almeno 18° sotto e la Luna non è in cielo.
+157 Se hai caricato il meteo, conta nel giudizio finale: dal 60 % di nuvole, con nebbia o precipitazioni la notte non è adatta, dal 26 % di nuvole o con foschia solo con riserve.
+158 <1>Adatta:<2> la finestra dura almeno un’ora.
+159 <1>Adatta con riserve:<2> la finestra è più breve, ma dura almeno 20 minuti.
+160 Oppure c’è solo una sottile falce di Luna, illuminata fino al 25 %.
+161 <1>Non adatta:<2> troppo chiaro, troppo basso o troppo breve.
+162 Il pianificatore ti dice il motivo.
+163 Perché l’altezza è così importante
+164 Più basso è il centro, più lungo è il percorso della luce nell’aria.
+165 A 12° è quasi cinque volte più lungo che in verticale.
+166 Per questo la Via Lattea vicino all’orizzonte appare più debole e più calda, anche nell’animazione.
+167 Se puoi, riprendila quando è nel punto più alto.
+168 Che cosa il pianificatore non sa
+169 Non conosce montagne, alberi e luci delle città.
+170 Cerca un posto buio con vista libera sul centro.
+171 In Austria significa: verso sud.
+172 Continua a pianificare
+173 Calendario 2027
+174 Atlante della Via Lattea
+175 Libro Principium
+176 Il cielo viene calcolato nel tuo browser a passi di 5 minuti.
+177 Gli orari valgono per il luogo scelto.
+178 La Via Lattea dell’animazione viene dalle mie foto e sta nel punto giusto tra le stelle.
+179 Le parti che in Austria non sorgono sono state aggiunte.
+180 A occhio nudo non la vedi mai luminosa come nella foto.
+181 Stelle: catalogo Hipparcos (ESA).
+182 Atlante della Via Lattea: lato estivo e invernale con costellazioni · Alberto Janev
+183 Mappa interattiva di tutta la Via Lattea: lato estivo, lato invernale, 88 costellazioni, 8.892 stelle e 335 nebulose, ammassi e galassie.
+184 Tutta la Via Lattea con tutte le 88 costellazioni, 8.892 stelle e 335 soggetti per la tua fotocamera.
+185 Cerca un oggetto, una stella o una costellazione
+186 M42, Orione, Vega
+187 Lato estivo
+188 Lato invernale
+189 Lato sud
+190 Avvicina
+191 Allontana
+192 Oggetti
+193 Asterismi
+194 Linea centrale
+195 Dati dell’oggetto
+196 Tocca un simbolo sulla mappa o cerca un nome qui sopra.
+197 Imposta la mappa
+198 Quali oggetti?
+199 Automatico, di più quando ingrandisci
+200 Tutte le nebulose
+201 Tutti gli ammassi stellari
+202 Tutte le galassie
+203 Tutti gli oggetti di Messier
+204 La tua fotocamera
+205 Pieno formato
+209 1/1,2 pollici
+210 Focale in mm
+211 per esempio 200
+220 Come usare la mappa
+221 Sul telefono: con un dito giri la mappa di lato.
+222 Con due dita la ingrandisci e la sposti.
+223 Al computer trascini con il mouse.
+224 Tocca un simbolo per vedere i dati dell’oggetto.
+225 Inserisci la tua focale e scegli un oggetto.
+226 La cornice verde mostra che cosa entra nella foto.
+227 Lato estivo e invernale
+228 Siamo dentro il disco della Via Lattea, a circa 26.000 anni luce dal centro.
+229 D’estate di notte guardiamo verso l’interno, attraverso la parte più densa del disco.
+230 D’inverno guardiamo verso l’esterno.
+231 Lì ci sono meno stelle, perciò la fascia è più debole.
+232 Di che cosa è fatta la mappa
+233 La fascia non è una foto.
+234 È calcolata da posizione, luminosità e colore di circa 2,5 milioni di stelle.
+235 Il debole chiarore delle innumerevoli stelle lontane è aggiunto seguendo i contorni della Via Lattea, i colori sono rinforzati.
+236 Cerca oggetti
+237 Cielo dal vivo
+238 Oggetti deep sky: 335 nebulose, ammassi e galassie · Alberto Janev
+239 Database con 335 nebulose, ammassi stellari e galassie: tutti gli oggetti Messier e Caldwell con altezza di stanotte, periodo migliore e focale adatta.
+240 Oggetti deep sky
+241 335 soggetti per la tua fotocamera, compresi tutti gli oggetti Messier e Caldwell.
+242 L’altezza vale per il tuo luogo e la tua data.
+243 Cerca
+244 Nome, numero o costellazione
+245 Tutti
+246 Nebulosa a emissione
+247 Nebulosa a riflessione
+248 Nebulosa oscura
+249 Nebulose planetarie
+250 Resti di supernova
+251 Ammassi aperti
+252 Ammasso globulare
+253 Galassie
+254 Ammasso di galassie
+255 Stelle doppie
+256 Altezza in questa notte
+257 Qualsiasi
+258 almeno 15°
+259 almeno 30°
+260 almeno 50°
+261 La tua focale
+262 fino a 35 mm
+266 oltre 800 mm
+267 Difficoltà
+268 solo facili
+269 facili e medi
+270 Ordina
+271 Prima i più noti
+272 Prima i più luminosi
+273 Prima i più grandi
+274 Nessun risultato.
+275 Cambia l’altezza o il tipo.
+276 Mostra altri
+277 Buono a sapersi
+278 Più alto è un oggetto, meno aria c’è di mezzo.
+279 Da 30° in su va bene.
+280 La colonna “Mesi migliori” ti dice quando è più alto intorno a mezzanotte.
+281 Eventi celesti dal 2027 al 2035: eclissi e meteore · Alberto Janev
+282 Tutte le eclissi, stelle cadenti, pianeti e superlune fino al 2035 con orari per l’Austria.
+283 Calcolati con i dati orbitali della NASA.
+284 Eventi celesti
+285 Eclissi, stelle cadenti e pianeti dal 2027 al 2035. Tutti gli orari valgono per l’Austria.
+286 Prossimo evento visibile in Austria<1><2><3><4>
+287 Eclissi solari
+288 Eclissi lunari
+289 Stelle cadenti
+290 Pianeti al meglio
+291 Congiunzioni
+292 Mercurio e Venere
+293 Superluna e miniluna
+294 Anno
+295 <1>Nascondi ciò che non si vede in Austria
+296 Per quest’anno non c’è altro.
+297 Scegli un altro anno.
+298 Non guardare mai il Sole senza un filtro solare certificato, nemmeno attraverso il mirino.
+299 Il filtro va davanti all’obiettivo.
+300 Da dove vengono gli orari
+301 Gli orari sono calcolati con i dati orbitali della NASA (JPL).
+302 Altezze e visibilità valgono per l’Alta Austria; nel resto dell’Austria è quasi uguale.
+303 Quante stelle cadenti arriveranno, nessuno può prevederlo con precisione.
+304 Tutti i tipi di astrofotografia
+305 Calcolatori per astrofotografia: campo, esposizione, startrail · Alberto Janev
+306 Sei calcolatori per astrofotografia: campo inquadrato, esposizione massima (NPF e regola del 500), tracce stellari, time-lapse, stacking e telescopio.
+307 Calcolatori per astrofotografia
+308 Inserisci la tua fotocamera.
+309 I risultati cambiano subito.
+310 Inserisci ovunque un numero maggiore di 0.
+311 La tua fotocamera e il campo inquadrato
+312 Sensore
+313 Megapixel
+314 Diaframma f/
+315 Campo inquadrato
+316 Dimensione dei pixel
+317 Scala dell’immagine
+318 La Luna sul sensore
+319 Quanto esporre senza strisce?
+320 Zona del cielo
+321 Equatore celeste (Orione)
+322 Cigno, Andromeda
+323 vicino alla Polare
+324 La tua esposizione in secondi
+325 Stelle nitide (regola NPF)
+326 Regola approssimativa del 500
+327 Di quanto si spostano le stelle
+328 La regola NPF usa diaframma e dimensione dei pixel.
+329 È più severa e si adatta meglio alle fotocamere moderne.
+330 Sensore, focale e diaframma vengono dal primo riquadro.
+331 Tracce stellari
+332 Durata in ore
+333 Esposizione per scatto in secondi
+334 Pausa tra gli scatti in secondi
+335 Lunghezza degli archi
+336 Numero
+337 Vuoto dovuto alla pausa
+338 In un’ora la Terra ruota di 15 gradi.
+339 Tieni breve la pausa, altrimenti vedrai dei vuoti negli archi.
+340 Time-lapse
+341 Durata del filmato in secondi
+342 Fotogrammi al secondo
+343 Intervallo tra due scatti in secondi
+344 Dimensione di uno scatto in MB
+345 Quanto tempo resti fuori
+346 Spazio di memoria
+347 Stacking
+348 Numero di scatti
+349 Esposizione totale
+350 Il rumore cala
+351 Per dimezzare il rumore
+352 Il rumore cala con la radice quadrata del numero.
+353 Quattro volte tanti scatti lo dimezzano.
+354 Telescopio
+355 Apertura in mm
+356 Dimensione dei pixel in µm
+357 Seeing in secondi d’arco
+358 Rapporto focale
+359 Dettaglio minimo
+360 Pixel rispetto al seeing
+361 Raccolta di luce
+362 Come si calcola
+363 Campo inquadrato: 2 × arctan(lato del sensore ÷ 2 ÷ focale), per soggetti all’infinito.
+364 Regola NPF di Frédéric Michaud, nella versione precisa con diaframma, focale, dimensione dei pixel e zona del cielo.
+365 Dettaglio minimo: limite di Rayleigh per luce verde.
+366 In pratica il limite è quasi sempre il seeing.
+367 Confronto con l’occhio: pupilla di 7 mm di diametro.
+368 Triangolo dell’esposizione
+369 Tutti i tipi di astrofotografia: impostazioni e attrezzatura · Alberto Janev
+370 Dieci tipi di astrofotografia con attrezzatura, valori di partenza e periodo migliore: Via Lattea, tracce stellari, deep sky, Luna, pianeti, Sole e altro.
+371 Dieci vie verso il cielo notturno.
+372 Prendi i valori come punto di partenza e adattali alla tua fotocamera e al tuo cielo.
+373 Via Lattea con paesaggio
+374 Arco della Via Lattea in panorama
+375 Con inseguimento
+376 Sole ed eclissi solare
+377 Time-lapse della notte
+378 Il modo migliore per iniziare.
+379 Bastano fotocamera, treppiede e un posto buio.
+380 Attrezzatura
+381 Grandangolo luminoso, treppiede
+383 Valori di partenza
+384 da f/2 a f/2,8, da 10 a 20 s, ISO da 1600 a 6400
+385 Periodo migliore
+386 Luna nuova, da marzo a settembre
+387 Importante
+388 Per stelle nitide metti a fuoco a mano su una stella luminosa
+389 Calcola l’esposizione
+390 L’arco intero non entra in un solo scatto.
+391 Fai più scatti affiancati e li unisci.
+392 Testa panoramica o treppiede ben livellato
+393 da 14 a 35 mm, in verticale
+394 come per la Via Lattea, uguale per tutti gli scatti
+395 Da marzo a maggio, finché l’arco è basso
+396 Un terzo di sovrapposizione tra gli scatti
+397 Guarda l’arco dal vivo
+398 La fotocamera sta ferma, la Terra gira.
+399 Così le stelle diventano archi.
+400 Treppiede, scatto remoto, batteria carica
+402 da f/2,8 a f/4, 30 s, ISO da 400 a 1600, molti scatti senza pausa
+403 ogni notte serena, un po’ di Luna va bene
+404 Verso la Polare si formano cerchi
+405 Calcola la lunghezza degli archi
+406 Una piccola montatura fa girare la fotocamera con il cielo.
+407 Esponi minuti invece di secondi.
+408 Montatura da viaggio, treppiede stabile
+410 da f/2,8 a f/4, da 1 a 3 min, ISO da 400 a 1600
+411 Luna nuova, tutto l’anno
+412 Allinea l’asse con precisione al polo celeste.
+413 Il primo piano richiede uno scatto a parte senza inseguimento
+414 Soggetti piccoli e deboli con molta esposizione totale.
+415 Qui conta ogni ora.
+416 Teleobiettivo o piccolo telescopio, montatura, stacking
+418 molti scatti da 1 a 5 min, in totale diverse ore
+419 Luna nuova, soggetto ad almeno 30° di altezza
+420 Riprendi anche dark e flat
+421 Cerca un soggetto
+422 Guarda nell’atlante
+423 La Luna è luminosa.
+424 Esponi poco, quasi come di giorno.
+425 Teleobiettivo, treppiede, scatto remoto
+426 da 300 mm
+427 f/8, da 1/125 a 1/250 s, ISO da 100 a 200
+428 intorno alla mezza Luna, quando i crateri fanno ombra
+429 Unire molti scatti brevi rende i dettagli più nitidi
+430 Luna adesso
+431 I pianeti sono minuscoli.
+432 Li riprendi in video e usi solo i fotogrammi più nitidi.
+433 Telescopio di grande apertura, camera planetaria
+434 da 2000 mm
+435 Video, da 1 a 3 min, fotogrammi molto brevi
+436 Quando il pianeta è opposto al Sole (opposizione), è alto e l’aria è calma
+437 L’aria calma conta più del buio
+438 Periodi migliori
+439 Pianeti adesso
+440 Le macchie solari riescono con ogni teleobiettivo, ma solo con il filtro.
+441 Non puntare mai il Sole senza filtro davanti all’obiettivo.
+442 L’occhio può perdere la vista in pochi secondi, il sensore può bruciarsi.
+443 Un filtro ND non basta.
+444 Teleobiettivo e filtro solare certificato davanti all’obiettivo
+445 da 400 mm
+446 f/8, ISO 100, prova il tempo secondo il filtro
+447 di mattina, quando l’aria è più calma
+448 Il filtro si toglie solo in un’eclissi totale, e solo mentre il Sole è coperto del tutto
+449 Pura pazienza: la fotocamera scatta una foto dopo l’altra finché una attraversa il campo.
+450 Grandangolo luminoso, treppiede, intervallometro
+452 da f/1,8 a f/2,8, da 10 a 20 s, ISO da 3200 a 6400, senza pausa
+453 dopo mezzanotte nella notte del massimo
+454 Punta a circa 45° dal radiante, lì le scie sono più lunghe
+455 Prossime stelle cadenti
+456 Da centinaia di scatti nasce un breve filmato in cui la Via Lattea si muove.
+457 Treppiede, intervallometro, energia per tutta la notte
+459 come per la Via Lattea, uno scatto ogni 15-30 s
+460 Luna nuova, niente nuvole per ore
+461 Imposta tutto a mano, altrimenti il filmato sfarfalla
+462 Calcola il time-lapse
+463 Capire la Via Lattea: struttura, colori e nebulose · Alberto Janev
+464 Com’è fatta la Via Lattea, perché le nebulose brillano rosse o blu, che cosa rivelano i colori delle stelle e perché l’aria assorbe luce.
+465 Spiegato in modo semplice.
+466 Capire la Via Lattea
+467 Che cosa vedi nelle tue foto e perché ha quell’aspetto.
+468 Mappa calcolata di tutta la Via Lattea, al centro il nucleo, ai lati il lato invernale
+469 Tutta la Via Lattea, calcolata da circa 2,5 milioni di stelle.
+470 Nel mezzo c’è il centro.
+471 La struttura
+472 Più o meno così apparirebbe la Via Lattea dall’esterno.
+473 Immagine calcolata della Via Lattea vista di sbieco dall’alto, con barra e bracci a spirale
+474 Calcolo mio, non una foto.
+475 Vola nella galassia in tempo reale
+476 La Via Lattea è un disco piatto di stelle, gas e polvere con una barra al centro e bracci a spirale.
+477 Diametro
+478 circa 100.000 anni luce
+479 Spessore del disco sottile
+480 circa 1.000 anni luce
+481 Distanza del Sole dal centro
+482 circa 26.000 anni luce
+483 Un giro del Sole
+484 da 220 a 250 milioni di anni
+485 Stelle
+486 da 100 a 400 miliardi
+487 Buco nero al centro
+488 circa 4 milioni di masse solari
+489 I numeri esatti sono difficili, perché noi stessi siamo dentro il disco.
+490 Il nostro Sole si trova nel braccio di Orione.
+491 Su quanti siano i grandi bracci gli esperti non sono d’accordo.
+492 Perché il centro vero non si vede
+493 Tra noi e il centro c’è così tanta polvere che la luce visibile viene assorbita quasi del tutto.
+494 Quello che fotografi sono le luminose nubi stellari davanti.
+495 La striscia scura in mezzo non è un buco, è polvere.
+496 Perché le nebulose hanno colori diversi
+497 <1>Rosso, nebulose a emissione:<2> stelle giovani molto calde fanno brillare l’idrogeno, soprattutto a 656 nanometri.
+498 Le fotocamere normali filtrano gran parte di questo rosso.
+499 <1>Blu, nebulose a riflessione:<2> la polvere rimanda la luce di stelle vicine, il blu più del rosso.
+500 Esempio: le Pleiadi.
+501 <1>Verde-azzurro, nebulose planetarie:<2> involucri di stelle morenti.
+502 L’ossigeno brilla a circa 500 nanometri.
+503 Con i pianeti non c’entrano, al telescopio ne hanno solo l’aspetto.
+504 <1>Scuro, nebulose oscure:<2> polvere fredda che nasconde le stelle dietro.
+505 <1>Filamenti, resti di supernova:<2> frammenti di stelle esplose che corrono nello spazio.
+506 Che cosa rivela il colore di una stella
+507 Le stelle blu sono calde, le rosse fredde.
+508 Gli esperti le ordinano con lettere.
+509 <1><2><3>O<4>oltre 30.000 K<5>Alnitak
+510 <1><2><3>B<4>da 10.000 a 30.000 K<5>Rigel
+511 <1><2><3>A<4>da 7.500 a 10.000 K<5>Vega
+512 <1><2><3>F<4>da 6.000 a 7.500 K<5>Procione
+513 <1><2><3>G<4>da 5.300 a 6.000 K<5>Sole
+514 <1><2><3>K<4>da 3.900 a 5.300 K<5>Arturo
+515 <1><2><3>M<4>sotto 3.900 K<5>Betelgeuse
+516 Ammassi giovani e vecchi
+517 Gli ammassi aperti contengono da qualche decina a qualche migliaio di stelle, stanno nel disco e sono per lo più giovani.
+518 Gli ammassi globulari contengono centomila stelle e più, sono molto vecchi e circondano il disco come uno sciame.
+519 Le stelle blu lì sono sparite da tempo, perciò appaiono giallastri.
+520 Che cosa significa “mag”
+521 La luminosità si indica in magnitudini.
+522 Più piccolo è il numero, più è luminoso.
+523 Cinque magnitudini di differenza sono cento volte la luce.
+524 Sotto un cielo buio vedi a occhio nudo stelle fino a circa 6 mag.
+525 Perché l’altezza conta
+526 Se un oggetto è basso, la sua luce attraversa più aria.
+527 In verticale è una massa d’aria, a 30° di altezza sono due, a 12° quasi cinque.
+528 Ogni massa d’aria in più costa, con cielo sereno, circa un sesto della luce, il blu più del rosso.
+529 Perché le stelle tremolano
+530 Aria calda e fredda si mescolano e deformano di continuo l’immagine.
+531 Si chiama seeing.
+532 Da noi sfoca le stelle a circa 2-4 secondi d’arco.
+533 Per questo a un certo punto ingrandire di più non serve.
+534 Apri l’atlante
+535 L’immagine della Via Lattea è un calcolo mio.
+536 Via Lattea in tempo reale: pianeti, satelliti e sonde della NASA · Alberto Janev
+537 Dalla galassia alla stazione spaziale: pianeti nella posizione esatta, tutti i satelliti e le sonde della NASA dal 1958 con la traiettoria.
+538 Tempo avanti e indietro.
+539 Via Lattea in tempo reale
+540 Dalla galassia alla stazione spaziale.
+541 Riporta indietro il tempo e guarda partire ogni missione della NASA.
+542 I pianeti sono precisi al minuto d’arco, calcolati con i dati orbitali della NASA (JPL) per gli anni dal 1800 al 2050. Giorno e notte sulla Terra e la fase lunare sono corretti in ogni momento.
+543 Inizio, fine, altezza e inclinazione dei satelliti vengono dal catalogo di Jonathan McDowell.
+544 Per i satelliti attivi si aggiungono dati orbitali attuali, oggi sono nel punto giusto.
+545 Per gli anni passati è disponibile liberamente solo l’orbita, non il punto esatto: è stimato, ed è scritto per ogni satellite.
+546 I percorsi delle sonde sono calcolati dalle date reali di lancio, sorvoli e arrivo.
+547 Mancano piccole correzioni di rotta.
+548 Sono mostrate le missioni che la NASA gestisce da sola o insieme ad altri.
+549 Fotografare la Via Lattea: al pianificatore
+550 Corsi
+551 Satelliti: dati da <1>GCAT<2> (J. McDowell, planet4589.org/space/gcat), <3>CC BY 4.0<4>, selezione ridotta.
+552 Elementi orbitali: <1>CelesTrak<2>.
+553 Mappe dei pianeti: <1>Solar System Scope<2>, <3>CC BY 4.0<4>, adattate.
+554 Mappa della Luna: NASA/LRO, pubblico dominio.
+555 Galassia e traiettorie delle sonde: calcolo mio.
+556 Questo sito non appartiene alla NASA.
+557 Calendario Via Lattea 2027 per l’Austria: le notti migliori
+558 Quando si fotografa meglio la Via Lattea in Austria nel 2027?
+559 Tutte le notti di Luna nuova con orario, direzione e altezza, calcolate per l’Alta Austria.
+560 Pianificare l’astrofotografia
+561 Calendario Via Lattea 2027 per l’Austria
+562 Nel 2027 il centro luminoso della Via Lattea si può fotografare in Austria da marzo a settembre.
+563 Le finestre buie più lunghe sono nelle notti del 6/7 maggio, 3/4 giugno e 6/7 luglio.
+564 Controlla il tuo luogo
+565 La notte migliore intorno a ogni Luna nuova, calcolata per Schärding.
+566 Ora locale, ora legale compresa.
+567 Oro: le tre finestre più lunghe.
+568 Notte 2027
+569 Luna nuova
+570 Sere buone
+573 Sud-est
+574 fino a 8°
+578 Da sud-est a sud
+579 fino a 11°
+583 fino a 12°
+590 Da sud a sud-ovest
+597 fino a 10°
+601 Sud-ovest
+602 fino a 7°
+604 A metà marzo e a fine settembre la finestra dura meno di un’ora.
+605 Il pianificatore lo chiama “Adatta con riserve”.
+606 “Sere buone” indica la data della sera.
+607 Se l’orario è dopo mezzanotte, fotografi quindi il giorno dopo sul calendario.
+608 A gennaio, febbraio, ottobre, novembre e dicembre non c’è una finestra buia in cui il centro sia abbastanza alto.
+609 Come leggere la tabella
+610 Una finestra conta solo se valgono insieme tre cose: il centro della Via Lattea è almeno 5° sopra l’orizzonte, il Sole almeno 18° sotto e la Luna non è in cielo.
+611 Nuvole, montagne e inquinamento luminoso non li può prevedere nessuna tabella.
+612 Vale per tutta l’Austria?
+613 Sì, con piccole differenze.
+614 All’estremo est la Via Lattea è nello stesso punto circa un quarto d’ora prima, nel Vorarlberg circa un quarto d’ora dopo.
+615 Più sei a sud, più sale il centro: a Schärding fino a circa 12°, sull’Attersee a 13° e a Klagenfurt a oltre 14°.
+616 Via Lattea, fotografata da Alberto Janev
+617 Foto mia.
+618 Foto: Alberto Janev
+619 Quale mese fa per te?
+620 <1>Marzo e aprile:<2> devi alzarti presto.
+621 Il centro sorge a sud-est solo a fine notte.
+622 <1>Maggio e giugno:<2> le finestre più lunghe, nel mezzo della notte.
+623 A giugno il buio completo dura poco.
+624 <1>Luglio e agosto:<2> la Via Lattea è già più ripida, il centro si sposta verso sud-ovest.
+625 Ad agosto si comincia poco dopo il buio.
+626 <1>Settembre:<2> il centro si vede solo per poco la sera a sud-ovest.
+627 Prima di partire
+628 Cerca un posto con vista libera verso sud.
+629 A 12° di altezza basta una collina vicina per coprire il centro.
+630 Evita luoghi con una città a sud, perché lì la luce all’orizzonte disturba di più.
+631 Lo stesso giorno controlla nuvole e nubi basse.
+632 Prepara l’inquadratura già al crepuscolo.
+633 Altri luoghi e giorni
+634 Il pianificatore ti calcola ogni notte per ogni luogo, con meteo, calendario lunare e animazione.
+635 Apri il pianificatore
+636 Continua a esercitarti
+637 Nel laboratorio astro vedi perché più scatti hanno meno rumore di uno solo.
+638 Diaframma, tempo e ISO li spiega il triangolo dell’esposizione.
+639 La pianificazione in dettaglio è nel mio libro.
+640 Laboratorio astro
+641 Com’è calcolato il calendario
+642 Calcolato con la libreria astronomica aperta Astropy a passi di 5 minuti per Schärding (48,46° N, 13,43° E).
+643 Per ogni Luna nuova è indicata la notte con finestra lunga più vicina alla Luna nuova.
+644 Le “sere buone” raggiungono almeno l’80 % della finestra più lunga.
+645 Aggiornato a dicembre 2026.
+646 Principium: libro fotografico sulla luce di Alberto Janev
+647 Principium spiega in modo chiaro luce, diaframma, tempo e ISO, dalla fisica alla foto della Via Lattea. eBook in tedesco e inglese di Alberto Janev.
+648 eBook di Alberto Janev
+649 Principium: la luce come elemento creativo in fotografia
+650 La mia guida per chi vuole lasciare l’automatico.
+651 Impari come funziona la luce e poi decidi tu che aspetto avrà la tua foto.
+652 In tedesco su Apple Books, 29,99 € <1>&nbsp;↗<2>
+653 Bundle in inglese, 99 $ <1>&nbsp;↗<2>
+654 Principium Bundle: eBook, preset e video tutorial di Alberto Janev
+655 Di che cosa parla Principium
+656 Fotografare è disegnare con la luce.
+657 Perciò il libro non comincia dalla fotocamera, ma dalla luce stessa, e la segue fino al sensore.
+658 Le grandi foto dipendono più da conoscenza, preparazione e sguardo che da attrezzatura costosa.
+659 La fisica della luce spiegata in modo chiaro
+660 Come lavorano insieme diaframma, tempo e ISO
+661 Pianificare paesaggio e astrofotografia, con calendario lunare
+662 Il Janev Astronomical Visibility Model: quando e dove si trova la Via Lattea
+663 Illustrazioni originali che mostrano le cose difficili invece di descriverle soltanto
+664 Edizione tedesca o bundle inglese?
+665 Edizione tedesca
+666 Lingua
+667 Tedesco
+668 Inglese
+669 Libro
+670 eBook, 161 pagine
+671 eBook, 168 pagine
+672 In più
+673 solo il libro
+674 7 video (circa 70 minuti), 13 preset, 8 foto RAW per esercitarsi
+675 Dove
+676 Prezzo
+677 Prezzi dei negozi a dicembre 2026. Vale il prezzo indicato nel negozio.
+678 Alberto Janev è autore del libro e Skylum Partner &amp; Ambassador.
+679 Domande frequenti
+680 Principium è adatto ai principianti?
+681 Sì.
+682 Il libro è per tutti quelli che non vogliono più fotografare in automatico.
+683 Le basi come diaframma, tempo e ISO sono spiegate dall’inizio.
+684 Mi serve una fotocamera costosa?
+685 No.
+686 Conoscenza, preparazione e sguardo contano più di un’attrezzatura costosa.
+687 Di che cosa parlano i video del bundle?
+688 Tra l’altro di file RAW e preset, scelta della fotocamera, momento migliore per scattare all’aperto, triangolo dell’esposizione e sviluppo di una foto della Via Lattea.
+689 Prima prova gratis
+690 <1>Triangolo dell’esposizione<2>: tre regolatori, una foto
+691 <1>Foto quiz<2>: che cosa avrebbe impostato Alberto?
+692 <1>Laboratorio astro<2>: dal fotone al pixel
+693 Giorno
+694 Crepuscolo chiaro
+695 Crepuscolo
+696 Quasi buio
+697 Luna piena
+698 Falce crescente
+699 Primo quarto
+700 Luna crescente
+701 Luna calante
+702 Ultimo quarto
+703 Falce calante
+704 {n} giorni
+705 sotto l’orizzonte
+706 È sotto l’orizzonte
+707 Cielo ancora troppo chiaro
+708 È troppo basso
+709 C’è la Luna
+710 Il cielo va bene. Controlla ancora le nuvole
+711 Troppo nuvoloso
+712 In parte nuvoloso
+713 Scatta adesso
+714 qui mai visibile
+715 resta sopra
+716 resta sotto
+717 oggi no
+718 è già buio
+719 oggi mai
+720 mai
+721 {a} alle {b}
+722 {a}, di giorno
+723 resta sotto l’orizzonte
+724 È completamente buio, fino alle {a}.
+725 È completamente buio.
+726 È giorno.
+727 È il crepuscolo.
+728 Il buio completo arriva alle {a}.
+729 Oggi non c’è buio completo.
+730 La Luna è in cielo e tramonta alle {a}.
+731 La Luna è in cielo.
+732 La Luna sorge alle {a}.
+733 A occhio nudo vedi: {a}.
+734 {a} e {b}
+735 Altezza di Sole, Luna e centro della Via Lattea nelle 24 ore
+736 Cielo sopra il luogo scelto: Via Lattea, stelle, costellazioni, pianeti e Luna
+737 Sposta con le frecce, ingrandisci con più e meno.
+738 Oggi qui non fa abbastanza buio per nebulose e galassie.
+739 Situazione attuale, in ordine di notorietà e altezza.
+740 Appena fa buio, alle {a}.
+741 C’è la Luna (illuminata al {n} %): {b}
+742 le nebulose deboli e le galassie ora riescono appena, meglio gli ammassi stellari.
+743 Caricamento del meteo …
+744 Il meteo al momento non è raggiungibile.
+745 Tutti gli altri valori restano validi.
+746 Riprova
+747 Nuvole
+748 basse {n} %
+749 medie {n} %
+750 alte {n} %
+751 Visibilità
+752 oltre 50 km
+753 sotto 1 km
+754 misurata
+755 Temperatura
+756 punto di rugiada {n} °C
+757 Rugiada sulla lente
+758 Sì, mettila in conto
+759 Possibile
+760 Improbabile
+761 Umidità
+762 Vento
+763 raffiche fino a {n} km/h
+764 Pressione
+765 Precipitazioni
+766 Nessuna
+767 quest’ora
+768 Valori di esempio, non il meteo reale.
+769 Misurato alle {a} dalla stazione {b} (a {n} km), il resto dalla previsione.
+770 Previsione attuale per le {a}.
+771 Nelle vicinanze non c’è una stazione di misura liberamente accessibile.
+772 Prossimo aggiornamento tra 15 minuti.
+773 Live
+774 Ora scelta
+775 Così appare tutto il cielo se ti sdrai: il centro è esattamente sopra di te, il bordo è l’orizzonte.
+776 L’est è a sinistra.
+777 Vista a 360 gradi: così l’intero arco della Via Lattea sta sopra il paesaggio.
+778 Trascina l’immagine di lato per girarti.
+779 {a}: {n} mag, diametro {m}″, distanza {k} UA.
+780 Luna: {a}, illuminata al {b}.
+781 Sole. Non fotografarlo mai senza filtro solare davanti all’obiettivo.
+782 Centro
+783 La Luna, illuminata com’è in questo momento.
+784 L’anello intorno mostra le 24 ore del giorno, l’oro è il tempo di buio.
+785 Copernico
+786 Coordinate
+787 Coordinate {a}
+788 vicino a {a}
+789 vicino a {a}
+790 Alta Austria, Austria
+791 Orari nel tuo fuso orario
+792 Il tuo browser non riesce a determinare la posizione.
+793 Scrivi un luogo.
+794 L’elenco dei luoghi al momento non si carica.
+795 Non è stato possibile caricare l’elenco dei luoghi.
+796 Vanno bene anche le coordinate, per esempio 48,46 13,43.
+797 Puoi inserire coordinate, per esempio 48,46 13,43.
+798 Nessun luogo trovato.
+799 Usa la città più grande vicina o inserisci coordinate, per esempio 48,46 13,43.
+800 Posizione non autorizzata.
+801 Ricerca della posizione …
+802 Luogo scelto
+803 Orari secondo il fuso {a}.
+804 Resto di supernova
+805 Stella doppia
+806 Nebulosa planetaria
+807 Nube stellare
+808 Mappa della Via Lattea con stelle, costellazioni e oggetti
+809 Guardiamo verso l’interno, verso il centro.
+810 Lato estivo: guardiamo verso l’interno, verso il centro.
+811 Per questo qui la fascia è più luminosa e più larga.
+812 Lato invernale: guardiamo verso l’esterno, lontano dal centro.
+813 La fascia è più debole, ma qui ci sono molte stelle e nebulose luminose.
+814 Tutto il cielo, srotolato lungo la Via Lattea.
+815 Nel mezzo c’è il centro, all’estrema sinistra e destra il lato invernale.
+816 Tocca un punto per ingrandirlo.
+817 Lato sud: la fascia tra Carena e Scorpione.
+818 Dall’Europa centrale la maggior parte non sorge mai.
+819 Longitudine {n}° latitudine {m}° presso: {a}
+820 circa {n} milioni di anni luce
+821 circa {n} anni luce
+822 {n} mln a.l.
+823 {n} a.l.
+824 oggi non abbastanza buio
+825 oggi non sorge durante il buio
+826 a {n}° alle {a}
+827 {a}, costellazione {b}
+828 {a}, {b}
+829 Oggi sopra {a}
+830 Coordinata est–ovest (ascensione retta)
+831 Coordinata nord–sud (declinazione)
+832 facile
+833 medio
+834 difficile
+835 Consiglio
+836 Aiuta un filtro dual band o Hα
+837 Serve un cielo buio
+838 Altri nomi
+839 Dati e focale si trovano sotto la mappa.
+840 Costellazione
+841 Stella, {n} mag
+842 Nessun risultato. Prova con M42, Orione o Vega.
+843 Il tuo campo: {a}
+844 1 oggetto
+845 {n} oggetti
+846 In questa notte
+847 niente buio
+848 non visibile
+849 Mesi migliori
+850 nessun dato
+851 sconosciuta
+852 Mostra nell’atlante
+853 Mostra {a} nell’atlante
+854 In questa notte qui non fa buio.
+855 Scegli un’altra data.
+856 {a} - {b}
+857 per alcuni giorni
+858 meglio alle {a}
+859 Non visibile in Austria
+860 Visibile in Austria
+861 In parte visibile in Austria
+862 Eclissi lunare
+863 Eclissi solare
+864 Opposizione
+865 Congiunzione
+866 Distanza dal Sole
+867 Stagione
+868 {n} giorni {m}
+869 {n}″ per pixel
+870 {n} mm, cioè {m} pixel
+871 {n} pixel
+872 {a} nel campo inquadrato
+873 Per confronto: ecco quanto è grande la Luna nella tua foto.
+874 Per confronto: ecco quanto è grande la galassia di Andromeda nella tua foto.
+875 Per confronto: ecco quanto è grande la nebulosa di Orione nella tua foto.
+876 Per confronto: ecco quanto è grande il campo delle Pleiadi nella tua foto.
+877 Per confronto: ecco quanto è grande il Grande Carro nella tua foto.
+878 Questa regola è severa.
+879 Per foto sul web di solito basta esporre fino a {a}.
+880 {n} scatti
+881 vuoto di {n} pixel all’equatore celeste
+882 {n} minuti
+883 al {n} %
+884 pixel troppo grandi, si perdono dettagli
+885 va bene
+886 molto fini, puoi unire i pixel a gruppi di 4
+887 {n} volte la luce dell’occhio
+888 tutto il giorno
+889 nord
+890 nord-est
+891 est
+892 sud-est
+893 sud-ovest
+894 ovest
+895 nord-ovest
+896 Da qui il centro della Via Lattea sale solo {n}° sopra l’orizzonte.
+897 Da qui il centro della Via Lattea non sorge mai.
+898 Ti serve un luogo più a sud.
+899 Il centro resta per {a} in un cielo buio e senza Luna.
+900 La finestra dura solo {n} minuti.
+901 Per il resto del tempo disturba la Luna.
+902 Prepara tutto prima.
+903 La Luna è in cielo, ma illuminata solo al {n} %.
+904 Il centro resta visibile, con meno contrasto.
+905 In questa notte qui non arriva mai il buio completo.
+906 Il Sole non scende 18° sotto l’orizzonte.
+907 La Luna è illuminata al {n} % ed è in cielo mentre il centro sarebbe visibile.
+908 Sovrasta la Via Lattea.
+909 La finestra è troppo breve.
+910 Il centro è abbastanza alto solo per poco mentre è buio.
+911 Finché è buio, il centro è troppo basso o sotto l’orizzonte.
+912 Oggi non va bene.
+913 La prossima notte adatta è stanotte: {b}
+914 La prossima notte adatta è domani: {b}
+915 La prossima notte adatta è tra {n} giorni: {b}
+916 Stanotte: {b}
+917 Domani: {b}
+918 Tra {n} giorni: {b}
+919 Già passata: {b}
+920 La Via Lattea sarebbe al posto giusto, ma il meteo non collabora: {a}.
+921 La Via Lattea è al posto giusto, ma il meteo non è ideale: {a}.
+922 Si aggiunge il meteo: {a}.
+923 Anche il meteo va bene.
+924 Finestra senza meteo: {a}
+925 Momento migliore: {a}
+926 Prossima notte con bel tempo: {a}
+927 Prossima notte adatta: {a}
+928 Fino a {n}° di altezza
+929 Guarda verso {a}.
+930 Così in basso l’aria assorbe luce: con cielo sereno arriva circa il {n} %.
+931 Centro non visibile
+932 Al buio non arriva mai a 5° di altezza.
+933 Buio
+934 Tanto dura il buio completo.
+935 Mai buio completo
+936 Il Sole non scende abbastanza.
+937 In questa notte non conta.
+938 Non disturba.
+939 Nel momento migliore non c’è.
+940 Disturba per una parte del tempo.
+941 È in cielo per tutto il tempo.
+942 Meteo
+943 Notte passata
+944 Scegli una notte futura.
+945 Ancora nessuna previsione
+946 Disponibile dal {a}.
+947 Caricamento
+948 Un momento.
+949 Non raggiungibile
+950 Riprova qui sotto.
+951 Nessun valore
+952 Per questa notte manca la previsione.
+953 Non ancora caricato
+954 Tocca sotto “Carica il meteo”.
+955 ininfluente
+956 aperto
+957 disturba
+958 così così
+959 bene
+960 A tratti sereno
+961 Coperto
+962 Molto nuvoloso
+963 Nebbia o foschia
+964 Lieve foschia
+965 Quasi sereno
+966 Sereno
+967 {n} % di nuvole.
+968 {n} % di nuvole
+969 {n} % di nuvole, visibilità {a}.
+970 in media {n} % di nuvole, ma a tratti sereno
+971 sono previste precipitazioni
+972 sono previste nebbia o foschia
+973 l’aria è leggermente velata
+974 {a}, a {n} km
+975 Tutto il resto è comunque valido.
+976 Nuvole, aria e visibilità per {a}, per le prossime {n} notti.
+977 {a}, notte {b}, media {c}
+978 Molto limpida
+979 Velata
+980 Torbida
+981 di cui nuvole basse: {n} %
+982 al massimo all’ora
+983 stazione {a}
+984 caricamento
+985 Servizio al momento non raggiungibile
+986 Nessuna stazione entro 60 km
+987 non disponibile per questa notte
+988 Aria
+989 Umida
+990 Moderatamente umida
+991 Secca
+992 umidità {n} %
+993 Nebbia
+994 dei dintorni nella nebbia
+995 disponibile solo per i primi giorni
+996 Porta una fascia riscaldante per l’obiettivo.
+997 Appesantisci il treppiede.
+998 Nessun problema per il treppiede.
+999 Questa notte è passata.
+1000 Tocca una delle prossime notti.
+1001 Per questa notte non ci sono valori.
+1002 Per la notte {a} non c’è ancora una previsione.
+1003 Arriva circa 9 giorni prima, quindi dal {a}.
+1004 Qui vedi le prossime notti.
+1005 Via Lattea sì
+1006 Via Lattea in parte
+1007 Via Lattea no
+1008 Tramonto {a}
+1009 Alba {a}
+1010 Centro a {n}° di altezza, direzione {a}
+1011 Centro sotto l’orizzonte
+1012 Centro, {n}° {a}
+1013 luce del giorno
+1014 Ferma l’animazione
+1015 L.<1> nuova<2>
+1016 L.<1> piena<2>
+1017 Scegli la lingua
+1018 Mercurio
+1019 Venere
+1020 Marte
+1021 Giove
+1022 Saturno
+1023 Urano
+1024 Nettuno
+1025 Vega
+1026 Arturo
+1027 Capella
+1028 Procione
+1029 Betelgeuse
+1030 Altair
+1031 Castore
+1032 Stella Polare
+1033 Grande Carro
+1034 Piccolo Carro
+1035 W di Cassiopea
+1036 Cintura di Orione
+1037 Esagono invernale
+1038 Triangolo invernale
+1039 Diamante della Vergine
+1040 Falce del Leone
+1041 Triangolo estivo
+1042 Quadrato di Pegaso
+1043 Teiera
+1044 Falsa Croce
+1045 Chiave di volta di Ercole
+1046 Anello dei Pesci
+1047 Nebulosa di Orione
+1048 Galassia di Andromeda
+1049 Pleiadi
+1050 Massimo delle {a}
+1051 Quadrantidi
+1052 Liridi
+1053 Eta Aquaridi
+1054 Delta Aquaridi
+1055 Perseidi
+1056 Orionidi
+1057 Leonidi
+1058 Geminidi
+1059 Ursidi
+1060 Equinozio di primavera
+1061 Equinozio d’autunno
+1062 Solstizio d’estate
+1063 Solstizio d’inverno
+1064 Eclissi lunare di penombra
+1065 Eclissi lunare parziale
+1066 Eclissi lunare totale
+1067 Eclissi solare parziale
+1068 Eclissi solare anulare
+1069 Eclissi solare ibrida
+1070 Eclissi solare totale
+1071 {a} al meglio (opposizione)
+1072 {a} incontra {b}
+1073 {a} alla massima distanza dal Sole (cielo serale)
+1074 {a} alla massima distanza dal Sole (cielo mattutino)
+1075 Miniluna
+1076 Superluna
+1077 La Luna copre Giove
+1078 Luna vicino a {a}
+1079 Luna vicino alle Pleiadi
+1080 Luna nelle Pleiadi
+1081 Cielo serale, a {n}° dal Sole; in Alta Austria a {m}° di altezza circa mezz’ora dopo il tramonto ({a}).
+1082 Cielo serale, a {n}° dal Sole; in Alta Austria all’orizzonte circa mezz’ora dopo il tramonto ({a}).
+1083 Cielo mattutino, a {n}° dal Sole; in Alta Austria a {m}° di altezza circa mezz’ora prima dell’alba ({a}).
+1084 Cielo mattutino, a {n}° dal Sole; in Alta Austria all’orizzonte circa mezz’ora prima dell’alba ({a}).
+1085 favorevole
+1086 discreto
+1087 sfavorevole
+1088 La Luna (illuminata al {n} %) passa davanti a Giove, a {m}° di altezza, direzione {a}.
+1089 La Luna sorge già eclissata: breve finestra per una foto di paesaggio con orizzonte libero.
+1090 La Luna sorge durante l’eclissi, la totalità è visibile per intero: occasione per una foto con paesaggio.
+1091 La Luna tramonta durante l’eclissi, la totalità è visibile solo in parte: occasione per una foto con paesaggio.
+1092 In Austria la Luna è sotto l’orizzonte per tutta l’eclissi.
+1093 Le notti tornano più lunghe dei giorni; Via Lattea estiva a sud-ovest in prima serata.
+1094 Il Sole sorge eclissato: all’orizzonte coperto al massimo il {n} % della superficie (Vienna), Schärding {m} %; servono filtro solare e orizzonte libero.
+1095 Il Sole tramonta eclissato: all’orizzonte coperto al massimo il {n} % della superficie (Bregenz), Schärding {m} %; servono filtro solare e orizzonte libero.
+1096 Visibile tutta la notte nella costellazione {a}, fino a {n}° di altezza: {b}
+1097 anelli con focale lunga, particolarmente luminosi intorno all’opposizione.
+1098 solo con teleobiettivo o telescopio, come punto azzurrognolo.
+1099 superficie e calotta polare con focale lunga e video stacking.
+1100 bande di nubi, Grande Macchia Rossa e lune con video stacking.
+1101 nel teleobiettivo un punto verdastro, nel telescopio un piccolo disco.
+1102 {a}, radiante allora a {n}° di altezza; fino a {m} meteore all’ora in condizioni ideali.
+1103 Un po’ di luce lunare schiarisce il cielo
+1104 La forte luce lunare copre le meteore deboli
+1105 Nessuna luce lunare di disturbo nel momento migliore
+1106 La Luna (illuminata al {n} %) è sotto l’orizzonte nel momento migliore
+1107 La luce lunare disturba per gran parte della notte
+1108 La luce lunare accorcia la finestra buia
+1109 La Luna piena più grande dell’anno, a {n} km; meglio al sorgere con focale lunga.
+1110 La Luna piena più piccola dell’anno, a {n} km; con la stessa focale un bel confronto con la superluna.
+1111 In Austria parziale, secondo il luogo coperto dal {n} al {m} % della superficie solare; fotografare solo con filtro solare.
+1112 In Austria la Luna è sopra l’orizzonte solo per un residuo impercettibile della penombra: praticamente non visibile.
+1113 L’ombra copre il {n} % del diametro lunare, Luna a {m}° di altezza a metà eclissi.
+1114 La notte più corta: a Schärding quasi non arriva il buio astronomico, buon periodo per le nubi nottilucenti.
+1115 La notte più lunga dell’anno, ideale per Orione e lunghe serie di esposizioni.
+1116 Luna (illuminata al {n} %) a soli {m}° da {a}, a {k}° di altezza, direzione {b}.
+1117 Luna (illuminata al {n} %) a soli {m}° dal centro dell’ammasso, a {k}° di altezza, direzione {b}.
+1118 Distanza di soli {n}°, a {m}° di altezza, direzione {a}; per Urano serve teleobiettivo o binocolo.
+1119 Distanza di soli {n}°, a {m}° di altezza, direzione {a}; per Nettuno serve teleobiettivo o binocolo.
+1120 Distanza di soli {n}°, a {m}° di altezza, direzione {a}; entrambi entrano in una foto al telescopio.
+1121 Zona parziale: {a}; non visibile in Austria.
+1122 Linea centrale: {a}; non visibile in Austria.
+1123 Antartide e punta meridionale del Sudamerica
+1124 Asia
+1125 Nordamerica
+1126 Cile meridionale, Argentina meridionale
+1127 Sudamerica meridionale, Antartide
+1128 Alaska, stretto di Bering
+1129 Angola, Zambia, Tanzania, India meridionale e Indonesia
+1130 Australia con Sydney e sud della Nuova Zelanda
+1131 Cile, Argentina, Atlantico meridionale
+1132 Cile, Bolivia, Argentina e Brasile
+1133 Cina, Corea del Nord e Giappone
+1134 Namibia, Botswana, Sudafrica e Australia
+1135 Nuova Zelanda, Pacifico
+1136 dal Pacifico a Panama
+1137 Atlantico meridionale
+1138 Giorno e notte durano quasi uguale; il Sole sorge quasi esattamente a est, comincia la stagione della Via Lattea nel cielo mattutino.
+1139 Penombra profonda: solo un tenue velo grigio sul bordo della Luna, meglio confrontando due scatti con la stessa esposizione.
+1140 Penombra profonda: solo un tenue velo grigio sul bordo della Luna, meglio confrontando due scatti con la stessa esposizione; in Austria solo in parte sopra l’orizzonte.
+1141 Totalità completamente visibile, Luna a {n}° di altezza a metà eclissi: ideale per la Luna rosso rame con le stelle.
+1142 Ammasso aperto
+1143 Galassia
+1144 Baviera
+1145 Bassa Austria
+1146 Alta Austria
+1147 Stiria
+1148 Carinzia
+1149 Tirolo
+1150 Vienna
+1151 Bassa Sassonia
+1152 Sassonia
+1153 Sassonia-Anhalt
+1154 Turingia
+1155 Renania-Palatinato
+1156 Renania Settentrionale-Vestfalia
+1157 Meclemburgo-Pomerania Anteriore
+1158 USA

@@ -1,0 +1,335 @@
+M1|Crab Nebula|Remnant of a star whose explosion was observed in the year 1054. Photos show an oval glow with reddish filaments.
+M2||Dense, slightly oval globular cluster. Even short exposures separate single stars at the edge.
+M3||Globular cluster in the spring sky with a bright core and a wide halo of stars.
+M4||Nearby, loose globular cluster right beside Antares. A chain of stars across the middle stands out.
+M5||Globular cluster in Serpens with a compact core. Good for practising with different exposure lengths.
+M6|Butterfly Cluster|Open cluster whose stars resemble a butterfly. One orange star stands out from the blue ones.
+M7|Ptolemy Cluster|Large, bright cluster near the sting of Scorpius, embedded in the dense Milky Way.
+M8|Lagoon Nebula|Glowing gas cloud split by a dark dust lane. Strong pink to red in photos, with a young star cluster inside.
+M9||Small globular cluster; dark dust clouds thin out the star field at its edge.
+M10||Globular cluster in Ophiuchus with an easily resolved edge. Together with M12 it fits a wide field.
+M11|Wild Duck Cluster|Very rich open cluster in front of the Scutum star cloud. Its shape recalls a flock of flying ducks.
+M12||Loosely built globular cluster and neighbour of M10. Stars can be separated almost to the middle.
+M13|Hercules Cluster|Splendid globular cluster of the summer sky. Photos show a dense core and curved chains of stars at the edge.
+M14||Even-looking globular cluster, tinted slightly yellow by dust. Needs more focal length than its neighbours.
+M15|Pegasus Cluster|Globular cluster with an unusually dense centre. Short exposures keep the core from burning out.
+M16|Eagle Nebula|Star-forming region with the famous “Pillars of Creation”. The dark dust pillars show even at medium focal length.
+M17|Omega Nebula|Bright gas nebula, also called the Swan Nebula. The bright bar with its curved neck shows well in photos.
+M18||Small, sparse cluster between the Omega Nebula and the Small Sagittarius Star Cloud. Attractive as part of a wide-field shot.
+M19||Globular cluster near the centre of the Milky Way that looks clearly oval instead of round.
+M20|Trifid Nebula|Pink glowing gas cut into three parts by dark dust lanes. Next to it shimmers a blue area reflecting starlight.
+M21||Young, compact cluster that often shares the frame with the Trifid Nebula.
+M22|Sagittarius Cluster|Large globular cluster in front of a dense star background. Even a small telephoto lens shows it as a grainy ball of light.
+M23||Evenly spread cluster of many similarly bright stars that stands out well from the background.
+M24|Small Sagittarius Star Cloud|Not a cluster but a window through the dust onto a distant part of the Milky Way. Small dark clouds catch the eye at the edge.
+M25||Loose cluster with some yellowish stars in the middle, lovely against the Milky Way in Sagittarius.
+M26||Inconspicuous cluster in Scutum whose stars only separate from their surroundings at longer focal lengths.
+M27|Dumbbell Nebula|Shell cast off by a dying star. In photos the middle glows teal and the edge reddish, shaped like an hourglass.
+M28||Compact globular cluster close to the bright star Kaus Borealis in the lid of the “Teapot”.
+M29||Small cluster whose brightest stars are arranged like a tiny pot. Surrounded by faint red nebula in Cygnus.
+M30||Globular cluster in Capricornus with a very dense core and short chains of stars at the edge.
+M31|Andromeda Galaxy|Nearest large neighbouring galaxy. Even a telephoto lens shows the bright centre, dark dust lanes and two companions.
+M32||Small, round companion of the Andromeda Galaxy. In photos it looks like a blurred star at the edge of its big neighbour.
+M33|Triangulum Galaxy|Spiral galaxy seen almost from above. Longer exposures show loose arms with pink nebula patches.
+M34||Loose cluster in Perseus with several close star pairs, good with a small telephoto lens.
+M35||Rich cluster at the feet of Gemini. Close by stands the far more distant cluster NGC 2158.
+M36||Young cluster of bluish stars in Auriga, the smaller partner of M37 and M38.
+M37||Rich cluster in Auriga with an orange star in the middle.
+M38||Open cluster whose stars hint at a slanted cross. The small cluster NGC 1907 is right next to it.
+M39||Widely spread cluster of a few bright stars in Cygnus, best shot with plenty of surroundings.
+M40|Winnecke 4|Two stars that only happen to be side by side. Messier was looking for a nebula here and listed the pair.
+M41||Cluster south of Sirius with a few reddish stars. Low in Central Europe, so make sure the south is clear.
+M42|Orion Nebula|Bright star-forming region in Orion's sword. Even short exposures show pink gas and curved wings; the core burns out easily.
+M43|De Mairan's Nebula|Northern part of the Orion Nebula, separated by a dark dust lane. A single star makes it glow.
+M44|Beehive Cluster (Praesepe)|Large, nearby cluster in Cancer. A rewarding target for telephoto lenses, especially when a planet passes by.
+M45|Pleiades (Seven Sisters)|Young cluster visible to the naked eye. Longer exposures show blue dust veils around the bright stars.
+M46||Dense cluster of many faint stars. In front of it the small planetary nebula NGC 2438 appears as a greenish ring.
+M47||Bright, loose cluster right next to M46. Together they make a high-contrast picture.
+M48||Extended cluster in Hydra with a triangular concentration in the middle.
+M49||Large elliptical galaxy in the Virgo Cluster. It shows a bright core and an evenly fading halo without spiral arms.
+M50||Cluster in Monoceros with mostly blue stars and a striking red one at the edge.
+M51|Whirlpool Galaxy|Spiral galaxy linked to a smaller neighbour by tidal forces. The arms show even at medium focal length.
+M52||Rich cluster in Cassiopeia. Together with the nearby Bubble Nebula it makes a popular pair.
+M53||Distant globular cluster in Coma Berenices. The faint cluster NGC 5053 fits in the frame too.
+M54||Very distant globular cluster that belongs to a small neighbour galaxy of the Milky Way. It stays small and compact in photos.
+M55||Large, loose globular cluster that resolves into stars right to the middle. Low in the south for us.
+M56||Small globular cluster in Lyra in front of a dense field of Milky Way stars.
+M57|Ring Nebula|Gas shell of an old star, seen from Earth as a coloured ring. Small, but bright enough for short exposures at long focal length.
+M58||Barred spiral in the Virgo Cluster with a bright core and delicate, tightly wound arms.
+M59||Elliptical galaxy in the Virgo Cluster, clearly elongated. It fits one field together with M60.
+M60||Large elliptical galaxy with the spiral NGC 4647 at its edge. The unequal pair separates well in photos.
+M61||Face-on spiral galaxy with bent arms and many young star regions.
+M62||Globular cluster with a slightly off-centre core, which makes it look a little lopsided.
+M63|Sunflower Galaxy|Spiral galaxy with many short, fluffy arm pieces that recall a sunflower.
+M64|Black Eye Galaxy|Galaxy with a broad dark dust lane right in front of the bright core, like a black eye in photos.
+M65||Tilted spiral galaxy in Leo with a fine dust lane. With M66 and NGC 3628 it forms the Leo Triplet.
+M66||Spiral galaxy with distorted arms, shaped by the pull of its neighbours in the Leo Triplet.
+M67||Very old for an open cluster, hence many yellow and orange stars. A good target for natural star colours.
+M68||Globular cluster in Hydra that stays low above the horizon for us.
+M69||Small globular cluster at the base of the “Teapot”. In Central Europe it needs a very clear southern view.
+M70||Compact globular cluster next to M69 with a small, bright centre.
+M71||Very loose globular cluster in Sagitta that almost looks like an open cluster in photos.
+M72||Faint, distant globular cluster in Aquarius that only looks grainy at longer focal lengths.
+M73||Four stars in the shape of a Y that do not belong together. A small asterism near M72.
+M74||Spiral galaxy seen exactly face-on with even arms. Its light is spread thin, so long total exposures help.
+M75||Far-off, strongly concentrated globular cluster. In photos a small bright dot with a soft edge.
+M76|Little Dumbbell Nebula|Small planetary nebula in Perseus. It shows a bright bar and faint arcs on both sides.
+M77|Cetus A|Spiral galaxy with a very bright core that holds an active black hole. The centre burns out easily in photos.
+M78||Dust cloud in Orion that reflects the light of young stars in blue. Dark bands run across the image.
+M79||Globular cluster of the winter sky, which is rare. It stands in Lepus below Orion.
+M80||Very dense globular cluster in Scorpius that resolves into stars only at the edge.
+M81|Bode's Galaxy|Large spiral galaxy in Ursa Major with a yellowish core and fine blue arms. M82 is close by.
+M82|Cigar Galaxy|Elongated galaxy with intense star formation. Red gas streams from its middle, shown clearly in Hα images.
+M83|Southern Pinwheel Galaxy|Barred spiral with strong arms and many pink nebulae. Very low from Central Europe.
+M84||Nearly round galaxy at the start of Markarian's Chain. It appears as a bright, soft patch.
+M85||Lenticular galaxy at the northern edge of the Virgo Cluster, with the smaller NGC 4394 beside it.
+M86||Large, elongated galaxy in Markarian's Chain. Long exposures show a wide halo.
+M87|Virgo A|Giant elliptical galaxy in the Virgo Cluster. A jet of matter shoots from its core, which long focal lengths can show.
+M88||Tilted spiral galaxy with regular arms, a bit like a small Andromeda Galaxy.
+M89||Almost circular elliptical galaxy. Long exposures show delicate arcs from earlier mergers.
+M90||Tilted spiral in the Virgo Cluster that has lost gas. Its arms look smooth and pale.
+M91||Barred spiral with a clearly straight bar and two faint arms.
+M92||Bright globular cluster in Hercules, often overshadowed by M13 but just as easy to photograph.
+M93||Cluster in Puppis with bright stars arranged in a wedge.
+M94||Galaxy with a bright inner ring of young stars. Long exposures show a second, faint outer ring.
+M95||Barred spiral in Leo whose arms almost close into a circle.
+M96||Slightly tilted spiral galaxy with uneven arms. It fits one field with M95 and M105.
+M97|Owl Nebula|Round gas shell with two dark spots that look like owl eyes. The galaxy M108 is nearby.
+M98||Spiral in Coma Berenices seen almost edge-on, with patchy dust lanes.
+M99||Face-on spiral galaxy with one arm reaching out further than the others.
+M100||Spiral galaxy in the Virgo Cluster with two clear main arms and several small companions.
+M101|Pinwheel Galaxy|Large face-on spiral galaxy with wide open arms. Its surface is faint and benefits from a dark sky.
+M102|Spindle Galaxy|Galaxy exactly edge-on with a fine, dark dust line. The match with Messier's entry is not entirely certain.
+M103||Small cluster in Cassiopeia with a triangular outline and a reddish star in the middle.
+M104|Sombrero Galaxy|Galaxy seen almost from the side, with a large bright centre and a dark dust lane like the brim of a hat.
+M105||Elliptical galaxy in Leo that forms a small triangle with NGC 3384 and NGC 3389.
+M106||Spiral galaxy with an active core. Hα images show extra reddish gas arms.
+M107||Loose globular cluster in Ophiuchus with unevenly spread stars.
+M108||Narrow spiral galaxy seen from the side with many dust patches, a neighbour of the Owl Nebula in the sky.
+M109||Barred spiral near the star Phecda in the Big Dipper. Bar and arms recall the Greek letter theta.
+M110||Elongated companion of the Andromeda Galaxy, paler than M32 and with a soft edge.
+C1||Very old cluster near the celestial pole, visible all year for us. Many of its stars look yellowish.
+C2||Small planetary nebula in Cepheus. Around the bright central star lies a reddish shell, open at the sides.
+C3||Large, pale barred spiral in Draco, seen at an angle. Its faint light demands a long total exposure.
+C4|Iris Nebula|Dust cloud that reflects the light of a young star in blue. Wide shots show brown dust veils all around.
+C5|Hidden Galaxy|Face-on spiral galaxy behind the dust of the Milky Way. That makes it look pale and reddish.
+C6|Cat's Eye Nebula|Small, very bright planetary nebula. Long exposures reveal remains of a faint outer shell.
+C7||Spiral galaxy in Camelopardalis with loose arms and several pink nebula patches, similar to M33.
+C8||Small, dense cluster in Cassiopeia that stands out from the background as a grainy patch.
+C9|Cave Nebula|Faint red nebula in Cepheus with a dark notch like a cave entrance.
+C10||Rich cluster in Cassiopeia, brighter than some Messier entries nearby.
+C11|Bubble Nebula|A hot star blows a round bubble into the gas with its particle wind. In photos it sits in a larger red cloud.
+C12|Fireworks Galaxy|Face-on spiral galaxy with many stellar explosions in the last hundred years. The cluster NGC 6939 fits in the frame.
+C13|Owl Cluster|Cluster whose pattern recalls an owl with spread wings; the two brightest stars are the eyes.
+C14|Double Cluster h and Chi Persei|Two young clusters side by side, visible as a glow to the naked eye. Photos show blue and some orange stars.
+C15|Blinking Planetary|Small round nebula in Cygnus. It seems to vanish when you look straight at it in the eyepiece; in photos it glows teal.
+C16||Loose, slightly irregular cluster in Lacerta made of mostly blue stars.
+C17||Pale dwarf galaxy that belongs to the Andromeda Galaxy. Long exposures resolve it into a fine haze of stars.
+C18||Dwarf galaxy near the Andromeda Galaxy, somewhat brighter and more compact than its neighbour NGC 147.
+C19|Cocoon Nebula|Round red nebula at the end of a long dark dust cloud. The dark tail shows well in a wide field.
+C20|North America Nebula|Large red gas nebula near Deneb with the outline of North America. The “Gulf of Mexico” is a dark dust cloud in front of it.
+C21||Small, irregular galaxy with an almost rectangular outline and numerous pink star-forming regions.
+C22|Blue Snowball|Tiny, bright planetary nebula in Andromeda. In photos it appears as a blue-green disc.
+C23||Spiral galaxy exactly edge-on, crossed lengthwise by a dark dust lane.
+C24|Perseus A|Central galaxy of the Perseus Cluster. Narrowband images at long focal length show fine red gas filaments.
+C25|Intergalactic Wanderer|Extremely distant globular cluster at the edge of our Milky Way. It stays a small, dull patch in photos.
+C26|Silver Needle Galaxy|Slim galaxy seen exactly from the side, with hardly any central bulge.
+C27|Crescent Nebula|Gas shell cast off by a hot, massive star. Narrowband filters show red filaments and a fine teal edge.
+C28||Large, loose and old cluster in Andromeda, ideal for telephoto lenses.
+C29||Tilted spiral in Canes Venatici with a bright centre. It forms a wide pair with NGC 5033.
+C30||Tilted spiral galaxy in Pegasus, surrounded by several small background galaxies. Stephan's Quintet is nearby.
+C31|Flaming Star Nebula|The fast star AE Aurigae makes gas glow red and colours the dust near it blue.
+C32|Whale Galaxy|Galaxy seen from the side whose outline resembles a whale. A small companion swims beside it.
+C33|Eastern Veil Nebula|Bright eastern arc of a stellar shell that exploded thousands of years ago. Photos show twisted red and teal filaments.
+C34|Western Veil Nebula (Witch's Broom)|Western arc of the Veil Nebula, passing the bright star 52 Cygni. A filter holds back the starlight.
+C35||Giant elliptical galaxy in the centre of the Coma Cluster, surrounded by countless smaller galaxies.
+C36||Tilted spiral galaxy in Coma Berenices with loose arms and distinct star-forming regions.
+C37||Loose cluster in Vulpecula around a brighter star, embedded in a dense star field.
+C38|Needle Galaxy|Spiral galaxy exactly edge-on, slim as a needle. The dust lane divides the bright centre.
+C39|Clown Nebula|Small planetary nebula, formerly called the Eskimo Nebula. A frayed ring surrounds the bright core.
+C40||Compact galaxy in Leo with a bright core and tightly wound, delicate arms.
+C41|Hyades|Very nearby V-shaped cluster at the head of Taurus. Orange Aldebaran only happens to stand in front of it.
+C42||Far-off globular cluster in Delphinus, small and dense in photos.
+C43||Galaxy seen from the side with a large, round centre and a fine dust lane, a kind of small Sombrero.
+C44||Barred spiral in Pegasus with a strong arm that gives it the shape of a sweeping S.
+C45||Spiral galaxy in Boötes with two distinct inner arms and a faint outer disc.
+C46|Hubble's Variable Nebula|Small fan-shaped nebula whose brightness and shape change within weeks. A nice target for image series.
+C47||Small globular cluster in Delphinus with a bright centre, close to a foreground star.
+C48||Spiral galaxy in Cancer with a smooth, large centre and fine, fluffy arms outside.
+C49|Rosette Nebula|Large, flower-shaped gas nebula in Monoceros. In the middle young stars have blown a hole in the gas.
+C50||Young cluster in the heart of the Rosette Nebula whose hot stars make the nebula glow.
+C51||Faint, irregular dwarf galaxy in our neighbourhood that resolves into stars in long exposures.
+C52||Elliptical galaxy in Virgo, bright in the middle and evenly fainter towards the outside.
+C53|Spindle Galaxy|Edge-on lenticular galaxy in Sextans without a visible dust lane. Clear even in short exposures.
+C54||Old, rich cluster in Monoceros with many faint, closely packed stars.
+C55|Saturn Nebula|Small planetary nebula with two side extensions that recall Saturn's rings.
+C56|Skull Nebula|Extended, thin gas bubble in Cetus. Dark holes in it recall a skull.
+C57|Barnard's Galaxy|Nearby dwarf galaxy in Sagittarius with two small pink nebula rings at the northern edge.
+C58|Caroline's Cluster|Cluster in Canis Major discovered by Caroline Herschel, with many evenly bright stars.
+C59|Ghost of Jupiter|Bright planetary nebula in Hydra. It looks about as large as Jupiter and shows an oval inner shell.
+C60|Antennae Galaxies (northern part)|Northern of two colliding galaxies. Long exposures show two curved star tails like feelers.
+C61|Antennae Galaxies (southern part)|Southern partner of the galaxy pair in Corvus. The two are already so merged that they always share the frame.
+C62||Elongated spiral galaxy in Cetus with a striking star-poor gap at its northern edge.
+C63|Helix Nebula|Nearby planetary nebula that looks like a big eye. Low in Aquarius, so avoid haze near the horizon.
+C64|Tau Canis Majoris Cluster|Small, young cluster gathered closely around the bright star Tau in Canis Major.
+C65|Sculptor Galaxy|Large, bright tilted spiral galaxy with much dust. In Central Europe it stands just above the southern horizon.
+C66||Distant, small globular cluster in Hydra that resolves only at long focal length.
+C67||Barred spiral in Fornax with two long arms and a bright ring around the core.
+C68|Corona Australis Nebula (R CrA)|Small, variable nebula at the young star R Coronae Australis. Blue nebulae and dense dark dust lie around it.
+C69|Bug Nebula|Planetary nebula in Scorpius with two frayed wings, also called the Butterfly Nebula.
+C70||Nearby spiral galaxy in Sculptor that recalls M33 with its loose arms and pink nebulae.
+C71||Unusually dense open cluster in Puppis that looks almost like a globular cluster.
+C72||Slim, tilted galaxy of the southern sky whose bright centre does not seem to lie in the middle.
+C73||Dense globular cluster in Columba with a bright centre. Easy to reach only from the south.
+C74|Southern Ring Nebula|Oval planetary nebula of the southern sky with a bluish middle and a reddish edge.
+C75||Loose cluster in Scorpius whose brightest stars gather in the middle.
+C76||Bright, young cluster in the tail of Scorpius. With the nearby nebula IC 4628 it makes a lovely wide-field subject.
+C77|Centaurus A|Bright galaxy with a broad, dark dust lane, the result of a merger. Just above the horizon from southern Europe.
+C78||Globular cluster in Corona Australis with a bright core and a loose edge.
+C79||Loose globular cluster in Vela whose stars are arranged in short arcs.
+C80|Omega Centauri|Giant globular cluster, visible to the naked eye as a blurred star. Probably the core of a former dwarf galaxy.
+C81||Loose, sparse globular cluster in Ara against a dense Milky Way background.
+C82||Young cluster in Ara that makes the neighbouring nebula NGC 6188 glow.
+C83||Spiral in Centaurus seen almost edge-on, patchy and yellowish from dust.
+C84||Compact globular cluster in Centaurus, right next to the bright star M Centauri.
+C85|Omicron Velorum Cluster|Nearby, bright cluster in Vela, visible to the naked eye and good for short telephoto lenses.
+C86||Nearby globular cluster in Ara that easily resolves into single stars.
+C87||Globular cluster in Horologium away from the Milky Way, so its background is calm and has few stars.
+C88||Inconspicuous cluster in Circinus whose faint stars are evenly spread.
+C89|S Normae Cluster|Cluster in Norma around the yellowish, regularly pulsating star S Normae.
+C90||Tiny planetary nebula in Carina. Hard to tell from a star without a long focal length.
+C91||Large, rich cluster near the Carina Nebula with blue and orange stars.
+C92|Carina Nebula|Giant star-forming region of the southern sky with the unstable star Eta Carinae. Dark dust lanes divide the red gas.
+C93||Bright, large globular cluster in Pavo that resolves into stars even with small equipment.
+C94|Jewel Box|Young cluster in Crux. One red star stands out among the blue ones.
+C95||Loose cluster of blue stars in Triangulum Australe, arranged in a chain.
+C96||Bright cluster in Carina with several red giant stars, visible to the naked eye.
+C97|Pearl Cluster|Dense, young cluster in Centaurus with two striking red stars among many blue ones.
+C98||Small cluster in front of the dark Coalsack near the Southern Cross.
+C99|Coalsack|Dark dust cloud at the Southern Cross that swallows the light of the Milky Way. A classic wide-angle subject.
+C100|Lambda Centauri Nebula|Red gas cloud with a young cluster in Centaurus. Small, deep black dust globules stand out in front of it.
+C101||Large spiral galaxy in Pavo that probably resembles our Milky Way, with numerous fine arms.
+C102|Southern Pleiades|Bright, nearby cluster around the star Theta Carinae, a lovely target for telephoto lenses.
+C103|Tarantula Nebula|Huge star factory in the Large Magellanic Cloud. Bright gas arcs recall spider legs.
+C104||Globular cluster in Tucana that appears close to the Small Magellanic Cloud.
+C105||Loose globular cluster in Musca, slightly dimmed by dust in the foreground.
+C106|47 Tucanae|Bright globular cluster with a very dense, yellowish core. Visible to the naked eye in the southern sky.
+C107||Faint, loose globular cluster in Apus near the south celestial pole.
+C108||Dull, widely scattered globular cluster in Musca next to a long dark dust lane.
+C109||Small planetary nebula in Chamaeleon, near the south celestial pole and visible only from the southern hemisphere.
+NGC1499|California Nebula|Long red nebula in Perseus whose outline recalls California. It glows almost only in Hα and needs suitable cameras or filters.
+NGC281|Pacman Nebula|Round red nebula in Cassiopeia. A dark dust bay forms the mouth of the game character.
+NGC7822||Extended red hydrogen cloud in Cepheus with dark dust pillars inside.
+NGC1333||Blue nebula in a dense dust cloud in Perseus where stars are forming. Small red spots reveal gas jets.
+NGC2024|Flame Nebula|Yellow-orange nebula next to the bright belt star Alnitak, crossed by dark branches of dust.
+B33|Horsehead Nebula|Dark dust cloud shaped like a horse's head in front of the red nebula IC 434. Hα filters bring out the outline clearly.
+IC434||Red strip of gas south of Alnitak that forms the background of the Horsehead Nebula.
+NGC2264|Cone Nebula and Christmas Tree Cluster|Young cluster shaped like a fir tree, embedded in red gas. A dark dust cone rises at the tip.
+NGC2174|Monkey Head Nebula|Red nebula in Orion with the profile of a monkey's head. Dark dust edges show at its rim.
+NGC6334|Cat's Paw Nebula|Several round red nebula patches in Scorpius, arranged like a paw print. Very low for us.
+NGC6357|Lobster Nebula|Large star-forming region in Scorpius with bright gas rims, easy to shoot together with the Cat's Paw Nebula.
+NGC1977|Running Man Nebula|Blue nebula just north of the Orion Nebula. Dark dust lanes draw the figure of a runner.
+NGC7380|Wizard Nebula|Nebula around a young cluster in Cepheus. In narrowband images it recalls a wizard with a cloak.
+NGC2359|Thor's Helmet|Gas bubble around a hot, massive star in Canis Major. Side arcs look like wings on a helmet.
+NGC3576|Statue of Liberty Nebula|Bright nebula in Carina with large loops of gas. A small figure with a raised arm can be made out inside.
+NGC6188||Nebula in Ara whose bright and dark edges look like two fighting dragons.
+NGC2170||Group of blue nebulae in a large dust cloud in Monoceros, with single red spots between them.
+NGC1931|Fly Nebula|Small, bright nebula in Auriga with red and blue parts. It forms a pair with the Spider Nebula IC 417.
+IC417|Spider Nebula|Faint red nebula in Auriga with thread-like extensions. The bright star Phi Aurigae is next to it.
+NGC6820||Red nebula in Vulpecula around the cluster NGC 6823. A long dark dust pillar points at the young stars.
+NGC2736|Pencil Nebula|Narrow, straight strip of glowing gas, part of the Vela supernova remnant.
+NGC1788||Blue reflection nebula in Orion in a dark dust cloud, with a reddish seam at the edge.
+NGC7129||Young cluster in Cepheus in a blue nebula with small red gas arcs.
+NGC7538||Small bright nebula in Cepheus where very massive stars are forming. Close to the Bubble Nebula.
+IC1805|Heart Nebula|Large red nebula in Cassiopeia whose outline suggests a heart. Young stars stand between dust pillars in the middle.
+IC1848|Soul Nebula|Neighbour of the Heart Nebula with an elongated shape. Many dust pillars point inwards to the hot stars.
+IC1795|Fish Head Nebula|Bright part at the corner of the Heart Nebula with strong dark dust lanes.
+IC1396||Very extended round nebula in Cepheus. Dark dust clouds stand out against the red gas, among them the Elephant's Trunk.
+IC1396A|Elephant's Trunk Nebula|Winding dust pillar in IC 1396 with a glowing rim. New stars are forming inside it.
+IC5070|Pelican Nebula|Red nebula next to the North America Nebula with the profile of a pelican. Small dust pillars rise at its neck.
+IC2118|Witch Head Nebula|Pale blue nebula lit by the star Rigel. It resembles a face with a pointed chin.
+IC443|Jellyfish Nebula|Remnant of a stellar explosion in Gemini. A bright cap with threads below recalls a jellyfish.
+IC410|Tadpole Nebula|Red nebula in Auriga with two small clumps of gas that look like tadpoles.
+IC63|Ghost of Cassiopeia|Faint, cone-shaped nebula near the bright star Gamma Cassiopeiae. The edge glows red, with blue shimmering behind.
+IC1318|Gamma Cygni Nebula (Butterfly Nebula)|Wide field of red gas around the star Sadr in the middle of Cygnus. A dark cloud separates two bright “wings”.
+IC4592|Blue Horsehead Nebula|Large blue dust nebula in Scorpius that resembles a horse's head with an ear. The eye is the star Nu Scorpii.
+IC4604|Rho Ophiuchi Nebula|Blue nebula around the multiple star Rho Ophiuchi, part of a large dust cloud.
+RhoOph|Rho Ophiuchi Cloud Complex|Colourful field with blue, yellow and red nebulae around Antares. Impressive even with a fast telephoto lens if the sky is dark.
+IC2177|Seagull Nebula|Large red nebula between Monoceros and Canis Major with spread wings and a round head.
+IC4628|Prawn Nebula|Extended red nebula in Scorpius near the cluster NGC 6231, laced with dust.
+IC10||Small irregular galaxy hidden by Milky Way dust. Hα images show many red gas bubbles.
+NGC2841||Tilted spiral galaxy in Ursa Major with a bright core and many short, fluffy arm pieces.
+NGC2903||Bright barred spiral in front of the head of Leo with strong arms and pink nebulae.
+NGC3628|Hamburger Galaxy|Edge-on galaxy in the Leo Triplet with a broad dust lane. Long exposures show a faint tail of stars.
+NGC3521||Spiral galaxy in Leo with fluffy arms and a wide, dull shell of stars.
+NGC4216||Slim galaxy in Virgo with a clear dust lane, accompanied by two more galaxies seen from the side.
+NGC4656|Hockey Stick Galaxy|Warped galaxy near the Whale Galaxy, bent at one end like a hockey stick.
+NGC5907|Splinter Galaxy|Very thin edge-on galaxy in Draco. Extremely long exposures show faint arcs of stars around it.
+NGC1365||Large barred spiral in the Fornax Cluster with a straight bar and two sweeping arms.
+NGC1300||Textbook barred spiral in Eridanus whose arms start at the ends of the bar.
+NGC2683|UFO Galaxy|Spiral in Lynx seen almost edge-on, shaped like a flying saucer.
+NGC3344||Face-on spiral galaxy in Leo Minor with a small bar and two bright foreground stars.
+NGC3718||Unusually twisted galaxy in Ursa Major with a curved dust lane. A small galaxy group often appears beside it.
+NGC4490|Cocoon Galaxy|Deformed galaxy in Canes Venatici interacting with the smaller NGC 4485.
+NGC5033||Tilted spiral galaxy with a bright core and far-reaching, faint arms.
+NGC925||Loose barred spiral in Triangulum with blue, uneven arms and low contrast.
+NGC4725||Galaxy in Coma Berenices with a bar and a single arm running around it like a ring.
+NGC4395||Very pale spiral galaxy in Canes Venatici with a tiny core and patchy arms.
+IC2574|Coddington's Nebula|Dwarf galaxy near M81 despite the name “nebula”. Pink star-forming regions gather at one end.
+LMC|Large Magellanic Cloud|Companion galaxy of the Milky Way in the southern sky, visible to the naked eye. Photos show a bar of stars and many pink nebulae.
+SMC|Small Magellanic Cloud|The smaller of the two southern companion galaxies. The bright globular cluster 47 Tucanae is in the same field.
+HCG92|Stephan's Quintet|Five galaxies close together in Pegasus, one of which only happens to lie in front. Tidal tails connect the others.
+HCG44|Hickson 44 (NGC 3190 group)|Four different galaxies close together in Leo, one of them with a warped dust lane.
+Markarjan|Markarian's Chain|Curved row of galaxies in the Virgo Cluster, led by M84 and M86. A rewarding spring subject for medium focal lengths.
+LeoTriplett|Leo Triplet|Three galaxies in one picture: M65, M66 and NGC 3628, each seen from a different angle.
+Virgohaufen||Nearest large galaxy cluster with well over a thousand members. Telephoto shots show dozens of small patches of light around M87.
+Abell1656|Coma Cluster|Distant, densely packed galaxy cluster. Almost every blurred dot in the picture is a galaxy of its own.
+Abell426|Perseus Cluster|Galaxy cluster with a striking row of yellowish galaxies, close to the band of the Milky Way.
+NGC1360||Large, delicate gas shell in Fornax. It looks like a teal egg with a bright star in the middle.
+NGC1514|Crystal Ball Nebula|Faint round shell around a strikingly bright star in Taurus.
+NGC2438||Small ring nebula that stands in front of the cluster M46 and does not belong to it.
+NGC5189||S-shaped planetary nebula that looks like a small barred spiral.
+NGC6781||Round, pale bubble in Aquila whose southern edge glows brighter.
+NGC7008|Fetus Nebula|Planetary nebula in Cygnus with a curved shape and bright knots, with a colourful star pair beside it.
+Abell21|Medusa Nebula|Old, large planetary nebula in Gemini. Its crescent of red gas recalls snake hair.
+Abell31||Very large and faint gas shell in Cancer that demands many hours with a narrowband filter.
+Abell39||Almost perfectly round, delicate spherical shell in Hercules that glows mainly in oxygen light.
+Jones1||Large, faint ring in Pegasus with two brighter arcs on opposite sides.
+Sh2-188|Sh2-188 (Shrimp Nebula)|Old planetary nebula moving quickly through space. That is why mainly one crescent-shaped side glows.
+Cirrusnebel|Veil Nebula (entire complex)|Complete remnant of a stellar explosion in Cygnus. With a telephoto lens and narrowband filter all arcs fit in one picture.
+Simeis3-188|Pickering's Triangle|Central, wedge-shaped part of the Veil Nebula made of fine, interwoven threads.
+Simeis147|Simeis 147 (Sh2-240)|Giant, very faint remnant of a stellar explosion between Taurus and Auriga. Only narrowband filters and many hours show the web of threads.
+Vela-SNR|Vela supernova remnant|Extensive web of gas threads in the southern sky, created by the explosion of a massive star.
+CTB1||Almost round, very faint explosion remnant in Cassiopeia, easily mistaken for a planetary nebula.
+Sh2-276|Barnard's Loop|Giant red arc of gas around Orion. With short focal length, dark sky and Hα filter mainly the eastern side stands out.
+Sh2-264|Lambda Orionis Nebula|Large, round hydrogen nebula around the head of Orion. It is very faint and fills a telephoto field.
+Sh2-261|Lower's Nebula|Faint red nebula in the north of Orion with dark dust lanes, named after two amateur astronomers.
+Sh2-308|Dolphin Nebula|Blue gas bubble around a very hot star in Canis Major. It glows mainly in oxygen light and resembles a dolphin's head.
+Sh2-101|Tulip Nebula|Red nebula in Cygnus shaped like a tulip. The black hole Cygnus X-1 is nearby.
+Sh2-129|Flying Bat Nebula|Arc-shaped red nebula in Cepheus. Inside it lies the extremely faint, blue “Giant Squid” Ou4.
+Sh2-132|Lion Nebula|Layered nebula in Cepheus whose outline recalls a lying lion.
+Sh2-157|Lobster Claw Nebula|Faint red nebula in Cassiopeia with two curved arms like a claw, not far from the Bubble Nebula.
+vdB141|Ghost Nebula|Brownish dust cloud in Cepheus with extensions that look like figures with raised arms.
+vdB152||Long, narrow dust cloud in Cepheus with a star at its tip that creates a blue nebula.
+B72|Snake Nebula|Narrow, S-shaped dust cloud in Ophiuchus in front of dense Milky Way stars.
+B78|Pipe Nebula|Large dark dust cloud shaped like a tobacco pipe. Even a wide-angle shot of the summer Milky Way shows it.
+B68|Barnard 68|Small, deep black dust globule in Ophiuchus that hides all stars behind it. It looks like a hole in the sky.
+B86|Ink Spot|Small dark cloud in front of a dense star field in Sagittarius, right next to the cluster NGC 6520.
+B143|Barnard's E (B142/B143)|Two dark clouds near Altair that together form a large E. Easy to capture with a telephoto lens.
+B150|Seahorse Nebula|Curved dark dust cloud in Cepheus with the outline of a seahorse.
+LDN1235|Shark Nebula|Brownish dust cloud in Cepheus with the profile of a shark, plus two small blue nebulae. Needs a dark sky and patience.
+LDN1495|Taurus Molecular Cloud (LDN 1495)|Branching dark dust threads in Taurus, one of the nearest birthplaces of stars.
+SagittariusWolke|Large Sagittarius Star Cloud|Bright part of the Milky Way above the spout of the “Teapot”. Here we look between dust clouds towards the centre.
+Schildwolke||Dense star cloud of the summer Milky Way with dark dust bays. The Wild Duck Cluster stands at its edge.
+Cr399|Coathanger|Chance star pattern in Vulpecula shaped like a coat hanger. An easy target for beginners.
+Kemble1|Kemble's Cascade|Straight chain of many stars in Camelopardalis that ends at the small cluster NGC 1502.
+Albireo||Colourful star pair at the head of Cygnus, one star golden, the other blue. Slightly out of focus the colours show better.
+Mizar|Mizar and Alcor|Well-known star pair in the handle of the Big Dipper, separable with a good eye. Mizar itself is two stars in a telescope.
+Mel111|Coma Berenices Cluster|Very nearby, widely scattered cluster that gives Coma Berenices its outline.
+Mel20|Alpha Persei Cluster|Bright cluster around the star Mirfak with a curved chain of stars, ideal for short telephoto lenses.
+NGC7789|Caroline's Rose|Old, rich cluster in Cassiopeia. Chains of stars and dark gaps look like the petals of a rose.
+NGC2169|37 Cluster|Small cluster in Orion whose stars are arranged like the digits 3 and 7.
+NGC6633||Bright, elongated cluster in Ophiuchus, a wide pair with IC 4756.
+IC4665||Loose cluster of bright stars in Ophiuchus, easy to capture with a telephoto lens.
+NGC6791||Very old, rich cluster in Lyra made of many faint, yellowish stars.
+NGC6940||Rich, older cluster in Vulpecula with a reddish star near the middle.

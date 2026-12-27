@@ -1,0 +1,88 @@
+And|Andromeda|Andromeda|Andrómeda|Andromeda|Андромеда
+Ant|Výveva|Macchina Pneumatica|Máquina Neumática|Zračna sisaljka|Насос
+Aps|Rajka|Uccello del Paradiso|Ave del Paraíso|Rajska ptica|Райская Птица
+Aqr|Vodnár|Acquario|Acuario|Vodenjak|Водолей
+Aql|Orol|Aquila|Águila|Orao|Орёл
+Ara|Oltár|Altare|Altar|Žrtvenik|Жертвенник
+Ari|Baran|Ariete|Aries|Ovan|Овен
+Aur|Povozník|Auriga|Cochero|Kočijaš|Возничий
+Boo|Pastier|Boote|Boyero|Volar|Волопас
+Cae|Rydlo|Bulino|Cincel|Dlijeto|Резец
+Cam|Žirafa|Giraffa|Jirafa|Žirafa|Жираф
+Cnc|Rak|Cancro|Cáncer|Rak|Рак
+CVn|Poľovné psy|Cani da Caccia|Perros de Caza|Lovački psi|Гончие Псы
+CMa|Veľký pes|Cane Maggiore|Can Mayor|Veliki pas|Большой Пёс
+CMi|Malý pes|Cane Minore|Can Menor|Mali pas|Малый Пёс
+Cap|Kozorožec|Capricorno|Capricornio|Jarac|Козерог
+Car|Kýl|Carena|Quilla|Kobilica|Киль
+Cas|Kasiopeja|Cassiopea|Casiopea|Kasiopeja|Кассиопея
+Cen|Kentaur|Centauro|Centauro|Kentaur|Центавр
+Cep|Kefeus|Cefeo|Cefeo|Cefej|Цефей
+Cet|Veľryba|Balena|Ballena|Kit|Кит
+Cha|Chameleón|Camaleonte|Camaleón|Kameleon|Хамелеон
+Cir|Kružidlo|Compasso|Compás|Šestar|Циркуль
+Col|Holubica|Colomba|Paloma|Golubica|Голубь
+Com|Vlasy Bereniky|Chioma di Berenice|Cabellera de Berenice|Berenikina kosa|Волосы Вероники
+CrA|Južná koruna|Corona Australe|Corona Austral|Južna kruna|Южная Корона
+CrB|Severná koruna|Corona Boreale|Corona Boreal|Sjeverna kruna|Северная Корона
+Crv|Havran|Corvo|Cuervo|Gavran|Ворон
+Crt|Pohár|Cratere|Copa|Pehar|Чаша
+Cru|Južný kríž|Croce del Sud|Cruz del Sur|Južni križ|Южный Крест
+Cyg|Labuť|Cigno|Cisne|Labud|Лебедь
+Del|Delfín|Delfino|Delfín|Dupin|Дельфин
+Dor|Mečiar|Dorado|Dorado|Zlatna riba|Золотая Рыба
+Dra|Drak|Dragone|Dragón|Zmaj|Дракон
+Equ|Koník|Cavallino|Caballito|Ždrijebe|Малый Конь
+Eri|Eridanus|Eridano|Erídano|Eridan|Эридан
+For|Pec|Fornace|Horno|Kemijska peć|Печь
+Gem|Blíženci|Gemelli|Géminis|Blizanci|Близнецы
+Gru|Žeriav|Gru|Grulla|Ždral|Журавль
+Her|Herkules|Ercole|Hércules|Herkul|Геркулес
+Hor|Hodiny|Orologio|Reloj|Sat|Часы
+Hya|Hydra|Idra|Hidra|Hidra|Гидра
+Hyi|Malý vodný had|Idra Maschio|Hidra Macho|Južna hidra|Южная Гидра
+Ind|Indián|Indiano|Indio|Indijanac|Индеец
+Lac|Jašterica|Lucertola|Lagarto|Gušterica|Ящерица
+Leo|Lev|Leone|Leo|Lav|Лев
+LMi|Malý lev|Leone Minore|Leo Menor|Mali lav|Малый Лев
+Lep|Zajac|Lepre|Liebre|Zec|Заяц
+Lib|Váhy|Bilancia|Libra|Vaga|Весы
+Lup|Vlk|Lupo|Lobo|Vuk|Волк
+Lyn|Rys|Lince|Lince|Ris|Рысь
+Lyr|Lýra|Lira|Lira|Lira|Лира
+Men|Tabuľová hora|Mensa|Mesa|Stolna gora|Столовая Гора
+Mic|Mikroskop|Microscopio|Microscopio|Mikroskop|Микроскоп
+Mon|Jednorožec|Unicorno|Unicornio|Jednorog|Единорог
+Mus|Mucha|Mosca|Mosca|Muha|Муха
+Nor|Pravítko|Squadra|Escuadra|Kutomjer|Наугольник
+Oct|Oktant|Ottante|Octante|Oktant|Октант
+Oph|Hadonos|Ofiuco|Ofiuco|Zmijonosac|Змееносец
+Ori|Orión|Orione|Orión|Orion|Орион
+Pav|Páv|Pavone|Pavo|Paun|Павлин
+Peg|Pegas|Pegaso|Pegaso|Pegaz|Пегас
+Per|Perzeus|Perseo|Perseo|Perzej|Персей
+Phe|Fénix|Fenice|Fénix|Feniks|Феникс
+Pic|Maliar|Pittore|Pintor|Slikar|Живописец
+Psc|Ryby|Pesci|Piscis|Ribe|Рыбы
+PsA|Južná ryba|Pesce Australe|Pez Austral|Južna riba|Южная Рыба
+Pup|Korma|Poppa|Popa|Krma|Корма
+Pyx|Kompas|Bussola|Brújula|Kompas|Компас
+Ret|Sieť|Reticolo|Retículo|Mrežica|Сетка
+Sge|Šíp|Freccia|Flecha|Strelica|Стрела
+Sgr|Strelec|Sagittario|Sagitario|Strijelac|Стрелец
+Sco|Škorpión|Scorpione|Escorpio|Škorpion|Скорпион
+Scl|Sochár|Scultore|Escultor|Kipar|Скульптор
+Sct|Štít|Scudo|Escudo|Štit|Щит
+Ser|Had|Serpente|Serpiente|Zmija|Змея
+Sex|Sextant|Sestante|Sextante|Sekstant|Секстант
+Tau|Býk|Toro|Tauro|Bik|Телец
+Tel|Teleskop|Telescopio|Telescopio|Teleskop|Телескоп
+Tri|Trojuholník|Triangolo|Triángulo|Trokut|Треугольник
+TrA|Južný trojuholník|Triangolo Australe|Triángulo Austral|Južni trokut|Южный Треугольник
+Tuc|Tukan|Tucano|Tucán|Tukan|Тукан
+UMa|Veľká medvedica|Orsa Maggiore|Osa Mayor|Veliki medvjed|Большая Медведица
+UMi|Malá medvedica|Orsa Minore|Osa Menor|Mali medvjed|Малая Медведица
+Vel|Plachty|Vele|Velas|Jedra|Паруса
+Vir|Panna|Vergine|Virgo|Djevica|Дева
+Vol|Lietajúca ryba|Pesce Volante|Pez Volador|Leteća riba|Летучая Рыба
+Vul|Líška|Volpetta|Zorra|Lisica|Лисичка

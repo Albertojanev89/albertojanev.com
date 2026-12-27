@@ -1,0 +1,1111 @@
+1 Obloha naživo: Mliečna cesta, Mesiac a planéty v reálnom čase · Alberto Janev
+2 Obloha nad tvojím miestom v reálnom čase: Slnko, Mesiac, planéty, Mliečna cesta, hviezdny čas, súmrak a počasie.
+3 Všetky hodnoty sa menia každú sekundu.
+4 Ponuka
+5 Domov
+6 Fotky
+7 Astrofotografia
+8 Domov
+9 Dnes
+10 Mliečna cesta
+11 Obloha naživo
+12 Všetko
+13 Čo je práve nad tebou na oblohe.
+14 Táto stránka počíta v tvojom prehliadači a potrebuje na to JavaScript.
+15 Miesto alebo súradnice
+16 Moja poloha
+17 Nájdené miesta
+18 Časy pre teleskop a techniku
+19 Miestny čas (<1>Live<2>)
+20 Svetový čas UTC
+21 Hviezdny čas na mieste
+22 Juliánsky dátum
+23 Obloha
+24 Obloha nad tebou
+25 Celá obloha
+26 Oblúk Mliečnej cesty
+27 Súhvezdia
+28 Názvy
+29 Hmloviny a galaxie
+30 Sieť súradníc
+31 Teraz
+32 Spustiť časozber
+33 Posunúť čas, až o 12 hodín späť alebo dopredu
+34 Dátum
+35 Presné hodnoty
+36 Ťukni na tému a otvor ju.
+37 Slnko
+38 Výška
+39 Smer
+40 Západ
+41 Úplná tma od
+42 Úplná tma do
+43 Východ
+44 Mesiac
+45 <1><2>úplná tma <3><4>Mesiac na oblohe <5><6>teraz
+46 Fáza
+47 Osvetlené
+48 Vzdialenosť
+49 Veľkosť na oblohe
+50 Vek od novu
+51 Najbližší nov
+52 Najbližší spln
+53 Stred Mliečnej cesty
+54 Cesta vzduchom
+55 Najvyššia poloha
+56 Cesta vzduchom: 1 je kolmo nahor.
+57 Čím väčšie číslo, tým slabší obraz.
+58 Naplánovať noc
+59 Výška počas 24 hodín
+63 <1><2>zvolený čas
+64 Planéty
+65 Planéta
+66 Jasnosť
+67 Veľkosť
+68 Zvýraznené bielou: planéta je nad obzorom.
+69 Jasnosť v magnitúdach: čím menšie číslo, tým jasnejšie.
+70 Vzdialenosť: 1 je vzdialenosť Zeme od Slnka.
+71 Počasie na mieste
+72 Oblaky, viditeľnosť, rosa a vietor.
+73 Potom sa počasie samo obnovuje každých 15 minút.
+74 Zapnúť počasie
+75 Oblaky v najbližších hodinách
+76 Tvoja IP adresa a zaokrúhlené miesto sa pritom pošlú službám MET Norway a Bright Sky.
+77 Viac v <1>ochrane súkromia<2>.
+78 Údaje o počasí: <1>MET Norway<2>, <3>CC BY 4.0<4>.
+79 Namerané hodnoty: Nemecká meteorologická služba cez <1>Bright Sky<2>.
+80 Čo sa dnes oplatí
+81 Objekt
+82 Druh
+83 Ohnisko
+84 Nastaviť Polárku
+85 Poloha Polárky v polárnom ďalekohľade
+86 Žltá: takto vidíš Polárku voľným okom voči nebeskému pólu (zelená).
+87 Mnohé polárne ďalekohľady otáčajú obraz o 180 stupňov.
+88 Hodinový uhol
+89 Aké je to presné?
+90 Slnko, Mesiac a planéty počíta tvoj prehliadač sám.
+91 V porovnaní s dráhovými údajmi NASA (JPL DE421) sa Slnko a Mesiac líšia najviac o 0,05°, planéty najviac o 0,14°.
+92 Výška je uvedená bez lomu svetla vo vzduchu, ktorý objekty na obzore zdvihne asi o pol stupňa.
+93 Východy a západy ho zohľadňujú.
+94 Výpočet planét platí pre roky 1950 až 2050.
+95 Mliečna cesta je vypočítaná z asi 2,5 milióna hviezd.
+96 Hviezdy: <1>katalóg ATHYG<2> (Gaia, Hipparcos, Tycho-2), <3>CC BY-SA 4.0<4>.
+97 Súhvezdia: <1>d3-celestial<2>, autor Olaf Frohn, licencia BSD.
+98 Objekty: <1>OpenNGC<2>, autor Mattia Verga, <3>CC BY-SA 4.0<4>, doplnené.
+99 Vzdialenosti sú zaokrúhlené, najmä pri hmlovinách sa údaje líšia.
+100 Údaje o miestach: <1>GeoNames<2>, <3>CC BY 4.0<4>, skrátené.
+101 Mapa Mesiaca: NASA/GSFC/Arizona State University.
+102 Ochrana súkromia
+103 Tiráž
+104 Kontakt
+105 Plánovač Mliečnej cesty: hodí sa noc? · Alberto Janev
+106 Zvoľ miesto a dátum a hneď uvidíš, či sa dá odfotiť stred Mliečnej cesty: s animáciou, počasím a kalendárom Mesiaca.
+107 Zadarmo.
+108 Plánovač Mliečnej cesty
+109 Zvoľ miesto a dátum.
+110 Hneď uvidíš, či sa noc hodí na Mliečnu cestu.
+111 Plánovač potrebuje JavaScript.
+112 Bez neho použi <1>kalendár Mliečnej cesty 2027<2>.
+113 Kde a kedy?
+114 Dátum večera
+115 O deň späť
+116 O deň dopredu
+117 Tvoja obloha v túto noc
+118 Zjednodušený pohľad na oblohu: dráha Mliečnej cesty, Mesiac a svetové strany vo zvolenom čase
+119 Prehrať noc
+120 Čas
+121 Úplná tma
+122 Stred dosť vysoko
+123 Mesiac je preč
+124 Dobré počasie
+125 Všetko sedí
+126 Čas počas noci
+127 Prehraj noc alebo potiahni posúvač.
+128 Bodkovaná čiara ukazuje dráhu stredu, zlatá je najlepší čas.
+129 Pozrieť celý oblúk Mliečnej cesty
+130 Čo sedí a čo prekáža?
+131 Na dobrú fotku musia sedieť všetky štyri body.
+132 Počasie, vzduch a viditeľnosť
+133 Načítať počasie
+134 Pri načítaní sa tvoja IP adresa a zaokrúhlené miesto pošlú službám MET Norway a Bright Sky.
+135 Predpoveď, nie záruka.
+136 Tesne pred odchodom sa pozri ešte raz.
+137 Viditeľnosť: Nemecká meteorologická služba cez <1>Bright Sky<2>.
+138 Hodnoty sú priemery.
+139 Kalendár Mesiaca
+140 Predchádzajúci mesiac
+141 Ďalší mesiac
+142 Zlatá znamená: Mliečna cesta sa v túto noc hodí.
+143 Ťukni na deň.
+144 Počasie tu nie je zahrnuté.
+145 Po
+146 Ut
+147 St
+148 Št
+149 Pi
+150 So
+151 Ne
+152 vhodné
+153 vhodné s výhradami
+154 nevhodné
+155 Kedy sa noc hodí
+156 Naraz musia sedieť tri veci: stred Mliečnej cesty je aspoň 5° nad obzorom, Slnko aspoň 18° pod ním a Mesiac nie je na oblohe.
+157 Ak si načítal počasie, ráta sa do celkového výsledku: od 60 % oblakov, pri hmle alebo zrážkach sa noc nehodí, od 26 % oblakov alebo pri opare len s výhradami.
+158 <1>Vhodné:<2> Časové okno trvá aspoň hodinu.
+159 <1>Vhodné s výhradami:<2> Časové okno je kratšie, ale trvá aspoň 20 minút.
+160 Alebo svieti len úzky kosáčik Mesiaca, osvetlený najviac na 25 %.
+161 <1>Nevhodné:<2> Príliš svetlo, príliš nízko alebo príliš krátko.
+162 Plánovač ti povie dôvod.
+163 Prečo je výška taká dôležitá
+164 Čím nižšie je stred, tým dlhšia je cesta svetla vzduchom.
+165 Pri 12° je takmer päťkrát dlhšia než kolmo nahor.
+166 Preto Mliečna cesta nad obzorom pôsobí slabšie a teplejšie, aj v animácii.
+167 Foť ju podľa možnosti vtedy, keď je najvyššie.
+168 Čo plánovač nevie
+169 Hory, stromy a svetlá miest nepozná.
+170 Nájdi si tmavé miesto s voľným výhľadom na stred.
+171 V Rakúsku to znamená: na juh.
+172 Plánuj ďalej
+173 Kalendár 2027
+174 Atlas Mliečnej cesty
+175 Kniha Principium
+176 Obloha sa počíta v tvojom prehliadači v krokoch po 5 minútach.
+177 Časy platia pre zvolené miesto.
+178 Mliečna cesta v animácii pochádza z mojich vlastných záberov a leží na správnom mieste medzi hviezdami.
+179 Časti, ktoré v Rakúsku nevychádzajú, sú doplnené.
+180 Voľným okom ju nikdy neuvidíš takú jasnú ako na fotke.
+181 Hviezdy: katalóg Hipparcos (ESA).
+182 Atlas Mliečnej cesty: letná a zimná strana so súhvezdiami · Alberto Janev
+183 Interaktívna mapa celej Mliečnej cesty: letná strana, zimná strana, 88 súhvezdí, 8 892 hviezd a 335 hmlovín, hviezdokôp a galaxií.
+184 Celá Mliečna cesta so všetkými 88 súhvezdiami, 8 892 hviezdami a 335 cieľmi pre tvoj fotoaparát.
+185 Hľadať objekt, hviezdu alebo súhvezdie
+186 M42, Orion, Vega
+187 Letná strana
+188 Zimná strana
+189 Južná strana
+190 Priblížiť
+191 Oddialiť
+192 Objekty
+193 Asterizmy
+194 Stredová čiara
+195 Údaje o objekte
+196 Ťukni na znak v mape alebo hore vyhľadaj názov.
+197 Nastaviť mapu
+198 Ktoré objekty?
+199 Automaticky, viac pri priblížení
+200 Všetky hmloviny
+201 Všetky hviezdokopy
+202 Všetky galaxie
+203 Všetky Messierove objekty
+204 Tvoj fotoaparát
+205 Full frame
+209 1/1,2 palca
+210 Ohnisko v mm
+211 napríklad 200
+220 Ako používať mapu
+221 Na mobile: jedným prstom otáčaš mapu do strany.
+222 Dvoma prstami ju približuješ a posúvaš.
+223 Na počítači ťaháš myšou.
+224 Ťukni na znak a uvidíš údaje o objekte.
+225 Zadaj svoje ohnisko a zvoľ objekt.
+226 Zelený rám ukazuje, čo sa zmestí na tvoju fotku.
+227 Letná a zimná strana
+228 Sedíme uprostred disku Mliečnej cesty, asi 26 000 svetelných rokov od stredu.
+229 V lete sa v noci pozeráme dovnútra, cez najhustejšiu časť disku.
+230 V zime sa pozeráme von.
+231 Je tam menej hviezd, preto je pás slabší.
+232 Z čoho je mapa
+233 Pás nie je fotka.
+234 Je vypočítaný z polohy, jasnosti a farby asi 2,5 milióna hviezd.
+235 Slabý svit nespočetných vzdialených hviezd je doplnený podľa obrysu Mliečnej cesty, farby sú zosilnené.
+236 Hľadať objekty
+237 Obloha naživo
+238 Objekty hlbokého neba: 335 hmlovín, hviezdokôp a galaxií · Alberto Janev
+239 Databáza 335 hmlovín, hviezdokôp a galaxií: všetky Messierove a Caldwellove objekty s výškou dnes v noci, najlepším obdobím a vhodným ohniskom.
+240 Objekty hlbokého neba
+241 335 cieľov pre tvoj fotoaparát, medzi nimi všetky Messierove a Caldwellove objekty.
+242 Výška platí pre tvoje miesto a dátum.
+243 Hľadať
+244 Názov, číslo alebo súhvezdie
+245 Všetky
+246 Emisná hmlovina
+247 Reflexná hmlovina
+248 Tmavá hmlovina
+249 Planetárne hmloviny
+250 Zvyšky supernov
+251 Otvorené hviezdokopy
+252 Guľová hviezdokopa
+253 Galaxie
+254 Kopa galaxií
+255 Dvojhviezdy
+256 Výška v túto noc
+257 Hocijaká
+258 aspoň 15°
+259 aspoň 30°
+260 aspoň 50°
+261 Tvoje ohnisko
+262 do 35 mm
+266 nad 800 mm
+267 Náročnosť
+268 len ľahké
+269 ľahké a stredné
+270 Zoradiť
+271 Najznámejšie prvé
+272 Najjasnejšie prvé
+273 Najväčšie prvé
+274 Nič sa nenašlo.
+275 Zmeň výšku alebo druh.
+276 Zobraziť viac
+277 Dobré vedieť
+278 Čím vyššie je objekt, tým menej vzduchu je medzi vami.
+279 Od 30° je to dobré.
+280 Stĺpec „Najlepšie mesiace“ ti povie, kedy je okolo polnoci najvyššie.
+281 Úkazy na oblohe 2027 až 2035: zatmenia a meteory · Alberto Janev
+282 Všetky zatmenia, meteory, planéty a supersplny do roku 2035 s časmi pre Rakúsko.
+283 Vypočítané z dráhových údajov NASA.
+284 Úkazy na oblohe
+285 Zatmenia, meteory a planéty od roku 2027 do roku 2035. Všetky časy platia pre Rakúsko.
+286 Najbližšie viditeľné v Rakúsku<1><2><3><4>
+287 Zatmenia Slnka
+288 Zatmenia Mesiaca
+289 Padajúce hviezdy
+290 Planéty najlepšie viditeľné
+291 Stretnutia
+292 Merkúr a Venuša
+293 Superspln a minispln
+294 Rok
+295 <1>Skryť, čo v Rakúsku nevidno
+296 V tomto roku už k tomu nič nie je.
+297 Zvoľ iný rok.
+298 Nikdy sa nepozeraj do Slnka bez overeného slnečného filtra, ani cez hľadáčik.
+299 Filter patrí pred objektív.
+300 Odkiaľ sú časy
+301 Časy sú vypočítané z dráhových údajov NASA (JPL).
+302 Výšky a viditeľnosť platia pre Horné Rakúsko, vo zvyšku Rakúska je to takmer rovnaké.
+303 Koľko meteorov príde, nevie nikto presne predpovedať.
+304 Všetky druhy astrofotografie
+305 Kalkulačky pre astrofotografiu: zorné pole, expozícia, stopy hviezd · Alberto Janev
+306 Šesť kalkulačiek pre astrofotografiu: zorné pole, najdlhšia expozícia (NPF a pravidlo 500), stopy hviezd, časozber, stacking a teleskop.
+307 Kalkulačky pre astrofotografiu
+308 Zadaj svoj fotoaparát.
+309 Výsledky sa zmenia okamžite.
+310 Všade zadaj číslo väčšie ako 0.
+311 Tvoj fotoaparát a zorné pole
+312 Snímač
+313 Megapixely
+314 Clona f/
+315 Zorné pole
+316 Veľkosť pixela
+317 Mierka obrazu
+318 Mesiac na snímači
+319 Ako dlho exponovať bez čiarok?
+320 Oblasť oblohy
+321 Nebeský rovník (Orion)
+322 Labuť, Andromeda
+323 blízko Polárky
+324 Tvoja expozícia v sekundách
+325 Ostré hviezdy (pravidlo NPF)
+326 Hrubé pravidlo 500
+327 O koľko sa hviezdy posunú
+328 Pravidlo NPF počíta s clonou a veľkosťou pixela.
+329 Je prísnejšie a lepšie sa hodí k moderným fotoaparátom.
+330 Snímač, ohnisko a clona sú z prvého poľa.
+331 Stopy hviezd
+332 Trvanie v hodinách
+333 Expozícia jednej snímky v sekundách
+334 Pauza medzi snímkami v sekundách
+335 Dĺžka oblúkov
+336 Počet
+337 Medzera kvôli pauze
+338 Zem sa za hodinu otočí o 15 stupňov.
+339 Pauza nech je krátka, inak uvidíš v oblúkoch medzery.
+340 Časozber
+341 Dĺžka filmu v sekundách
+342 Snímok za sekundu
+343 Odstup dvoch snímok v sekundách
+344 Veľkosť jednej snímky v MB
+345 Tak dlho budeš vonku
+346 Miesto na karte
+347 Stacking
+348 Počet snímok
+349 Celková expozícia
+350 Šum klesne
+351 Pre polovičný šum
+352 Šum klesá s odmocninou z počtu.
+353 Štyrikrát viac snímok ho zníži na polovicu.
+354 Teleskop
+355 Otvor v mm
+356 Veľkosť pixela v µm
+357 Seeing v oblúkových sekundách
+358 Svetelnosť
+359 Najmenší detail
+360 Pixely voči seeingu
+361 Zber svetla
+362 Ako sa to počíta
+363 Zorné pole: 2 × arctan(strana snímača ÷ 2 ÷ ohnisko), pre motívy v nekonečne.
+364 Pravidlo NPF podľa Frédérica Michauda, v presnej verzii s clonou, ohniskom, veľkosťou pixela a oblasťou oblohy.
+365 Najmenší detail: Rayleighova hranica pre zelené svetlo.
+366 V praxi takmer vždy obmedzuje seeing.
+367 Porovnanie s okom: zrenica s priemerom 7 mm.
+368 Expozičný trojuholník
+369 Všetky druhy astrofotografie: nastavenia a výbava · Alberto Janev
+370 Desať druhov astrofotografie s výbavou, štartovacími hodnotami a najlepším časom: Mliečna cesta, stopy hviezd, hlboké nebo, Mesiac, planéty, Slnko a ďalšie.
+371 Desať ciest k nočnej oblohe.
+372 Ber hodnoty ako začiatok a prispôsob ich svojmu fotoaparátu a oblohe.
+373 Mliečna cesta s krajinou
+374 Oblúk Mliečnej cesty ako panoráma
+375 S navádzaním
+376 Slnko a zatmenie Slnka
+377 Časozber noci
+378 Najlepší začiatok.
+379 Stačí fotoaparát, statív a tmavé miesto.
+380 Výbava
+381 Svetelný širokouhlý objektív, statív
+383 Štartovacie hodnoty
+384 f/2 až f/2,8, 10 až 20 s, ISO 1600 až 6400
+385 Najlepší čas
+386 Nov, marec až september
+387 Dôležité
+388 Pre ostré hviezdy zaostri ručne na jasnú hviezdu
+389 Vypočítať expozíciu
+390 Celý oblúk sa nezmestí na jednu snímku.
+391 Odfotíš viac snímok vedľa seba a spojíš ich.
+392 Panoramatická hlava alebo dobre vyrovnaný statív
+393 14 až 35 mm, na výšku
+394 ako pri Mliečnej ceste, všade rovnako
+395 Marec až máj, kým je oblúk nízko
+396 Tretinový presah medzi snímkami
+397 Pozrieť oblúk naživo
+398 Fotoaparát stojí, Zem sa otáča.
+399 Tak sa z hviezd stanú oblúky.
+400 Statív, diaľková spúšť, plný akumulátor
+402 f/2,8 až f/4, 30 s, ISO 400 až 1600, veľa snímok bez pauzy
+403 každá jasná noc, trochu Mesiaca nevadí
+404 Smerom na Polárku vzniknú kruhy
+405 Vypočítať dĺžku oblúka
+406 Malá montáž otáča fotoaparát s oblohou.
+407 Exponuješ minúty namiesto sekúnd.
+408 Cestovná montáž, stabilný statív
+410 f/2,8 až f/4, 1 až 3 min, ISO 400 až 1600
+411 Nov, celý rok
+412 Os nastav presne na nebeský pól.
+413 Popredie potrebuje vlastnú snímku bez navádzania
+414 Malé, slabé ciele s dlhou celkovou expozíciou.
+415 Tu sa ráta každá hodina.
+416 Teleobjektív alebo malý teleskop, montáž, stacking
+418 veľa snímok po 1 až 5 min, spolu niekoľko hodín
+419 Nov, cieľ aspoň 30° vysoko
+420 Odfoť aj tmavé snímky a flat snímky
+421 Nájsť cieľ
+422 Pozrieť v atlase
+423 Mesiac je jasný.
+424 Exponuj krátko, takmer ako cez deň.
+425 Teleobjektív, statív, diaľková spúšť
+426 od 300 mm
+427 f/8, 1/125 až 1/250 s, ISO 100 až 200
+428 okolo polmesiaca, vtedy krátery vrhajú tiene
+429 Skladanie mnohých krátkych snímok zostrí detaily
+430 Mesiac teraz
+431 Planéty sú maličké.
+432 Natočíš ich na video a použiješ len najostrejšie snímky.
+433 Teleskop s veľkým otvorom, planetárna kamera
+434 od 2000 mm
+435 Video, 1 až 3 min, veľmi krátke jednotlivé snímky
+436 Keď je planéta oproti Slnku (opozícia), stojí vysoko a vzduch je pokojný
+437 Pokojný vzduch je dôležitejší než tma
+438 Najlepšie časy
+439 Planéty teraz
+440 Slnečné škvrny zvládne každý teleobjektív, ale len s filtrom.
+441 Nikdy nemier na Slnko bez filtra pred objektívom.
+442 Oko môže za pár sekúnd oslepnúť, snímač môže zhorieť.
+443 Šedý filter nestačí.
+444 Teleobjektív a overený slnečný filter pred objektívom
+445 od 400 mm
+446 f/8, ISO 100, čas vyskúšaj podľa filtra
+447 dopoludnia, vtedy je vzduch pokojnejší
+448 Filter smie dole len pri úplnom zatmení, a to len počas úplného zakrytia
+449 Čistá trpezlivosť: fotoaparát robí snímku za snímkou, kým jeden nepreletí poľom.
+450 Svetelný širokouhlý objektív, statív, intervalová spúšť
+452 f/1,8 až f/2,8, 10 až 20 s, ISO 3200 až 6400, bez pauzy
+453 po polnoci v noci maxima
+454 Mier asi 45° vedľa radiantu, stopy sú tam dlhšie
+455 Najbližšie padajúce hviezdy
+456 Zo stoviek snímok vznikne krátky film, v ktorom sa Mliečna cesta hýbe.
+457 Statív, intervalová spúšť, energia na celú noc
+459 ako pri Mliečnej ceste, každých 15 až 30 s jedna snímka
+460 Nov, celé hodiny bez oblakov
+461 Všetko nastav ručne, inak film bliká
+462 Vypočítať časozber
+463 Pochopiť Mliečnu cestu: stavba, farby a hmloviny · Alberto Janev
+464 Ako je Mliečna cesta postavená, prečo hmloviny svietia na červeno alebo na modro, čo prezrádzajú farby hviezd a prečo vzduch pohlcuje svetlo.
+465 Jednoducho vysvetlené.
+466 Pochopiť Mliečnu cestu
+467 Čo vidíš na svojich fotkách a prečo to tak vyzerá.
+468 Vypočítaná mapa celej Mliečnej cesty, uprostred stred, na okrajoch zimná strana
+469 Celá Mliečna cesta, vypočítaná z asi 2,5 milióna hviezd.
+470 Uprostred je stred.
+471 Stavba
+472 Približne tak by Mliečna cesta vyzerala zvonka.
+473 Vypočítaný obraz Mliečnej cesty šikmo zhora, s priečkou a špirálovými ramenami
+474 Vlastný výpočet, nie fotka.
+475 Preletieť galaxiou v reálnom čase
+476 Mliečna cesta je plochý disk z hviezd, plynu a prachu s priečkou uprostred a špirálovými ramenami.
+477 Priemer
+478 asi 100 000 svetelných rokov
+479 Hrúbka tenkého disku
+480 asi 1 000 svetelných rokov
+481 Vzdialenosť Slnka od stredu
+482 asi 26 000 svetelných rokov
+483 Jeden obeh Slnka
+484 220 až 250 miliónov rokov
+485 Hviezdy
+486 100 až 400 miliárd
+487 Čierna diera v strede
+488 asi 4 milióny hmotností Slnka
+489 Presné čísla sú ťažké, lebo sami sedíme uprostred disku.
+490 Naše Slnko leží v ramene Orion.
+491 Koľko je veľkých ramien, na tom sa odborníci nezhodnú.
+492 Prečo samotný stred nevidno
+493 Medzi nami a stredom je toľko prachu, že viditeľné svetlo sa takmer úplne pohltí.
+494 To, čo fotíš, sú jasné hviezdne oblaky pred ním.
+495 Tmavý pás uprostred nie je diera, ale prach.
+496 Prečo majú hmloviny rôzne farby
+497 <1>Červená, emisné hmloviny:<2> Veľmi horúce mladé hviezdy rozžiaria vodík, najmä pri 656 nanometroch.
+498 Bežné fotoaparáty túto červenú z veľkej časti odfiltrujú.
+499 <1>Modrá, reflexné hmloviny:<2> Prach odráža svetlo blízkych hviezd, modré silnejšie než červené.
+500 Príklad: Plejády.
+501 <1>Modrozelená, planetárne hmloviny:<2> Obaly umierajúcich hviezd.
+502 Kyslík žiari pri asi 500 nanometroch.
+503 S planétami nemajú nič spoločné, v teleskope tak len vyzerajú.
+504 <1>Tmavá, tmavé hmloviny:<2> Studený prach, ktorý zakrýva hviezdy za sebou.
+505 <1>Vlákna, zvyšky supernov:<2> Trosky vybuchnutých hviezd, ktoré letia do vesmíru.
+506 Čo prezrádza farba hviezdy
+507 Modré hviezdy sú horúce, červené chladné.
+508 Odborníci ich triedia písmenami.
+509 <1><2><3>O<4>nad 30 000 K<5>Alnitak
+510 <1><2><3>B<4>10 000 až 30 000 K<5>Rigel
+511 <1><2><3>A<4>7 500 až 10 000 K<5>Vega
+512 <1><2><3>F<4>6 000 až 7 500 K<5>Prokyon
+513 <1><2><3>G<4>5 300 až 6 000 K<5>Slnko
+514 <1><2><3>K<4>3 900 až 5 300 K<5>Arktúr
+515 <1><2><3>M<4>pod 3 900 K<5>Betelgeuze
+516 Mladé a staré hviezdokopy
+517 Otvorené hviezdokopy majú niekoľko desiatok až niekoľko tisíc hviezd, ležia v disku a väčšinou sú mladé.
+518 Guľové hviezdokopy majú stotisíc hviezd a viac, sú veľmi staré a obklopujú disk ako roj.
+519 Modré hviezdy v nich dávno zanikli, preto pôsobia žltkasto.
+520 Čo znamená „mag“
+521 Jasnosť sa udáva v magnitúdach.
+522 Čím menšie číslo, tým jasnejšie.
+523 Rozdiel piatich magnitúd je stonásobok svetla.
+524 Pod tmavou oblohou vidíš voľným okom hviezdy asi do 6 mag.
+525 Prečo sa ráta výška
+526 Keď je objekt nízko, jeho svetlo prechádza väčším množstvom vzduchu.
+527 Kolmo nahor je to jedna vzduchová hmota, pri výške 30° dve, pri 12° takmer päť.
+528 Každá ďalšia vzduchová hmota stojí pri jasnej oblohe asi šestinu svetla, modrého viac než červeného.
+529 Prečo sa hviezdy chvejú
+530 Teplý a studený vzduch sa miešajú a obraz stále skresľujú.
+531 Volá sa to seeing.
+532 U nás rozmaže hviezdy asi na 2 až 4 oblúkové sekundy.
+533 Preto väčšie zväčšenie od istého bodu už nepomáha.
+534 Otvoriť atlas
+535 Obraz Mliečnej cesty je vlastný výpočet.
+536 Mliečna cesta v reálnom čase: planéty, satelity a sondy NASA · Alberto Janev
+537 Od galaxie po vesmírnu stanicu: planéty na presnej pozícii, všetky satelity a sondy NASA od roku 1958 s dráhou letu.
+538 Čas dopredu aj späť.
+539 Mliečna cesta v reálnom čase
+540 Od galaxie po vesmírnu stanicu.
+541 Vráť čas späť a sleduj štart každej misie NASA.
+542 Planéty stoja s presnosťou na oblúkové minúty, vypočítané z dráhových údajov NASA (JPL) pre roky 1800 až 2050. Deň a noc na Zemi aj fáza Mesiaca sedia v každom okamihu.
+543 Štart, koniec, výška a sklon satelitov pochádzajú z katalógu Jonathana McDowella.
+544 Pre aktívne satelity sú pridané aktuálne dráhové údaje, dnes sú na správnom mieste.
+545 Pre staršie roky je voľne dostupná len dráha, nie presný bod na nej: je odhadnutý a pri každom satelite je to uvedené.
+546 Cesty sond sú vypočítané zo skutočných dní štartu, preletov a príletu.
+547 Malé korekcie dráhy chýbajú.
+548 Zobrazené sú misie, ktoré NASA sama prevádzkuje alebo sa na nich podieľa.
+549 Fotiť Mliečnu cestu: na plánovač
+550 Kurzy
+551 Satelity: údaje z <1>GCAT<2> (J. McDowell, planet4589.org/space/gcat), <3>CC BY 4.0<4>, výber a skrátené.
+552 Dráhové prvky: <1>CelesTrak<2>.
+553 Mapy planét: <1>Solar System Scope<2>, <3>CC BY 4.0<4>, upravené.
+554 Mapa Mesiaca: NASA/LRO, voľné dielo.
+555 Galaxia a dráhy sond: vlastný výpočet.
+556 Táto webstránka nepatrí NASA.
+557 Kalendár Mliečnej cesty 2027 pre Rakúsko: najlepšie noci
+558 Kedy sa v roku 2027 dá v Rakúsku najlepšie fotiť Mliečna cesta?
+559 Všetky noci okolo novu s časom, smerom a výškou, vypočítané pre Horné Rakúsko.
+560 Plánovanie astrofotografie
+561 Kalendár Mliečnej cesty 2027 pre Rakúsko
+562 Jasný stred Mliečnej cesty sa dá v roku 2027 v Rakúsku fotiť od marca do septembra.
+563 Najdlhšie tmavé okná majú noci 6./7. mája, 3./4. júna a 6./7. júla.
+564 Skontrolovať vlastné miesto
+565 Najlepšia noc okolo každého novu, vypočítaná pre Schärding.
+566 Miestny čas, letný čas je zohľadnený.
+567 Zlatá: tri najdlhšie časové okná.
+568 Noc 2027
+569 Nov
+570 Dobré večery
+573 Juhovýchod
+574 do 8°
+578 Juhovýchod až juh
+579 do 11°
+583 do 12°
+590 Juh až juhozápad
+597 do 10°
+601 Juhozápad
+602 do 7°
+604 V polovici marca a koncom septembra je časové okno kratšie než hodina.
+605 Plánovač to volá „Vhodné s výhradami“.
+606 „Dobré večery“ uvádzajú dátum večera.
+607 Ak je čas po polnoci, fotíš teda už nasledujúci kalendárny deň.
+608 V januári, februári, októbri, novembri a decembri nie je žiadne tmavé okno, v ktorom by bol stred dosť vysoko.
+609 Ako čítať tabuľku
+610 Časové okno sa ráta, len keď naraz sedia tri veci: stred Mliečnej cesty je aspoň 5° nad obzorom, Slnko aspoň 18° pod ním a Mesiac nie je na oblohe.
+611 Oblačnosť, hory a svetelné znečistenie nevie predpovedať žiadna tabuľka.
+612 Platí to pre celé Rakúsko?
+613 Áno, s malými odchýlkami.
+614 Úplne na východe je Mliečna cesta na tom istom mieste asi o štvrťhodinu skôr, vo Vorarlbersku asi o štvrťhodinu neskôr.
+615 Čím južnejšie si, tým vyššie stred vystúpi: v Schärdingu asi na 12°, pri jazere Attersee na 13° a v Klagenfurte na dobrých 14°.
+616 Mliečna cesta, fotografoval Alberto Janev
+617 Vlastná snímka.
+618 Foto: Alberto Janev
+619 Ktorý mesiac ti sedí?
+620 <1>Marec a apríl:<2> Musíš skoro vstať.
+621 Stred vychádza na juhovýchode až na konci noci.
+622 <1>Máj a jún:<2> Najdlhšie časové okná, uprostred noci.
+623 V júni je úplná tma len krátko.
+624 <1>Júl a august:<2> Mliečna cesta stojí strmšie, stred sa presúva na juhozápad.
+625 V auguste sa začína skoro po zotmení.
+626 <1>September:<2> Stred je už len krátko večer na juhozápade.
+627 Skôr než vyrazíš
+628 Nájdi miesto s voľným výhľadom na juh.
+629 Pri výške 12° zakryje stred už blízky kopec.
+630 Vyhni sa miestam s mestom na juhu, svetlo na obzore tam ruší najviac.
+631 V ten istý deň skontroluj oblaky a nízku oblačnosť.
+632 Záber si nastav ešte za súmraku.
+633 Iné miesta a dni
+634 Plánovač ti vypočíta každú noc pre každé miesto, s počasím, kalendárom Mesiaca a animáciou.
+635 Spustiť plánovač
+636 Cvič ďalej
+637 V astro laboratóriu uvidíš, prečo má viac snímok menej šumu než jedna.
+638 Clonu, čas a ISO vysvetľuje expozičný trojuholník.
+639 Podrobne je plánovanie v mojej knihe.
+640 Astro laboratórium
+641 Ako je kalendár vypočítaný
+642 Vypočítané otvorenou astronomickou knižnicou Astropy v krokoch po 5 minútach pre Schärding (48,46° s. š., 13,43° v. d.).
+643 Pre každý nov je uvedená noc s dlhým časovým oknom, ktorá je k novu najbližšie.
+644 „Dobré večery“ dosahujú aspoň 80 % najdlhšieho okna.
+645 Stav: december 2026.
+646 Principium: kniha o svetle vo fotografii od Alberta Janeva
+647 Principium zrozumiteľne vysvetľuje svetlo, clonu, čas a ISO, od fyziky po fotku Mliečnej cesty. eBook v nemčine a angličtine od Alberta Janeva.
+648 eBook od Alberta Janeva
+649 Principium: svetlo ako výrazový prvok vo fotografii
+650 Môj sprievodca pre všetkých, ktorí chcú preč od automatiky.
+651 Naučíš sa, ako funguje svetlo, a potom sám rozhodneš, ako bude tvoja fotka vyzerať.
+652 Nemecky v Apple Books, 29,99 € <1>&nbsp;↗<2>
+653 Bundle v angličtine, 99 $ <1>&nbsp;↗<2>
+654 Principium Bundle: eBook, presety a videonávody od Alberta Janeva
+655 O čom je Principium
+656 Fotografia je kreslenie svetlom.
+657 Preto sa kniha nezačína fotoaparátom, ale samotným svetlom, a sleduje ho až po snímač.
+658 Skvelé fotky závisia viac od vedomostí, prípravy a videnia než od drahej techniky.
+659 Fyzika svetla, zrozumiteľne vysvetlená
+660 Ako spolu fungujú clona, expozičný čas a ISO
+661 Plánovanie krajinárskej a astrofotografie, s kalendárom Mesiaca
+662 Janev Astronomical Visibility Model: kedy a kde je Mliečna cesta
+663 Vlastné ilustrácie, ktoré náročné veci ukazujú, nielen opisujú
+664 Nemecké vydanie alebo anglický bundle?
+665 Nemecké vydanie
+666 Jazyk
+667 nemčina
+668 angličtina
+669 Kniha
+670 eBook, 161 strán
+671 eBook, 168 strán
+672 K tomu
+673 len kniha
+674 7 videí (asi 70 minút), 13 presetov, 8 RAW fotiek na cvičenie
+675 Kde
+676 Cena
+677 Ceny podľa obchodu, stav december 2026. Platí cena v príslušnom obchode.
+678 Alberto Janev je autorom knihy a Skylum Partner &amp; Ambassador.
+679 Časté otázky
+680 Je Principium vhodné pre začiatočníkov?
+681 Áno.
+682 Kniha je pre všetkých, ktorí už nechcú fotiť v automatickom režime.
+683 Základy ako clona, čas a ISO sú vysvetlené od začiatku.
+684 Potrebujem drahý fotoaparát?
+685 Nie.
+686 Vedomosti, príprava a videnie sú dôležitejšie než drahá technika.
+687 O čom sú videá v bundli?
+688 Okrem iného o RAW súboroch a presetoch, výbere fotoaparátu, najlepšom čase na fotenie vonku, expozičnom trojuholníku a úprave fotky Mliečnej cesty.
+689 Najprv vyskúšaj zadarmo
+690 <1>Expozičný trojuholník<2>: tri regulátory, jedna fotka
+691 <1>Fotokvíz<2>: čo by nastavil Alberto?
+692 <1>Astro laboratórium<2>: od fotónu k pixelu
+693 Deň
+694 Svetlý súmrak
+695 Súmrak
+696 Takmer tma
+697 Spln
+698 Dorastajúci kosáčik
+699 Prvá štvrť
+700 Dorastajúci Mesiac
+701 Ubúdajúci Mesiac
+702 Posledná štvrť
+703 Ubúdajúci kosáčik
+704 {n} dní
+705 pod obzorom
+706 Je pod obzorom
+707 Obloha je ešte príliš svetlá
+708 Je príliš nízko
+709 Svieti Mesiac
+710 Obloha sedí. Skontroluj ešte oblaky
+711 Príliš oblačno
+712 Polooblačno
+713 Foť teraz
+714 tu nikdy neviditeľná
+715 zostáva hore
+716 zostáva dole
+717 dnes nie
+718 už je tma
+719 dnes nikdy
+720 nikdy
+721 {a} o {b}
+722 {a}, cez deň
+723 zostáva pod obzorom
+724 Je úplná tma, a to do {a}.
+725 Je úplná tma.
+726 Je deň.
+727 Je súmrak.
+728 Úplná tma bude o {a}.
+729 Úplná tma dnes nebude.
+730 Mesiac je na oblohe a zapadá o {a}.
+731 Mesiac je na oblohe.
+732 Mesiac vychádza o {a}.
+733 Voľným okom vidíš: {a}.
+734 {a} a {b}
+735 Výška Slnka, Mesiaca a stredu Mliečnej cesty počas 24 hodín
+736 Obloha nad zvoleným miestom: Mliečna cesta, hviezdy, súhvezdia, planéty a Mesiac
+737 Šípkami posúvaš, plusom a mínusom približuješ.
+738 Dnes tu nebude dosť tma na hmloviny a galaxie.
+739 Stav teraz, zoradené podľa známosti a výšky.
+740 Len čo bude tma, o {a}.
+741 Svieti Mesiac (osvetlený na {n} %): {b}
+742 slabé hmloviny a galaxie sa teraz sotva podaria, hviezdokopy skôr.
+743 Načítava sa počasie …
+744 Počasie práve nie je dostupné.
+745 Všetky ostatné hodnoty aj tak platia.
+746 Skúsiť znova
+747 Oblaky
+748 nízke {n} %
+749 stredné {n} %
+750 vysoké {n} %
+751 Viditeľnosť
+752 nad 50 km
+753 pod 1 km
+754 namerané
+755 Teplota
+756 rosný bod {n} °C
+757 Rosa na objektíve
+758 Áno, počítaj s ňou
+759 Možná
+760 Sotva
+761 Vlhkosť vzduchu
+762 Vietor
+763 nárazy do {n} km/h
+764 Tlak vzduchu
+765 Zrážky
+766 Žiadne
+767 túto hodinu
+768 Vzorové hodnoty, nie skutočné počasie.
+769 Namerané o {a} na stanici {b} (vzdialená {n} km), zvyšok z predpovede.
+770 Aktuálna predpoveď na {a}.
+771 V blízkosti nie je voľne dostupná meracia stanica.
+772 Ďalšie načítanie o 15 minút.
+773 Live
+774 Zvolený čas
+775 Takto vyzerá celá obloha, keď si ľahneš: stred je presne nad tebou, okraj je obzor.
+776 Východ je vľavo.
+777 Pohľad dookola o 360 stupňov: takto leží celý oblúk Mliečnej cesty nad krajinou.
+778 Potiahni obraz do strany a otočíš sa.
+779 {a}: {n} mag, veľkosť {m}″, vzdialenosť {k} AU.
+780 Mesiac: {a}, osvetlený na {b}.
+781 Slnko. Nikdy ho nefoť bez slnečného filtra pred objektívom.
+782 Stred
+783 Mesiac, osvetlený ako v tomto okamihu.
+784 Prstenec okolo ukazuje 24 hodín dňa, zlatá je tmavý čas.
+785 Kopernik
+786 Súradnice
+787 Súradnice {a}
+788 blízko: {a}
+789 blízko: {a}
+790 Horné Rakúsko, Rakúsko
+791 Časy v tvojom časovom pásme
+792 Tvoj prehliadač nevie určiť polohu.
+793 Napíš miesto.
+794 Zoznam miest sa práve nenačíta.
+795 Zoznam miest sa nepodarilo načítať.
+796 Fungujú aj súradnice, napríklad 48,46 13,43.
+797 Môžeš zadať súradnice, napríklad 48,46 13,43.
+798 Miesto sa nenašlo.
+799 Zadaj najbližšie väčšie mesto alebo súradnice, napríklad 48,46 13,43.
+800 Poloha nie je povolená.
+801 Zisťuje sa poloha …
+802 Zvolené miesto
+803 Časy podľa časového pásma {a}.
+804 Zvyšok supernovy
+805 Dvojhviezda
+806 Planetárna hmlovina
+807 Hviezdny oblak
+808 Mapa Mliečnej cesty s hviezdami, súhvezdiami a objektmi
+809 Pozeráme sa dovnútra, k stredu.
+810 Letná strana: pozeráme sa dovnútra, k stredu.
+811 Preto je pás tu najjasnejší a najširší.
+812 Zimná strana: pozeráme sa von, preč od stredu.
+813 Pás je slabší, zato je tu veľa jasných hviezd a hmlovín.
+814 Celá obloha, rozvinutá pozdĺž Mliečnej cesty.
+815 Uprostred je stred, úplne vľavo a vpravo zimná strana.
+816 Ťukni na miesto a priblížiš ho.
+817 Južná strana: pás medzi súhvezdiami Kýl a Škorpión.
+818 Zo strednej Európy väčšina z neho nikdy nevyjde.
+819 Dĺžka {n}° šírka {m}° pri: {a}
+820 asi {n} mil. svetelných rokov
+821 asi {n} svetelných rokov
+822 {n} mil. sv. r.
+823 {n} sv. r.
+824 dnes nebude dosť tma
+825 dnes za tmy nevyjde
+826 výška {n}° o {a}
+827 {a}, súhvezdie {b}
+828 {a}, {b}
+829 Dnes, {a}
+830 Súradnica východ–západ (rektascenzia)
+831 Súradnica sever–juh (deklinácia)
+832 ľahké
+833 stredné
+834 ťažké
+835 Tip
+836 Pomôže dvojpásmový alebo Hα filter
+837 Potrebuje tmavú oblohu
+838 Iné názvy
+839 Údaje a ohnisko nájdeš pod mapou.
+840 Súhvezdie
+841 Hviezda, {n} mag
+842 Nič sa nenašlo. Skús M42, Orion alebo Vega.
+843 Tvoje zorné pole: {a}
+844 1 objekt
+845 Objekty: {n}
+846 V túto noc
+847 nie je tma
+848 nevidno
+849 Najlepšie mesiace
+850 bez údaja
+851 neznáma
+852 Ukázať v atlase
+853 {a}: ukázať v atlase
+854 V túto noc tu nebude tma.
+855 Zvoľ iný dátum.
+856 {a} až {b}
+857 niekoľko dní
+858 najlepšie {a}
+859 V Rakúsku nevidno
+860 Viditeľné v Rakúsku
+861 V Rakúsku čiastočne viditeľné
+862 Zatmenie Mesiaca
+863 Zatmenie Slnka
+864 Opozícia
+865 Stretnutie
+866 Vzdialenosť od Slnka
+867 Ročné obdobie
+868 {n} dní {m}
+869 {n}″ na pixel
+870 {n} mm, to je {m} pixelov
+871 {n} pixelov
+872 {a} v zornom poli
+873 Na porovnanie: taký veľký je Mesiac na tvojej fotke.
+874 Na porovnanie: taká veľká je galaxia Andromeda na tvojej fotke.
+875 Na porovnanie: taká veľká je Hmlovina Orion na tvojej fotke.
+876 Na porovnanie: také veľké je pole Plejád na tvojej fotke.
+877 Na porovnanie: taký veľký je Veľký voz na tvojej fotke.
+878 Toto pravidlo je prísne.
+879 Pre fotky na web väčšinou stačí exponovať najviac {a}.
+880 Snímky: {n}
+881 medzera {n} pixelov na nebeskom rovníku
+882 {n} minút
+883 na {n} %
+884 pixely sú príliš hrubé, detaily sa strácajú
+885 dobre sedí
+886 veľmi jemné, môžeš spojiť po 4 pixeloch
+887 {n}-krát viac svetla než oko
+888 celý deň
+889 sever
+890 severovýchod
+891 východ
+892 juhovýchod
+893 juhozápad
+894 západ
+895 severozápad
+896 Odtiaľto stred Mliečnej cesty vystúpi len {n}° nad obzor.
+897 Odtiaľto stred Mliečnej cesty nikdy nevyjde.
+898 Potrebuješ miesto južnejšie.
+899 Stred je na tmavej oblohe bez Mesiaca {a}.
+900 Časové okno trvá len {n} minút.
+901 Zvyšok času ruší Mesiac.
+902 Všetko si priprav vopred.
+903 Mesiac je na oblohe, ale osvetlený len na {n} %.
+904 Stred zostáva viditeľný, s menším kontrastom.
+905 V túto noc tu nikdy nebude úplná tma.
+906 Slnko neklesne 18° pod obzor.
+907 Mesiac je osvetlený na {n} % a je na oblohe v čase, keď by bolo vidno stred.
+908 Prežiari Mliečnu cestu.
+909 Časové okno je príliš krátke.
+910 Stred je počas tmy dosť vysoko len krátko.
+911 Kým je tma, stred je príliš nízko alebo pod obzorom.
+912 Dnes sa to nehodí.
+913 Najbližšia vhodná noc je dnes: {b}
+914 Najbližšia vhodná noc je zajtra: {b}
+915 Najbližšia vhodná noc o {n} dní: {b}
+916 Dnes v noci: {b}
+917 Zajtra: {b}
+918 O {n} dní: {b}
+919 Už prešla: {b}
+920 Mliečna cesta by stála správne, ale počasie nepraje: {a}.
+921 Mliečna cesta stojí správne, ale počasie nie je ideálne: {a}.
+922 K tomu počasie: {a}.
+923 Aj počasie sedí.
+924 Časové okno bez počasia: {a}
+925 Najlepší čas: {a}
+926 Najbližšia noc s dobrým počasím: {a}
+927 Najbližšia vhodná noc: {a}
+928 Až {n}° vysoko
+929 Pozri sa na {a}.
+930 Takto nízko vzduch pohlcuje svetlo: pri jasnej oblohe prejde asi {n} %.
+931 Stred nevidno
+932 Za tmy nikdy nevystúpi na 5°.
+933 Tma
+934 Tak dlho je úplná tma.
+935 Nikdy úplná tma
+936 Slnko neklesne dosť hlboko.
+937 V túto noc nehrá rolu.
+938 Neruší.
+939 V najlepšom čase je preč.
+940 Časť času ruší.
+941 Je na oblohe celý čas.
+942 Počasie
+943 Noc už prešla
+944 Zvoľ budúcu noc.
+945 Zatiaľ bez predpovede
+946 Dostupné od {a}.
+947 Načítava sa
+948 Chvíľu.
+949 Nedostupné
+950 Skús to dole znova.
+951 Žiadne hodnoty
+952 Pre túto noc chýba predpoveď.
+953 Ešte nenačítané
+954 Ťukni dole na „Načítať počasie“.
+955 jedno
+956 otvorené
+957 ruší
+958 ujde
+959 dobré
+960 Chvíľami jasno
+961 Zamračené
+962 Veľmi oblačno
+963 Hmla alebo opar
+964 Mierny opar
+965 Takmer jasno
+966 Jasno
+967 {n} % oblakov.
+968 {n} % oblakov
+969 {n} % oblakov, viditeľnosť {a}.
+970 v priemere {n} % oblakov, ale chvíľami jasno
+971 predpovedané sú zrážky
+972 predpovedaná je hmla alebo opar
+973 vo vzduchu je mierny opar
+974 {a}, vzdialená {n} km
+975 Všetko ostatné aj tak platí.
+976 Oblaky, vzduch a viditeľnosť pre miesto {a}, na najbližších {n} nocí.
+977 {a}, noc {b}, priemer od {c}
+978 Veľmi čistý
+979 S oparom
+980 Kalný
+981 z toho nízke oblaky: {n} %
+982 najviac za hodinu
+983 stanica {a}
+984 načítava sa
+985 Služba práve nie je dostupná
+986 V okruhu 60 km nie je stanica
+987 pre túto noc nie je k dispozícii
+988 Vzduch
+989 Vlhký
+990 Mierne vlhký
+991 Suchý
+992 vlhkosť vzduchu {n} %
+993 Hmla
+994 okolia v hmle
+995 dostupné len pre prvé dni
+996 Vezmi si ohrievač objektívu.
+997 Zaťaž statív.
+998 Pre statív žiadny problém.
+999 Táto noc už prešla.
+1000 Ťukni na jednu z ďalších nocí.
+1001 Pre túto noc nie sú hodnoty.
+1002 Pre noc {a} ešte nie je predpoveď.
+1003 Objaví sa asi 9 dní vopred, teda od {a}.
+1004 Tu vidíš najbližšie noci.
+1005 Mliečna cesta áno
+1006 Mliečna cesta čiastočne
+1007 Mliečna cesta nie
+1008 Západ Slnka {a}
+1009 Východ Slnka {a}
+1010 Stred vo výške {n}°, smer {a}
+1011 Stred pod obzorom
+1012 Stred, {n}° {a}
+1013 denné svetlo
+1014 Zastaviť animáciu
+1015 Nov<1><2>
+1016 Spln<1><2>
+1017 Zvoliť jazyk
+1018 Merkúr
+1019 Venuša
+1020 Mars
+1021 Jupiter
+1022 Saturn
+1023 Urán
+1024 Neptún
+1025 Vega
+1026 Arktúr
+1027 Capella
+1028 Prokyon
+1029 Betelgeuze
+1030 Altair
+1031 Kastor
+1032 Polárka
+1033 Veľký voz
+1034 Malý voz
+1035 Kasiopeja W
+1036 Oriónov pás
+1037 Zimný šesťuholník
+1038 Zimný trojuholník
+1039 Diamant Panny
+1040 Kosák Leva
+1041 Letný trojuholník
+1042 Pegasov štvorec
+1043 Čajník
+1044 Falošný kríž
+1045 Štvoruholník Herkula
+1046 Kruh Rýb
+1047 Hmlovina Orion
+1048 Galaxia Andromeda
+1049 Plejády
+1050 {a}: maximum
+1051 Kvadrantidy
+1052 Lyridy
+1053 Éta Akvaridy
+1054 Delta Akvaridy
+1055 Perzeidy
+1056 Orionidy
+1057 Leonidy
+1058 Geminidy
+1059 Ursidy
+1060 Jarná rovnodennosť
+1061 Jesenná rovnodennosť
+1062 Letný slnovrat
+1063 Zimný slnovrat
+1064 Polotieňové zatmenie Mesiaca
+1065 Čiastočné zatmenie Mesiaca
+1066 Úplné zatmenie Mesiaca
+1067 Čiastočné zatmenie Slnka
+1068 Prstencové zatmenie Slnka
+1069 Hybridné zatmenie Slnka
+1070 Úplné zatmenie Slnka
+1071 {a} najlepšie viditeľný (opozícia)
+1072 Stretnutie: {a} a {b}
+1073 {a} najďalej od Slnka (večerná obloha)
+1074 {a} najďalej od Slnka (ranná obloha)
+1075 Minispln
+1076 Superspln
+1077 Mesiac zakryje Jupiter
+1078 Mesiac a {a}
+1079 Mesiac pri Plejádach
+1080 Mesiac v Plejádach
+1081 Večerná obloha, {n}° od Slnka; v Hornom Rakúsku vo výške {m}° asi pol hodiny po západe Slnka ({a}).
+1082 Večerná obloha, {n}° od Slnka; v Hornom Rakúsku na obzore asi pol hodiny po západe Slnka ({a}).
+1083 Ranná obloha, {n}° od Slnka; v Hornom Rakúsku vo výške {m}° asi pol hodiny pred východom Slnka ({a}).
+1084 Ranná obloha, {n}° od Slnka; v Hornom Rakúsku na obzore asi pol hodiny pred východom Slnka ({a}).
+1085 priaznivé
+1086 priemerné
+1087 nepriaznivé
+1088 Mesiac (osvetlený na {n} %) prejde popred Jupiter, výška {m}°, smer {a}.
+1089 Mesiac vychádza už zatmený: krátke okno na snímku s krajinou pri voľnom obzore.
+1090 Mesiac vychádza počas zatmenia, úplná fáza je viditeľná celá: šanca na snímku s krajinou.
+1091 Mesiac zapadá počas zatmenia, úplná fáza je viditeľná len sčasti: šanca na snímku s krajinou.
+1092 V Rakúsku je Mesiac počas celého zatmenia pod obzorom.
+1093 Noci sú opäť dlhšie než dni; letná Mliečna cesta skoro večer na juhozápade.
+1094 Slnko vychádza zatmené: na obzore zakrytých najviac {n} % plochy (Viedeň), Schärding {m} %; treba slnečný filter a voľný obzor.
+1095 Slnko zapadá zatmené: na obzore zakrytých najviac {n} % plochy (Bregenz), Schärding {m} %; treba slnečný filter a voľný obzor.
+1096 Viditeľné celú noc, súhvezdie {a}, výška až {n}°: {b}
+1097 prstence s dlhým ohniskom, okolo opozície mimoriadne jasné.
+1098 len s teleobjektívom alebo teleskopom ako modrastý bod.
+1099 povrch a polárna čiapočka s dlhým ohniskom a skladaním videa.
+1100 oblačné pásy, Veľká červená škvrna a mesiace skladaním videa.
+1101 v teleobjektíve zelenkavý bod, v teleskope malý kotúčik.
+1102 {a}, radiant vtedy vo výške {n}°; až {m} meteorov za hodinu v ideálnych podmienkach.
+1103 Oblohu trochu zosvetľuje Mesiac
+1104 Silné mesačné svetlo prežiari slabé meteory
+1105 V najlepšom čase neruší Mesiac
+1106 Mesiac (osvetlený na {n} %) je v najlepšom čase pod obzorom
+1107 Mesačné svetlo ruší väčšinu noci
+1108 Mesačné svetlo skracuje tmavé okno
+1109 Najväčší spln roka, vzdialený {n} km; najlepšie pri východe s dlhým ohniskom.
+1110 Najmenší spln roka, vzdialený {n} km; s rovnakým ohniskom pekné porovnanie so supersplnom.
+1111 V Rakúsku čiastočné, podľa miesta zakrytých {n} až {m} % plochy Slnka; foť len so slnečným filtrom.
+1112 V Rakúsku je Mesiac nad obzorom len počas nebadateľného zvyšku polotieňa: prakticky neviditeľné.
+1113 Tieň Zeme zakryje {n} % priemeru Mesiaca, Mesiac v strede zatmenia vo výške {m}°.
+1114 Najkratšia noc: v Schärdingu sotva nastane astronomická tma, dobrý čas pre nočné svietiace oblaky.
+1115 Najdlhšia noc roka, ideálna pre Orion a dlhé série expozícií.
+1116 Mesiac (osvetlený na {n} %) a {a} len {m}° od seba, výška {k}°, smer {b}.
+1117 Mesiac (osvetlený na {n} %) len {m}° od stredu hviezdokopy, výška {k}°, smer {b}.
+1118 Odstup len {n}°, výška {m}°, smer {a}; na Urán treba teleobjektív alebo ďalekohľad.
+1119 Odstup len {n}°, výška {m}°, smer {a}; na Neptún treba teleobjektív alebo ďalekohľad.
+1120 Odstup len {n}°, výška {m}°, smer {a}; obe sa zmestia do jedného záberu teleskopom.
+1121 Čiastočné pásmo: {a}; v Rakúsku nevidno.
+1122 Stredová čiara: {a}; v Rakúsku nevidno.
+1123 Antarktída a južný cíp Južnej Ameriky
+1124 Ázia
+1125 Severná Amerika
+1126 južné Čile, južná Argentína
+1127 južná časť Južnej Ameriky, Antarktída
+1128 Aljaška, Beringov prieliv
+1129 Angola, Zambia, Tanzánia, južná India a Indonézia
+1130 Austrália so Sydney a juh Nového Zélandu
+1131 Čile, Argentína, južný Atlantik
+1132 Čile, Bolívia, Argentína a Brazília
+1133 Čína, Severná Kórea a Japonsko
+1134 Namíbia, Botswana, Južná Afrika a Austrália
+1135 Nový Zéland, Pacifik
+1136 Pacifik až po Panamu
+1137 južný Atlantik
+1138 Deň a noc sú takmer rovnako dlhé; Slnko vychádza takmer presne na východe, začína sa obdobie Mliečnej cesty na rannej oblohe.
+1139 Hlboký polotieň: len jemný sivý závoj na okraji Mesiaca, najlepšie v porovnaní dvoch rovnako exponovaných snímok.
+1140 Hlboký polotieň: len jemný sivý závoj na okraji Mesiaca, najlepšie v porovnaní dvoch rovnako exponovaných snímok; v Rakúsku len čiastočne nad obzorom.
+1141 Úplná fáza je viditeľná celá, Mesiac v strede zatmenia vo výške {n}°: ideálne pre medenočervený Mesiac s hviezdami.
+1142 Otvorená hviezdokopa
+1143 Galaxia
+1144 Bavorsko
+1145 Dolné Rakúsko
+1146 Horné Rakúsko
+1147 Štajersko
+1148 Korutánsko
+1149 Tirolsko
+1150 Viedeň
+1151 Dolné Sasko
+1152 Sasko
+1153 Sasko-Anhaltsko
+1154 Durínsko
+1155 Porýnie-Falcko
+1156 Severné Porýnie-Vestfálsko
+1157 Meklenbursko-Predpomoransko
+1158 USA

@@ -1,0 +1,335 @@
+M1|Nebulosa del Cangrejo|Resto de una estrella cuya explosión se observó en el año 1054. Las fotos muestran un brillo ovalado con filamentos rojizos.
+M2||Cúmulo globular denso y algo ovalado. En el borde ya se separan estrellas con exposiciones cortas.
+M3||Cúmulo globular del cielo de primavera con núcleo brillante y un amplio borde de estrellas.
+M4||Cúmulo globular cercano y disperso junto a Antares. Destaca una cadena de estrellas que cruza el centro.
+M5||Cúmulo globular en la Serpiente con núcleo compacto. Bueno para practicar con distintas exposiciones.
+M6|Cúmulo de la Mariposa|Cúmulo abierto cuyas estrellas recuerdan a una mariposa. Una estrella naranja destaca entre las azules.
+M7|Cúmulo de Ptolomeo|Cúmulo grande y brillante cerca del aguijón de Escorpio, dentro de la densa Vía Láctea.
+M8|Nebulosa de la Laguna|Nube de gas brillante dividida por una banda oscura de polvo. En fotos de rosa intenso a rojo, con un cúmulo joven dentro.
+M9||Pequeño cúmulo globular; en su borde nubes oscuras de polvo aclaran el campo estelar.
+M10||Cúmulo globular en Ofiuco con borde fácil de resolver. Junto con M12 cabe en un campo amplio.
+M11|Cúmulo del Pato Salvaje|Cúmulo abierto muy rico delante de la nube del Escudo. Su forma recuerda a una bandada de patos.
+M12||Cúmulo globular disperso, vecino de M10. Las estrellas se separan casi hasta el centro.
+M13|Cúmulo de Hércules|Espléndido cúmulo globular del cielo de verano. Las fotos muestran un núcleo denso y cadenas curvas de estrellas en el borde.
+M14||Cúmulo globular de aspecto uniforme, algo amarillento por el polvo. Necesita más focal que sus vecinos.
+M15|Cúmulo de Pegaso|Cúmulo globular con un centro excepcionalmente denso. Las exposiciones cortas evitan quemar el núcleo.
+M16|Nebulosa del Águila|Región de formación estelar con los famosos «Pilares de la Creación». Las columnas oscuras se ven ya con focales medias.
+M17|Nebulosa Omega|Nebulosa de gas brillante, llamada también del Cisne. La barra clara con su cuello curvo se reconoce bien en las fotos.
+M18||Cúmulo pequeño y pobre entre la nebulosa Omega y la Pequeña Nube de Sagitario. Atractivo dentro de un gran campo.
+M19||Cúmulo globular cerca del centro de la Vía Láctea, claramente ovalado en vez de redondo.
+M20|Nebulosa Trífida|Gas rosa brillante cortado en tres partes por bandas oscuras. Al lado asoma una zona azul que refleja luz estelar.
+M21||Cúmulo joven y compacto que suele salir en las fotos de la Trífida.
+M22|Cúmulo de Sagitario|Gran cúmulo globular ante un fondo denso de estrellas. Un pequeño teleobjetivo ya lo muestra como bola de luz granulada.
+M23||Cúmulo uniforme de muchas estrellas de brillo parecido que resalta bien sobre el fondo.
+M24|Pequeña Nube de Sagitario|No es un cúmulo, sino una ventana en el polvo hacia una parte lejana de la Vía Láctea. En el borde llaman la atención pequeñas nubes oscuras.
+M25||Cúmulo disperso con algunas estrellas amarillentas en el centro, bonito ante la Vía Láctea de Sagitario.
+M26||Cúmulo discreto en el Escudo cuyas estrellas solo se separan del entorno con más focal.
+M27|Nebulosa Dumbbell|Envoltura expulsada por una estrella moribunda. En fotos el centro es verde azulado y el borde rojizo, con forma de reloj de arena.
+M28||Cúmulo globular compacto junto a la brillante Kaus Borealis, en la tapa de la «Tetera».
+M29||Pequeño cúmulo cuyas estrellas más brillantes forman una diminuta olla. Rodeado de tenue nebulosidad roja en el Cisne.
+M30||Cúmulo globular en Capricornio con núcleo muy denso y cortas cadenas de estrellas en el borde.
+M31|Galaxia de Andrómeda|La gran galaxia vecina más próxima. Un teleobjetivo ya muestra el centro brillante, bandas de polvo y dos compañeras.
+M32||Pequeña compañera redonda de la galaxia de Andrómeda. En fotos parece una estrella borrosa al borde de su gran vecina.
+M33|Galaxia del Triángulo|Galaxia espiral vista casi desde arriba. Exposiciones más largas muestran brazos sueltos con manchas rosas.
+M34||Cúmulo disperso en Perseo con varias parejas apretadas, bueno para un teleobjetivo pequeño.
+M35||Cúmulo rico a los pies de Géminis. Muy cerca está el cúmulo mucho más lejano NGC 2158.
+M36||Cúmulo joven de estrellas azuladas en el Cochero, el compañero más pequeño de M37 y M38.
+M37||Cúmulo rico en el Cochero con una estrella naranja en el centro.
+M38||Cúmulo abierto cuyas estrellas sugieren una cruz inclinada. El pequeño NGC 1907 está justo al lado.
+M39||Cúmulo muy extendido de pocas estrellas brillantes en el Cisne, mejor con mucho entorno.
+M40|Winnecke 4|Dos estrellas que solo están juntas por casualidad. Messier buscaba aquí una nebulosa y anotó la pareja en su lista.
+M41||Cúmulo al sur de Sirio con algunas estrellas rojizas. En Europa Central está bajo, así que busca vista libre al sur.
+M42|Nebulosa de Orión|Brillante región de formación estelar en la espada de Orión. Exposiciones cortas ya muestran gas rosa y alas curvas; el núcleo se quema con facilidad.
+M43|Nebulosa de De Mairan|Parte norte de la nebulosa de Orión, separada por una banda oscura. La ilumina una sola estrella.
+M44|El Pesebre (Praesepe)|Cúmulo grande y cercano en Cáncer. Buen objetivo para teleobjetivos, sobre todo si pasa un planeta.
+M45|Pléyades (Siete Hermanas)|Cúmulo joven visible a simple vista. Exposiciones más largas muestran velos azules de polvo en torno a las estrellas brillantes.
+M46||Cúmulo denso de muchas estrellas débiles. Delante está la pequeña nebulosa planetaria NGC 2438, un anillo verdoso.
+M47||Cúmulo brillante y disperso justo al lado de M46. Juntos dan una imagen con mucho contraste.
+M48||Cúmulo extenso en la Hidra con una concentración triangular en el centro.
+M49||Gran galaxia elíptica en el cúmulo de Virgo. Tiene núcleo brillante y un halo uniforme sin brazos.
+M50||Cúmulo en el Unicornio con estrellas sobre todo azules y una llamativa roja en el borde.
+M51|Galaxia del Remolino|Galaxia espiral unida a una vecina menor por fuerzas de marea. Los brazos se ven ya con focales medias.
+M52||Cúmulo rico en Casiopea. Con la cercana nebulosa de la Burbuja forma una pareja muy fotografiada.
+M53||Cúmulo globular lejano en la Cabellera de Berenice. El débil NGC 5053 cabe en la misma imagen.
+M54||Cúmulo globular lejanísimo que pertenece a una pequeña galaxia vecina. En fotos queda pequeño y compacto.
+M55||Cúmulo globular grande y disperso que se resuelve en estrellas hasta el centro. Desde aquí está bajo en el sur.
+M56||Pequeño cúmulo globular en la Lira ante un denso campo de estrellas de la Vía Láctea.
+M57|Nebulosa del Anillo|Envoltura de gas de una estrella vieja, vista desde la Tierra como anillo de color. Pequeña, pero bastante brillante para exposiciones cortas con focal larga.
+M58||Espiral barrada en el cúmulo de Virgo con núcleo brillante y brazos finos y ceñidos.
+M59||Galaxia elíptica en el cúmulo de Virgo, claramente alargada. Cabe en un campo con M60.
+M60||Gran galaxia elíptica con la espiral NGC 4647 en el borde. La pareja desigual se separa bien en fotos.
+M61||Galaxia espiral de frente con brazos quebrados y muchas regiones de estrellas jóvenes.
+M62||Cúmulo globular con el centro algo desplazado, por lo que parece asimétrico.
+M63|Galaxia del Girasol|Galaxia espiral con muchos trozos de brazo cortos y esponjosos que recuerdan a un girasol.
+M64|Galaxia del Ojo Negro|Galaxia con una ancha banda oscura delante del núcleo brillante, en fotos como un ojo morado.
+M65||Galaxia espiral inclinada en Leo con fina banda de polvo. Con M66 y NGC 3628 forma el Triplete de Leo.
+M66||Galaxia espiral con brazos deformados por la atracción de sus vecinas del Triplete de Leo.
+M67||Muy viejo para ser abierto, por eso tiene muchas estrellas amarillas y naranjas. Buen objetivo para colores naturales.
+M68||Cúmulo globular en la Hidra que desde aquí queda bajo sobre el horizonte.
+M69||Pequeño cúmulo globular en la base de la «Tetera». En Europa Central necesita un sur muy limpio.
+M70||Cúmulo globular compacto junto a M69 con un centro pequeño y brillante.
+M71||Cúmulo globular muy disperso en la Flecha que en fotos casi parece abierto.
+M72||Cúmulo globular débil y lejano en Acuario, granulado solo con focales más largas.
+M73||Cuatro estrellas en forma de Y que no están relacionadas. Un pequeño asterismo cerca de M72.
+M74||Galaxia espiral vista justo de frente con brazos regulares. Su luz está muy repartida, así que ayudan exposiciones totales largas.
+M75||Cúmulo globular lejano y muy concentrado. En fotos, un pequeño punto brillante de borde suave.
+M76|Pequeña Dumbbell|Pequeña nebulosa planetaria en Perseo. Muestra una barra brillante y arcos débiles a ambos lados.
+M77|Cetus A|Galaxia espiral con núcleo muy brillante que alberga un agujero negro activo. El centro se quema con facilidad en fotos.
+M78||Nube de polvo en Orión que refleja en azul la luz de estrellas jóvenes. Bandas oscuras cruzan la imagen.
+M79||Cúmulo globular del cielo de invierno, algo poco común. Está en la Liebre, bajo Orión.
+M80||Cúmulo globular muy denso en Escorpio que solo se resuelve en el borde.
+M81|Galaxia de Bode|Gran galaxia espiral en la Osa Mayor con núcleo amarillento y finos brazos azules. M82 está muy cerca.
+M82|Galaxia del Cigarro|Galaxia alargada con intensa formación estelar. Del centro sale gas rojo, bien visible en imágenes Hα.
+M83|Molinete del Sur|Espiral barrada con brazos fuertes y muchas nebulosas rosas. Desde Europa Central está muy baja.
+M84||Galaxia casi redonda al inicio de la Cadena de Markarian. Se ve como una mancha clara y suave.
+M85||Galaxia lenticular en el borde norte del cúmulo de Virgo, junto a la menor NGC 4394.
+M86||Galaxia grande y alargada en la Cadena de Markarian. Exposiciones largas muestran un amplio halo.
+M87|Virgo A|Gigantesca galaxia elíptica en el cúmulo de Virgo. De su núcleo sale un chorro de materia que las focales largas pueden mostrar.
+M88||Galaxia espiral inclinada con brazos regulares, un poco como una Andrómeda pequeña.
+M89||Galaxia elíptica casi circular. Exposiciones largas muestran arcos tenues de fusiones antiguas.
+M90||Espiral inclinada en el cúmulo de Virgo que ha perdido gas. Sus brazos se ven lisos y pálidos.
+M91||Espiral con una barra claramente recta y dos brazos débiles.
+M92||Brillante cúmulo globular en Hércules, a menudo a la sombra de M13 pero igual de fácil de fotografiar.
+M93||Cúmulo en la Popa con estrellas brillantes dispuestas en cuña.
+M94||Galaxia con un brillante anillo interior de estrellas jóvenes. Exposiciones largas muestran un segundo anillo débil fuera.
+M95||Espiral barrada en Leo cuyos brazos casi se cierran en círculo.
+M96||Galaxia espiral algo inclinada con brazos desiguales. Cabe en un campo con M95 y M105.
+M97|Nebulosa del Búho|Envoltura redonda de gas con dos manchas oscuras como ojos de búho. La galaxia M108 está cerca.
+M98||Espiral vista casi de canto en la Cabellera de Berenice con bandas de polvo irregulares.
+M99||Galaxia espiral de frente con un brazo que llega más lejos que los demás.
+M100||Galaxia espiral en el cúmulo de Virgo con dos brazos principales claros y varias compañeras pequeñas.
+M101|Galaxia del Molinete|Gran galaxia espiral de frente con brazos muy abiertos. Su superficie es débil y agradece un cielo oscuro.
+M102|Galaxia del Huso|Galaxia justo de canto con una fina línea oscura de polvo. No es del todo seguro que sea la entrada de Messier.
+M103||Pequeño cúmulo en Casiopea de contorno triangular con una estrella rojiza en el centro.
+M104|Galaxia del Sombrero|Galaxia casi de lado, con gran centro brillante y una banda oscura como el ala de un sombrero.
+M105||Galaxia elíptica en Leo que forma un pequeño triángulo con NGC 3384 y NGC 3389.
+M106||Galaxia espiral con núcleo activo. Las imágenes Hα muestran más brazos de gas rojizos.
+M107||Cúmulo globular disperso en Ofiuco con estrellas repartidas de forma irregular.
+M108||Estrecha galaxia espiral vista de lado con muchas manchas de polvo, vecina en el cielo de la nebulosa del Búho.
+M109||Espiral barrada junto a la estrella Phecda en el Carro Mayor. Barra y brazos recuerdan a la letra griega theta.
+M110||Compañera alargada de la galaxia de Andrómeda, más pálida que M32 y de borde suave.
+C1||Cúmulo muy viejo cerca del polo celeste, visible aquí todo el año. Muchas estrellas se ven amarillentas.
+C2||Pequeña nebulosa planetaria en Cefeo. La brillante estrella central tiene una envoltura rojiza abierta por los lados.
+C3||Espiral barrada grande y pálida en el Dragón, vista en diagonal. Su luz débil exige mucha exposición total.
+C4|Nebulosa del Iris|Nube de polvo que refleja en azul la luz de una estrella joven. Las tomas amplias muestran velos marrones alrededor.
+C5|Galaxia Oculta|Galaxia espiral de frente tras el polvo de la Vía Láctea. Por eso se ve pálida y rojiza.
+C6|Nebulosa Ojo de Gato|Nebulosa planetaria pequeña y muy brillante. Exposiciones largas revelan restos de una débil envoltura exterior.
+C7||Galaxia espiral en la Jirafa con brazos sueltos y varias manchas rosas, parecida a M33.
+C8||Cúmulo pequeño y denso en Casiopea que resalta como mancha granulada.
+C9|Nebulosa de la Cueva|Débil nebulosa roja en Cefeo con una entrada oscura como la de una cueva.
+C10||Cúmulo rico en Casiopea, más brillante que algunos Messier cercanos.
+C11|Nebulosa de la Burbuja|Una estrella caliente sopla una burbuja redonda en el gas con su viento de partículas. En fotos está dentro de una nube roja mayor.
+C12|Galaxia de los Fuegos Artificiales|Galaxia espiral de frente con muchas explosiones estelares en los últimos cien años. El cúmulo NGC 6939 cabe en la imagen.
+C13|Cúmulo del Búho|Cúmulo cuya figura recuerda a un búho con las alas abiertas; las dos estrellas más brillantes son los ojos.
+C14|Cúmulo Doble h y Chi Persei|Dos cúmulos jóvenes contiguos, visibles a simple vista como mancha de luz. Las fotos muestran estrellas azules y algunas naranjas.
+C15|Nebulosa Parpadeante|Pequeña nebulosa redonda en el Cisne. Al mirarla de frente por el ocular parece desaparecer; en fotos brilla verde azulada.
+C16||Cúmulo disperso y algo irregular en el Lagarto, sobre todo de estrellas azules.
+C17||Pálida galaxia enana ligada a Andrómeda. Exposiciones largas la resuelven en una fina niebla de estrellas.
+C18||Galaxia enana cerca de Andrómeda, algo más brillante y compacta que su vecina NGC 147.
+C19|Nebulosa del Capullo|Nebulosa roja redonda al final de una larga nube oscura. En gran campo la cola oscura luce bien.
+C20|Nebulosa Norteamérica|Gran nebulosa roja junto a Deneb con el contorno de Norteamérica. El «golfo de México» es una nube oscura delante.
+C21||Galaxia pequeña e irregular de contorno casi rectangular con muchas regiones rosas de formación estelar.
+C22|Bola de Nieve Azul|Diminuta y brillante nebulosa planetaria en Andrómeda. En fotos es un disquito verde azulado.
+C23||Galaxia espiral justo de canto, cruzada a lo largo por una banda oscura.
+C24|Perseus A|Galaxia central del cúmulo de Perseo. Imágenes de banda estrecha con focal larga muestran finos filamentos rojos.
+C25|Vagabundo Intergaláctico|Cúmulo globular lejanísimo al borde de nuestra Vía Láctea. En fotos queda como una mancha pequeña y mate.
+C26|Galaxia Aguja de Plata|Galaxia fina vista justo de lado, con un centro apenas marcado.
+C27|Nebulosa Creciente|Envoltura de gas expulsada por una estrella caliente y masiva. Los filtros de banda estrecha muestran filamentos rojos y un fino borde verde azulado.
+C28||Cúmulo grande, disperso y viejo en Andrómeda, ideal para teleobjetivos.
+C29||Espiral inclinada en los Perros de Caza con centro brillante. Con NGC 5033 forma una pareja amplia.
+C30||Galaxia espiral inclinada en Pegaso, rodeada de varias galaxias pequeñas de fondo. El Quinteto de Stephan está cerca.
+C31|Nebulosa de la Estrella Llameante|La veloz estrella AE Aurigae enciende el gas en rojo y tiñe de azul el polvo cercano.
+C32|Galaxia de la Ballena|Galaxia de lado con contorno de ballena. A su lado nada una pequeña compañera.
+C33|Nebulosa del Velo Este|Brillante arco oriental de una estrella que explotó hace milenios. Las fotos muestran filamentos rojos y verde azulados retorcidos.
+C34|Nebulosa del Velo Oeste (Escoba de Bruja)|Arco occidental del Velo, que pasa junto a la brillante 52 Cygni. Un filtro frena la luz de las estrellas.
+C35||Gigantesca galaxia elíptica en el centro del cúmulo de Coma, rodeada de incontables galaxias menores.
+C36||Galaxia espiral inclinada en la Cabellera de Berenice con brazos sueltos y claras regiones de formación estelar.
+C37||Cúmulo disperso en la Zorra en torno a una estrella más brillante, dentro de un denso campo estelar.
+C38|Galaxia de la Aguja|Galaxia espiral justo de canto, fina como una aguja. La banda de polvo divide el centro brillante.
+C39|Nebulosa del Payaso|Pequeña nebulosa planetaria, antes llamada Esquimal. Un anillo deshilachado rodea el núcleo brillante.
+C40||Galaxia compacta en Leo con núcleo brillante y brazos finos muy enrollados.
+C41|Híades|Cúmulo muy cercano en forma de V en la cabeza de Tauro. El naranja Aldebarán solo está delante por casualidad.
+C42||Cúmulo globular muy lejano en el Delfín, pequeño y denso en fotos.
+C43||Galaxia de lado con un gran centro redondo y fina franja de polvo, una especie de pequeño Sombrero.
+C44||Espiral barrada en Pegaso con un brazo fuerte que le da forma de S.
+C45||Galaxia espiral en el Boyero con dos claros brazos interiores y un débil disco exterior.
+C46|Nebulosa Variable de Hubble|Pequeña nebulosa en abanico que cambia de brillo y forma en semanas. Bonito objetivo para series.
+C47||Pequeño cúmulo globular en el Delfín con centro brillante, muy cerca de una estrella en primer plano.
+C48||Galaxia espiral en Cáncer con un centro grande y liso y finos brazos esponjosos fuera.
+C49|Nebulosa Roseta|Gran nebulosa de gas en forma de flor en el Unicornio. En el centro estrellas jóvenes han abierto un hueco en el gas.
+C50||Cúmulo joven en el corazón de la Roseta cuyas estrellas calientes hacen brillar la nebulosa.
+C51||Débil galaxia enana irregular de nuestro vecindario que se resuelve en estrellas con exposiciones largas.
+C52||Galaxia elíptica en Virgo, brillante en el centro y más débil hacia fuera.
+C53|Galaxia del Huso|Galaxia lenticular de canto en el Sextante, sin banda de polvo visible. Clara incluso con exposición corta.
+C54||Cúmulo viejo y rico en el Unicornio con muchas estrellas débiles y apretadas.
+C55|Nebulosa Saturno|Pequeña nebulosa planetaria con dos prolongaciones laterales que recuerdan a los anillos de Saturno.
+C56|Nebulosa de la Calavera|Burbuja de gas extensa y fina en la Ballena. Sus huecos oscuros recuerdan a una calavera.
+C57|Galaxia de Barnard|Galaxia enana cercana en Sagitario con dos pequeños anillos rosas en el borde norte.
+C58|Cúmulo de Caroline|Cúmulo en el Can Mayor descubierto por Caroline Herschel, con muchas estrellas de brillo uniforme.
+C59|Fantasma de Júpiter|Brillante nebulosa planetaria en la Hidra. Parece tan grande como Júpiter y muestra una envoltura interior ovalada.
+C60|Galaxias de las Antenas (parte norte)|La del norte de dos galaxias que chocan. Exposiciones largas muestran dos colas curvas de estrellas como antenas.
+C61|Galaxias de las Antenas (parte sur)|Compañera del sur de la pareja en el Cuervo. Están ya tan fusionadas que siempre salen juntas.
+C62||Galaxia espiral alargada en la Ballena con un llamativo hueco pobre en estrellas en el borde norte.
+C63|Nebulosa de la Hélice|Nebulosa planetaria cercana que parece un gran ojo. Está baja en Acuario, así que evita la bruma del horizonte.
+C64|Cúmulo Tau Canis Majoris|Cúmulo pequeño y joven muy ceñido a la brillante estrella Tau en el Can Mayor.
+C65|Galaxia del Escultor|Galaxia espiral grande, brillante e inclinada con mucho polvo. En Europa Central está justo sobre el horizonte sur.
+C66||Pequeño cúmulo globular lejano en la Hidra que solo se resuelve con focal larga.
+C67||Espiral barrada en el Horno con dos brazos largos y un anillo brillante en torno al núcleo.
+C68|Nebulosa Corona Australis (R CrA)|Pequeña nebulosa variable junto a la joven estrella R Coronae Australis. Alrededor hay nebulosas azules y denso polvo oscuro.
+C69|Nebulosa del Insecto|Nebulosa planetaria en Escorpio con dos alas deshilachadas, llamada también de la Mariposa.
+C70||Galaxia espiral cercana en el Escultor que recuerda a M33 por sus brazos sueltos y nebulosas rosas.
+C71||Cúmulo abierto excepcionalmente denso en la Popa que casi parece globular.
+C72||Galaxia fina e inclinada del cielo austral cuyo centro brillante no parece estar en medio.
+C73||Denso cúmulo globular en la Paloma con centro brillante. Solo cómodo desde el sur.
+C74|Nebulosa del Anillo del Sur|Nebulosa planetaria ovalada del cielo austral con centro azulado y borde rojizo.
+C75||Cúmulo disperso en Escorpio con sus estrellas más brillantes reunidas en el centro.
+C76||Cúmulo joven y brillante en la cola de Escorpio. Con la cercana IC 4628 es un bonito motivo de gran campo.
+C77|Centaurus A|Galaxia brillante con una ancha banda oscura, resultado de una fusión. Desde el sur de Europa, justo sobre el horizonte.
+C78||Cúmulo globular en la Corona Austral con núcleo brillante y borde disperso.
+C79||Cúmulo globular disperso en las Velas con estrellas en arcos cortos.
+C80|Omega Centauri|Gigantesco cúmulo globular, visible a simple vista como estrella borrosa. Probablemente el núcleo de una antigua galaxia enana.
+C81||Cúmulo globular disperso y pobre en el Altar ante un denso fondo de Vía Láctea.
+C82||Cúmulo joven en el Altar que hace brillar la vecina nebulosa NGC 6188.
+C83||Espiral vista casi de canto en el Centauro, moteada y amarillenta por el polvo.
+C84||Cúmulo globular compacto en el Centauro, justo al lado de la brillante M Centauri.
+C85|Cúmulo Omicron Velorum|Cúmulo cercano y brillante en las Velas, visible a simple vista y bueno para teleobjetivos cortos.
+C86||Cúmulo globular cercano en el Altar, fácil de resolver en estrellas.
+C87||Cúmulo globular en el Reloj lejos de la Vía Láctea, sobre un fondo tranquilo y con pocas estrellas.
+C88||Cúmulo discreto en el Compás con estrellas débiles repartidas por igual.
+C89|Cúmulo S Normae|Cúmulo en la Escuadra en torno a la amarillenta S Normae, que pulsa con regularidad.
+C90||Diminuta nebulosa planetaria en la Quilla. Sin focal larga apenas se distingue de una estrella.
+C91||Cúmulo grande y rico cerca de la nebulosa Carina con estrellas azules y naranjas.
+C92|Nebulosa Carina|Gigantesca región de formación estelar del cielo austral con la inestable Eta Carinae. Bandas oscuras dividen el gas rojo.
+C93||Cúmulo globular grande y brillante en el Pavo que ya se resuelve con equipo pequeño.
+C94|Joyero|Cúmulo joven en la Cruz del Sur. Una estrella roja destaca entre las azules.
+C95||Cúmulo disperso de estrellas azules en el Triángulo Austral, dispuestas en cadena.
+C96||Cúmulo brillante en la Quilla con varias gigantes rojas, visible a simple vista.
+C97|Cúmulo de la Perla|Cúmulo denso y joven en el Centauro con dos llamativas estrellas rojas entre muchas azules.
+C98||Pequeño cúmulo delante del oscuro Saco de Carbón junto a la Cruz del Sur.
+C99|Saco de Carbón|Nube oscura de polvo junto a la Cruz del Sur que se traga la luz de la Vía Láctea. Un clásico del gran angular.
+C100|Nebulosa Lambda Centauri|Nube roja de gas con un cúmulo joven en el Centauro. Delante se recortan pequeños glóbulos negros de polvo.
+C101||Gran galaxia espiral en el Pavo, probablemente parecida a nuestra Vía Láctea, con numerosos brazos finos.
+C102|Pléyades del Sur|Cúmulo brillante y cercano en torno a Theta Carinae, bonito objetivo para teleobjetivos.
+C103|Nebulosa de la Tarántula|Enorme fábrica de estrellas en la Gran Nube de Magallanes. Arcos brillantes de gas recuerdan a patas de araña.
+C104||Cúmulo globular en el Tucán, en el cielo muy cerca de la Pequeña Nube de Magallanes.
+C105||Cúmulo globular disperso en la Mosca, algo atenuado por polvo en primer plano.
+C106|47 Tucanae|Cúmulo globular brillante con núcleo muy denso y amarillento. En el cielo austral se ve a simple vista.
+C107||Cúmulo globular débil y disperso en el Ave del Paraíso cerca del polo celeste sur.
+C108||Cúmulo globular mate y muy esparcido en la Mosca junto a una larga banda oscura.
+C109||Pequeña nebulosa planetaria en el Camaleón, cerca del polo celeste sur y visible solo desde el hemisferio sur.
+NGC1499|Nebulosa California|Larga nebulosa roja en Perseo cuyo contorno recuerda a California. Brilla casi solo en Hα y necesita cámaras o filtros adecuados.
+NGC281|Nebulosa Pacman|Nebulosa roja redonda en Casiopea. Una bahía oscura forma la boca del personaje del juego.
+NGC7822||Extensa nube roja de hidrógeno en Cefeo con columnas oscuras de polvo dentro.
+NGC1333||Nebulosa azul en una densa nube de polvo de Perseo donde nacen estrellas. Pequeñas manchas rojas delatan chorros de gas.
+NGC2024|Nebulosa de la Llama|Nebulosa amarillo anaranjada junto a la brillante Alnitak del cinturón, cruzada por ramas oscuras de polvo.
+B33|Nebulosa Cabeza de Caballo|Nube oscura con forma de cabeza de caballo ante la nebulosa roja IC 434. Los filtros Hα resaltan bien el contorno.
+IC434||Franja roja de gas al sur de Alnitak que sirve de fondo a la Cabeza de Caballo.
+NGC2264|Nebulosa del Cono y cúmulo Árbol de Navidad|Cúmulo joven con forma de abeto dentro de gas rojo. En la punta se alza un cono oscuro de polvo.
+NGC2174|Nebulosa Cabeza de Mono|Nebulosa roja en Orión con el perfil de una cabeza de mono. En el borde se ven cantos oscuros de polvo.
+NGC6334|Nebulosa Pata de Gato|Varias manchas rojas redondas en Escorpio dispuestas como una huella. Desde aquí está muy baja.
+NGC6357|Nebulosa de la Langosta|Gran región de formación estelar en Escorpio con bordes brillantes, fácil de tomar junto con la Pata de Gato.
+NGC1977|Nebulosa Running Man|Nebulosa azul justo al norte de la de Orión. Bandas oscuras dibujan la figura de un corredor.
+NGC7380|Nebulosa del Mago|Nebulosa en torno a un cúmulo joven en Cefeo. En banda estrecha recuerda a un mago con capa.
+NGC2359|Casco de Thor|Burbuja de gas en torno a una estrella caliente y masiva en el Can Mayor. Los arcos laterales parecen alas en un casco.
+NGC3576|Nebulosa Estatua de la Libertad|Nebulosa brillante en la Quilla con grandes lazos de gas. Dentro se distingue una figurita con el brazo en alto.
+NGC6188||Nebulosa en el Altar cuyos bordes claros y oscuros parecen dos dragones luchando.
+NGC2170||Grupo de nebulosas azules en una gran nube de polvo del Unicornio, con algunas zonas rojas.
+NGC1931|Nebulosa de la Mosca|Pequeña nebulosa brillante en el Cochero con parte roja y parte azul. Hace pareja con la nebulosa de la Araña IC 417.
+IC417|Nebulosa de la Araña|Débil nebulosa roja en el Cochero con prolongaciones en hilos. Al lado está la brillante Phi Aurigae.
+NGC6820||Nebulosa roja en la Zorra en torno al cúmulo NGC 6823. Una larga columna oscura apunta a las estrellas jóvenes.
+NGC2736|Nebulosa del Lápiz|Franja estrecha y recta de gas brillante, parte del resto de supernova de Vela.
+NGC1788||Nebulosa de reflexión azul en Orión dentro de una nube oscura, con un borde rojizo.
+NGC7129||Cúmulo joven en Cefeo dentro de una nebulosa azul con pequeños arcos rojos.
+NGC7538||Pequeña nebulosa brillante en Cefeo donde nacen estrellas muy masivas. Está cerca de la nebulosa de la Burbuja.
+IC1805|Nebulosa del Corazón|Gran nebulosa roja en Casiopea cuyo contorno sugiere un corazón. En el centro hay estrellas jóvenes entre columnas de polvo.
+IC1848|Nebulosa del Alma|Vecina alargada de la nebulosa del Corazón. Muchas columnas de polvo apuntan hacia dentro, a las estrellas calientes.
+IC1795|Nebulosa Cabeza de Pez|Parte brillante en la esquina de la nebulosa del Corazón con fuertes bandas oscuras.
+IC1396||Nebulosa redonda muy extensa en Cefeo. Ante el gas rojo destacan nubes oscuras, entre ellas la Trompa de Elefante.
+IC1396A|Nebulosa Trompa de Elefante|Columna de polvo sinuosa en IC 1396 con borde brillante. En su interior nacen estrellas nuevas.
+IC5070|Nebulosa del Pelícano|Nebulosa roja junto a Norteamérica con el perfil de un pelícano. En su cuello se alzan pequeñas columnas de polvo.
+IC2118|Nebulosa Cabeza de Bruja|Pálida nebulosa azul iluminada por la estrella Rigel. Parece una cara de barbilla afilada.
+IC443|Nebulosa de la Medusa|Resto de una explosión estelar en Géminis. Una cúpula brillante con hilos debajo recuerda a una medusa.
+IC410|Nebulosa de los Renacuajos|Nebulosa roja en el Cochero con dos pequeños grumos de gas que parecen renacuajos.
+IC63|Fantasma de Casiopea|Débil nebulosa cónica junto a la brillante Gamma Cassiopeiae. El borde es rojo y detrás asoma el azul.
+IC1318|Nebulosa Gamma Cygni (nebulosa de la Mariposa)|Amplio campo de gas rojo en torno a Sadr, en el centro del Cisne. Una nube oscura separa dos «alas» brillantes.
+IC4592|Cabeza de Caballo Azul|Gran nebulosa azul de polvo en Escorpio parecida a una cabeza de caballo con oreja. El ojo es Ni Scorpii.
+IC4604|Nebulosa Rho Ophiuchi|Nebulosa azul en torno a la estrella múltiple Rho Ophiuchi, parte de una gran nube de polvo.
+RhoOph|Complejo de nubes Rho Ophiuchi|Campo de colores con nebulosas azules, amarillas y rojas en torno a Antares. Impresiona ya con un teleobjetivo luminoso si el cielo es oscuro.
+IC2177|Nebulosa de la Gaviota|Gran nebulosa roja entre el Unicornio y el Can Mayor con alas abiertas y cabeza redonda.
+IC4628|Nebulosa de la Gamba|Extensa nebulosa roja en Escorpio cerca del cúmulo NGC 6231, atravesada por polvo.
+IC10||Pequeña galaxia irregular tapada por polvo de la Vía Láctea. Las imágenes Hα muestran muchas burbujas rojas.
+NGC2841||Galaxia espiral inclinada en la Osa Mayor con núcleo brillante y muchos trozos de brazo cortos y esponjosos.
+NGC2903||Brillante espiral barrada ante la cabeza de Leo con brazos fuertes y nebulosas rosas.
+NGC3628|Galaxia de la Hamburguesa|Galaxia de canto en el Triplete de Leo con ancha banda de polvo. Exposiciones largas muestran una débil cola de estrellas.
+NGC3521||Galaxia espiral en Leo con brazos esponjosos y una amplia envoltura mate de estrellas.
+NGC4216||Galaxia fina en Virgo con clara banda de polvo, acompañada de otras dos galaxias vistas de lado.
+NGC4656|Galaxia Palo de Hockey|Galaxia deformada cerca de la Ballena, doblada en un extremo como un palo de hockey.
+NGC5907|Galaxia de la Astilla|Galaxia finísima de canto en el Dragón. Exposiciones larguísimas muestran débiles arcos de estrellas alrededor.
+NGC1365||Gran espiral en el cúmulo del Horno con barra recta y dos brazos amplios.
+NGC1300||Espiral barrada de manual en Erídano, con brazos que nacen en los extremos de la barra.
+NGC2683|Galaxia OVNI|Espiral vista casi de canto en el Lince, con forma de platillo volante.
+NGC3344||Galaxia espiral de frente en Leo Menor con una pequeña barra y dos estrellas brillantes en primer plano.
+NGC3718||Galaxia muy retorcida en la Osa Mayor con banda de polvo curva. A menudo sale al lado un pequeño grupo de galaxias.
+NGC4490|Galaxia del Capullo|Galaxia deformada en los Perros de Caza que interactúa con la menor NGC 4485.
+NGC5033||Galaxia espiral inclinada con núcleo brillante y brazos débiles muy extendidos.
+NGC925||Espiral barrada suelta en el Triángulo con brazos azules irregulares y poco contraste.
+NGC4725||Galaxia en la Cabellera de Berenice con barra y un único brazo que la rodea como un anillo.
+NGC4395||Galaxia espiral muy pálida en los Perros de Caza con núcleo diminuto y brazos a manchas.
+IC2574|Nebulosa de Coddington|Galaxia enana cerca de M81 pese al nombre de «nebulosa». Las regiones rosas de formación estelar se juntan en un extremo.
+LMC|Gran Nube de Magallanes|Galaxia compañera de la Vía Láctea en el cielo austral, visible a simple vista. Las fotos muestran una barra de estrellas y muchas nebulosas rosas.
+SMC|Pequeña Nube de Magallanes|La menor de las dos galaxias compañeras del sur. El brillante cúmulo globular 47 Tucanae está en el mismo campo.
+HCG92|Quinteto de Stephan|Cinco galaxias muy juntas en Pegaso, una de ellas delante solo por casualidad. Colas de marea unen a las demás.
+HCG44|Hickson 44 (grupo de NGC 3190)|Cuatro galaxias distintas muy juntas en Leo, una de ellas con la banda de polvo doblada.
+Markarjan|Cadena de Markarian|Fila curva de galaxias en el cúmulo de Virgo, encabezada por M84 y M86. Agradecido motivo de primavera para focales medias.
+LeoTriplett|Triplete de Leo|Tres galaxias en una imagen: M65, M66 y NGC 3628, cada una vista desde un ángulo distinto.
+Virgohaufen||El gran cúmulo de galaxias más próximo, con bastante más de mil miembros. Con teleobjetivo aparecen decenas de manchitas en torno a M87.
+Abell1656|Cúmulo de Coma|Cúmulo de galaxias lejano y denso. Casi cada punto borroso de la imagen es una galaxia.
+Abell426|Cúmulo de Perseo|Cúmulo con una llamativa fila de galaxias amarillentas, cerca de la banda de la Vía Láctea.
+NGC1360||Envoltura de gas grande y delicada en el Horno. Parece un huevo verde azulado con una estrella brillante en medio.
+NGC1514|Nebulosa Bola de Cristal|Débil envoltura redonda en torno a una estrella muy brillante en Tauro.
+NGC2438||Pequeña nebulosa anular delante del cúmulo M46, al que no pertenece.
+NGC5189||Nebulosa planetaria en forma de S que parece una pequeña espiral barrada.
+NGC6781||Burbuja redonda y pálida en el Águila, más brillante en su borde sur.
+NGC7008|Nebulosa del Feto|Nebulosa planetaria en el Cisne de forma curva y nudos brillantes, junto a una pareja de estrellas de colores.
+Abell21|Nebulosa Medusa (Abell 21)|Nebulosa planetaria vieja y grande en Géminis. Su creciente de gas rojo recuerda a un pelo de serpientes.
+Abell31||Envoltura de gas muy grande y débil en Cáncer que pide muchas horas con filtro de banda estrecha.
+Abell39||Delicada cáscara esférica casi perfecta en Hércules que brilla sobre todo en la luz del oxígeno.
+Jones1||Anillo grande y débil en Pegaso con dos arcos más brillantes en lados opuestos.
+Sh2-188|Sh2-188 (nebulosa del Camarón)|Vieja nebulosa planetaria que se mueve rápido por el espacio. Por eso brilla sobre todo un lado en forma de hoz.
+Cirrusnebel|Nebulosa del Velo (complejo entero)|Resto completo de una explosión estelar en el Cisne. Con teleobjetivo y filtro de banda estrecha caben todos los arcos en una imagen.
+Simeis3-188|Triángulo de Pickering|Parte central en cuña de la nebulosa del Velo, hecha de hilos finos y entretejidos.
+Simeis147|Simeis 147 (Sh2-240)|Gigantesco y debilísimo resto de explosión estelar entre Tauro y el Cochero. Solo filtros de banda estrecha y muchas horas muestran la trama de hilos.
+Vela-SNR|Resto de supernova de Vela|Extensa red de hilos de gas en el cielo austral, nacida de la explosión de una estrella masiva.
+CTB1||Resto de explosión casi redondo y muy débil en Casiopea, fácil de confundir con una nebulosa planetaria.
+Sh2-276|Bucle de Barnard|Gigantesco arco rojo de gas en torno a Orión. Con focal corta, cielo oscuro y filtro Hα destaca sobre todo el lado este.
+Sh2-264|Nebulosa Lambda Orionis|Gran nebulosa redonda de hidrógeno en torno a la cabeza de Orión. Es muy débil y llena el campo de un teleobjetivo.
+Sh2-261|Nebulosa de Lower|Débil nebulosa roja en el norte de Orión con bandas oscuras, con el nombre de dos astrónomos aficionados.
+Sh2-308|Nebulosa del Delfín|Burbuja azul de gas en torno a una estrella muy caliente en el Can Mayor. Brilla sobre todo en oxígeno y parece la cabeza de un delfín.
+Sh2-101|Nebulosa del Tulipán|Nebulosa roja en el Cisne con forma de tulipán. Cerca está el agujero negro Cygnus X-1.
+Sh2-129|Nebulosa del Murciélago|Nebulosa roja en arco en Cefeo. Dentro está el debilísimo «Calamar Gigante» azul Ou4.
+Sh2-132|Nebulosa del León|Nebulosa de varias capas en Cefeo cuyo contorno recuerda a un león tumbado.
+Sh2-157|Nebulosa Pinza de Langosta|Débil nebulosa roja en Casiopea con dos brazos curvos como una pinza, no lejos de la nebulosa de la Burbuja.
+vdB141|Nebulosa del Fantasma|Nube de polvo parduzca en Cefeo con prolongaciones que parecen figuras con los brazos en alto.
+vdB152||Nube de polvo larga y estrecha en Cefeo, en cuya punta una estrella crea una nebulosa azul.
+B72|Nebulosa de la Serpiente|Estrecha nube de polvo en S en Ofiuco ante densas estrellas de la Vía Láctea.
+B78|Nebulosa de la Pipa|Gran nube oscura con forma de pipa. Ya la muestra un gran angular de la Vía Láctea de verano.
+B68|Barnard 68|Pequeño glóbulo negrísimo en Ofiuco que tapa todas las estrellas de detrás. Parece un agujero en el cielo.
+B86|Mancha de Tinta|Pequeña nube oscura ante un denso campo estelar en Sagitario, justo al lado del cúmulo NGC 6520.
+B143|E de Barnard (B142/B143)|Dos nubes oscuras cerca de Altair que juntas forman una gran E. Fácil con un teleobjetivo.
+B150|Nebulosa del Caballito de Mar|Nube oscura curva en Cefeo con el contorno de un caballito de mar.
+LDN1235|Nebulosa del Tiburón|Nube parduzca en Cefeo con el perfil de un tiburón y dos pequeñas nebulosas azules. Necesita cielo oscuro y paciencia.
+LDN1495|Nube Molecular de Tauro (LDN 1495)|Hilos oscuros ramificados en Tauro, una de las cunas de estrellas más cercanas.
+SagittariusWolke|Gran Nube de Sagitario|Parte brillante de la Vía Láctea sobre el pico de la «Tetera». Aquí miramos entre nubes de polvo hacia el centro.
+Schildwolke||Densa nube estelar de la Vía Láctea de verano con bahías oscuras de polvo. En el borde está el cúmulo del Pato Salvaje.
+Cr399|La Percha|Asterismo casual en la Zorra con forma de percha. Un objetivo fácil para empezar.
+Kemble1|Cascada de Kemble|Cadena recta de muchas estrellas en la Jirafa que acaba en el pequeño cúmulo NGC 1502.
+Albireo||Pareja de estrellas de colores en la cabeza del Cisne, una dorada y otra azul. Con un ligero desenfoque se ven mejor los colores.
+Mizar|Mizar y Alcor|Conocida pareja en la lanza del Carro Mayor, separable con buena vista. Mizar misma son dos estrellas en el telescopio.
+Mel111|Cúmulo de la Cabellera de Berenice|Cúmulo muy cercano y esparcido que da su contorno a la Cabellera de Berenice.
+Mel20|Cúmulo Alpha Persei|Cúmulo brillante en torno a Mirfak con una cadena curva de estrellas, ideal para teleobjetivos cortos.
+NGC7789|Rosa de Caroline|Cúmulo viejo y rico en Casiopea. Cadenas de estrellas y huecos oscuros parecen pétalos de rosa.
+NGC2169|Cúmulo 37|Pequeño cúmulo en Orión cuyas estrellas forman las cifras 3 y 7.
+NGC6633||Cúmulo brillante y alargado en Ofiuco, pareja amplia con IC 4756.
+IC4665||Cúmulo disperso de estrellas brillantes en Ofiuco, fácil con teleobjetivo.
+NGC6791||Cúmulo muy viejo y rico en la Lira, de muchas estrellas débiles y amarillentas.
+NGC6940||Cúmulo rico y bastante viejo en la Zorra con una estrella rojiza cerca del centro.

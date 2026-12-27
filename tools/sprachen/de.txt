@@ -1,0 +1,1158 @@
+Live-Himmel: Milchstraße, Mond und Planeten in Echtzeit · Alberto Janev
+Der Himmel über deinem Ort in Echtzeit: Sonne, Mond, Planeten, Milchstraße, Sternzeit, Dämmerung und Wetter.
+Alle Werte laufen im Sekundentakt.
+Menü
+Start
+Bilder
+Astrofotografie
+Home
+Heute
+Milchstraße
+Live-Himmel
+Alles
+Was gerade über dir am Himmel steht.
+Diese Seite rechnet in deinem Browser und braucht dafür JavaScript.
+Ort oder Koordinaten
+Mein Standort
+Gefundene Orte
+Uhrzeiten für Teleskop und Technik
+Ortszeit (<1>Live<2>)
+Weltzeit UTC
+Sternzeit am Ort
+Julianisches Datum
+Himmel
+Himmel über dir
+Ganzer Himmel
+Milchstraßenbogen
+Sternbilder
+Namen
+Nebel und Galaxien
+Gradnetz
+Jetzt
+Zeitraffer abspielen
+Zeit verschieben, bis zu 12 Stunden zurück oder vor
+Datum
+Genaue Werte
+Tippe auf ein Thema, um es zu öffnen.
+Sonne
+Höhe
+Richtung
+Untergang
+Ganz dunkel ab
+Ganz dunkel bis
+Aufgang
+Mond
+<1><2>ganz dunkel <3><4>Mond am Himmel <5><6>jetzt
+Phase
+Beleuchtet
+Entfernung
+Größe am Himmel
+Alter seit Neumond
+Nächster Neumond
+Nächster Vollmond
+Zentrum der Milchstraße
+Weg durch die Luft
+Höchster Stand
+Weg durch die Luft: 1 ist senkrecht nach oben.
+Je größer die Zahl, desto schwächer das Bild.
+Nacht planen
+Höhe über 24 Stunden
+<1><2>Sonne
+<1><2>Mond
+<1><2>Zentrum der Milchstraße
+<1><2>gewählter Zeitpunkt
+Planeten
+Planet
+Helligkeit
+Größe
+Weiß hervorgehoben: Der Planet steht über dem Horizont.
+Helligkeit in Größenklassen: je kleiner die Zahl, desto heller.
+Entfernung: 1 ist der Abstand von der Erde zur Sonne.
+Wetter am Ort
+Wolken, Sichtweite, Tau und Wind.
+Danach aktualisiert sich das Wetter alle 15 Minuten von selbst.
+Wetter einschalten
+Wolken in den nächsten Stunden
+Dabei gehen deine IP-Adresse und der gerundete Ort an MET Norway und Bright Sky.
+Mehr dazu im <1>Datenschutz<2>.
+Wetterdaten: <1>MET Norway<2>, <3>CC BY 4.0<4>.
+Messwerte: Deutscher Wetterdienst über <1>Bright Sky<2>.
+Das lohnt sich heute
+Objekt
+Art
+Brennweite
+Polarstern einstellen
+Lage des Polarsterns im Polsucher
+Gelb: So steht der Polarstern mit freiem Auge zum Himmelspol (grün).
+Viele Polsucher drehen das Bild um 180 Grad.
+Stundenwinkel
+Wie genau ist das?
+Sonne, Mond und Planeten rechnet dein Browser selbst.
+Gegen die Bahndaten der NASA (JPL DE421) geprüft, weichen Sonne und Mond höchstens 0,05° ab, die Planeten höchstens 0,14°.
+Die Höhe ist ohne die Lichtbrechung der Luft angegeben, die Objekte am Horizont um rund ein halbes Grad anhebt.
+Auf- und Untergänge berücksichtigen sie.
+Die Planetenrechnung gilt für die Jahre 1950 bis 2050.
+Die Milchstraße ist aus rund 2,5 Millionen Sternen berechnet.
+Sterne: <1>ATHYG-Katalog<2> (Gaia, Hipparcos, Tycho-2), <3>CC BY-SA 4.0<4>.
+Sternbilder: <1>d3-celestial<2> von Olaf Frohn, BSD-Lizenz.
+Objekte: <1>OpenNGC<2> von Mattia Verga, <3>CC BY-SA 4.0<4>, ergänzt.
+Entfernungen sind gerundet, besonders bei Nebeln schwanken die Angaben.
+Ortsdaten: <1>GeoNames<2>, <3>CC BY 4.0<4>, gekürzt.
+Mondkarte: NASA/GSFC/Arizona State University.
+Datenschutz
+Impressum
+Kontakt
+Milchstraßen-Planer: Passt die Nacht? · Alberto Janev
+Ort und Datum wählen und sofort sehen, ob das Zentrum der Milchstraße zu fotografieren ist: mit Animation, Wetter und Mondkalender.
+Kostenlos.
+Milchstraßen-Planer
+Wähle Ort und Datum.
+Du siehst sofort, ob die Nacht für die Milchstraße passt.
+Der Planer braucht JavaScript.
+Ohne geht es mit dem <1>Milchstraßen-Kalender 2027<2>.
+Wo und wann?
+Datum des Abends
+Ein Tag zurück
+Ein Tag vor
+Dein Himmel in dieser Nacht
+Vereinfachte Ansicht des Himmels: Lauf der Milchstraße, Mond und Himmelsrichtungen zur gewählten Uhrzeit
+Nacht abspielen
+Uhrzeit
+Ganz dunkel
+Zentrum hoch genug
+Mond ist weg
+Wetter gut
+Alles passt
+Uhrzeit in der Nacht
+Spiel die Nacht ab oder zieh den Regler.
+Die gepunktete Linie zeigt den Weg des Zentrums, Gold ist die beste Zeit.
+Ganzen Milchstraßenbogen ansehen
+Was passt, was stört?
+Für ein gutes Foto müssen alle vier Punkte stimmen.
+Wetter, Luft und Sichtweite
+Wetter laden
+Beim Laden gehen deine IP-Adresse und der gerundete Ort an MET Norway und Bright Sky.
+Vorhersage, keine Garantie.
+Schau kurz vor der Abfahrt noch einmal nach.
+Sichtweite: Deutscher Wetterdienst über <1>Bright Sky<2>.
+Werte gemittelt.
+Mondkalender
+Voriger Monat
+Nächster Monat
+Gold heißt: Die Milchstraße passt in dieser Nacht.
+Tippe auf einen Tag.
+Das Wetter ist hier nicht enthalten.
+Mo
+Di
+Mi
+Do
+Fr
+Sa
+So
+passt
+passt mit Abstrichen
+passt nicht
+Wann eine Nacht passt
+Drei Dinge müssen gleichzeitig stimmen: Das Zentrum der Milchstraße steht mindestens 5° über dem Horizont, die Sonne mindestens 18° darunter, und der Mond ist nicht am Himmel.
+Hast du das Wetter geladen, zählt es beim großen Urteil mit: Ab 60 % Wolken, bei Nebel oder Niederschlag passt die Nacht nicht, ab 26 % Wolken oder bei Dunst nur mit Abstrichen.
+<1>Passt:<2> Das Zeitfenster dauert mindestens eine Stunde.
+<1>Passt mit Abstrichen:<2> Das Zeitfenster ist kürzer, aber mindestens 20 Minuten lang.
+Oder es scheint nur eine schmale Mondsichel, bis 25 % beleuchtet.
+<1>Passt nicht:<2> Zu hell, zu tief oder zu kurz.
+Der Planer nennt dir den Grund.
+Warum die Höhe so wichtig ist
+Je tiefer das Zentrum steht, desto länger ist der Weg des Lichts durch die Luft.
+Bei 12° ist er fast fünfmal so lang wie senkrecht nach oben.
+Darum wirkt die Milchstraße über dem Horizont schwächer und wärmer, auch in der Animation.
+Nimm sie möglichst dann auf, wenn sie am höchsten steht.
+Was der Planer nicht weiß
+Berge, Bäume und das Licht der Städte kennt er nicht.
+Such dir einen dunklen Platz mit freier Sicht zum Zentrum.
+In Österreich heißt das: nach Süden.
+Weiter planen
+Kalender 2027
+Milchstraßen-Atlas
+Buch Principium
+Der Himmel wird in deinem Browser berechnet, in Schritten von 5 Minuten.
+Uhrzeiten gelten für den gewählten Ort.
+Die Milchstraße in der Animation stammt aus meinen eigenen Aufnahmen und liegt an der richtigen Stelle zwischen den Sternen.
+Teile, die in Österreich nicht aufgehen, sind ergänzt.
+So hell wie auf dem Foto siehst du sie mit freiem Auge nicht.
+Sterne: Hipparcos-Katalog (ESA).
+Milchstraßen-Atlas: Sommer- und Winterseite mit Sternbildern · Alberto Janev
+Interaktive Karte der ganzen Milchstraße: Sommerseite, Winterseite, 88 Sternbilder, 8.892 Sterne und 335 Nebel, Sternhaufen und Galaxien.
+Die ganze Milchstraße mit allen 88 Sternbildern, 8.892 Sternen und 335 Zielen für deine Kamera.
+Objekt, Stern oder Sternbild suchen
+M42, Orion, Wega
+Sommerseite
+Winterseite
+Südseite
+Näher heran
+Weiter weg
+Objekte
+Sternmuster
+Mittellinie
+Daten zum Objekt
+Tippe in der Karte auf ein Zeichen oder such oben nach einem Namen.
+Karte einstellen
+Welche Objekte?
+Automatisch, mehr beim Hineinzoomen
+Alle Nebel
+Alle Sternhaufen
+Alle Galaxien
+Alle Messier-Objekte
+Deine Kamera
+Vollformat
+APS-C (Sony, Nikon, Fuji)
+APS-C (Canon)
+Micro Four Thirds
+1/1,2 Zoll
+Brennweite in mm
+zum Beispiel 200
+<1><2><3><4>Emissionsnebel
+<1><2><3><4>Reflexionsnebel
+<1><2><3><4>Supernova-Überrest
+<1><2><3><4><5><6>Planetarischer Nebel
+<1><2><3><4>Dunkelnebel
+<1><2><3><4>Offener Sternhaufen
+<1><2><3><4><5><6>Kugelsternhaufen
+<1><2><3><4>Galaxie
+So benutzt du die Karte
+Am Handy: Mit einem Finger drehst du die Karte zur Seite.
+Mit zwei Fingern zoomst und verschiebst du sie.
+Am Computer ziehst du mit der Maus.
+Tippe auf ein Zeichen, um die Daten zum Objekt zu sehen.
+Gib deine Brennweite ein und wähle ein Objekt.
+Der grüne Rahmen zeigt, was auf dein Foto passt.
+Sommer- und Winterseite
+Wir sitzen mitten in der Scheibe der Milchstraße, rund 26.000 Lichtjahre vom Zentrum entfernt.
+Im Sommer schauen wir nachts nach innen, durch den dichtesten Teil der Scheibe.
+Im Winter schauen wir nach außen.
+Dort stehen weniger Sterne, darum ist das Band schwächer.
+Woraus die Karte besteht
+Das Band ist kein Foto.
+Es ist aus der Lage, Helligkeit und Farbe von rund 2,5 Millionen Sternen berechnet.
+Das schwache Leuchten der unzähligen fernen Sterne ist nach den Umrissen der Milchstraße ergänzt, die Farben sind verstärkt.
+Objekte suchen
+Himmel live
+Deep-Sky-Objekte: 335 Nebel, Haufen und Galaxien · Alberto Janev
+Datenbank mit 335 Nebeln, Sternhaufen und Galaxien: alle Messier- und Caldwell-Objekte mit Höhe heute Nacht, bester Zeit und passender Brennweite.
+Deep-Sky-Objekte
+335 Ziele für deine Kamera, darunter alle Messier- und Caldwell-Objekte.
+Die Höhe gilt für deinen Ort und dein Datum.
+Suchen
+Name, Nummer oder Sternbild
+Alle
+Emissionsnebel
+Reflexionsnebel
+Dunkelnebel
+Planetarische Nebel
+Supernova-Überreste
+Offene Sternhaufen
+Kugelsternhaufen
+Galaxien
+Galaxienhaufen
+Doppelsterne
+Höhe in dieser Nacht
+Egal
+mindestens 15°
+mindestens 30°
+mindestens 50°
+Deine Brennweite
+bis 35 mm
+35 bis 100 mm
+100 bis 300 mm
+300 bis 800 mm
+über 800 mm
+Schwierigkeit
+nur leichte
+leichte und mittlere
+Sortieren
+Bekannteste zuerst
+Hellste zuerst
+Größte zuerst
+Nichts gefunden.
+Ändere die Höhe oder die Art.
+Mehr anzeigen
+Gut zu wissen
+Je höher ein Objekt steht, desto weniger Luft liegt dazwischen.
+Ab 30° wird es gut.
+Die Spalte „Beste Monate“ sagt dir, wann es um Mitternacht am höchsten steht.
+Himmelsereignisse 2027 bis 2035: Finsternisse und Meteore · Alberto Janev
+Alle Finsternisse, Sternschnuppen, Planeten und Supermonde bis 2035 mit Uhrzeit für Österreich.
+Berechnet mit den Bahndaten der NASA.
+Himmelsereignisse
+Finsternisse, Sternschnuppen und Planeten von 2027 bis 2035. Alle Zeiten gelten für Österreich.
+Als Nächstes in Österreich zu sehen<1><2><3><4>
+Sonnenfinsternisse
+Mondfinsternisse
+Sternschnuppen
+Planeten am besten zu sehen
+Begegnungen
+Merkur und Venus
+Super- und Minimond
+Jahr
+<1>Was in Österreich nicht zu sehen ist, ausblenden
+In diesem Jahr gibt es dazu nichts mehr.
+Wähle ein anderes Jahr.
+Schau nie ohne geprüften Sonnenfilter in die Sonne, auch nicht durch den Sucher.
+Der Filter gehört vor das Objektiv.
+Woher die Zeiten kommen
+Die Zeiten sind mit den Bahndaten der NASA (JPL) gerechnet.
+Höhen und Sichtbarkeit gelten für Oberösterreich, im übrigen Österreich ist es fast gleich.
+Wie viele Sternschnuppen kommen, kann niemand genau vorhersagen.
+Alle Arten der Astrofotografie
+Astrofotografie-Rechner: Bildfeld, Belichtung, Startrails · Alberto Janev
+Sechs Rechner für Astrofotografie: Bildfeld, längste Belichtung (NPF und 500er-Regel), Sternspuren, Zeitraffer, Stacking und Teleskop.
+Astrofotografie-Rechner
+Gib deine Kamera ein.
+Die Ergebnisse ändern sich sofort.
+Bitte überall eine Zahl eingeben, die größer als 0 ist.
+Deine Kamera und dein Bildfeld
+Sensor
+Megapixel
+Blende f/
+Bildfeld
+Pixelgröße
+Bildmaßstab
+Der Mond auf dem Sensor
+Wie lange belichten ohne Striche?
+Himmelsgegend
+Himmelsäquator (Orion)
+Schwan, Andromeda
+nahe am Polarstern
+Deine Belichtung in Sekunden
+Scharfe Sterne (NPF-Regel)
+Grobe 500er-Regel
+So weit wandern die Sterne
+Die NPF-Regel rechnet mit Blende und Pixelgröße.
+Sie ist strenger und passt besser zu modernen Kameras.
+Sensor, Brennweite und Blende kommen aus dem ersten Feld.
+Sternspuren
+Dauer in Stunden
+Belichtung je Bild in Sekunden
+Pause zwischen den Bildern in Sekunden
+Länge der Bögen
+Anzahl
+Lücke durch die Pause
+Die Erde dreht sich in einer Stunde um 15 Grad.
+Halte die Pause kurz, sonst siehst du Lücken in den Bögen.
+Zeitraffer
+Länge des Films in Sekunden
+Bilder je Sekunde
+Abstand zwischen zwei Bildern in Sekunden
+Größe einer Aufnahme in MB
+So lange stehst du draußen
+Speicherplatz
+Stacking
+Anzahl der Aufnahmen
+Gesamtbelichtung
+Rauschen sinkt
+Für halb so viel Rauschen
+Das Rauschen sinkt mit der Wurzel aus der Anzahl.
+Viermal so viele Bilder halbieren es.
+Teleskop
+Öffnung in mm
+Pixelgröße in µm
+Luftunruhe in Bogensekunden
+Öffnungsverhältnis
+Kleinstes Detail
+Pixel zur Luftunruhe
+Lichtsammlung
+So wird gerechnet
+Bildfeld: 2 × arctan(Sensorseite ÷ 2 ÷ Brennweite), für Motive im Unendlichen.
+NPF-Regel nach Frédéric Michaud, in der genauen Fassung mit Blende, Brennweite, Pixelgröße und Himmelsgegend.
+Kleinstes Detail: Rayleigh-Grenze bei grünem Licht.
+In der Praxis begrenzt fast immer die Luftunruhe.
+Vergleich mit dem Auge: Pupille mit 7 mm Durchmesser.
+Belichtungsdreieck
+Alle Arten der Astrofotografie: Einstellungen und Ausrüstung · Alberto Janev
+Zehn Arten der Astrofotografie mit Ausrüstung, Startwerten und bester Zeit: Milchstraße, Sternspuren, Deep-Sky, Mond, Planeten, Sonne und mehr.
+Zehn Wege zum Nachthimmel.
+Nimm die Werte als Start und passe sie an deine Kamera und deinen Himmel an.
+Milchstraße mit Landschaft
+Milchstraßenbogen als Panorama
+Mit Nachführung
+Sonne und Sonnenfinsternis
+Zeitraffer der Nacht
+Der beste Einstieg.
+Du brauchst nur Kamera, Stativ und einen dunklen Platz.
+Ausrüstung
+Weitwinkel mit großer Blende, Stativ
+12 bis 35 mm
+Startwerte
+f/2 bis f/2,8, 10 bis 20 s, ISO 1600 bis 6400
+Beste Zeit
+Neumond, März bis September
+Wichtig
+Für scharfe Sterne von Hand auf einen hellen Stern fokussieren
+Belichtung ausrechnen
+Der ganze Bogen passt auf kein einzelnes Bild.
+Du nimmst mehrere Bilder nebeneinander auf und setzt sie zusammen.
+Panoramakopf oder gut gerades Stativ
+14 bis 35 mm, hochkant
+wie bei der Milchstraße, überall gleich
+März bis Mai, solange der Bogen flach liegt
+Ein Drittel Überlappung zwischen den Bildern
+Bogen live ansehen
+Die Kamera bleibt stehen, die Erde dreht sich.
+So werden aus Sternen Bögen.
+Stativ, Fernauslöser, voller Akku
+14 bis 35 mm
+f/2,8 bis f/4, 30 s, ISO 400 bis 1600, viele Bilder ohne Pause
+jede klare Nacht, etwas Mond darf sein
+Richtung Polarstern entstehen Kreise
+Bogenlänge ausrechnen
+Eine kleine Montierung dreht die Kamera mit dem Himmel.
+Du belichtest Minuten statt Sekunden.
+Reisemontierung, stabiles Stativ
+20 bis 200 mm
+f/2,8 bis f/4, 1 bis 3 Min., ISO 400 bis 1600
+Neumond, das ganze Jahr
+Achse genau auf den Himmelspol ausrichten.
+Der Vordergrund braucht ein eigenes Bild ohne Nachführung
+Kleine, schwache Ziele mit viel Gesamtbelichtung.
+Hier zählt jede Stunde.
+Tele oder kleines Teleskop, Montierung, Stacking
+135 bis 1000 mm
+viele Bilder zu 1 bis 5 Min., zusammen mehrere Stunden
+Neumond, Ziel mindestens 30° hoch
+Dunkelbilder und Weißbilder mit aufnehmen
+Ziel suchen
+Im Atlas ansehen
+Der Mond ist hell.
+Belichte ihn kurz, fast wie bei Tag.
+Tele, Stativ, Fernauslöser
+ab 300 mm
+f/8, 1/125 bis 1/250 s, ISO 100 bis 200
+rund um Halbmond, dann werfen Krater Schatten
+Viele kurze Bilder stapeln macht Details schärfer
+Mond jetzt
+Planeten sind winzig.
+Du filmst sie und nimmst nur die schärfsten Bilder.
+Teleskop mit viel Öffnung, Planetenkamera
+ab 2000 mm
+Video, 1 bis 3 Min., sehr kurze Einzelbilder
+Wenn der Planet der Sonne gegenübersteht (Opposition), hoch steht und die Luft ruhig ist
+Die ruhige Luft zählt mehr als die Dunkelheit
+Beste Zeiten
+Planeten jetzt
+Sonnenflecken gehen mit jedem Tele, aber nur mit Filter.
+Nie ohne Filter vor dem Objektiv in die Sonne zielen.
+Das Auge kann in Sekunden erblinden, der Sensor kann verbrennen.
+Ein Graufilter reicht nicht.
+Tele und geprüfter Sonnenfilter vor dem Objektiv
+ab 400 mm
+f/8, ISO 100, Zeit je nach Filter testen
+vormittags, dann ist die Luft ruhiger
+Nur bei einer totalen Finsternis darf der Filter ab, und nur während der völligen Bedeckung
+Reine Geduld: Die Kamera macht Bild um Bild, bis eine durchs Feld zieht.
+Weitwinkel mit großer Blende, Stativ, Intervallauslöser
+14 bis 24 mm
+f/1,8 bis f/2,8, 10 bis 20 s, ISO 3200 bis 6400, ohne Pause
+nach Mitternacht in der Nacht des Maximums
+Rund 45° neben den Ausstrahlungspunkt zielen, dort sind die Spuren länger
+Nächste Sternschnuppen
+Aus hunderten Bildern wird ein kurzer Film, in dem die Milchstraße wandert.
+Stativ, Intervallauslöser, Strom für die ganze Nacht
+12 bis 24 mm
+wie bei der Milchstraße, alle 15 bis 30 s ein Bild
+Neumond, keine Wolken über Stunden
+Alles von Hand einstellen, sonst flackert der Film
+Zeitraffer ausrechnen
+Milchstraße verstehen: Aufbau, Farben und Nebel · Alberto Janev
+Wie die Milchstraße aufgebaut ist, warum Nebel rot oder blau leuchten, was Sternfarben verraten und warum die Luft Licht schluckt.
+Einfach erklärt.
+Milchstraße verstehen
+Was du auf deinen Fotos siehst und warum es so aussieht.
+Berechnete Karte der ganzen Milchstraße, in der Mitte das Zentrum, außen die Winterseite
+Die ganze Milchstraße, berechnet aus rund 2,5 Millionen Sternen.
+In der Mitte liegt das Zentrum.
+Der Aufbau
+So sähe die Milchstraße ungefähr von außen aus.
+Berechnetes Bild der Milchstraße von schräg oben, mit Balken und Spiralarmen
+Eigene Berechnung, kein Foto.
+In Echtzeit durch die Galaxie fliegen
+Die Milchstraße ist eine flache Scheibe aus Sternen, Gas und Staub mit einem Balken in der Mitte und Spiralarmen.
+Durchmesser
+rund 100.000 Lichtjahre
+Dicke der dünnen Scheibe
+rund 1.000 Lichtjahre
+Abstand der Sonne zum Zentrum
+rund 26.000 Lichtjahre
+Eine Runde der Sonne
+220 bis 250 Millionen Jahre
+Sterne
+100 bis 400 Milliarden
+Schwarzes Loch im Zentrum
+rund 4 Millionen Sonnenmassen
+Genaue Zahlen sind schwierig, weil wir selbst mitten in der Scheibe sitzen.
+Unsere Sonne liegt im Orion-Arm.
+Wie viele große Arme es gibt, darüber sind sich die Fachleute nicht einig.
+Warum man das Zentrum selbst nicht sieht
+Zwischen uns und dem Zentrum liegt so viel Staub, dass sichtbares Licht fast völlig verschluckt wird.
+Was du fotografierst, sind die hellen Sternwolken davor.
+Der dunkle Streifen in der Mitte ist kein Loch, sondern Staub.
+Warum Nebel verschiedene Farben haben
+<1>Rot, Emissionsnebel:<2> Sehr heiße junge Sterne bringen Wasserstoff zum Leuchten, vor allem bei 656 Nanometern.
+Normale Kameras filtern dieses Rot zum großen Teil weg.
+<1>Blau, Reflexionsnebel:<2> Staub wirft das Licht naher Sterne zurück, Blau stärker als Rot.
+Beispiel: die Plejaden.
+<1>Grünblau, Planetarische Nebel:<2> Hüllen sterbender Sterne.
+Sauerstoff leuchtet bei rund 500 Nanometern.
+Mit Planeten haben sie nichts zu tun, sie sehen im Teleskop nur so aus.
+<1>Dunkel, Dunkelnebel:<2> Kalter Staub, der die Sterne dahinter verdeckt.
+<1>Fäden, Supernova-Überreste:<2> Trümmer explodierter Sterne, die in den Raum hinausrasen.
+Was die Farbe eines Sterns verrät
+Blaue Sterne sind heiß, rote kühl.
+Fachleute ordnen sie mit Buchstaben.
+<1><2><3>O<4>über 30.000 K<5>Alnitak
+<1><2><3>B<4>10.000 bis 30.000 K<5>Rigel
+<1><2><3>A<4>7.500 bis 10.000 K<5>Wega
+<1><2><3>F<4>6.000 bis 7.500 K<5>Prokyon
+<1><2><3>G<4>5.300 bis 6.000 K<5>Sonne
+<1><2><3>K<4>3.900 bis 5.300 K<5>Arktur
+<1><2><3>M<4>unter 3.900 K<5>Beteigeuze
+Junge und alte Sternhaufen
+Offene Sternhaufen enthalten einige Dutzend bis einige tausend Sterne, liegen in der Scheibe und sind meist jung.
+Kugelsternhaufen enthalten hunderttausend und mehr, sind sehr alt und umgeben die Scheibe wie ein Schwarm.
+Die blauen Sterne sind darin längst verschwunden, darum wirken sie gelblich.
+Was „mag“ bedeutet
+Die Helligkeit wird in Größenklassen angegeben.
+Je kleiner die Zahl, desto heller.
+Fünf Klassen Unterschied sind das Hundertfache an Licht.
+Unter einem dunklen Himmel siehst du mit freiem Auge Sterne bis etwa 6 mag.
+Warum die Höhe zählt
+Steht ein Objekt tief, geht sein Licht durch mehr Luft.
+Senkrecht nach oben ist es eine Luftmasse, bei 30° Höhe sind es zwei, bei 12° fast fünf.
+Jede zusätzliche Luftmasse kostet bei klarem Himmel rund ein Sechstel des Lichts, Blau mehr als Rot.
+Warum Sterne flimmern
+Warme und kalte Luft mischen sich und verzerren das Bild ständig.
+Das nennt man Seeing.
+Bei uns verschmiert es Sterne auf etwa 2 bis 4 Bogensekunden.
+Darum bringt mehr Vergrößerung irgendwann nichts mehr.
+Atlas öffnen
+Das Bild der Milchstraße ist eine eigene Berechnung.
+Milchstraße in Echtzeit: Planeten, Satelliten und Sonden der NASA · Alberto Janev
+Von der Galaxie bis zur Raumstation: Planeten an ihrer genauen Position, alle Satelliten und Sonden der NASA seit 1958 mit Flugbahn.
+Zeit vor- und zurückspulen.
+Milchstraße in Echtzeit
+Von der Galaxie bis zur Raumstation.
+Dreh die Zeit zurück und sieh jede Mission der NASA starten.
+Die Planeten stehen auf Bogenminuten genau, gerechnet mit den Bahndaten der NASA (JPL) für die Jahre 1800 bis 2050. Tag und Nacht auf der Erde und die Mondphase stimmen zu jedem Zeitpunkt.
+Start, Ende, Höhe und Neigung der Satelliten stammen aus dem Satellitenkatalog von Jonathan McDowell.
+Für die aktiven Satelliten kommen aktuelle Bahndaten dazu, sie stehen heute an der richtigen Stelle.
+Für frühere Jahre gibt es frei nur die Bahn, nicht den genauen Punkt darauf: Er ist geschätzt, und das steht bei jedem Satelliten dabei.
+Die Wege der Sonden sind aus den echten Tagen von Start, Vorbeiflügen und Ankunft berechnet.
+Kleine Kurskorrekturen fehlen.
+Gezeigt sind Missionen, die die NASA selbst betreibt oder mitbetreibt.
+Milchstraße fotografieren: zum Planer
+Lernkurse
+Satelliten: Daten aus <1>GCAT<2> (J. McDowell, planet4589.org/space/gcat), <3>CC BY 4.0<4>, Auswahl und gekürzt.
+Bahnelemente: <1>CelesTrak<2>.
+Planetenkarten: <1>Solar System Scope<2>, <3>CC BY 4.0<4>, angepasst.
+Mondkarte: NASA/LRO, gemeinfrei.
+Galaxie und Flugbahnen der Sonden: eigene Berechnung.
+Diese Webseite gehört nicht zur NASA.
+Milchstraßen-Kalender 2027 für Österreich: die besten Nächte
+Wann ist die Milchstraße 2027 in Österreich am besten zu fotografieren?
+Alle Neumondnächte mit Uhrzeit, Richtung und Höhe, berechnet für Oberösterreich.
+Astrofotografie planen
+Milchstraßen-Kalender 2027 für Österreich
+Das helle Zentrum der Milchstraße lässt sich 2027 in Österreich von März bis September fotografieren.
+Die längsten dunklen Zeitfenster haben die Nächte 6./7. Mai, 3./4. Juni und 6./7. Juli.
+Eigenen Ort prüfen
+Die beste Nacht rund um jeden Neumond, berechnet für Schärding.
+Ortszeit, Sommerzeit berücksichtigt.
+Gold: die drei längsten Zeitfenster.
+Nacht 2027
+Neumond
+Gute Abende
+11./12. März
+ca. 04:00 bis 04:40
+Südost
+bis 8°
+11. bis 16. März
+6./7. April
+ca. 03:20 bis 04:40
+Südost bis Süden
+bis 11°
+2. bis 12. April
+6./7. Mai
+ca. 01:20 bis 03:20
+bis 12°
+30. April bis 10. Mai
+3./4. Juni
+ca. 00:10 bis 02:00
+28. Mai bis 3. Juni
+6./7. Juli
+ca. 00:25 bis 02:00
+Süden bis Südwest
+6. bis 11. Juli
+2./3. August
+ca. 23:05 bis 00:40
+29. Juli bis 8. August
+31. August/1. September
+ca. 21:50 bis 22:50
+bis 10°
+25. August bis 5. September
+25./26. September
+ca. 20:45 bis 21:10
+Südwest
+bis 7°
+22. bis 25. September
+Mitte März und Ende September ist das Zeitfenster kürzer als eine Stunde.
+Der Planer nennt das „Passt mit Abstrichen“.
+„Gute Abende“ nennt das Datum des Abends.
+Liegt die Uhrzeit nach Mitternacht, fotografierst du also am nächsten Kalendertag.
+Im Jänner, Februar, Oktober, November und Dezember gibt es kein dunkles Zeitfenster, in dem das Zentrum hoch genug steht.
+So liest du die Tabelle
+Ein Zeitfenster zählt nur, wenn drei Dinge gleichzeitig stimmen: Das Zentrum der Milchstraße steht mindestens 5° über dem Horizont, die Sonne mindestens 18° darunter, und der Mond ist nicht am Himmel.
+Bewölkung, Berge und Lichtverschmutzung kann keine Tabelle vorhersagen.
+Gilt das für ganz Österreich?
+Ja, mit kleinen Abweichungen.
+Ganz im Osten steht die Milchstraße rund eine Viertelstunde früher an derselben Stelle, in Vorarlberg rund eine Viertelstunde später.
+Je weiter südlich du bist, desto höher steigt das Zentrum: in Schärding auf rund 12°, am Attersee auf 13° und in Klagenfurt auf gut 14°.
+Milchstraße, fotografiert von Alberto Janev
+Eigene Aufnahme.
+Foto: Alberto Janev
+Welcher Monat passt zu dir?
+<1>März und April:<2> Du musst früh aufstehen.
+Das Zentrum steigt erst am Ende der Nacht im Südosten auf.
+<1>Mai und Juni:<2> Die längsten Zeitfenster, mitten in der Nacht.
+Im Juni wird es nur kurz ganz dunkel.
+<1>Juli und August:<2> Die Milchstraße steht schon steiler, das Zentrum wandert nach Südwesten.
+Im August geht es bald nach Einbruch der Dunkelheit los.
+<1>September:<2> Das Zentrum steht nur noch kurz am Abend im Südwesten.
+Bevor du losfährst
+Such einen Platz mit freier Sicht nach Süden.
+Bei 12° Höhe verdeckt schon ein naher Hügel das Zentrum.
+Meide Orte mit einer Stadt im Süden, denn das Licht am Horizont stört dort am meisten.
+Schau am selben Tag auf Wolken und Hochnebel.
+Richte den Bildausschnitt noch in der Dämmerung ein.
+Andere Orte und Tage
+Der Planer rechnet dir jede Nacht für jeden Ort aus, mit Wetter, Mondkalender und Animation.
+Planer starten
+Weiter üben
+Im Astro-Labor siehst du, warum mehrere Aufnahmen weniger rauschen als eine.
+Blende, Zeit und ISO erklärt das Belichtungsdreieck.
+Ausführlich steht die Planung in meinem Buch.
+Astro-Labor
+Wie der Kalender berechnet ist
+Berechnet mit der offenen Astronomie-Bibliothek Astropy in Schritten von 5 Minuten für Schärding (48,46° N, 13,43° O).
+Gezeigt wird je Neumond die Nacht mit langem Zeitfenster, die dem Neumond am nächsten liegt.
+„Gute Abende“ erreichen mindestens 80 % des längsten Zeitfensters.
+Stand: Dezember 2026.
+Principium: Fotobuch über Licht von Alberto Janev
+Principium erklärt Licht, Blende, Zeit und ISO verständlich, von der Physik bis zum Milchstraßenfoto. eBook auf Deutsch und Englisch von Alberto Janev.
+eBook von Alberto Janev
+Principium: Licht als Gestaltungselement in der Fotografie
+Mein Leitfaden für alle, die weg von der Automatik wollen.
+Du lernst, wie Licht funktioniert, und entscheidest danach selbst, wie dein Foto aussieht.
+Deutsch bei Apple Books, €29,99 <1>&nbsp;↗<2>
+Bundle auf Englisch, $99 <1>&nbsp;↗<2>
+Principium Bundle: eBook, Presets und Video-Tutorials von Alberto Janev
+Worum es in Principium geht
+Fotografie ist Zeichnen mit Licht.
+Darum beginnt das Buch nicht bei der Kamera, sondern beim Licht selbst und folgt ihm bis zum Sensor.
+Großartige Bilder hängen mehr von Wissen, Vorbereitung und Sehen ab als von teurer Ausrüstung.
+Die Physik des Lichts, verständlich erklärt
+Wie Blende, Belichtungszeit und ISO zusammenspielen
+Landschafts- und Astrofotografie planen, mit Mondkalender
+Das Janev Astronomical Visibility Model: wann und wo die Milchstraße steht
+Eigene Illustrationen, die das Schwierige zeigen statt nur beschreiben
+Deutsche Ausgabe oder englisches Bundle?
+Deutsche Ausgabe
+Sprache
+Deutsch
+Englisch
+Buch
+eBook, 161 Seiten
+eBook, 168 Seiten
+Dazu
+nur das Buch
+7 Videos (ca. 70 Minuten), 13 Presets, 8 RAW-Fotos zum Üben
+Wo
+Preis
+Preise laut Shop, Stand Dezember 2026. Maßgeblich ist der Preis im jeweiligen Shop.
+Alberto Janev ist Autor des Buchs und Skylum Partner &amp; Ambassador.
+Häufige Fragen
+Ist Principium für Anfänger geeignet?
+Ja.
+Das Buch ist für alle geschrieben, die nicht mehr im Automatikmodus fotografieren wollen.
+Die Grundlagen wie Blende, Zeit und ISO werden von Anfang an erklärt.
+Brauche ich eine teure Kamera?
+Nein.
+Wissen, Vorbereitung und Sehen zählen mehr als teure Ausrüstung.
+Worum geht es in den Videos des Bundles?
+Unter anderem um RAW-Dateien und Presets, die Wahl der Kamera, die beste Zeit für Aufnahmen draußen, das Belichtungsdreieck und die Bearbeitung eines Milchstraßenfotos.
+Vorher gratis ausprobieren
+<1>Belichtungsdreieck<2>: drei Regler, ein Foto
+<1>Foto-Quiz<2>: Was hätte Alberto eingestellt?
+<1>Astro-Labor<2>: vom Photon zum Pixel
+Tag
+Helle Dämmerung
+Dämmerung
+Fast dunkel
+Vollmond
+Zunehmende Sichel
+Zunehmender Halbmond
+Zunehmender Mond
+Abnehmender Mond
+Abnehmender Halbmond
+Abnehmende Sichel
+{n} Tage
+unter dem Horizont
+Steht unter dem Horizont
+Himmel noch zu hell
+Steht zu tief
+Mond scheint
+Himmel passt. Prüfe noch die Wolken
+Zu bewölkt
+Teils wolkig
+Jetzt aufnehmen
+hier nie zu sehen
+bleibt oben
+bleibt unten
+heute nicht
+ist schon dunkel
+heute nie
+nie
+{a} um {b}
+{a}, bei Tag
+bleibt unter dem Horizont
+Es ist ganz dunkel, und zwar bis {a}.
+Es ist ganz dunkel.
+Es ist Tag.
+Es dämmert.
+Ganz dunkel wird es um {a}.
+Ganz dunkel wird es heute nicht.
+Der Mond steht am Himmel und geht um {a} unter.
+Der Mond steht am Himmel.
+Der Mond geht um {a} auf.
+Mit freiem Auge siehst du {a}.
+{a} und {b}
+Höhe von Sonne, Mond und Milchstraßenzentrum über 24 Stunden
+Himmel über dem gewählten Ort: Milchstraße, Sterne, Sternbilder, Planeten und Mond
+Mit den Pfeiltasten verschieben, mit Plus und Minus zoomen.
+Heute wird es hier nicht dunkel genug für Nebel und Galaxien.
+Stand jetzt, sortiert nach Bekanntheit und Höhe.
+Sobald es dunkel ist, um {a}.
+Der Mond scheint ({n} % beleuchtet): {b}
+Schwache Nebel und Galaxien gelingen jetzt kaum, Sternhaufen eher.
+Wetter wird geladen …
+Das Wetter ist gerade nicht erreichbar.
+Alle anderen Werte stimmen trotzdem.
+Noch einmal versuchen
+Wolken
+tief {n} %
+mittel {n} %
+hoch {n} %
+Sichtweite
+über 50 km
+unter 1 km
+gemessen
+Temperatur
+Taupunkt {n} °C
+Tau auf der Linse
+Ja, rechne damit
+Möglich
+Kaum
+Luftfeuchte
+Wind
+Böen bis {n} km/h
+Luftdruck
+Niederschlag
+Keiner
+diese Stunde
+Beispielwerte, kein echtes Wetter.
+Gemessen um {a} an der Station {b} ({n} km entfernt), Rest aus der Vorhersage.
+Aktuelle Vorhersage für {a}.
+In der Nähe gibt es keine frei abrufbare Messstation.
+Nächster Abruf in 15 Minuten.
+Live
+Gewählte Zeit
+So sieht der ganze Himmel aus, wenn du dich hinlegst: Die Mitte ist genau über dir, der Rand ist der Horizont.
+Osten liegt links.
+Rundblick um 360 Grad: So liegt der ganze Milchstraßenbogen über der Landschaft.
+Zieh das Bild zur Seite, um dich umzudrehen.
+{a}: {n} mag, {m}″ groß, {k} AE entfernt.
+Mond: {a}, {b} beleuchtet.
+Sonne. Fotografiere sie nie ohne Sonnenfilter vor dem Objektiv.
+Zentrum
+Der Mond, so beleuchtet wie in diesem Moment.
+Der Ring darum zeigt die 24 Stunden des Tages, Gold ist die dunkle Zeit.
+Kopernikus
+Koordinaten
+Koordinaten {a}
+nahe {a}
+bei {a}
+Oberösterreich, Österreich
+Uhrzeiten in deiner Zeitzone
+Dein Browser kann den Standort nicht bestimmen.
+Bitte Ort eintippen.
+Die Ortsliste lädt gerade nicht.
+Die Ortsliste konnte nicht geladen werden.
+Koordinaten gehen auch, zum Beispiel 48,46 13,43.
+Du kannst Koordinaten eingeben, zum Beispiel 48,46 13,43.
+Kein Ort gefunden.
+Nimm die nächste größere Stadt oder gib Koordinaten ein, zum Beispiel 48,46 13,43.
+Standort nicht freigegeben.
+Standort wird bestimmt …
+Gewählter Ort
+Uhrzeiten nach Zeitzone {a}.
+Supernova-Überrest
+Doppelstern
+Planetarischer Nebel
+Sternwolke
+Karte der Milchstraße mit Sternen, Sternbildern und Objekten
+Der Blick geht nach innen, zum Zentrum.
+Sommerseite: Der Blick geht nach innen, zum Zentrum.
+Darum ist das Band hier am hellsten und am breitesten.
+Winterseite: Der Blick geht nach außen, weg vom Zentrum.
+Das Band ist schwächer, dafür stehen hier viele helle Sterne und Nebel.
+Der ganze Himmel, abgerollt entlang der Milchstraße.
+In der Mitte liegt das Zentrum, links und rechts außen die Winterseite.
+Tippe auf eine Stelle, um hineinzuzoomen.
+Südseite: das Band zwischen Carina und Skorpion.
+Von Mitteleuropa aus geht der größte Teil davon nie auf.
+Länge {n}° Breite {m}° bei: {a}
+rund {n} Mio. Lichtjahre
+rund {n} Lichtjahre
+{n} Mio. Lj
+{n} Lj
+heute nicht dunkel genug
+geht heute im Dunkeln nicht auf
+{n}° hoch um {a}
+{a} im Sternbild {b}
+{a} in {b}
+Heute über {a}
+Koordinate Ost–West (Rektaszension)
+Koordinate Nord–Süd (Deklination)
+leicht
+mittel
+schwer
+Tipp
+Ein Dualband- oder Hα-Filter hilft
+Braucht einen dunklen Himmel
+Andere Namen
+Daten und Brennweite findest du unter der Karte.
+Sternbild
+Stern, {n} mag
+Nichts gefunden. Versuch es mit M42, Orion oder Wega.
+Dein Bildfeld: {a}
+1 Objekt
+{n} Objekte
+In dieser Nacht
+nicht dunkel
+nicht zu sehen
+Beste Monate
+keine Angabe
+unbekannt
+Im Atlas zeigen
+{a} im Atlas zeigen
+Hier wird es in dieser Nacht nicht dunkel.
+Wähle ein anderes Datum.
+{a} bis {b}
+einige Tage lang
+am besten {a}
+In Österreich nicht zu sehen
+In Österreich sichtbar
+In Österreich teilweise sichtbar
+Mondfinsternis
+Sonnenfinsternis
+Opposition
+Begegnung
+Abstand zur Sonne
+Jahreszeit
+{n} Tage {m}
+{n}″ je Pixel
+{n} mm, das sind {m} Pixel
+{n} Pixel
+{a} im Bildfeld
+Zum Vergleich: So groß ist der Mond in deinem Bild.
+Zum Vergleich: So groß ist die Andromedagalaxie in deinem Bild.
+Zum Vergleich: So groß ist der Orionnebel in deinem Bild.
+Zum Vergleich: So groß ist das Sternfeld der Plejaden in deinem Bild.
+Zum Vergleich: So groß ist der Große Wagen in deinem Bild.
+Diese Regel ist streng.
+Für Bilder im Netz reicht es meist, wenn du bis zu {a} belichtest.
+{n} Aufnahmen
+{n} Pixel Lücke am Himmelsäquator
+{n} Minuten
+auf {n} %
+Pixel zu grob, Details gehen verloren
+passt gut
+sehr fein, je 4 Pixel darfst du zusammenfassen
+{n}-mal so viel Licht wie das Auge
+ganztägig
+Norden
+Nordosten
+Osten
+Südosten
+Südwesten
+Westen
+Nordwesten
+Von hier aus steigt das Zentrum der Milchstraße nur {n}° über den Horizont.
+Von hier aus geht das Zentrum der Milchstraße nie auf.
+Du brauchst einen Ort weiter südlich.
+Das Zentrum steht {a} lang im dunklen, mondfreien Himmel.
+Das Zeitfenster dauert nur {n} Minuten.
+Den Rest der Zeit stört der Mond.
+Bereite alles vorher vor.
+Der Mond steht am Himmel, ist aber nur zu {n} % beleuchtet.
+Das Zentrum bleibt sichtbar, mit weniger Kontrast.
+In dieser Nacht wird es hier nie ganz dunkel.
+Die Sonne sinkt nicht 18° unter den Horizont.
+Der Mond ist zu {n} % beleuchtet und steht am Himmel, während das Zentrum sichtbar wäre.
+Er überstrahlt die Milchstraße.
+Das Zeitfenster ist zu kurz.
+Das Zentrum steht nur kurz hoch genug, während es dunkel ist.
+Solange es dunkel ist, steht das Zentrum zu tief oder unter dem Horizont.
+Heute passt es nicht.
+Nächste passende Nacht heute Nacht: {b}
+Nächste passende Nacht morgen: {b}
+Nächste passende Nacht in {n} Tagen: {b}
+Heute Nacht: {b}
+Morgen: {b}
+In {n} Tagen: {b}
+Schon vorbei: {b}
+Die Milchstraße stünde richtig, aber das Wetter spielt nicht mit: {a}.
+Die Milchstraße steht richtig, aber das Wetter ist nicht ideal: {a}.
+Dazu kommt das Wetter: {a}.
+Das Wetter passt auch.
+Zeitfenster ohne Wetter: {a}
+Beste Zeit: {a}
+Nächste Nacht mit gutem Wetter: {a}
+Nächste passende Nacht: {a}
+Bis {n}° hoch
+Schau nach {a}.
+So tief schluckt die Luft Licht: Bei klarem Himmel kommen rund {n} % an.
+Zentrum nicht zu sehen
+Im Dunkeln steht es nie 5° hoch.
+Dunkelheit
+So lange ist es ganz dunkel.
+Nie ganz dunkel
+Die Sonne sinkt nicht tief genug.
+Spielt in dieser Nacht keine Rolle.
+Er stört nicht.
+Zur besten Zeit ist er weg.
+Er stört einen Teil der Zeit.
+Er steht die ganze Zeit am Himmel.
+Wetter
+Nacht ist vorbei
+Wähle eine kommende Nacht.
+Noch keine Vorhersage
+Ab {a} verfügbar.
+Wird geladen
+Einen Moment.
+Nicht erreichbar
+Versuch es unten noch einmal.
+Keine Werte
+Für diese Nacht fehlt die Vorhersage.
+Noch nicht geladen
+Tippe unten auf „Wetter laden“.
+egal
+offen
+stört
+geht so
+gut
+Zeitweise klar
+Bedeckt
+Stark bewölkt
+Nebel oder Dunst
+Leicht dunstig
+Fast klar
+Klar
+{n} % Wolken.
+{n} % Wolken
+{n} % Wolken, Sicht {a}.
+im Schnitt {n} % Wolken, aber zeitweise klar
+es ist Niederschlag vorhergesagt
+es ist Nebel oder Dunst vorhergesagt
+die Luft ist leicht dunstig
+{a}, {n} km entfernt
+Alles andere stimmt trotzdem.
+Wolken, Luft und Sichtweite für {a}, für die nächsten {n} Nächte.
+{a}, Nacht {b}, Durchschnitt von {c}
+Sehr klar
+Dunstig
+Trüb
+davon tiefe Wolken: {n} %
+höchstens pro Stunde
+Station {a}
+wird geladen
+Dienst gerade nicht erreichbar
+Keine Station im Umkreis von 60 km
+für diese Nacht nicht vorhanden
+Luft
+Feucht
+Mäßig feucht
+Trocken
+{n} % Luftfeuchte
+Nebel
+der Umgebung im Nebel
+nur für die ersten Tage verfügbar
+Nimm eine Objektivheizung mit.
+Beschwere dein Stativ.
+Kein Problem fürs Stativ.
+Diese Nacht ist vorbei.
+Tippe auf eine der nächsten Nächte.
+Für diese Nacht liegen keine Werte vor.
+Für die Nacht {a} gibt es noch keine Vorhersage.
+Sie kommt rund 9 Tage vorher, also ab {a}.
+Hier siehst du die nächsten Nächte.
+Milchstraße passt
+Milchstraße teils
+Milchstraße nicht
+Sonnenuntergang {a}
+Sonnenaufgang {a}
+Zentrum {n}° hoch im {a}
+Zentrum unter dem Horizont
+Zentrum, {n}° {a}
+Tageslicht
+Animation anhalten
+Neu<1>mond<2>
+Voll<1>mond<2>
+Sprache wählen
+Merkur
+Venus
+Mars
+Jupiter
+Saturn
+Uranus
+Neptun
+Wega
+Arktur
+Kapella
+Prokyon
+Beteigeuze
+Atair
+Kastor
+Polarstern
+Großer Wagen
+Kleiner Wagen
+Himmels-W
+Oriongürtel
+Wintersechseck
+Winterdreieck
+Diamant der Jungfrau
+Sichel des Löwen
+Sommerdreieck
+Herbstviereck
+Teekanne
+Falsches Kreuz
+Schlussstein des Herkules
+Ring der Fische
+Orionnebel
+Andromedagalaxie
+Plejaden
+{a} Maximum
+Quadrantiden
+Lyriden
+Eta-Aquariiden
+Delta-Aquariiden
+Perseiden
+Orioniden
+Leoniden
+Geminiden
+Ursiden
+Frühlings-Tagundnachtgleiche
+Herbst-Tagundnachtgleiche
+Sommersonnenwende
+Wintersonnenwende
+Halbschatten-Mondfinsternis
+Partielle Mondfinsternis
+Totale Mondfinsternis
+Partielle Sonnenfinsternis
+Ringförmige Sonnenfinsternis
+Hybride Sonnenfinsternis
+Totale Sonnenfinsternis
+{a} am besten zu sehen (Opposition)
+{a} trifft {b}
+{a} am weitesten von der Sonne (Abendhimmel)
+{a} am weitesten von der Sonne (Morgenhimmel)
+Minimond
+Supermond
+Mond bedeckt Jupiter
+Mond bei {a}
+Mond bei den Plejaden
+Mond in den Plejaden
+Abendhimmel, {n}° neben der Sonne; in Oberösterreich {m}° hoch rund eine halbe Stunde nach Sonnenuntergang ({a}).
+Abendhimmel, {n}° neben der Sonne; in Oberösterreich am Horizont rund eine halbe Stunde nach Sonnenuntergang ({a}).
+Morgenhimmel, {n}° neben der Sonne; in Oberösterreich {m}° hoch rund eine halbe Stunde vor Sonnenaufgang ({a}).
+Morgenhimmel, {n}° neben der Sonne; in Oberösterreich am Horizont rund eine halbe Stunde vor Sonnenaufgang ({a}).
+günstig
+mäßig
+ungünstig
+Der Mond ({n} % beleuchtet) schiebt sich vor Jupiter, {m}° hoch im {a}.
+Der Mond geht verfinstert auf: kurzes Fenster für ein Landschaftsbild bei freiem Horizont.
+Der Mond geht während der Finsternis auf, die Totalität ist vollständig sichtbar: Chance auf ein Bild mit Landschaft.
+Der Mond geht während der Finsternis unter, die Totalität ist nur zum Teil sichtbar: Chance auf ein Bild mit Landschaft.
+Der Mond steht in Österreich während der ganzen Finsternis unter dem Horizont.
+Die Nächte werden wieder länger als die Tage; Sommermilchstraße früh am Abend im Südwesten.
+Die Sonne geht verfinstert auf: am Horizont höchstens {n} % der Fläche bedeckt (Wien), Schärding {m} %; Sonnenfilter und freier Horizont nötig.
+Die Sonne geht verfinstert unter: am Horizont höchstens {n} % der Fläche bedeckt (Bregenz), Schärding {m} %; Sonnenfilter und freier Horizont nötig.
+Die ganze Nacht sichtbar im Sternbild {a}, bis {n}° hoch: {b}
+Ringe mit langer Brennweite, rund um die Opposition besonders hell.
+nur mit Tele oder Teleskop als bläulicher Punkt.
+Oberfläche und Polkappe mit langer Brennweite und Video-Stacking.
+Wolkenbänder, Großer Roter Fleck und Monde per Video-Stacking.
+im Tele ein grünlicher Lichtpunkt, im Teleskop ein Scheibchen.
+{a}, Ausstrahlungspunkt dann {n}° hoch; bis zu {m} Meteore pro Stunde unter Idealbedingungen.
+Etwas Mondlicht hellt den Himmel auf
+Helles Mondlicht überstrahlt schwache Meteore
+Kein störendes Mondlicht zur besten Zeit
+Mond ({n} % beleuchtet) steht zur besten Zeit unter dem Horizont
+Mondlicht stört den größten Teil der Nacht
+Mondlicht verkürzt das dunkle Zeitfenster
+Größter Vollmond des Jahres, {n} km entfernt; am besten beim Aufgang mit langer Brennweite.
+Kleinster Vollmond des Jahres, {n} km entfernt; mit gleicher Brennweite ein schönes Vergleichsbild zum Supermond.
+In Österreich partiell, je nach Ort {n} bis {m} % der Sonnenfläche bedeckt; nur mit Sonnenfilter fotografieren.
+In Österreich steht der Mond nur für einen unmerklichen Rest des Halbschattens über dem Horizont: praktisch nicht zu sehen.
+Kernschatten bedeckt {n} % des Monddurchmessers, Mond zur Mitte {m}° hoch.
+Kürzeste Nacht: in Schärding wird es kaum astronomisch dunkel, gute Zeit für leuchtende Nachtwolken.
+Längste Nacht des Jahres, ideal für Orion und lange Belichtungsreihen.
+Mond ({n} % beleuchtet) nur {m}° neben {a}, {k}° hoch im {b}.
+Mond ({n} % beleuchtet) nur {m}° neben der Mitte des Sternhaufens, {k}° hoch im {b}.
+Nur {n}° Abstand, {m}° hoch im {a}; Uranus braucht Tele oder Fernglas.
+Nur {n}° Abstand, {m}° hoch im {a}; Neptun braucht Tele oder Fernglas.
+Nur {n}° Abstand, {m}° hoch im {a}; beide passen in ein Teleskopbild.
+Partielle Zone: {a}; in Österreich nicht sichtbar.
+Zentrallinie: {a}; in Österreich nicht sichtbar.
+Antarktis und Südspitze Südamerikas
+Asien
+Nordamerika
+Südchile, Südargentinien
+südliches Südamerika, Antarktis
+Alaska, Beringstraße
+Angola, Sambia, Tansania, Südindien und Indonesien
+Australien mit Sydney und Neuseelands Süden
+Chile, Argentinien, Südatlantik
+Chile, Bolivien, Argentinien und Brasilien
+China, Nordkorea und Japan
+Namibia, Botswana, Südafrika und Australien
+Neuseeland, Pazifik
+Pazifik bis Panama
+Südatlantik
+Tag und Nacht fast gleich lang; Sonne geht fast genau im Osten auf, Zeit der Milchstraße am Morgenhimmel beginnt.
+Tiefer Halbschatten: nur ein zarter grauer Schleier am Mondrand, am besten im Vergleich zweier gleich belichteter Aufnahmen.
+Tiefer Halbschatten: nur ein zarter grauer Schleier am Mondrand, am besten im Vergleich zweier gleich belichteter Aufnahmen; in Österreich nur teilweise über dem Horizont.
+Totalität komplett sichtbar, Mond zur Mitte {n}° hoch: ideal für den kupferroten Mond mit Sternen.
+Offener Sternhaufen
+Galaxie
+Bayern
+Niederösterreich
+Oberösterreich
+Steiermark
+Kärnten
+Tirol
+Wien
+Niedersachsen
+Sachsen
+Sachsen-Anhalt
+Thüringen
+Rheinland-Pfalz
+Nordrhein-Westfalen
+Mecklenburg-Vorpommern
+USA

@@ -1,0 +1,335 @@
+M1|Nebulosa Granchio|Resto di una stella la cui esplosione fu osservata nell’anno 1054. Le foto mostrano un bagliore ovale con filamenti rossastri.
+M2||Ammasso globulare denso e leggermente ovale. Al bordo bastano pose brevi per separare singole stelle.
+M3||Ammasso globulare del cielo primaverile con nucleo luminoso e un ampio bordo di stelle.
+M4||Ammasso globulare vicino e rado, proprio accanto ad Antares. Spicca una catena di stelle attraverso il centro.
+M5||Ammasso globulare nel Serpente con nucleo compatto. Adatto per esercitarsi con pose di durata diversa.
+M6|Ammasso Farfalla|Ammasso aperto le cui stelle ricordano una farfalla. Una stella arancione spicca tra quelle blu.
+M7|Ammasso di Tolomeo|Grande ammasso luminoso vicino al pungiglione dello Scorpione, immerso nella densa Via Lattea.
+M8|Nebulosa Laguna|Nube di gas luminosa divisa da una fascia scura di polvere. Nelle foto da rosa intenso a rossa, con un giovane ammasso all’interno.
+M9||Piccolo ammasso globulare; ai bordi nubi scure di polvere diradano il campo stellare.
+M10||Ammasso globulare nell’Ofiuco con bordo ben risolvibile. Insieme a M12 entra in un campo ampio.
+M11|Ammasso dell’Anatra Selvatica|Ammasso aperto ricchissimo davanti alla nube dello Scudo. La forma ricorda uno stormo di anatre in volo.
+M12||Ammasso globulare rado, vicino di M10. Le stelle si separano fin quasi al centro.
+M13|Ammasso di Ercole|Splendido ammasso globulare del cielo estivo. Le foto mostrano un nucleo denso e catene curve di stelle al bordo.
+M14||Ammasso globulare uniforme, un po’ ingiallito dalla polvere. Richiede più focale dei suoi vicini.
+M15|Ammasso di Pegaso|Ammasso globulare con un centro eccezionalmente denso. Pose brevi evitano di bruciare il nucleo.
+M16|Nebulosa Aquila|Regione di formazione stellare con i celebri “Pilastri della Creazione”. Le colonne scure si vedono già con focali medie.
+M17|Nebulosa Omega|Nebulosa di gas luminosa, detta anche Cigno. La barra chiara con il collo curvo si riconosce bene nelle foto.
+M18||Piccolo ammasso povero di stelle tra la nebulosa Omega e la Piccola Nube del Sagittario. Bello in una ripresa a grande campo.
+M19||Ammasso globulare vicino al centro della Via Lattea, chiaramente ovale invece che rotondo.
+M20|Nebulosa Trifida|Gas rosa brillante diviso in tre parti da fasce scure di polvere. Accanto traspare una zona blu che riflette la luce stellare.
+M21||Ammasso giovane e compatto che spesso è nella stessa foto della nebulosa Trifida.
+M22|Ammasso del Sagittario|Grande ammasso globulare davanti a un fitto sfondo di stelle. Anche un piccolo teleobiettivo lo mostra come una palla di luce granulosa.
+M23||Ammasso uniforme di molte stelle di luminosità simile, ben staccato dallo sfondo.
+M24|Piccola Nube del Sagittario|Non è un ammasso ma una finestra nella polvere su una parte lontana della Via Lattea. Ai bordi si notano piccole nubi scure.
+M25||Ammasso rado con alcune stelle giallastre al centro, bello davanti alla Via Lattea del Sagittario.
+M26||Ammasso poco appariscente nello Scudo; le stelle si staccano dal campo solo con focali più lunghe.
+M27|Nebulosa Manubrio|Involucro espulso da una stella morente. Nelle foto il centro è verde-azzurro e il bordo rossastro, con forma a clessidra.
+M28||Ammasso globulare compatto vicino alla brillante Kaus Borealis, nel coperchio della “Teiera”.
+M29||Piccolo ammasso le cui stelle più luminose formano una minuscola pentola. Intorno c’è debole nebulosità rossa nel Cigno.
+M30||Ammasso globulare nel Capricorno con nucleo molto denso e brevi catene di stelle al bordo.
+M31|Galassia di Andromeda|La grande galassia più vicina. Anche un teleobiettivo mostra il centro luminoso, le fasce di polvere e due compagne.
+M32||Piccola compagna rotonda della galassia di Andromeda. Nelle foto sembra una stella sfocata al bordo della grande vicina.
+M33|Galassia del Triangolo|Galassia a spirale vista quasi dall’alto. Pose più lunghe mostrano bracci radi con macchie rosa di nebulose.
+M34||Ammasso rado in Perseo con diverse coppie strette di stelle, adatto a un piccolo teleobiettivo.
+M35||Ammasso ricco ai piedi dei Gemelli. Vicinissimo c’è l’ammasso molto più lontano NGC 2158.
+M36||Ammasso giovane di stelle azzurre nell’Auriga, il compagno più piccolo di M37 e M38.
+M37||Ammasso ricco nell’Auriga con una stella arancione al centro.
+M38||Ammasso aperto le cui stelle accennano una croce obliqua. Il piccolo ammasso NGC 1907 è subito accanto.
+M39||Ammasso molto esteso di poche stelle luminose nel Cigno, meglio ripreso con molto campo intorno.
+M40|Winnecke 4|Due stelle vicine solo per caso. Messier qui cercava una nebulosa e inserì la coppia nel suo elenco.
+M41||Ammasso a sud di Sirio con alcune stelle rossastre. In Europa centrale è basso, quindi serve vista libera a sud.
+M42|Nebulosa di Orione|Luminosa regione di formazione stellare nella spada di Orione. Anche pose brevi mostrano gas rosa e ali curve; il nucleo si brucia facilmente.
+M43|Nebulosa di De Mairan|Parte nord della nebulosa di Orione, separata da una fascia scura. La accende una sola stella.
+M44|Presepe (Praesepe)|Grande ammasso vicino nel Cancro. Ottimo soggetto per teleobiettivi, soprattutto quando passa un pianeta.
+M45|Pleiadi (Sette Sorelle)|Ammasso giovane visibile a occhio nudo. Pose più lunghe mostrano veli blu di polvere intorno alle stelle brillanti.
+M46||Ammasso denso di molte stelle deboli. Davanti c’è la piccola nebulosa planetaria NGC 2438, un anello verdastro.
+M47||Ammasso luminoso e rado proprio accanto a M46. Insieme fanno una foto ricca di contrasto.
+M48||Ammasso esteso nell’Idra con un addensamento triangolare al centro.
+M49||Grande galassia ellittica nell’ammasso della Vergine. Ha un nucleo luminoso e un alone uniforme senza bracci.
+M50||Ammasso nell’Unicorno con stelle per lo più blu e una vistosa stella rossa al bordo.
+M51|Galassia Vortice|Galassia a spirale legata a una vicina più piccola da forze di marea. I bracci si vedono già con focali medie.
+M52||Ammasso ricco in Cassiopea. Con la vicina nebulosa Bolla forma una coppia molto fotografata.
+M53||Ammasso globulare lontano nella Chioma di Berenice. Nell’inquadratura entra anche il debole NGC 5053.
+M54||Ammasso globulare lontanissimo che appartiene a una piccola galassia vicina. Nelle foto resta piccolo e compatto.
+M55||Grande ammasso globulare rado che si risolve in stelle fino al centro. Da noi è basso a sud.
+M56||Piccolo ammasso globulare nella Lira davanti a un fitto campo di stelle della Via Lattea.
+M57|Nebulosa Anello|Involucro di gas di una vecchia stella, visto dalla Terra come anello colorato. Piccolo ma abbastanza luminoso per pose brevi con focale lunga.
+M58||Spirale barrata nell’ammasso della Vergine con nucleo luminoso e bracci delicati e serrati.
+M59||Galassia ellittica nell’ammasso della Vergine, chiaramente allungata. Con M60 entra in un solo campo.
+M60||Grande galassia ellittica con la spirale NGC 4647 al bordo. La coppia diseguale si separa bene nelle foto.
+M61||Galassia a spirale vista di fronte con bracci piegati e molte regioni stellari giovani.
+M62||Ammasso globulare con il centro un po’ spostato, che lo fa sembrare asimmetrico.
+M63|Galassia Girasole|Galassia a spirale con molti tratti di braccio corti e fioccosi che ricordano un girasole.
+M64|Galassia Occhio Nero|Galassia con una larga fascia scura davanti al nucleo luminoso, nelle foto come un occhio pesto.
+M65||Galassia a spirale inclinata nel Leone con una sottile fascia di polvere. Con M66 e NGC 3628 forma il Tripletto del Leone.
+M66||Galassia a spirale con bracci deformati dall’attrazione delle vicine nel Tripletto del Leone.
+M67||Molto vecchio per un ammasso aperto, perciò ha molte stelle gialle e arancioni. Buon soggetto per colori stellari naturali.
+M68||Ammasso globulare nell’Idra che da noi resta basso sull’orizzonte.
+M69||Piccolo ammasso globulare sul fondo della “Teiera”. In Europa centrale serve un sud molto limpido.
+M70||Ammasso globulare compatto accanto a M69 con un centro piccolo e luminoso.
+M71||Ammasso globulare molto rado nella Freccia, nelle foto sembra quasi un ammasso aperto.
+M72||Ammasso globulare debole e lontano nell’Acquario, granuloso solo con focali più lunghe.
+M73||Quattro stelle a forma di Y che non sono legate tra loro. Un piccolo asterismo vicino a M72.
+M74||Galassia a spirale vista esattamente di fronte con bracci regolari. La luce è molto diffusa, quindi servono lunghe esposizioni totali.
+M75||Ammasso globulare lontano e molto concentrato. Nelle foto un piccolo punto luminoso dal bordo morbido.
+M76|Piccola Nebulosa Manubrio|Piccola nebulosa planetaria in Perseo. Mostra una barra luminosa e deboli archi ai due lati.
+M77|Cetus A|Galassia a spirale con nucleo molto luminoso che ospita un buco nero attivo. Il centro si brucia facilmente nelle foto.
+M78||Nube di polvere in Orione che riflette in blu la luce di stelle giovani. Fasce scure attraversano l’immagine.
+M79||Ammasso globulare del cielo invernale, cosa rara. È nella Lepre, sotto Orione.
+M80||Ammasso globulare densissimo nello Scorpione, risolvibile in stelle solo al bordo.
+M81|Galassia di Bode|Grande galassia a spirale nell’Orsa Maggiore con nucleo giallastro e sottili bracci blu. M82 è vicinissima.
+M82|Galassia Sigaro|Galassia allungata con intensa formazione stellare. Dal centro esce gas rosso, ben visibile nelle riprese Hα.
+M83|Galassia Girandola del Sud|Spirale barrata con bracci forti e molte nebulose rosa. Dall’Europa centrale è molto bassa.
+M84||Galassia quasi rotonda all’inizio della Catena di Markarian. Appare come una macchia chiara e morbida.
+M85||Galassia lenticolare al bordo nord dell’ammasso della Vergine, accanto alla più piccola NGC 4394.
+M86||Grande galassia allungata nella Catena di Markarian. Pose lunghe mostrano un ampio alone.
+M87|Virgo A|Gigantesca galassia ellittica nell’ammasso della Vergine. Dal nucleo esce un getto di materia che le focali lunghe possono mostrare.
+M88||Galassia a spirale inclinata con bracci regolari, un po’ come una piccola Andromeda.
+M89||Galassia ellittica quasi circolare. Pose lunghe mostrano archi delicati di antiche fusioni.
+M90||Spirale inclinata nell’ammasso della Vergine che ha perso gas. I bracci appaiono lisci e pallidi.
+M91||Spirale con una barra ben dritta e due bracci deboli.
+M92||Luminoso ammasso globulare in Ercole, spesso all’ombra di M13 ma altrettanto facile da riprendere.
+M93||Ammasso nella Poppa con stelle luminose disposte a cuneo.
+M94||Galassia con un luminoso anello interno di stelle giovani. Pose lunghe mostrano un secondo anello debole all’esterno.
+M95||Spirale barrata nel Leone i cui bracci si chiudono quasi in cerchio.
+M96||Galassia a spirale un po’ inclinata con bracci disuguali. Con M95 e M105 entra in un solo campo.
+M97|Nebulosa Gufo|Involucro di gas rotondo con due macchie scure simili a occhi di gufo. La galassia M108 è vicina.
+M98||Spirale vista quasi di taglio nella Chioma di Berenice con fasce di polvere a macchie.
+M99||Galassia a spirale di fronte con un braccio che si spinge più lontano degli altri.
+M100||Galassia a spirale nell’ammasso della Vergine con due bracci principali netti e varie piccole compagne.
+M101|Galassia Girandola|Grande galassia a spirale vista di fronte con bracci molto aperti. È debole in superficie e trae vantaggio da un cielo buio.
+M102|Galassia Fuso|Galassia esattamente di taglio con una sottile linea scura di polvere. L’identificazione con la voce di Messier non è del tutto certa.
+M103||Piccolo ammasso in Cassiopea dal contorno triangolare con una stella rossastra al centro.
+M104|Galassia Sombrero|Galassia vista quasi di lato, con un grande centro luminoso e una fascia scura come la tesa di un cappello.
+M105||Galassia ellittica nel Leone che forma un piccolo triangolo con NGC 3384 e NGC 3389.
+M106||Galassia a spirale con nucleo attivo. Le riprese Hα mostrano altri bracci di gas rossastri.
+M107||Ammasso globulare rado nell’Ofiuco con stelle distribuite in modo irregolare.
+M108||Stretta galassia a spirale vista di lato con molte macchie di polvere, vicina in cielo alla nebulosa Gufo.
+M109||Spirale barrata vicino alla stella Phecda nel Grande Carro. Barra e bracci ricordano la lettera greca theta.
+M110||Compagna allungata della galassia di Andromeda, più pallida di M32 e dal bordo morbido.
+C1||Ammasso molto vecchio vicino al polo celeste, da noi visibile tutto l’anno. Molte stelle appaiono giallastre.
+C2||Piccola nebulosa planetaria in Cefeo. Intorno alla stella centrale luminosa c’è un involucro rossastro aperto ai lati.
+C3||Grande spirale barrata pallida nel Dragone, vista di sbieco. La sua luce debole richiede una lunga esposizione totale.
+C4|Nebulosa Iris|Nube di polvere che riflette in blu la luce di una stella giovane. Le riprese larghe mostrano veli marroni tutt’intorno.
+C5|Galassia Nascosta|Galassia a spirale di fronte, dietro la polvere della Via Lattea. Per questo appare pallida e rossastra.
+C6|Nebulosa Occhio di Gatto|Piccola nebulosa planetaria molto luminosa. Pose lunghe rivelano resti di un debole involucro esterno.
+C7||Galassia a spirale nella Giraffa con bracci radi e varie macchie rosa, simile a M33.
+C8||Piccolo ammasso denso in Cassiopea che spicca come macchia granulosa.
+C9|Nebulosa Caverna|Debole nebulosa rossa in Cefeo con una rientranza scura come l’ingresso di una grotta.
+C10||Ammasso ricco in Cassiopea, più luminoso di vari oggetti Messier vicini.
+C11|Nebulosa Bolla|Una stella calda soffia una bolla rotonda nel gas con il suo vento di particelle. Nelle foto sta in una nube rossa più grande.
+C12|Galassia Fuochi d’Artificio|Galassia a spirale di fronte con molte esplosioni stellari negli ultimi cento anni. Nell’inquadratura entra l’ammasso NGC 6939.
+C13|Ammasso Gufo|Ammasso la cui figura ricorda un gufo ad ali aperte; le due stelle più luminose sono gli occhi.
+C14|Ammasso Doppio h e Chi Persei|Due ammassi giovani affiancati, visibili a occhio nudo come chiarore. Le foto mostrano stelle blu e alcune arancioni.
+C15|Nebulosa Lampeggiante|Piccola nebulosa rotonda nel Cigno. Guardata direttamente all’oculare sembra sparire, nelle foto brilla verde-azzurra.
+C16||Ammasso rado e un po’ irregolare nella Lucertola, per lo più di stelle blu.
+C17||Pallida galassia nana legata ad Andromeda. Pose lunghe la risolvono in una fine nebbia di stelle.
+C18||Galassia nana nei dintorni di Andromeda, un po’ più luminosa e compatta della vicina NGC 147.
+C19|Nebulosa Bozzolo|Nebulosa rossa rotonda alla fine di una lunga nube scura. A grande campo la coda scura risalta bene.
+C20|Nebulosa Nord America|Grande nebulosa rossa vicino a Deneb con il contorno del Nord America. Il “Golfo del Messico” è una nube scura davanti.
+C21||Piccola galassia irregolare dal contorno quasi rettangolare con molte regioni rosa di formazione stellare.
+C22|Palla di Neve Blu|Minuscola nebulosa planetaria luminosa in Andromeda. Nelle foto appare come un dischetto verde-azzurro.
+C23||Galassia a spirale esattamente di taglio, attraversata per tutta la lunghezza da una fascia scura.
+C24|Perseus A|Galassia centrale dell’ammasso di Perseo. Riprese a banda stretta con focale lunga mostrano sottili filamenti rossi di gas.
+C25|Vagabondo Intergalattico|Ammasso globulare lontanissimo al bordo della nostra Via Lattea. Nelle foto resta una macchiolina opaca.
+C26|Galassia Ago d’Argento|Galassia sottile vista esattamente di lato, con centro appena accennato.
+C27|Nebulosa Crescente|Involucro di gas espulso da una stella calda e massiccia. I filtri a banda stretta mostrano filamenti rossi e un fine orlo verde-azzurro.
+C28||Grande ammasso rado e vecchio in Andromeda, ideale per teleobiettivi.
+C29||Spirale inclinata nei Cani da Caccia con centro luminoso. Con NGC 5033 forma una coppia larga.
+C30||Galassia a spirale inclinata in Pegaso, circondata da varie piccole galassie di sfondo. Il Quintetto di Stephan è vicino.
+C31|Nebulosa Stella Fiammeggiante|La veloce stella AE Aurigae accende il gas di rosso e colora di blu la polvere vicina.
+C32|Galassia Balena|Galassia vista di lato dal contorno simile a una balena. Accanto nuota una piccola compagna.
+C33|Nebulosa Velo Est|Luminoso arco orientale di una stella esplosa millenni fa. Le foto mostrano filamenti rossi e verde-azzurri intrecciati.
+C34|Nebulosa Velo Ovest (Scopa della Strega)|Arco occidentale della nebulosa Velo, che passa accanto alla brillante 52 Cygni. Un filtro attenua la luce stellare.
+C35||Gigantesca galassia ellittica al centro dell’ammasso della Chioma, circondata da innumerevoli galassie minori.
+C36||Galassia a spirale inclinata nella Chioma di Berenice con bracci radi e chiare regioni di formazione stellare.
+C37||Ammasso rado nella Volpetta attorno a una stella più luminosa, immerso in un fitto campo stellare.
+C38|Galassia Ago|Galassia a spirale esattamente di taglio, sottile come un ago. La fascia di polvere divide il centro luminoso.
+C39|Nebulosa Clown|Piccola nebulosa planetaria, un tempo detta Eschimese. Un anello sfrangiato circonda il nucleo luminoso.
+C40||Galassia compatta nel Leone con nucleo luminoso e bracci delicati strettamente avvolti.
+C41|Iadi|Ammasso vicinissimo a forma di V sulla testa del Toro. L’arancione Aldebaran gli sta davanti solo per caso.
+C42||Ammasso globulare molto lontano nel Delfino, piccolo e denso nelle foto.
+C43||Galassia di lato con un grande centro rotondo e una sottile fascia di polvere, una specie di piccolo Sombrero.
+C44||Spirale barrata in Pegaso con un braccio robusto che le dà la forma di una S.
+C45||Galassia a spirale nel Boote con due bracci interni netti e un debole disco esterno.
+C46|Nebulosa Variabile di Hubble|Piccola nebulosa a ventaglio che cambia luminosità e forma nel giro di settimane. Bel soggetto per serie di foto.
+C47||Piccolo ammasso globulare nel Delfino con centro luminoso, vicinissimo a una stella in primo piano.
+C48||Galassia a spirale nel Cancro con un grande centro liscio e sottili bracci fioccosi all’esterno.
+C49|Nebulosa Rosetta|Grande nebulosa di gas a forma di fiore nell’Unicorno. Nel mezzo giovani stelle hanno scavato un buco nel gas.
+C50||Giovane ammasso nel cuore della Rosetta le cui stelle calde fanno brillare la nebulosa.
+C51||Debole galassia nana irregolare a noi vicina, che con pose lunghe si risolve in stelle.
+C52||Galassia ellittica nella Vergine, luminosa al centro e via via più debole verso l’esterno.
+C53|Galassia Fuso|Galassia lenticolare di taglio nel Sestante, senza fascia di polvere visibile. Netta anche con pose brevi.
+C54||Ammasso vecchio e ricco nell’Unicorno con molte stelle deboli e fitte.
+C55|Nebulosa Saturno|Piccola nebulosa planetaria con due prolungamenti laterali che ricordano gli anelli di Saturno.
+C56|Nebulosa Teschio|Bolla di gas estesa e sottile nella Balena. I buchi scuri fanno pensare a un teschio.
+C57|Galassia di Barnard|Galassia nana vicina nel Sagittario con due piccoli anelli rosa di nebulose al bordo nord.
+C58|Ammasso di Caroline|Ammasso nel Cane Maggiore scoperto da Caroline Herschel, con molte stelle di luminosità uniforme.
+C59|Fantasma di Giove|Luminosa nebulosa planetaria nell’Idra. Appare grande circa come Giove e mostra un involucro interno ovale.
+C60|Galassie Antenne (parte nord)|La più settentrionale di due galassie in collisione. Pose lunghe mostrano due code curve di stelle come antenne.
+C61|Galassie Antenne (parte sud)|Compagna meridionale della coppia nel Corvo. Sono già così fuse da essere sempre insieme nella foto.
+C62||Galassia a spirale allungata nella Balena, con un vistoso vuoto di stelle al bordo nord.
+C63|Nebulosa Elica|Nebulosa planetaria vicina che sembra un grande occhio. Bassa nell’Acquario, quindi evita la foschia all’orizzonte.
+C64|Ammasso Tau Canis Majoris|Piccolo ammasso giovane stretto attorno alla brillante stella Tau nel Cane Maggiore.
+C65|Galassia dello Scultore|Grande galassia a spirale luminosa e inclinata con molta polvere. In Europa centrale è appena sopra l’orizzonte sud.
+C66||Piccolo ammasso globulare lontano nell’Idra, risolvibile solo con focale lunga.
+C67||Spirale barrata nella Fornace con due lunghi bracci e un anello luminoso attorno al nucleo.
+C68|Nebulosa Corona Australis (R CrA)|Piccola nebulosa variabile presso la giovane stella R Coronae Australis. Intorno ci sono nebulose blu e densa polvere scura.
+C69|Nebulosa Insetto|Nebulosa planetaria nello Scorpione con due ali sfrangiate, detta anche nebulosa Farfalla.
+C70||Galassia a spirale vicina nello Scultore che ricorda M33 per i bracci radi e le nebulose rosa.
+C71||Ammasso aperto insolitamente denso nella Poppa, che sembra quasi globulare.
+C72||Galassia sottile e inclinata del cielo australe il cui centro luminoso non sembra stare nel mezzo.
+C73||Denso ammasso globulare nella Colomba con centro luminoso. Comodo da raggiungere solo dal sud.
+C74|Nebulosa Anello del Sud|Nebulosa planetaria ovale del cielo australe con centro azzurrognolo e bordo rossastro.
+C75||Ammasso rado nello Scorpione con le stelle più luminose raccolte al centro.
+C76||Giovane ammasso luminoso nella coda dello Scorpione. Con la vicina nebulosa IC 4628 è un bel soggetto a grande campo.
+C77|Centaurus A|Galassia luminosa con una larga fascia scura, frutto di una fusione. Dall’Europa meridionale è appena sopra l’orizzonte.
+C78||Ammasso globulare nella Corona Australe con nucleo luminoso e bordo rado.
+C79||Ammasso globulare rado nelle Vele con stelle disposte in brevi archi.
+C80|Omega Centauri|Gigantesco ammasso globulare, visibile a occhio nudo come stella sfocata. Probabilmente il nucleo di un’antica galassia nana.
+C81||Ammasso globulare rado e povero nell’Altare davanti a un fitto sfondo di Via Lattea.
+C82||Giovane ammasso nell’Altare che fa brillare la vicina nebulosa NGC 6188.
+C83||Spirale vista quasi di taglio nel Centauro, a macchie e giallastra per la polvere.
+C84||Ammasso globulare compatto nel Centauro, subito accanto alla brillante M Centauri.
+C85|Ammasso Omicron Velorum|Ammasso vicino e luminoso nelle Vele, visibile a occhio nudo e adatto a corti teleobiettivi.
+C86||Ammasso globulare vicino nell’Altare, facile da risolvere in singole stelle.
+C87||Ammasso globulare nell’Orologio lontano dalla Via Lattea, quindi su uno sfondo calmo e povero di stelle.
+C88||Ammasso poco appariscente nel Compasso con deboli stelle distribuite in modo uniforme.
+C89|Ammasso S Normae|Ammasso nella Squadra attorno alla giallastra S Normae, che pulsa con regolarità.
+C90||Minuscola nebulosa planetaria nella Carena. Senza focale lunga si distingue appena da una stella.
+C91||Grande ammasso ricco vicino alla nebulosa Carena con stelle blu e arancioni.
+C92|Nebulosa Carena|Gigantesca regione di formazione stellare del cielo australe con l’instabile Eta Carinae. Fasce scure dividono il gas rosso.
+C93||Grande ammasso globulare luminoso nel Pavone, risolvibile in stelle anche con piccola attrezzatura.
+C94|Scrigno di Gioielli|Ammasso giovane nella Croce del Sud. Una stella rossa spicca tra quelle blu.
+C95||Ammasso rado di stelle blu nel Triangolo Australe, disposte a catena.
+C96||Ammasso luminoso nella Carena con varie giganti rosse, visibile a occhio nudo.
+C97|Ammasso della Perla|Ammasso denso e giovane nel Centauro con due vistose stelle rosse tra molte blu.
+C98||Piccolo ammasso davanti allo scuro Sacco di Carbone presso la Croce del Sud.
+C99|Sacco di Carbone|Nube scura di polvere presso la Croce del Sud che inghiotte la luce della Via Lattea. Un classico per il grandangolo.
+C100|Nebulosa Lambda Centauri|Nube rossa di gas con un giovane ammasso nel Centauro. Davanti si stagliano piccoli globuli nerissimi di polvere.
+C101||Grande galassia a spirale nel Pavone, probabilmente simile alla nostra Via Lattea, con numerosi bracci sottili.
+C102|Pleiadi del Sud|Ammasso luminoso e vicino attorno a Theta Carinae, bel soggetto per teleobiettivi.
+C103|Nebulosa Tarantola|Enorme fabbrica di stelle nella Grande Nube di Magellano. Archi luminosi di gas ricordano zampe di ragno.
+C104||Ammasso globulare nel Tucano, in cielo vicinissimo alla Piccola Nube di Magellano.
+C105||Ammasso globulare rado nella Mosca, un po’ attenuato dalla polvere in primo piano.
+C106|47 Tucanae|Ammasso globulare luminoso con nucleo molto denso e giallastro. Nel cielo australe si vede a occhio nudo.
+C107||Ammasso globulare debole e rado nell’Uccello del Paradiso vicino al polo celeste sud.
+C108||Ammasso globulare opaco e molto sparso nella Mosca accanto a una lunga fascia scura.
+C109||Piccola nebulosa planetaria nel Camaleonte, vicino al polo celeste sud e visibile solo dall’emisfero sud.
+NGC1499|Nebulosa California|Lunga nebulosa rossa in Perseo dal contorno simile alla California. Brilla quasi solo in Hα e richiede fotocamere o filtri adatti.
+NGC281|Nebulosa Pacman|Nebulosa rossa rotonda in Cassiopea. Un’insenatura scura forma la bocca del personaggio del gioco.
+NGC7822||Estesa nube rossa di idrogeno in Cefeo con colonne scure di polvere all’interno.
+NGC1333||Nebulosa blu in una densa nube di polvere in Perseo dove nascono stelle. Piccole macchie rosse rivelano getti di gas.
+NGC2024|Nebulosa Fiamma|Nebulosa giallo-arancio accanto alla brillante Alnitak nella cintura, attraversata da rami scuri di polvere.
+B33|Nebulosa Testa di Cavallo|Nube scura a forma di testa di cavallo davanti alla nebulosa rossa IC 434. I filtri Hα ne evidenziano il contorno.
+IC434||Striscia rossa di gas a sud di Alnitak, sfondo della nebulosa Testa di Cavallo.
+NGC2264|Nebulosa Cono e ammasso Albero di Natale|Giovane ammasso a forma di abete immerso nel gas rosso. In punta si erge un cono scuro di polvere.
+NGC2174|Nebulosa Testa di Scimmia|Nebulosa rossa in Orione con il profilo di una testa di scimmia. Al bordo si vedono spigoli scuri di polvere.
+NGC6334|Nebulosa Zampa di Gatto|Varie macchie rosse rotonde nello Scorpione disposte come un’impronta. Da noi è molto bassa.
+NGC6357|Nebulosa Aragosta|Grande regione di formazione stellare nello Scorpione con bordi luminosi, da riprendere insieme alla Zampa di Gatto.
+NGC1977|Nebulosa Running Man|Nebulosa blu subito a nord della nebulosa di Orione. Fasce scure disegnano la figura di un corridore.
+NGC7380|Nebulosa Mago|Nebulosa attorno a un giovane ammasso in Cefeo. In banda stretta ricorda un mago con il mantello.
+NGC2359|Elmo di Thor|Bolla di gas attorno a una stella calda e massiccia nel Cane Maggiore. Gli archi laterali sembrano ali su un elmo.
+NGC3576|Nebulosa Statua della Libertà|Nebulosa luminosa nella Carena con grandi anelli di gas. All’interno si scorge una figurina con il braccio alzato.
+NGC6188||Nebulosa nell’Altare i cui bordi chiari e scuri sembrano due draghi in lotta.
+NGC2170||Gruppo di nebulose blu in una grande nube di polvere nell’Unicorno, con qualche zona rossa.
+NGC1931|Nebulosa Mosca|Piccola nebulosa luminosa nell’Auriga con parte rossa e parte blu. Fa coppia con la nebulosa Ragno IC 417.
+IC417|Nebulosa Ragno|Debole nebulosa rossa nell’Auriga con propaggini filiformi. Accanto c’è la brillante Phi Aurigae.
+NGC6820||Nebulosa rossa nella Volpetta attorno all’ammasso NGC 6823. Una lunga colonna scura punta verso le stelle giovani.
+NGC2736|Nebulosa Matita|Striscia stretta e dritta di gas luminoso, parte del resto di supernova delle Vele.
+NGC1788||Nebulosa a riflessione blu in Orione in una nube scura, con un orlo rossastro.
+NGC7129||Giovane ammasso in Cefeo in una nebulosa blu con piccoli archi rossi di gas.
+NGC7538||Piccola nebulosa luminosa in Cefeo dove nascono stelle molto massicce. È vicina alla nebulosa Bolla.
+IC1805|Nebulosa Cuore|Grande nebulosa rossa in Cassiopea il cui contorno accenna un cuore. Nel mezzo giovani stelle tra colonne di polvere.
+IC1848|Nebulosa Anima|Vicina della nebulosa Cuore, di forma allungata. Molte colonne di polvere puntano all’interno verso le stelle calde.
+IC1795|Nebulosa Testa di Pesce|Parte luminosa all’angolo della nebulosa Cuore con forti fasce scure.
+IC1396||Nebulosa rotonda molto estesa in Cefeo. Sul gas rosso risaltano nubi scure, tra cui la Proboscide d’Elefante.
+IC1396A|Nebulosa Proboscide d’Elefante|Colonna di polvere sinuosa in IC 1396 con bordo luminoso. Al suo interno nascono nuove stelle.
+IC5070|Nebulosa Pellicano|Nebulosa rossa accanto alla Nord America con il profilo di un pellicano. Sul collo si alzano piccole colonne di polvere.
+IC2118|Nebulosa Testa di Strega|Pallida nebulosa blu illuminata dalla stella Rigel. Somiglia a un volto dal mento appuntito.
+IC443|Nebulosa Medusa|Resto di un’esplosione stellare nei Gemelli. Una cupola luminosa con filamenti sotto ricorda una medusa.
+IC410|Nebulosa Girini|Nebulosa rossa nell’Auriga con due piccoli grumi di gas che sembrano girini.
+IC63|Fantasma di Cassiopea|Debole nebulosa a cono vicino alla brillante Gamma Cassiopeiae. Il bordo è rosso, dietro traspare il blu.
+IC1318|Nebulosa Gamma Cygni (nebulosa Farfalla)|Ampio campo di gas rosso attorno a Sadr al centro del Cigno. Una nube scura separa due “ali” luminose.
+IC4592|Testa di Cavallo Blu|Grande nebulosa blu di polvere nello Scorpione simile a una testa di cavallo con orecchio. L’occhio è Ni Scorpii.
+IC4604|Nebulosa Rho Ophiuchi|Nebulosa blu attorno alla stella multipla Rho Ophiuchi, parte di una grande nube di polvere.
+RhoOph|Complesso Rho Ophiuchi|Campo colorato con nebulose blu, gialle e rosse attorno ad Antares. Notevole già con un teleobiettivo luminoso, se il cielo è buio.
+IC2177|Nebulosa Gabbiano|Grande nebulosa rossa tra Unicorno e Cane Maggiore con ali spiegate e testa rotonda.
+IC4628|Nebulosa Gambero|Estesa nebulosa rossa nello Scorpione vicino all’ammasso NGC 6231, intessuta di polvere.
+IC10||Piccola galassia irregolare coperta dalla polvere della Via Lattea. Le riprese Hα mostrano molte bolle rosse di gas.
+NGC2841||Galassia a spirale inclinata nell’Orsa Maggiore con nucleo luminoso e molti brevi tratti di braccio fioccosi.
+NGC2903||Luminosa spirale barrata davanti alla testa del Leone con bracci forti e nebulose rosa.
+NGC3628|Galassia Hamburger|Galassia di taglio nel Tripletto del Leone con larga fascia di polvere. Pose lunghe mostrano una debole coda di stelle.
+NGC3521||Galassia a spirale nel Leone con bracci fioccosi e un ampio involucro opaco di stelle.
+NGC4216||Galassia sottile nella Vergine con una netta fascia di polvere, accompagnata da altre due galassie viste di lato.
+NGC4656|Galassia Mazza da Hockey|Galassia deformata vicino alla Balena, piegata a un’estremità come una mazza da hockey.
+NGC5907|Galassia Scheggia|Galassia sottilissima di taglio nel Dragone. Pose lunghissime mostrano deboli archi di stelle intorno.
+NGC1365||Grande spirale nell’ammasso della Fornace con barra dritta e due bracci ampi.
+NGC1300||Spirale barrata da manuale nell’Eridano, con bracci che partono dalle estremità della barra.
+NGC2683|Galassia UFO|Spirale vista quasi di taglio nella Lince, a forma di disco volante.
+NGC3344||Galassia a spirale di fronte nel Leone Minore con una piccola barra e due stelle luminose in primo piano.
+NGC3718||Galassia insolitamente contorta nell’Orsa Maggiore con fascia di polvere curva. Accanto c’è spesso un gruppetto di galassie.
+NGC4490|Galassia Bozzolo|Galassia deformata nei Cani da Caccia che interagisce con la più piccola NGC 4485.
+NGC5033||Galassia a spirale inclinata con nucleo luminoso e deboli bracci molto estesi.
+NGC925||Spirale barrata rada nel Triangolo con bracci blu irregolari e poco contrasto.
+NGC4725||Galassia nella Chioma di Berenice con barra e un solo braccio che gira ad anello.
+NGC4395||Galassia a spirale molto pallida nei Cani da Caccia con nucleo minuscolo e bracci a macchie.
+IC2574|Nebulosa di Coddington|Galassia nana vicino a M81 nonostante il nome “nebulosa”. Regioni rosa di formazione stellare si raccolgono a un’estremità.
+LMC|Grande Nube di Magellano|Galassia compagna della Via Lattea nel cielo australe, visibile a occhio nudo. Le foto mostrano una barra di stelle e molte nebulose rosa.
+SMC|Piccola Nube di Magellano|La più piccola delle due galassie compagne australi. Il luminoso ammasso globulare 47 Tucanae è nello stesso campo.
+HCG92|Quintetto di Stephan|Cinque galassie strette in Pegaso, una delle quali sta davanti solo per caso. Code di marea uniscono le altre.
+HCG44|Hickson 44 (gruppo di NGC 3190)|Quattro galassie diverse vicine tra loro nel Leone, una con la fascia di polvere piegata.
+Markarjan|Catena di Markarian|Fila curva di galassie nell’ammasso della Vergine, guidata da M84 e M86. Bel soggetto primaverile per focali medie.
+LeoTriplett|Tripletto del Leone|Tre galassie in una foto: M65, M66 e NGC 3628, ognuna vista da un’angolazione diversa.
+Virgohaufen||Il grande ammasso di galassie più vicino, con ben oltre mille membri. Con il teleobiettivo appaiono decine di macchioline attorno a M87.
+Abell1656|Ammasso della Chioma|Ammasso di galassie lontano e fitto. Quasi ogni punto sfocato della foto è una galassia.
+Abell426|Ammasso di Perseo|Ammasso con una vistosa fila di galassie giallastre, vicino alla fascia della Via Lattea.
+NGC1360||Grande e delicato involucro di gas nella Fornace. Sembra un uovo verde-azzurro con una stella luminosa nel mezzo.
+NGC1514|Nebulosa Sfera di Cristallo|Debole involucro rotondo attorno a una stella vistosamente luminosa nel Toro.
+NGC2438||Piccola nebulosa ad anello davanti all’ammasso M46, a cui non appartiene.
+NGC5189||Nebulosa planetaria a forma di S che sembra una piccola spirale barrata.
+NGC6781||Bolla rotonda e pallida nell’Aquila, più luminosa al bordo sud.
+NGC7008|Nebulosa Feto|Nebulosa planetaria nel Cigno dalla forma curva con nodi luminosi, accanto a una coppia di stelle colorate.
+Abell21|Nebulosa Medusa (Abell 21)|Vecchia e grande nebulosa planetaria nei Gemelli. La sua falce di gas rosso ricorda una chioma di serpenti.
+Abell31||Involucro di gas molto grande e debole nel Cancro, che richiede molte ore con filtro a banda stretta.
+Abell39||Guscio sferico delicato e quasi perfetto in Ercole, che brilla soprattutto nella luce dell’ossigeno.
+Jones1||Grande anello debole in Pegaso con due archi più luminosi ai lati opposti.
+Sh2-188|Sh2-188 (nebulosa Gamberetto)|Vecchia nebulosa planetaria che si muove veloce nello spazio. Perciò brilla soprattutto un lato a falce.
+Cirrusnebel|Nebulosa Velo (intero complesso)|Resto completo di un’esplosione stellare nel Cigno. Con teleobiettivo e filtro a banda stretta tutti gli archi entrano in una foto.
+Simeis3-188|Triangolo di Pickering|Parte centrale a cuneo della nebulosa Velo, fatta di filamenti fini e intrecciati.
+Simeis147|Simeis 147 (Sh2-240)|Gigantesco e debolissimo resto di esplosione stellare tra Toro e Auriga. Solo filtri a banda stretta e molte ore mostrano la trama di filamenti.
+Vela-SNR|Resto di supernova delle Vele|Ampia rete di filamenti di gas nel cielo australe, nata dall’esplosione di una stella massiccia.
+CTB1||Resto di esplosione quasi rotondo e debolissimo in Cassiopea, facile da confondere con una nebulosa planetaria.
+Sh2-276|Anello di Barnard|Gigantesco arco rosso di gas attorno a Orione. Con focale corta, cielo buio e filtro Hα risalta soprattutto il lato est.
+Sh2-264|Nebulosa Lambda Orionis|Grande nebulosa rotonda di idrogeno attorno alla testa di Orione. È molto debole e riempie il campo di un teleobiettivo.
+Sh2-261|Nebulosa di Lower|Debole nebulosa rossa nel nord di Orione con fasce scure, che porta il nome di due astrofili.
+Sh2-308|Nebulosa Delfino|Bolla blu di gas attorno a una stella caldissima nel Cane Maggiore. Brilla soprattutto nell’ossigeno e somiglia alla testa di un delfino.
+Sh2-101|Nebulosa Tulipano|Nebulosa rossa nel Cigno a forma di tulipano. Vicino c’è il buco nero Cygnus X-1.
+Sh2-129|Nebulosa Pipistrello|Nebulosa rossa ad arco in Cefeo. All’interno c’è il debolissimo “Calamaro Gigante” blu Ou4.
+Sh2-132|Nebulosa Leone|Nebulosa a più strati in Cefeo il cui contorno ricorda un leone sdraiato.
+Sh2-157|Nebulosa Chela d’Aragosta|Debole nebulosa rossa in Cassiopea con due bracci curvi come una chela, non lontano dalla nebulosa Bolla.
+vdB141|Nebulosa Fantasma|Nube brunastra di polvere in Cefeo con propaggini che sembrano figure con le braccia alzate.
+vdB152||Lunga e stretta nube di polvere in Cefeo, sulla cui punta una stella crea una nebulosa blu.
+B72|Nebulosa Serpente|Stretta nube di polvere a S nell’Ofiuco davanti a fitte stelle della Via Lattea.
+B78|Nebulosa Pipa|Grande nube scura a forma di pipa. La mostra già una foto grandangolare della Via Lattea estiva.
+B68|Barnard 68|Piccolo globulo nerissimo nell’Ofiuco che copre tutte le stelle dietro. Sembra un buco nel cielo.
+B86|Macchia d’Inchiostro|Piccola nube scura davanti a un fitto campo stellare nel Sagittario, subito accanto all’ammasso NGC 6520.
+B143|E di Barnard (B142/B143)|Due nubi scure vicino ad Altair che insieme formano una grande E. Facile con un teleobiettivo.
+B150|Nebulosa Cavalluccio Marino|Nube scura curva in Cefeo con il contorno di un cavalluccio marino.
+LDN1235|Nebulosa Squalo|Nube brunastra in Cefeo con il profilo di uno squalo e due piccole nebulose blu. Servono cielo buio e pazienza.
+LDN1495|Nube Molecolare del Toro (LDN 1495)|Filamenti scuri ramificati nel Toro, una delle culle di stelle più vicine.
+SagittariusWolke|Grande Nube del Sagittario|Parte luminosa della Via Lattea sopra il beccuccio della “Teiera”. Qui guardiamo tra le nubi di polvere verso il centro.
+Schildwolke||Densa nube stellare della Via Lattea estiva con insenature scure di polvere. Al bordo c’è l’ammasso dell’Anatra Selvatica.
+Cr399|Attaccapanni|Asterismo casuale nella Volpetta a forma di gruccia. Un soggetto facile per iniziare.
+Kemble1|Cascata di Kemble|Catena dritta di molte stelle nella Giraffa che finisce presso il piccolo ammasso NGC 1502.
+Albireo||Coppia colorata di stelle sulla testa del Cigno, una dorata, l’altra blu. Leggermente sfocata mostra meglio i colori.
+Mizar|Mizar e Alcor|Celebre coppia di stelle nel timone del Grande Carro, separabile con un buon occhio. Mizar stessa al telescopio è fatta di due stelle.
+Mel111|Ammasso della Chioma di Berenice|Ammasso vicinissimo e molto sparso che dà alla Chioma di Berenice il suo contorno.
+Mel20|Ammasso Alpha Persei|Ammasso luminoso attorno a Mirfak con una catena curva di stelle, ideale per corti teleobiettivi.
+NGC7789|Rosa di Caroline|Vecchio ammasso ricco in Cassiopea. Catene di stelle e vuoti scuri sembrano petali di rosa.
+NGC2169|Ammasso 37|Piccolo ammasso in Orione con stelle disposte come le cifre 3 e 7.
+NGC6633||Ammasso luminoso e allungato nell’Ofiuco, coppia larga con IC 4756.
+IC4665||Ammasso rado di stelle luminose nell’Ofiuco, facile con un teleobiettivo.
+NGC6791||Ammasso molto vecchio e ricco nella Lira, di molte stelle deboli e giallastre.
+NGC6940||Ammasso ricco e piuttosto vecchio nella Volpetta con una stella rossastra vicino al centro.

@@ -1,0 +1,1111 @@
+1 Nebo uživo: Mliječna staza, Mjesec i planeti u stvarnom vremenu · Alberto Janev
+2 Nebo iznad tvog mjesta u stvarnom vremenu: Sunce, Mjesec, planeti, Mliječna staza, zvjezdano vrijeme, sumrak i vremenska prognoza.
+3 Sve se vrijednosti mijenjaju svake sekunde.
+4 Izbornik
+5 Početna
+6 Fotografije
+7 Astrofotografija
+8 Početna
+9 Danas
+10 Mliječna staza
+11 Nebo uživo
+12 Sve
+13 Što je upravo iznad tebe na nebu.
+14 Ova stranica računa u tvom pregledniku i za to treba JavaScript.
+15 Mjesto ili koordinate
+16 Moja lokacija
+17 Pronađena mjesta
+18 Vremena za teleskop i tehniku
+19 Lokalno vrijeme (<1>Live<2>)
+20 Svjetsko vrijeme UTC
+21 Mjesno zvjezdano vrijeme
+22 Julijanski datum
+23 Nebo
+24 Nebo iznad tebe
+25 Cijelo nebo
+26 Luk Mliječne staze
+27 Zviježđa
+28 Imena
+29 Maglice i galaksije
+30 Mreža
+31 Sada
+32 Pokreni time-lapse
+33 Pomakni vrijeme, do 12 sati unatrag ili unaprijed
+34 Datum
+35 Točne vrijednosti
+36 Dodirni temu da je otvoriš.
+37 Sunce
+38 Visina
+39 Smjer
+40 Zalazak
+41 Potpuni mrak od
+42 Potpuni mrak do
+43 Izlazak
+44 Mjesec
+45 <1><2>potpuni mrak <3><4>Mjesec na nebu <5><6>sada
+46 Mijena
+47 Osvijetljeno
+48 Udaljenost
+49 Veličina na nebu
+50 Starost od mlađaka
+51 Sljedeći mladi Mjesec
+52 Sljedeći pun Mjesec
+53 Središte Mliječne staze
+54 Put kroz zrak
+55 Najviši položaj
+56 Put kroz zrak: 1 je okomito gore.
+57 Što je broj veći, slika je slabija.
+58 Planiraj noć
+59 Visina tijekom 24 sata
+63 <1><2>odabrano vrijeme
+64 Planeti
+65 Planet
+66 Sjaj
+67 Veličina
+68 Istaknuto bijelo: planet je iznad obzora.
+69 Sjaj u magnitudama: što je broj manji, to je sjajnije.
+70 Udaljenost: 1 je udaljenost Zemlje od Sunca.
+71 Vrijeme na mjestu
+72 Oblaci, vidljivost, rosa i vjetar.
+73 Nakon toga vrijeme se samo osvježava svakih 15 minuta.
+74 Uključi vremensku prognozu
+75 Oblaci u sljedećim satima
+76 Pritom se tvoja IP adresa i zaokruženo mjesto šalju servisima MET Norway i Bright Sky.
+77 Više u <1>zaštiti podataka<2>.
+78 Vremenski podaci: <1>MET Norway<2>, <3>CC BY 4.0<4>.
+79 Mjerenja: Njemačka meteorološka služba preko <1>Bright Sky<2>.
+80 Što se danas isplati
+81 Objekt
+82 Vrsta
+83 Žarišna duljina
+84 Namjesti Sjevernjaču
+85 Položaj Sjevernjače u polarnom tražilu
+86 Žuto: tako golim okom vidiš Sjevernjaču prema nebeskom polu (zeleno).
+87 Mnoga polarna tražila okreću sliku za 180 stupnjeva.
+88 Satni kut
+89 Koliko je to točno?
+90 Sunce, Mjesec i planete računa tvoj preglednik sam.
+91 Prema orbitalnim podacima NASA-e (JPL DE421) Sunce i Mjesec odstupaju najviše 0,05°, planeti najviše 0,14°.
+92 Visina je navedena bez loma svjetla u zraku, koji objekte na obzoru podigne za oko pola stupnja.
+93 Izlasci i zalasci ga uzimaju u obzir.
+94 Izračun planeta vrijedi za godine 1950 do 2050.
+95 Mliječna staza izračunata je iz oko 2,5 milijuna zvijezda.
+96 Zvijezde: <1>katalog ATHYG<2> (Gaia, Hipparcos, Tycho-2), <3>CC BY-SA 4.0<4>.
+97 Zviježđa: <1>d3-celestial<2>, autor Olaf Frohn, licencija BSD.
+98 Objekti: <1>OpenNGC<2>, autor Mattia Verga, <3>CC BY-SA 4.0<4>, dopunjeno.
+99 Udaljenosti su zaokružene, osobito kod maglica podaci se razlikuju.
+100 Podaci o mjestima: <1>GeoNames<2>, <3>CC BY 4.0<4>, skraćeno.
+101 Karta Mjeseca: NASA/GSFC/Arizona State University.
+102 Zaštita podataka
+103 Impresum
+104 Kontakt
+105 Planer Mliječne staze: odgovara li noć? · Alberto Janev
+106 Odaberi mjesto i datum i odmah vidi može li se snimiti središte Mliječne staze: s animacijom, vremenom i kalendarom Mjeseca.
+107 Besplatno.
+108 Planer Mliječne staze
+109 Odaberi mjesto i datum.
+110 Odmah vidiš odgovara li noć za Mliječnu stazu.
+111 Planer treba JavaScript.
+112 Bez njega koristi <1>kalendar Mliječne staze 2027<2>.
+113 Gdje i kada?
+114 Datum večeri
+115 Dan unatrag
+116 Dan unaprijed
+117 Tvoje nebo ove noći
+118 Pojednostavljen prikaz neba: put Mliječne staze, Mjesec i strane svijeta u odabrano vrijeme
+119 Pokreni noć
+120 Vrijeme
+121 Potpuni mrak
+122 Središte dovoljno visoko
+123 Nema Mjeseca
+124 Vrijeme dobro
+125 Sve odgovara
+126 Vrijeme tijekom noći
+127 Pokreni noć ili povuci klizač.
+128 Točkasta crta pokazuje put središta, zlatno je najbolje vrijeme.
+129 Pogledaj cijeli luk Mliječne staze
+130 Što odgovara, a što smeta?
+131 Za dobru fotografiju moraju odgovarati sve četiri točke.
+132 Vrijeme, zrak i vidljivost
+133 Učitaj vrijeme
+134 Pri učitavanju se tvoja IP adresa i zaokruženo mjesto šalju servisima MET Norway i Bright Sky.
+135 Prognoza, a ne jamstvo.
+136 Provjeri još jednom prije polaska.
+137 Vidljivost: Njemačka meteorološka služba preko <1>Bright Sky<2>.
+138 Vrijednosti su prosjeci.
+139 Kalendar Mjeseca
+140 Prethodni mjesec
+141 Sljedeći mjesec
+142 Zlatno znači: te noći Mliječna staza odgovara.
+143 Dodirni dan.
+144 Vremenska prognoza ovdje nije uključena.
+145 Pon
+146 Uto
+147 Sri
+148 Čet
+149 Pet
+150 Sub
+151 Ned
+152 odgovara
+153 odgovara uz ograničenja
+154 ne odgovara
+155 Kada noć odgovara
+156 Tri stvari moraju vrijediti istodobno: središte Mliječne staze je najmanje 5° iznad obzora, Sunce najmanje 18° ispod njega, a Mjesec nije na nebu.
+157 Ako je vrijeme učitano, računa se u ukupnu ocjenu: od 60 % oblaka, uz maglu ili oborine noć ne odgovara, od 26 % oblaka ili uz sumaglicu samo uz ograničenja.
+158 <1>Odgovara:<2> razdoblje traje najmanje jedan sat.
+159 <1>Odgovara uz ograničenja:<2> razdoblje je kraće, ali traje najmanje 20 minuta.
+160 Ili sja samo uski Mjesečev srp, osvijetljen do 25 %.
+161 <1>Ne odgovara:<2> presvijetlo, prenisko ili prekratko.
+162 Planer ti kaže razlog.
+163 Zašto je visina toliko važna
+164 Što je središte niže, to je put svjetla kroz zrak dulji.
+165 Na 12° gotovo je pet puta dulji nego okomito gore.
+166 Zato Mliječna staza iznad obzora izgleda slabije i toplije, i u animaciji.
+167 Ako možeš, snimaj je kad je najviša.
+168 Što planer ne zna
+169 Ne poznaje planine, drveće ni svjetla gradova.
+170 Nađi tamno mjesto sa slobodnim pogledom na središte.
+171 U Austriji to znači: prema jugu.
+172 Planiraj dalje
+173 Kalendar 2027
+174 Atlas Mliječne staze
+175 Knjiga Principium
+176 Nebo se računa u tvom pregledniku u koracima od 5 minuta.
+177 Vremena vrijede za odabrano mjesto.
+178 Mliječna staza u animaciji potječe s mojih fotografija i nalazi se na pravom mjestu među zvijezdama.
+179 Dijelovi koji u Austriji ne izlaze dodani su.
+180 Golim okom nikad je ne vidiš tako sjajnu kao na fotografiji.
+181 Zvijezde: katalog Hipparcos (ESA).
+182 Atlas Mliječne staze: ljetna i zimska strana sa zviježđima · Alberto Janev
+183 Interaktivna karta cijele Mliječne staze: ljetna strana, zimska strana, 88 zviježđa, 8.892 zvijezde i 335 maglica, zvjezdanih skupova i galaksija.
+184 Cijela Mliječna staza sa svih 88 zviježđa, 8.892 zvijezde i 335 ciljeva za tvoj aparat.
+185 Traži objekt, zvijezdu ili zviježđe
+186 M42, Orion, Vega
+187 Ljetna strana
+188 Zimska strana
+189 Južna strana
+190 Približi
+191 Udalji
+192 Objekti
+193 Asterizmi
+194 Središnja crta
+195 Podaci o objektu
+196 Dodirni znak na karti ili gore potraži ime.
+197 Postavke karte
+198 Koji objekti?
+199 Automatski, više pri približavanju
+200 Sve maglice
+201 Svi zvjezdani skupovi
+202 Sve galaksije
+203 Svi Messierovi objekti
+204 Tvoj aparat
+205 Full frame
+209 1/1,2 inča
+210 Žarišna duljina u mm
+211 na primjer 200
+220 Kako koristiti kartu
+221 Na mobitelu: jednim prstom okrećeš kartu u stranu.
+222 S dva prsta je povećavaš i pomičeš.
+223 Na računalu povlačiš mišem.
+224 Dodirni znak da vidiš podatke o objektu.
+225 Upiši svoju žarišnu duljinu i odaberi objekt.
+226 Zeleni okvir pokazuje što stane na tvoju fotografiju.
+227 Ljetna i zimska strana
+228 Nalazimo se unutar diska Mliječne staze, oko 26.000 svjetlosnih godina od središta.
+229 Ljeti noću gledamo prema unutra, kroz najgušći dio diska.
+230 Zimi gledamo prema van.
+231 Ondje je manje zvijezda, zato je pojas slabiji.
+232 Od čega je karta
+233 Pojas nije fotografija.
+234 Izračunat je iz položaja, sjaja i boje oko 2,5 milijuna zvijezda.
+235 Slabi sjaj bezbrojnih dalekih zvijezda dodan je prema obrisima Mliječne staze, boje su pojačane.
+236 Traži objekte
+237 Nebo uživo
+238 Objekti dubokog neba: 335 maglica, skupova i galaksija · Alberto Janev
+239 Baza s 335 maglica, zvjezdanih skupova i galaksija: svi Messierovi i Caldwellovi objekti s visinom noćas, najboljim razdobljem i prikladnom žarišnom duljinom.
+240 Objekti dubokog neba
+241 335 ciljeva za tvoj aparat, među njima svi Messierovi i Caldwellovi objekti.
+242 Visina vrijedi za tvoje mjesto i datum.
+243 Traži
+244 Ime, broj ili zviježđe
+245 Sve
+246 Emisijska maglica
+247 Refleksijska maglica
+248 Tamna maglica
+249 Planetarne maglice
+250 Ostaci supernova
+251 Otvoreni skupovi
+252 Kuglasti skup
+253 Galaksije
+254 Skup galaksija
+255 Dvojne zvijezde
+256 Visina ove noći
+257 Svejedno
+258 najmanje 15°
+259 najmanje 30°
+260 najmanje 50°
+261 Tvoja žarišna duljina
+262 do 35 mm
+266 iznad 800 mm
+267 Težina
+268 samo lagani
+269 lagani i srednji
+270 Poredaj
+271 Najpoznatiji prvi
+272 Najsjajniji prvi
+273 Najveći prvi
+274 Ništa nije pronađeno.
+275 Promijeni visinu ili vrstu.
+276 Prikaži više
+277 Dobro je znati
+278 Što je objekt viši, to je manje zraka između.
+279 Od 30° postaje dobro.
+280 Stupac „Najbolji mjeseci“ kaže ti kada je oko ponoći najviši.
+281 Nebeski događaji 2027 do 2035: pomrčine i meteori · Alberto Janev
+282 Sve pomrčine, zvijezde padalice, planeti i supermjeseci do 2035 s vremenima za Austriju.
+283 Izračunato s orbitalnim podacima NASA-e.
+284 Nebeski događaji
+285 Pomrčine, zvijezde padalice i planeti od 2027 do 2035. Sva vremena vrijede za Austriju.
+286 Sljedeće vidljivo u Austriji<1><2><3><4>
+287 Pomrčine Sunca
+288 Pomrčine Mjeseca
+289 Zvijezde padalice
+290 Planeti najbolje vidljivi
+291 Susreti
+292 Merkur i Venera
+293 Supermjesec i minimjesec
+294 Godina
+295 <1>Sakrij što se u Austriji ne vidi
+296 Ove godine više nema ničega takvog.
+297 Odaberi drugu godinu.
+298 Nikad ne gledaj u Sunce bez provjerenog solarnog filtra, ni kroz tražilo.
+299 Filtar ide ispred objektiva.
+300 Odakle su vremena
+301 Vremena su izračunata s orbitalnim podacima NASA-e (JPL).
+302 Visine i vidljivost vrijede za Gornju Austriju, u ostatku Austrije gotovo je isto.
+303 Koliko će zvijezda padalica biti, nitko ne može točno predvidjeti.
+304 Sve vrste astrofotografije
+305 Kalkulatori za astrofotografiju: vidno polje, ekspozicija, tragovi zvijezda · Alberto Janev
+306 Šest kalkulatora za astrofotografiju: vidno polje, najdulja ekspozicija (NPF i pravilo 500), tragovi zvijezda, time-lapse, stacking i teleskop.
+307 Kalkulatori za astrofotografiju
+308 Upiši svoj aparat.
+309 Rezultati se odmah mijenjaju.
+310 Svugdje upiši broj veći od 0.
+311 Tvoj aparat i vidno polje
+312 Senzor
+313 Megapikseli
+314 Blenda f/
+315 Vidno polje
+316 Veličina piksela
+317 Mjerilo slike
+318 Mjesec na senzoru
+319 Koliko dugo eksponirati bez crtica?
+320 Dio neba
+321 Nebeski ekvator (Orion)
+322 Labud, Andromeda
+323 blizu Sjevernjače
+324 Tvoja ekspozicija u sekundama
+325 Oštre zvijezde (pravilo NPF)
+326 Grubo pravilo 500
+327 Koliko se zvijezde pomaknu
+328 Pravilo NPF računa s blendom i veličinom piksela.
+329 Strože je i bolje odgovara modernim aparatima.
+330 Senzor, žarišna duljina i blenda dolaze iz prvog polja.
+331 Tragovi zvijezda
+332 Trajanje u satima
+333 Ekspozicija po snimci u sekundama
+334 Stanka između snimaka u sekundama
+335 Duljina lukova
+336 Broj
+337 Praznina zbog stanke
+338 Zemlja se u jednom satu okrene za 15 stupnjeva.
+339 Neka stanka bude kratka, inače ćeš u lukovima vidjeti praznine.
+340 Time-lapse
+341 Duljina filma u sekundama
+342 Sličica u sekundi
+343 Razmak između dviju snimaka u sekundama
+344 Veličina jedne snimke u MB
+345 Toliko dugo stojiš vani
+346 Prostor na kartici
+347 Stacking
+348 Broj snimaka
+349 Ukupna ekspozicija
+350 Šum pada
+351 Za upola manji šum
+352 Šum pada s korijenom iz broja.
+353 Četiri puta više snimaka ga prepolovi.
+354 Teleskop
+355 Otvor u mm
+356 Veličina piksela u µm
+357 Seeing u lučnim sekundama
+358 Omjer otvora
+359 Najmanji detalj
+360 Pikseli prema seeingu
+361 Skupljanje svjetla
+362 Kako se računa
+363 Vidno polje: 2 × arctan(stranica senzora ÷ 2 ÷ žarišna duljina), za motive u beskonačnosti.
+364 Pravilo NPF prema Frédéricu Michaudu, u točnoj inačici s blendom, žarišnom duljinom, veličinom piksela i dijelom neba.
+365 Najmanji detalj: Rayleighova granica za zeleno svjetlo.
+366 U praksi gotovo uvijek ograničava seeing.
+367 Usporedba s okom: zjenica promjera 7 mm.
+368 Trokut ekspozicije
+369 Sve vrste astrofotografije: postavke i oprema · Alberto Janev
+370 Deset vrsta astrofotografije s opremom, početnim vrijednostima i najboljim vremenom: Mliječna staza, tragovi zvijezda, duboko nebo, Mjesec, planeti, Sunce i drugo.
+371 Deset putova do noćnog neba.
+372 Uzmi vrijednosti kao početak i prilagodi ih svom aparatu i svom nebu.
+373 Mliječna staza s krajolikom
+374 Luk Mliječne staze kao panorama
+375 S praćenjem
+376 Sunce i pomrčina Sunca
+377 Time-lapse noći
+378 Najbolji početak.
+379 Trebaš samo aparat, stativ i tamno mjesto.
+380 Oprema
+381 Svjetlosno jak širokokutni objektiv, stativ
+383 Početne vrijednosti
+384 f/2 do f/2,8, 10 do 20 s, ISO 1600 do 6400
+385 Najbolje vrijeme
+386 Mladi Mjesec, ožujak do rujan
+387 Važno
+388 Za oštre zvijezde ručno izoštri na sjajnu zvijezdu
+389 Izračunaj ekspoziciju
+390 Cijeli luk ne stane na jednu snimku.
+391 Napraviš više snimaka jednu do druge i spojiš ih.
+392 Panoramska glava ili dobro izravnan stativ
+393 14 do 35 mm, okomito
+394 kao kod Mliječne staze, svugdje jednako
+395 Ožujak do svibanj, dok je luk nisko
+396 Trećina preklapanja između snimaka
+397 Pogledaj luk uživo
+398 Aparat miruje, Zemlja se okreće.
+399 Tako od zvijezda nastaju lukovi.
+400 Stativ, daljinski okidač, puna baterija
+402 f/2,8 do f/4, 30 s, ISO 400 do 1600, mnogo snimaka bez stanke
+403 svaka vedra noć, malo Mjeseca ne smeta
+404 Prema Sjevernjači nastaju krugovi
+405 Izračunaj duljinu luka
+406 Mala montaža okreće aparat s nebom.
+407 Eksponiraš minute umjesto sekundi.
+408 Putna montaža, čvrst stativ
+410 f/2,8 do f/4, 1 do 3 min, ISO 400 do 1600
+411 Mladi Mjesec, cijele godine
+412 Os točno usmjeri na nebeski pol.
+413 Prednji plan treba vlastitu snimku bez praćenja
+414 Mali, slabi ciljevi s mnogo ukupne ekspozicije.
+415 Ovdje se broji svaki sat.
+416 Teleobjektiv ili mali teleskop, montaža, stacking
+418 mnogo snimaka od 1 do 5 min, ukupno nekoliko sati
+419 Mladi Mjesec, cilj visok najmanje 30°
+420 Snimi i darkove i flatove
+421 Traži cilj
+422 Pogledaj u atlasu
+423 Mjesec je sjajan.
+424 Eksponiraj ga kratko, gotovo kao danju.
+425 Teleobjektiv, stativ, daljinski okidač
+426 od 300 mm
+427 f/8, 1/125 do 1/250 s, ISO 100 do 200
+428 oko polumjeseca, kad krateri bacaju sjene
+429 Slaganje mnogo kratkih snimaka izoštri detalje
+430 Mjesec sada
+431 Planeti su sićušni.
+432 Snimaš ih kao video i uzmeš samo najoštrije sličice.
+433 Teleskop s velikim otvorom, planetarna kamera
+434 od 2000 mm
+435 Video, 1 do 3 min, vrlo kratke pojedine sličice
+436 Kad je planet nasuprot Suncu (opozicija), visoko i kad je zrak miran
+437 Miran zrak važniji je od mraka
+438 Najbolja vremena
+439 Planeti sada
+440 Sunčeve pjege može svaki teleobjektiv, ali samo s filtrom.
+441 Nikad ne ciljaj Sunce bez filtra ispred objektiva.
+442 Oko može oslijepiti u nekoliko sekundi, senzor može izgorjeti.
+443 ND filtar nije dovoljan.
+444 Teleobjektiv i provjereni solarni filtar ispred objektiva
+445 od 400 mm
+446 f/8, ISO 100, vrijeme isprobaj prema filtru
+447 prijepodne, tada je zrak mirniji
+448 Filtar smiješ skinuti samo pri potpunoj pomrčini, i to samo dok je Sunce potpuno pokriveno
+449 Čisto strpljenje: aparat snima sliku za slikom dok jedna ne preleti poljem.
+450 Svjetlosno jak širokokutni objektiv, stativ, intervalometar
+452 f/1,8 do f/2,8, 10 do 20 s, ISO 3200 do 6400, bez stanke
+453 nakon ponoći u noći maksimuma
+454 Ciljaj oko 45° od radijanta, ondje su tragovi dulji
+455 Sljedeće zvijezde padalice
+456 Od stotina slika nastane kratak film u kojem Mliječna staza putuje.
+457 Stativ, intervalometar, struja za cijelu noć
+459 kao kod Mliječne staze, svakih 15 do 30 s jedna snimka
+460 Mladi Mjesec, satima bez oblaka
+461 Sve postavi ručno, inače film treperi
+462 Izračunaj time-lapse
+463 Razumjeti Mliječnu stazu: građa, boje i maglice · Alberto Janev
+464 Kako je Mliječna staza građena, zašto maglice svijetle crveno ili plavo, što otkrivaju boje zvijezda i zašto zrak guta svjetlo.
+465 Jednostavno objašnjeno.
+466 Razumjeti Mliječnu stazu
+467 Što vidiš na svojim fotografijama i zašto tako izgleda.
+468 Izračunata karta cijele Mliječne staze, u sredini središte, na rubovima zimska strana
+469 Cijela Mliječna staza, izračunata iz oko 2,5 milijuna zvijezda.
+470 U sredini je središte.
+471 Građa
+472 Otprilike bi tako Mliječna staza izgledala izvana.
+473 Izračunata slika Mliječne staze ukoso odozgo, s prečkom i spiralnim krakovima
+474 Vlastiti izračun, nije fotografija.
+475 Leti galaksijom u stvarnom vremenu
+476 Mliječna staza je plosnat disk od zvijezda, plina i prašine s prečkom u sredini i spiralnim krakovima.
+477 Promjer
+478 oko 100.000 svjetlosnih godina
+479 Debljina tankog diska
+480 oko 1.000 svjetlosnih godina
+481 Udaljenost Sunca od središta
+482 oko 26.000 svjetlosnih godina
+483 Jedan obilazak Sunca
+484 220 do 250 milijuna godina
+485 Zvijezde
+486 100 do 400 milijardi
+487 Crna rupa u središtu
+488 oko 4 milijuna Sunčevih masa
+489 Točne brojke su teške jer smo i sami usred diska.
+490 Naše Sunce leži u Orionovu kraku.
+491 Koliko je velikih krakova, oko toga se stručnjaci ne slažu.
+492 Zašto se samo središte ne vidi
+493 Između nas i središta toliko je prašine da se vidljivo svjetlo gotovo potpuno upije.
+494 Ono što snimaš svijetli su zvjezdani oblaci ispred njega.
+495 Tamna pruga u sredini nije rupa, nego prašina.
+496 Zašto maglice imaju različite boje
+497 <1>Crvena, emisijske maglice:<2> vrlo vruće mlade zvijezde pale vodik, osobito na 656 nanometara.
+498 Obični aparati tu crvenu velikim dijelom filtriraju.
+499 <1>Plava, refleksijske maglice:<2> prašina vraća svjetlo bliskih zvijezda, plavo jače od crvenog.
+500 Primjer: Plejade.
+501 <1>Plavozelena, planetarne maglice:<2> omotači umirućih zvijezda.
+502 Kisik svijetli na oko 500 nanometara.
+503 S planetima nemaju veze, u teleskopu samo tako izgledaju.
+504 <1>Tamna, tamne maglice:<2> hladna prašina koja zaklanja zvijezde iza sebe.
+505 <1>Niti, ostaci supernova:<2> krhotine eksplodiranih zvijezda koje jure u svemir.
+506 Što otkriva boja zvijezde
+507 Plave su zvijezde vruće, crvene hladne.
+508 Stručnjaci ih razvrstavaju slovima.
+509 <1><2><3>O<4>iznad 30.000 K<5>Alnitak
+510 <1><2><3>B<4>10.000 do 30.000 K<5>Rigel
+511 <1><2><3>A<4>7.500 do 10.000 K<5>Vega
+512 <1><2><3>F<4>6.000 do 7.500 K<5>Prokion
+513 <1><2><3>G<4>5.300 do 6.000 K<5>Sunce
+514 <1><2><3>K<4>3.900 do 5.300 K<5>Arktur
+515 <1><2><3>M<4>ispod 3.900 K<5>Betelgeuse
+516 Mladi i stari zvjezdani skupovi
+517 Otvoreni skupovi imaju od nekoliko desetaka do nekoliko tisuća zvijezda, leže u disku i uglavnom su mladi.
+518 Kuglasti skupovi imaju sto tisuća zvijezda i više, vrlo su stari i okružuju disk poput roja.
+519 Plave zvijezde u njima odavno su nestale, zato izgledaju žućkasto.
+520 Što znači „mag“
+521 Sjaj se navodi u magnitudama.
+522 Što je broj manji, to je sjajnije.
+523 Razlika od pet magnituda je sto puta više svjetla.
+524 Pod tamnim nebom golim okom vidiš zvijezde do oko 6 mag.
+525 Zašto je visina važna
+526 Kad je objekt nisko, njegovo svjetlo prolazi kroz više zraka.
+527 Okomito gore to je jedna zračna masa, na 30° visine dvije, na 12° gotovo pet.
+528 Svaka dodatna zračna masa pod vedrim nebom odnese oko šestinu svjetla, plavog više nego crvenog.
+529 Zašto zvijezde trepere
+530 Topli i hladni zrak miješaju se i stalno izobličuju sliku.
+531 To se zove seeing.
+532 Kod nas razmaže zvijezde na oko 2 do 4 lučne sekunde.
+533 Zato veće povećanje u nekom trenutku više ne pomaže.
+534 Otvori atlas
+535 Slika Mliječne staze vlastiti je izračun.
+536 Mliječna staza u stvarnom vremenu: planeti, sateliti i sonde NASA-e · Alberto Janev
+537 Od galaksije do svemirske postaje: planeti na točnom položaju, svi sateliti i sonde NASA-e od 1958 s putanjom.
+538 Vrijeme naprijed i natrag.
+539 Mliječna staza u stvarnom vremenu
+540 Od galaksije do svemirske postaje.
+541 Vrati vrijeme i gledaj polijetanje svake misije NASA-e.
+542 Planeti su točni na lučne minute, izračunati s orbitalnim podacima NASA-e (JPL) za godine 1800 do 2050. Dan i noć na Zemlji i Mjesečeva mijena točni su u svakom trenutku.
+543 Početak, kraj, visina i nagib satelita potječu iz kataloga Jonathana McDowella.
+544 Za aktivne satelite dodani su aktualni orbitalni podaci, danas su na pravom mjestu.
+545 Za ranije godine slobodno je dostupna samo putanja, ne i točna točka na njoj: procijenjena je, i to piše kod svakog satelita.
+546 Putovi sondi izračunati su iz stvarnih datuma lansiranja, preleta i dolaska.
+547 Male korekcije kursa nedostaju.
+548 Prikazane su misije koje NASA vodi sama ili u njima sudjeluje.
+549 Snimati Mliječnu stazu: na planer
+550 Tečajevi
+551 Sateliti: podaci iz <1>GCAT<2> (J. McDowell, planet4589.org/space/gcat), <3>CC BY 4.0<4>, izbor i skraćeno.
+552 Elementi putanje: <1>CelesTrak<2>.
+553 Karte planeta: <1>Solar System Scope<2>, <3>CC BY 4.0<4>, prilagođeno.
+554 Karta Mjeseca: NASA/LRO, javno dobro.
+555 Galaksija i putanje sondi: vlastiti izračun.
+556 Ova stranica ne pripada NASA-i.
+557 Kalendar Mliječne staze 2027 za Austriju: najbolje noći
+558 Kada se 2027 u Austriji najbolje snima Mliječna staza?
+559 Sve noći mladog Mjeseca s vremenom, smjerom i visinom, izračunate za Gornju Austriju.
+560 Planiranje astrofotografije
+561 Kalendar Mliječne staze 2027 za Austriju
+562 Svijetlo središte Mliječne staze može se 2027 u Austriji snimati od ožujka do rujna.
+563 Najdulja tamna razdoblja imaju noći 6./7. svibnja, 3./4. lipnja i 6./7. srpnja.
+564 Provjeri svoje mjesto
+565 Najbolja noć oko svakog mladog Mjeseca, izračunata za Schärding.
+566 Lokalno vrijeme, ljetno vrijeme uračunato.
+567 Zlatno: tri najdulja razdoblja.
+568 Noć 2027
+569 Mladi Mjesec
+570 Dobre večeri
+573 Jugoistok
+574 do 8°
+578 Jugoistok do jug
+579 do 11°
+583 do 12°
+590 Jug do jugozapad
+597 do 10°
+601 Jugozapad
+602 do 7°
+604 Sredinom ožujka i krajem rujna razdoblje je kraće od jednog sata.
+605 Planer to zove „Odgovara uz ograničenja“.
+606 „Dobre večeri“ navode datum večeri.
+607 Ako je vrijeme nakon ponoći, snimaš dakle sljedećeg kalendarskog dana.
+608 U siječnju, veljači, listopadu, studenom i prosincu nema tamnog razdoblja u kojem je središte dovoljno visoko.
+609 Kako čitati tablicu
+610 Razdoblje se broji samo ako istodobno vrijede tri stvari: središte Mliječne staze je najmanje 5° iznad obzora, Sunce najmanje 18° ispod njega, a Mjesec nije na nebu.
+611 Oblake, planine i svjetlosno onečišćenje ne može predvidjeti nijedna tablica.
+612 Vrijedi li to za cijelu Austriju?
+613 Da, uz mala odstupanja.
+614 Na krajnjem istoku Mliječna staza je na istom mjestu oko četvrt sata ranije, u Vorarlbergu oko četvrt sata kasnije.
+615 Što si južnije, to se središte više popne: u Schärdingu na oko 12°, na jezeru Attersee na 13°, a u Klagenfurtu na dobrih 14°.
+616 Mliječna staza, snimio Alberto Janev
+617 Vlastita fotografija.
+618 Foto: Alberto Janev
+619 Koji ti mjesec odgovara?
+620 <1>Ožujak i travanj:<2> moraš rano ustati.
+621 Središte izlazi na jugoistoku tek krajem noći.
+622 <1>Svibanj i lipanj:<2> najdulja razdoblja, usred noći.
+623 U lipnju je potpuni mrak samo kratko.
+624 <1>Srpanj i kolovoz:<2> Mliječna staza stoji strmije, središte putuje prema jugozapadu.
+625 U kolovozu se počinje ubrzo nakon mraka.
+626 <1>Rujan:<2> središte je samo još kratko navečer na jugozapadu.
+627 Prije polaska
+628 Nađi mjesto sa slobodnim pogledom na jug.
+629 Na 12° visine već obližnji brežuljak zakloni središte.
+630 Izbjegavaj mjesta s gradom na jugu, jer ondje svjetlo na obzoru najviše smeta.
+631 Istog dana provjeri oblake i visoku maglu.
+632 Kadar namjesti još u sumrak.
+633 Druga mjesta i dani
+634 Planer ti izračuna svaku noć za svako mjesto, s vremenom, kalendarom Mjeseca i animacijom.
+635 Pokreni planer
+636 Vježbaj dalje
+637 U astro laboratoriju vidiš zašto više snimaka ima manje šuma od jedne.
+638 Blendu, vrijeme i ISO objašnjava trokut ekspozicije.
+639 Planiranje je opširno opisano u mojoj knjizi.
+640 Astro laboratorij
+641 Kako je kalendar izračunat
+642 Izračunato otvorenom astronomskom knjižnicom Astropy u koracima od 5 minuta za Schärding (48,46° N, 13,43° E).
+643 Za svaki mladi Mjesec prikazana je noć s dugim razdobljem koja mu je najbliža.
+644 „Dobre večeri“ dosežu najmanje 80 % najduljeg razdoblja.
+645 Stanje: prosinac 2026.
+646 Principium: knjiga o svjetlu u fotografiji Alberta Janeva
+647 Principium razumljivo objašnjava svjetlo, blendu, vrijeme i ISO, od fizike do fotografije Mliječne staze. eBook na njemačkom i engleskom Alberta Janeva.
+648 eBook Alberta Janeva
+649 Principium: svjetlo kao izražajno sredstvo u fotografiji
+650 Moj vodič za sve koji žele dalje od automatike.
+651 Naučiš kako svjetlo funkcionira i zatim odlučuješ kako će tvoja fotografija izgledati.
+652 Na njemačkom u Apple Booksu, 29,99 € <1>&nbsp;↗<2>
+653 Bundle na engleskom, 99 $ <1>&nbsp;↗<2>
+654 Principium Bundle: eBook, preseti i videovodiči Alberta Janeva
+655 O čemu je Principium
+656 Fotografija je crtanje svjetlom.
+657 Zato knjiga ne počinje aparatom, nego samim svjetlom, i prati ga do senzora.
+658 Sjajne slike više ovise o znanju, pripremi i gledanju nego o skupoj opremi.
+659 Fizika svjetla, razumljivo objašnjena
+660 Kako zajedno rade blenda, vrijeme ekspozicije i ISO
+661 Planiranje krajolika i astrofotografije, s kalendarom Mjeseca
+662 Janev Astronomical Visibility Model: kada i gdje je Mliječna staza
+663 Vlastite ilustracije koje teške stvari pokazuju umjesto da ih samo opisuju
+664 Njemačko izdanje ili engleski bundle?
+665 Njemačko izdanje
+666 Jezik
+667 Njemački
+668 Engleski
+669 Knjiga
+670 eBook, 161 stranica
+671 eBook, 168 stranica
+672 Uz to
+673 samo knjiga
+674 7 videa (oko 70 minuta), 13 preseta, 8 RAW fotografija za vježbu
+675 Gdje
+676 Cijena
+677 Cijene prema trgovini, stanje prosinac 2026. Vrijedi cijena u pojedinoj trgovini.
+678 Alberto Janev autor je knjige i Skylum Partner &amp; Ambassador.
+679 Česta pitanja
+680 Je li Principium prikladan za početnike?
+681 Da.
+682 Knjiga je za sve koji više ne žele snimati u automatskom načinu.
+683 Osnove poput blende, vremena i ISO-a objašnjene su od početka.
+684 Trebam li skup aparat?
+685 Ne.
+686 Znanje, priprema i gledanje važniji su od skupe opreme.
+687 O čemu su videa u bundleu?
+688 Među ostalim o RAW datotekama i presetima, izboru aparata, najboljem vremenu za snimanje vani, trokutu ekspozicije i obradi fotografije Mliječne staze.
+689 Prvo isprobaj besplatno
+690 <1>Trokut ekspozicije<2>: tri klizača, jedna fotografija
+691 <1>Foto kviz<2>: što bi Alberto namjestio?
+692 <1>Astro laboratorij<2>: od fotona do piksela
+693 Dan
+694 Svijetli sumrak
+695 Sumrak
+696 Gotovo mrak
+697 Pun Mjesec
+698 Rastući srp
+699 Prva četvrt
+700 Rastući Mjesec
+701 Padajući Mjesec
+702 Zadnja četvrt
+703 Padajući srp
+704 {n} dana
+705 ispod obzora
+706 Ispod obzora je
+707 Nebo je još presvijetlo
+708 Prenisko je
+709 Mjesec sja
+710 Nebo odgovara. Provjeri još oblake
+711 Previše oblačno
+712 Djelomično oblačno
+713 Snimaj sada
+714 ovdje se nikad ne vidi
+715 ostaje gore
+716 ostaje dolje
+717 danas ne
+718 već je mrak
+719 danas nikad
+720 nikad
+721 {a} u {b}
+722 {a}, danju
+723 ostaje ispod obzora
+724 Potpuni je mrak, i to do {a}.
+725 Potpuni je mrak.
+726 Dan je.
+727 Sumrak je.
+728 Potpuni mrak bit će u {a}.
+729 Potpunog mraka danas neće biti.
+730 Mjesec je na nebu i zalazi u {a}.
+731 Mjesec je na nebu.
+732 Mjesec izlazi u {a}.
+733 Golim okom vidiš: {a}.
+734 {a} i {b}
+735 Visina Sunca, Mjeseca i središta Mliječne staze tijekom 24 sata
+736 Nebo iznad odabranog mjesta: Mliječna staza, zvijezde, zviježđa, planeti i Mjesec
+737 Pomiči strelicama, povećavaj plusom i minusom.
+738 Danas ovdje neće biti dovoljno mračno za maglice i galaksije.
+739 Trenutačno stanje, poredano po poznatosti i visini.
+740 Čim bude mrak, u {a}.
+741 Mjesec sja (osvijetljen {n} %): {b}
+742 slabe maglice i galaksije sada jedva uspijevaju, zvjezdani skupovi bolje.
+743 Učitava se vrijeme …
+744 Vremenska prognoza trenutačno nije dostupna.
+745 Sve ostale vrijednosti svejedno su točne.
+746 Pokušaj ponovno
+747 Oblaci
+748 niski {n} %
+749 srednji {n} %
+750 visoki {n} %
+751 Vidljivost
+752 iznad 50 km
+753 ispod 1 km
+754 izmjereno
+755 Temperatura
+756 rosište {n} °C
+757 Rosa na objektivu
+758 Da, računaj na nju
+759 Moguće
+760 Jedva
+761 Vlažnost zraka
+762 Vjetar
+763 udari do {n} km/h
+764 Tlak zraka
+765 Oborine
+766 Nema
+767 ovaj sat
+768 Primjer vrijednosti, nije stvarno vrijeme.
+769 Izmjereno u {a} na postaji {b} (udaljena {n} km), ostalo iz prognoze.
+770 Aktualna prognoza za {a}.
+771 U blizini nema slobodno dostupne mjerne postaje.
+772 Sljedeće osvježavanje za 15 minuta.
+773 Live
+774 Odabrano vrijeme
+775 Ovako izgleda cijelo nebo kad legneš: sredina je točno iznad tebe, rub je obzor.
+776 Istok je lijevo.
+777 Pogled uokolo od 360 stupnjeva: ovako cijeli luk Mliječne staze leži iznad krajolika.
+778 Povuci sliku u stranu da se okreneš.
+779 {a}: {n} mag, veličina {m}″, udaljenost {k} AJ.
+780 Mjesec: {a}, osvijetljen {b}.
+781 Sunce. Nikad ga ne snimaj bez solarnog filtra ispred objektiva.
+782 Središte
+783 Mjesec, osvijetljen kao u ovom trenutku.
+784 Prsten oko njega pokazuje 24 sata dana, zlatno je tamno vrijeme.
+785 Kopernik
+786 Koordinate
+787 Koordinate {a}
+788 blizu: {a}
+789 blizu: {a}
+790 Gornja Austrija, Austrija
+791 Vremena u tvojoj vremenskoj zoni
+792 Tvoj preglednik ne može odrediti lokaciju.
+793 Upiši mjesto.
+794 Popis mjesta trenutačno se ne učitava.
+795 Popis mjesta nije se mogao učitati.
+796 Mogu i koordinate, na primjer 48,46 13,43.
+797 Možeš upisati koordinate, na primjer 48,46 13,43.
+798 Mjesto nije pronađeno.
+799 Uzmi najbliži veći grad ili upiši koordinate, na primjer 48,46 13,43.
+800 Lokacija nije dopuštena.
+801 Određuje se lokacija …
+802 Odabrano mjesto
+803 Vremena prema vremenskoj zoni {a}.
+804 Ostatak supernove
+805 Dvojna zvijezda
+806 Planetarna maglica
+807 Zvjezdani oblak
+808 Karta Mliječne staze sa zvijezdama, zviježđima i objektima
+809 Gledamo prema unutra, prema središtu.
+810 Ljetna strana: gledamo prema unutra, prema središtu.
+811 Zato je pojas ovdje najsjajniji i najširi.
+812 Zimska strana: gledamo prema van, dalje od središta.
+813 Pojas je slabiji, ali ovdje je mnogo sjajnih zvijezda i maglica.
+814 Cijelo nebo, odmotano duž Mliječne staze.
+815 U sredini je središte, krajnje lijevo i desno zimska strana.
+816 Dodirni mjesto da ga približiš.
+817 Južna strana: pojas između Kobilice i Škorpiona.
+818 Iz srednje Europe veći dio nikad ne izlazi.
+819 Dužina {n}° širina {m}° kod: {a}
+820 oko {n} mil. svjetlosnih godina
+821 oko {n} svjetlosnih godina
+822 {n} mil. sv. g.
+823 {n} sv. g.
+824 danas nije dovoljno mračno
+825 danas ne izlazi dok je mrak
+826 visina {n}° u {a}
+827 {a}, zviježđe {b}
+828 {a}, {b}
+829 Danas, {a}
+830 Koordinata istok–zapad (rektascenzija)
+831 Koordinata sjever–jug (deklinacija)
+832 lagano
+833 srednje
+834 teško
+835 Savjet
+836 Pomaže dvopojasni ili Hα filtar
+837 Treba tamno nebo
+838 Druga imena
+839 Podatke i žarišnu duljinu nađeš ispod karte.
+840 Zviježđe
+841 Zvijezda, {n} mag
+842 Ništa nije pronađeno. Pokušaj s M42, Orion ili Vega.
+843 Tvoje vidno polje: {a}
+844 1 objekt
+845 Objekata: {n}
+846 Ove noći
+847 nema mraka
+848 ne vidi se
+849 Najbolji mjeseci
+850 nema podatka
+851 nepoznata
+852 Prikaži u atlasu
+853 {a}: prikaži u atlasu
+854 Ove noći ovdje neće biti mrak.
+855 Odaberi drugi datum.
+856 {a} do {b}
+857 nekoliko dana
+858 najbolje u {a}
+859 U Austriji se ne vidi
+860 Vidljivo u Austriji
+861 U Austriji djelomično vidljivo
+862 Pomrčina Mjeseca
+863 Pomrčina Sunca
+864 Opozicija
+865 Susret
+866 Udaljenost od Sunca
+867 Godišnje doba
+868 {n} dana {m}
+869 {n}″ po pikselu
+870 {n} mm, to je {m} piksela
+871 {n} piksela
+872 {a} u vidnom polju
+873 Za usporedbu: toliko je velik Mjesec na tvojoj slici.
+874 Za usporedbu: tolika je galaksija Andromeda na tvojoj slici.
+875 Za usporedbu: tolika je Orionova maglica na tvojoj slici.
+876 Za usporedbu: toliko je polje Plejada na tvojoj slici.
+877 Za usporedbu: toliko je velik znak Velika kola na tvojoj slici.
+878 Ovo je pravilo strogo.
+879 Za slike na webu uglavnom je dovoljno eksponirati do {a}.
+880 Snimaka: {n}
+881 praznina od {n} piksela na nebeskom ekvatoru
+882 {n} minuta
+883 na {n} %
+884 pikseli su pregrubi, detalji se gube
+885 dobro odgovara
+886 vrlo sitno, smiješ spojiti po 4 piksela
+887 {n} puta više svjetla nego oko
+888 cijeli dan
+889 sjever
+890 sjeveroistok
+891 istok
+892 jugoistok
+893 jugozapad
+894 zapad
+895 sjeverozapad
+896 Odavde se središte Mliječne staze popne samo {n}° iznad obzora.
+897 Odavde središte Mliječne staze nikad ne izlazi.
+898 Trebaš mjesto južnije.
+899 Središte je {a} na tamnom nebu bez Mjeseca.
+900 Razdoblje traje samo {n} minuta.
+901 Ostatak vremena smeta Mjesec.
+902 Sve pripremi unaprijed.
+903 Mjesec je na nebu, ali osvijetljen samo {n} %.
+904 Središte ostaje vidljivo, uz manji kontrast.
+905 Ove noći ovdje nikad nema potpunog mraka.
+906 Sunce se ne spusti 18° ispod obzora.
+907 Mjesec je osvijetljen {n} % i na nebu je dok bi se središte vidjelo.
+908 Nadjača Mliječnu stazu.
+909 Razdoblje je prekratko.
+910 Središte je samo kratko dovoljno visoko dok je mrak.
+911 Dok je mrak, središte je prenisko ili ispod obzora.
+912 Danas ne odgovara.
+913 Sljedeća prikladna noć je noćas: {b}
+914 Sljedeća prikladna noć je sutra: {b}
+915 Sljedeća prikladna noć je za {n} dana: {b}
+916 Noćas: {b}
+917 Sutra: {b}
+918 Za {n} dana: {b}
+919 Već prošlo: {b}
+920 Mliječna staza bila bi na pravom mjestu, ali vrijeme ne surađuje: {a}.
+921 Mliječna staza je na pravom mjestu, ali vrijeme nije idealno: {a}.
+922 Uz to i vrijeme: {a}.
+923 I vrijeme odgovara.
+924 Razdoblje bez prognoze: {a}
+925 Najbolje vrijeme: {a}
+926 Sljedeća noć s dobrim vremenom: {a}
+927 Sljedeća prikladna noć: {a}
+928 Do {n}° visoko
+929 Smjer gledanja: {a}.
+930 Tako nisko zrak guta svjetlo: pod vedrim nebom stigne oko {n} %.
+931 Središte se ne vidi
+932 U mraku nikad nije 5° visoko.
+933 Mrak
+934 Toliko traje potpuni mrak.
+935 Nikad potpuni mrak
+936 Sunce se ne spusti dovoljno.
+937 Ove noći nije važan.
+938 Ne smeta.
+939 U najbolje vrijeme ga nema.
+940 Smeta dio vremena.
+941 Cijelo je vrijeme na nebu.
+942 Vrijeme
+943 Noć je prošla
+944 Odaberi buduću noć.
+945 Još nema prognoze
+946 Dostupno od {a}.
+947 Učitava se
+948 Trenutak.
+949 Nije dostupno
+950 Pokušaj ponovno dolje.
+951 Nema vrijednosti
+952 Za ovu noć nema prognoze.
+953 Još nije učitano
+954 Dolje dodirni „Učitaj vrijeme“.
+955 svejedno
+956 otvoreno
+957 smeta
+958 može
+959 dobro
+960 Povremeno vedro
+961 Oblačno
+962 Jako oblačno
+963 Magla ili sumaglica
+964 Lagana sumaglica
+965 Gotovo vedro
+966 Vedro
+967 {n} % oblaka.
+968 {n} % oblaka
+969 {n} % oblaka, vidljivost {a}.
+970 u prosjeku {n} % oblaka, ali povremeno vedro
+971 najavljene su oborine
+972 najavljena je magla ili sumaglica
+973 zrak je malo mutan
+974 {a}, udaljeno {n} km
+975 Sve ostalo svejedno je točno.
+976 Oblaci, zrak i vidljivost za mjesto {a}, za sljedećih {n} noći.
+977 {a}, noć {b}, prosjek od {c}
+978 Vrlo bistar
+979 Mutan
+980 Jako mutan
+981 od toga niski oblaci: {n} %
+982 najviše na sat
+983 postaja {a}
+984 učitava se
+985 Servis trenutačno nije dostupan
+986 Nema postaje u krugu od 60 km
+987 nije dostupno za ovu noć
+988 Zrak
+989 Vlažan
+990 Umjereno vlažan
+991 Suh
+992 vlažnost {n} %
+993 Magla
+994 okolice u magli
+995 dostupno samo za prve dane
+996 Ponesi grijač objektiva.
+997 Optereti stativ.
+998 Za stativ nema problema.
+999 Ova je noć prošla.
+1000 Dodirni jednu od sljedećih noći.
+1001 Za ovu noć nema vrijednosti.
+1002 Za noć {a} još nema prognoze.
+1003 Stiže oko 9 dana ranije, dakle od {a}.
+1004 Ovdje vidiš sljedeće noći.
+1005 Mliječna staza da
+1006 Mliječna staza djelomično
+1007 Mliječna staza ne
+1008 Zalazak Sunca {a}
+1009 Izlazak Sunca {a}
+1010 Središte na visini {n}°, smjer {a}
+1011 Središte ispod obzora
+1012 Središte, {n}° {a}
+1013 dnevno svjetlo
+1014 Zaustavi animaciju
+1015 Mladi<1><2>
+1016 Pun<1><2>
+1017 Odaberi jezik
+1018 Merkur
+1019 Venera
+1020 Mars
+1021 Jupiter
+1022 Saturn
+1023 Uran
+1024 Neptun
+1025 Vega
+1026 Arktur
+1027 Kapela
+1028 Prokion
+1029 Betelgeuse
+1030 Altair
+1031 Kastor
+1032 Sjevernjača
+1033 Velika kola
+1034 Mala kola
+1035 W Kasiopeje
+1036 Orionov pojas
+1037 Zimski šesterokut
+1038 Zimski trokut
+1039 Dijamant Djevice
+1040 Lavov srp
+1041 Ljetni trokut
+1042 Pegazov četverokut
+1043 Čajnik
+1044 Lažni križ
+1045 Herkulov trapez
+1046 Prsten Riba
+1047 Orionova maglica
+1048 Galaksija Andromeda
+1049 Plejade
+1050 {a}: maksimum
+1051 Kvadrantidi
+1052 Liridi
+1053 Eta Akvaridi
+1054 Delta Akvaridi
+1055 Perzeidi
+1056 Orionidi
+1057 Leonidi
+1058 Geminidi
+1059 Ursidi
+1060 Proljetna ravnodnevnica
+1061 Jesenska ravnodnevnica
+1062 Ljetni solsticij
+1063 Zimski solsticij
+1064 Polusjenična pomrčina Mjeseca
+1065 Djelomična pomrčina Mjeseca
+1066 Potpuna pomrčina Mjeseca
+1067 Djelomična pomrčina Sunca
+1068 Prstenasta pomrčina Sunca
+1069 Hibridna pomrčina Sunca
+1070 Potpuna pomrčina Sunca
+1071 {a} najbolje vidljiv (opozicija)
+1072 Susret: {a} i {b}
+1073 {a} najdalje od Sunca (večernje nebo)
+1074 {a} najdalje od Sunca (jutarnje nebo)
+1075 Minimjesec
+1076 Supermjesec
+1077 Mjesec zaklanja Jupiter
+1078 Mjesec i {a}
+1079 Mjesec kod Plejada
+1080 Mjesec u Plejadama
+1081 Večernje nebo, {n}° od Sunca; u Gornjoj Austriji {m}° visoko oko pola sata nakon zalaska Sunca ({a}).
+1082 Večernje nebo, {n}° od Sunca; u Gornjoj Austriji na obzoru oko pola sata nakon zalaska Sunca ({a}).
+1083 Jutarnje nebo, {n}° od Sunca; u Gornjoj Austriji {m}° visoko oko pola sata prije izlaska Sunca ({a}).
+1084 Jutarnje nebo, {n}° od Sunca; u Gornjoj Austriji na obzoru oko pola sata prije izlaska Sunca ({a}).
+1085 povoljno
+1086 osrednje
+1087 nepovoljno
+1088 Mjesec (osvijetljen {n} %) prolazi ispred Jupitera, visina {m}°, smjer {a}.
+1089 Mjesec izlazi već pomračen: kratko razdoblje za sliku s krajolikom uz slobodan obzor.
+1090 Mjesec izlazi tijekom pomrčine, potpuna faza vidi se cijela: prilika za sliku s krajolikom.
+1091 Mjesec zalazi tijekom pomrčine, potpuna faza vidi se samo dijelom: prilika za sliku s krajolikom.
+1092 U Austriji je Mjesec tijekom cijele pomrčine ispod obzora.
+1093 Noći su opet dulje od dana; ljetna Mliječna staza rano navečer na jugozapadu.
+1094 Sunce izlazi pomračeno: na obzoru pokriveno najviše {n} % površine (Beč), Schärding {m} %; potrebni su solarni filtar i slobodan obzor.
+1095 Sunce zalazi pomračeno: na obzoru pokriveno najviše {n} % površine (Bregenz), Schärding {m} %; potrebni su solarni filtar i slobodan obzor.
+1096 Vidljiv cijelu noć, zviježđe {a}, do {n}° visoko: {b}
+1097 prsteni s dugom žarišnom duljinom, oko opozicije osobito sjajni.
+1098 samo teleobjektivom ili teleskopom kao plavičasta točka.
+1099 površina i polarna kapa s dugom žarišnom duljinom i slaganjem videa.
+1100 oblačne pruge, Velika crvena pjega i mjeseci slaganjem videa.
+1101 u teleobjektivu zelenkasta točka, u teleskopu mali disk.
+1102 {a}, radijant tada {n}° visoko; do {m} meteora na sat u idealnim uvjetima.
+1103 Malo mjesečine posvijetli nebo
+1104 Jaka mjesečina nadjača slabe meteore
+1105 U najbolje vrijeme mjesečina ne smeta
+1106 Mjesec (osvijetljen {n} %) je u najbolje vrijeme ispod obzora
+1107 Mjesečina smeta veći dio noći
+1108 Mjesečina skraćuje tamno razdoblje
+1109 Najveći pun Mjesec godine, udaljen {n} km; najbolje pri izlasku s dugom žarišnom duljinom.
+1110 Najmanji pun Mjesec godine, udaljen {n} km; s istom žarišnom duljinom lijepa usporedba sa supermjesecom.
+1111 U Austriji djelomična, ovisno o mjestu pokriveno {n} do {m} % Sunčeve površine; snimaj samo sa solarnim filtrom.
+1112 U Austriji je Mjesec iznad obzora samo tijekom neprimjetnog ostatka polusjene: praktički se ne vidi.
+1113 Zemljina sjena pokrije {n} % Mjesečeva promjera, Mjesec u sredini pomrčine {m}° visoko.
+1114 Najkraća noć: u Schärdingu jedva bude astronomski mrak, dobro vrijeme za noćne svijetleće oblake.
+1115 Najdulja noć godine, idealna za Orion i duge serije ekspozicija.
+1116 Mjesec (osvijetljen {n} %) i {a} samo {m}° razmaka, visina {k}°, smjer {b}.
+1117 Mjesec (osvijetljen {n} %) samo {m}° od sredine skupa, visina {k}°, smjer {b}.
+1118 Razmak samo {n}°, visina {m}°, smjer {a}; za Uran treba teleobjektiv ili dalekozor.
+1119 Razmak samo {n}°, visina {m}°, smjer {a}; za Neptun treba teleobjektiv ili dalekozor.
+1120 Razmak samo {n}°, visina {m}°, smjer {a}; oba stanu na jednu sliku teleskopom.
+1121 Djelomična zona: {a}; u Austriji se ne vidi.
+1122 Središnja crta: {a}; u Austriji se ne vidi.
+1123 Antarktika i južni vrh Južne Amerike
+1124 Azija
+1125 Sjeverna Amerika
+1126 južni Čile, južna Argentina
+1127 jug Južne Amerike, Antarktika
+1128 Aljaska, Beringov prolaz
+1129 Angola, Zambija, Tanzanija, južna Indija i Indonezija
+1130 Australija sa Sydneyjem i jug Novog Zelanda
+1131 Čile, Argentina, južni Atlantik
+1132 Čile, Bolivija, Argentina i Brazil
+1133 Kina, Sjeverna Koreja i Japan
+1134 Namibija, Bocvana, Južna Afrika i Australija
+1135 Novi Zeland, Pacifik
+1136 Pacifik do Paname
+1137 južni Atlantik
+1138 Dan i noć gotovo su jednako dugi; Sunce izlazi gotovo točno na istoku, počinje doba Mliječne staze na jutarnjem nebu.
+1139 Duboka polusjena: samo nježan sivi veo na rubu Mjeseca, najbolje u usporedbi dviju jednako eksponiranih snimaka.
+1140 Duboka polusjena: samo nježan sivi veo na rubu Mjeseca, najbolje u usporedbi dviju jednako eksponiranih snimaka; u Austriji samo djelomično iznad obzora.
+1141 Potpuna faza vidi se cijela, Mjesec u sredini pomrčine {n}° visoko: idealno za bakrenocrveni Mjesec sa zvijezdama.
+1142 Otvoreni skup
+1143 Galaksija
+1144 Bavarska
+1145 Donja Austrija
+1146 Gornja Austrija
+1147 Štajerska
+1148 Koruška
+1149 Tirol
+1150 Beč
+1151 Donja Saska
+1152 Saska
+1153 Saska-Anhalt
+1154 Tiringija
+1155 Porajnje-Falačka
+1156 Sjeverna Rajna-Vestfalija
+1157 Mecklenburg-Zapadno Pomorje
+1158 SAD

@@ -1,0 +1,335 @@
+M1|Krabia hmlovina|Zvyšok hviezdy, ktorej výbuch ľudia pozorovali v roku 1054. Fotky ukazujú oválnu žiaru s červenkastými vláknami.
+M2||Hustá, mierne oválna guľová hviezdokopa. Na okraji sa už krátkymi expozíciami dajú rozlíšiť jednotlivé hviezdy.
+M3||Guľová hviezdokopa jarnej oblohy s jasným jadrom a široko sa rozbiehajúcim okrajom hviezd.
+M4||Blízka, riedka guľová hviezdokopa hneď vedľa Antaresa. Nápadná je retiazka hviezd naprieč stredom.
+M5||Guľová hviezdokopa v Hadovi s kompaktným jadrom. Dobrá na cvičenie s rôzne dlhými expozíciami.
+M6|Motýlia hviezdokopa|Otvorená hviezdokopa, ktorej hviezdy pripomínajú motýľa. Oranžová hviezda vyniká medzi modrými.
+M7|Ptolemaiova hviezdokopa|Veľká, jasná hviezdokopa blízko žihadla Škorpióna, vložená do hustej Mliečnej cesty.
+M8|Hmlovina Lagúna|Žiariaci oblak plynu, rozdelený tmavým pásom prachu. Na fotkách sýto ružový až červený, s mladou hviezdokopou vo vnútri.
+M9||Malá guľová hviezdokopa, na ktorej okraji tmavý prach zrieďuje hviezdne pole.
+M10||Guľová hviezdokopa v Hadonosovi s ľahko rozlíšiteľným okrajom. Spolu s M12 sa zmestí do širokého zorného poľa.
+M11|Divoká kačica|Veľmi bohatá otvorená hviezdokopa pred oblakom v Štíte. Tvarom pripomína kŕdeľ letiacich kačíc.
+M12||Riedko stavaná guľová hviezdokopa a suseda M10. Hviezdy sa dajú rozlíšiť takmer až po stred.
+M13|Hviezdokopa v Herkulovi|Nádherná guľová hviezdokopa letnej oblohy. Fotky ukazujú husté jadro a zakrivené retiazky hviezd na okraji.
+M14||Rovnomerne pôsobiaca guľová hviezdokopa, prachom sfarbená trochu dožlta. Potrebuje dlhšie ohnisko než jej susedy.
+M15|Hviezdokopa v Pegasovi|Guľová hviezdokopa s mimoriadne hustým stredom. Krátke expozície zabránia prepáleniu jadra.
+M16|Orlia hmlovina|Oblasť vzniku hviezd so známymi „Stĺpmi stvorenia“. Tmavé stĺpy prachu vidno už pri strednom ohnisku.
+M17|Hmlovina Omega|Jasná plynná hmlovina, nazývaná aj Labutia. Jasný pás s ohnutým krkom je na fotkách dobre viditeľný.
+M18||Malá, na hviezdy chudobná hviezdokopa medzi hmlovinou Omega a Malým oblakom v Strelcovi. Pekná ako súčasť širokého záberu.
+M19||Guľová hviezdokopa blízko stredu Mliečnej cesty, ktorá je zreteľne oválna, nie okrúhla.
+M20|Hmlovina Trifid|Ružovo žiariaci plyn, tmavými pásmi prachu rozdelený na tri časti. Vedľa presvitá modrá oblasť, ktorá odráža svetlo hviezd.
+M21||Mladá, kompaktná hviezdokopa, ktorá je často na jednom zábere s hmlovinou Trifid.
+M22|Hviezdokopa v Strelcovi|Veľká guľová hviezdokopa pred hustým hviezdnym pozadím. Už malý teleobjektív ju ukáže ako zrnitú guľu svetla.
+M23||Rovnomerne rozložená hviezdokopa mnohých podobne jasných hviezd, dobre vyniká nad pozadím.
+M24|Malý oblak v Strelcovi|Nie hviezdokopa, ale okno cez prach na vzdialenú časť Mliečnej cesty. Na okraji si všimneš malé tmavé oblaky.
+M25||Riedka hviezdokopa s niekoľkými žltkastými hviezdami v strede, pekná pred Mliečnou cestou v Strelcovi.
+M26||Nenápadná hviezdokopa v Štíte, ktorej hviezdy sa od okolia oddelia až pri dlhšom ohnisku.
+M27|Činková hmlovina|Odvrhnutý obal umierajúcej hviezdy. Na fotkách žiari stred modrozeleno a okraj červenkasto, tvarom ako presýpacie hodiny.
+M28||Kompaktná guľová hviezdokopa tesne pri jasnej hviezde Kaus Borealis v pokrievke „Čajníka“.
+M29||Malá hviezdokopa, ktorej najjasnejšie hviezdy stoja ako maličký hrniec. Okolo je slabá červená hmlovina v Labuti.
+M30||Guľová hviezdokopa v Kozorožcovi s veľmi hustým jadrom a krátkymi retiazkami hviezd na okraji.
+M31|Galaxia Andromeda|Najbližšia veľká susedná galaxia. Už teleobjektív ukáže jasný stred, tmavé pásy prachu a dve sprievodkyne.
+M32||Malá, okrúhla sprievodkyňa galaxie Andromeda. Na fotkách pôsobí ako neostrá hviezda na okraji veľkej susedy.
+M33|Galaxia v Trojuholníku|Špirálová galaxia, na ktorú sa pozeráme takmer zhora. Dlhšie expozície ukážu voľné ramená s ružovými škvrnami hmlovín.
+M34||Riedka hviezdokopa v Perzeovi s viacerými tesnými pármi hviezd, vhodná pre malý teleobjektív.
+M35||Bohatá hviezdokopa pri nohách Blížencov. Tesne vedľa je oveľa vzdialenejšia hviezdokopa NGC 2158.
+M36||Mladá hviezdokopa z modrastých hviezd v Povozníkovi, menšia partnerka M37 a M38.
+M37||Bohatá hviezdokopa v Povozníkovi s oranžovou hviezdou uprostred.
+M38||Otvorená hviezdokopa, ktorej hviezdy naznačujú šikmý kríž. Malá hviezdokopa NGC 1907 je hneď vedľa.
+M39||Široko rozložená hviezdokopa niekoľkých jasných hviezd v Labuti, najlepšia s dostatkom okolia.
+M40|Winnecke 4|Dve hviezdy, ktoré sú vedľa seba len náhodou. Messier tu hľadal hmlovinu a pár zapísal do svojho zoznamu.
+M41||Hviezdokopa južne od Síria s niekoľkými červenkastými hviezdami. V strednej Európe je nízko, preto potrebuješ voľný výhľad na juh.
+M42|Hmlovina Orion|Jasná oblasť vzniku hviezd v meči Orióna. Už krátke expozície ukážu ružový plyn a zakrivené krídla, jadro sa ľahko prepáli.
+M43|De Mairanova hmlovina|Severná časť Hmloviny Orion, oddelená tmavým pásom prachu. Rozžiaruje ju jediná hviezda.
+M44|Jasličky (Praesepe)|Veľká, blízka hviezdokopa v Rakovi. Vďačný cieľ pre teleobjektívy, najmä keď okolo prechádza planéta.
+M45|Plejády (Sedem sestier)|Mladá hviezdokopa viditeľná voľným okom. Dlhšie expozície ukážu modré závoje prachu okolo jasných hviezd.
+M46||Hustá hviezdokopa z mnohých slabých hviezd. Pred ňou je malá planetárna hmlovina NGC 2438 ako zelenkavý prstenec.
+M47||Jasná, riedka hviezdokopa hneď vedľa M46. Spolu dávajú kontrastný záber.
+M48||Rozľahlá hviezdokopa v Hydre s trojuholníkovým zhustením v strede.
+M49||Veľká eliptická galaxia v Kope v Panne. Má jasné jadro a rovnomerne slabnúce halo bez špirálových ramien.
+M50||Hviezdokopa v Jednorožcovi s prevažne modrými hviezdami a nápadnou červenou na okraji.
+M51|Vírová galaxia|Špirálová galaxia spojená slapovými silami s menšou susedou. Ramená vidno už pri strednom ohnisku.
+M52||Bohatá hviezdokopa v Kasiopeji. S blízkou hmlovinou Bublina tvorí obľúbenú dvojicu.
+M53||Vzdialená guľová hviezdokopa vo Vlasoch Bereniky. Do záberu sa zmestí aj slabá hviezdokopa NGC 5053.
+M54||Veľmi vzdialená guľová hviezdokopa, ktorá patrí malej susednej galaxii Mliečnej cesty. Na fotkách zostáva malá a kompaktná.
+M55||Veľká, riedka guľová hviezdokopa, ktorá sa až po stred rozpadá na hviezdy. U nás je nízko na juhu.
+M56||Malá guľová hviezdokopa v Lýre pred hustým poľom hviezd Mliečnej cesty.
+M57|Prstencová hmlovina|Plynný obal starej hviezdy, zo Zeme viditeľný ako farebný prstenec. Malý, ale dosť jasný na krátke expozície s dlhým ohniskom.
+M58||Špirála s priečkou v Kope v Panne s jasným jadrom a jemnými, tesne priliehajúcimi ramenami.
+M59||Eliptická galaxia v Kope v Panne, zreteľne pretiahnutá. S M60 sa zmestí do jedného poľa.
+M60||Veľká eliptická galaxia, na ktorej okraji je špirála NGC 4647. Nerovný pár sa na fotkách dá dobre rozlíšiť.
+M61||Špirálová galaxia pri pohľade zhora so zalomenými ramenami a mnohými mladými oblasťami hviezd.
+M62||Guľová hviezdokopa s mierne posunutým stredom, preto vyzerá trochu nesúmerne.
+M63|Slnečnicová galaxia|Špirálová galaxia s mnohými krátkymi, vločkovitými kúskami ramien, ktoré pripomínajú kvet slnečnice.
+M64|Galaxia Čierne oko|Galaxia so širokým tmavým pásom prachu priamo pred jasným jadrom, na fotkách ako monokel.
+M65||Šikmo viditeľná špirálová galaxia v Levovi s jemným pásom prachu. S M66 a NGC 3628 tvorí triplet v Levovi.
+M66||Špirálová galaxia so skreslenými ramenami, tvarovaná príťažlivosťou susediek v triplete v Levovi.
+M67||Na otvorenú hviezdokopu veľmi stará, preto má veľa žltých a oranžových hviezd. Dobrý cieľ pre prirodzené farby hviezd.
+M68||Guľová hviezdokopa v Hydre, ktorá je u nás len nízko nad obzorom.
+M69||Malá guľová hviezdokopa na dne „Čajníka“. V strednej Európe potrebuje veľmi čistý výhľad na juh.
+M70||Kompaktná guľová hviezdokopa vedľa M69 s malým, jasným stredom.
+M71||Veľmi riedka guľová hviezdokopa v Šípe, na fotkách pôsobí takmer ako otvorená.
+M72||Slabá, vzdialená guľová hviezdokopa vo Vodnárovi, zrnitá až pri dlhšom ohnisku.
+M73||Štyri hviezdy v tvare Y, ktoré k sebe nepatria. Malý asterizmus blízko M72.
+M74||Špirálová galaxia presne zhora s rovnomernými ramenami. Jej svetlo je veľmi rozptýlené, preto pomôžu dlhé celkové expozície.
+M75||Ďaleká, silne zhustená guľová hviezdokopa. Na fotkách malý jasný bod s mäkkým okrajom.
+M76|Malá činková hmlovina|Malá planetárna hmlovina v Perzeovi. Má jasný pás a slabé oblúky po oboch stranách.
+M77|Cetus A|Špirálová galaxia s veľmi jasným jadrom, v ktorom je aktívna čierna diera. Stred sa na fotkách ľahko prepáli.
+M78||Oblak prachu v Orióne, ktorý modrasto odráža svetlo mladých hviezd. Naprieč obrazom idú tmavé pásy.
+M79||Guľová hviezdokopa na zimnej oblohe, čo je zriedkavé. Je v Zajacovi pod Oriónom.
+M80||Veľmi hustá guľová hviezdokopa v Škorpiónovi, na hviezdy sa dá rozlíšiť len na okraji.
+M81|Bodeho galaxia|Veľká špirálová galaxia vo Veľkej medvedici so žltkastým jadrom a jemnými modrými ramenami. M82 je tesne vedľa.
+M82|Cigarová galaxia|Pretiahnutá galaxia s prudkým vznikom hviezd. Zo stredu prúdi červený plyn, zreteľný na záberoch v Hα.
+M83|Južný Veterník|Špirála s priečkou so silnými ramenami a mnohými ružovými hmlovinami. Zo strednej Európy je veľmi nízko.
+M84||Takmer okrúhla galaxia na začiatku Markarianovej reťaze. Vyzerá ako jasná, mäkká škvrna.
+M85||Šošovková galaxia na severnom okraji Kopy v Panne, vedľa nej menšia NGC 4394.
+M86||Veľká, pretiahnutá galaxia v Markarianovej reťazi. Dlhé expozície ukážu široké halo.
+M87|Virgo A|Obrovská eliptická galaxia v Kope v Panne. Z jadra šľahá výtrysk hmoty, ktorý dokážu ukázať dlhé ohniská.
+M88||Šikmo ležiaca špirálová galaxia s pravidelnými ramenami, trochu ako malá galaxia Andromeda.
+M89||Takmer kruhová eliptická galaxia. Dlhé expozície ukážu jemné oblúky z dávnych splynutí.
+M90||Šikmo viditeľná špirála v Kope v Panne, ktorá stratila plyn. Jej ramená sú hladké a bledé.
+M91||Špirála so zreteľne rovnou priečkou a dvoma slabými ramenami.
+M92||Jasná guľová hviezdokopa v Herkulovi, často v tieni M13, ale odfotiť sa dá rovnako ľahko.
+M93||Hviezdokopa v Korme s jasnými hviezdami usporiadanými do klinu.
+M94||Galaxia s jasným vnútorným prstencom z mladých hviezd. Dlhé expozície ukážu druhý, slabý prstenec vonku.
+M95||Špirála s priečkou v Levovi, ktorej ramená sa takmer uzatvárajú do kruhu.
+M96||Mierne šikmá špirálová galaxia s nerovnakými ramenami. S M95 a M105 sa zmestí do jedného poľa.
+M97|Sovia hmlovina|Okrúhly plynný obal s dvoma tmavými škvrnami, ktoré vyzerajú ako sovie oči. Blízko je galaxia M108.
+M98||Špirála vo Vlasoch Bereniky videná takmer z hrany, so škvrnitými pásmi prachu.
+M99||Špirálová galaxia zhora s jedným ramenom, ktoré siaha ďalej než ostatné.
+M100||Špirálová galaxia v Kope v Panne s dvoma jasnými hlavnými ramenami a viacerými malými sprievodkyňami.
+M101|Galaxia Veterník|Veľká špirálová galaxia zhora so široko otvorenými ramenami. Plošne je slabá a pomôže jej tmavá obloha.
+M102|Galaxia Vreteno|Galaxia presne z hrany s jemnou, tmavou čiarou prachu. Priradenie k Messierovmu záznamu nie je celkom isté.
+M103||Malá hviezdokopa v Kasiopeji s trojuholníkovým obrysom a červenkastou hviezdou v strede.
+M104|Galaxia Sombrero|Galaxia takmer z boku, s veľkým jasným stredom a tmavým pásom prachu ako krempa klobúka.
+M105||Eliptická galaxia v Levovi, ktorá s NGC 3384 a NGC 3389 tvorí malý trojuholník.
+M106||Špirálová galaxia s aktívnym jadrom. Zábery v Hα ukážu ďalšie, červenkasté plynné ramená.
+M107||Riedka guľová hviezdokopa v Hadonosovi s nerovnomerne rozloženými hviezdami.
+M108||Úzka špirálová galaxia videná z boku s mnohými škvrnami prachu, na oblohe suseda Sovej hmloviny.
+M109||Špirála s priečkou pri hviezde Phecda vo Veľkom voze. Priečka a ramená pripomínajú grécke písmeno théta.
+M110||Pretiahnutá sprievodkyňa galaxie Andromeda, bledšia než M32 a s mäkkým okrajom.
+C1||Veľmi stará hviezdokopa blízko nebeského pólu, u nás viditeľná celý rok. Mnohé hviezdy sú žltkasté.
+C2||Malá planetárna hmlovina v Kefeovi. Okolo jasnej centrálnej hviezdy je červenkastý, po stranách otvorený obal.
+C3||Veľká, bledá špirála s priečkou v Drakovi, videná šikmo. Jej slabé svetlo žiada dlhú celkovú expozíciu.
+C4|Hmlovina Iris|Oblak prachu, ktorý namodro odráža svetlo mladej hviezdy. Široké zábery ukážu dookola hnedé závoje prachu.
+C5|Skrytá galaxia|Špirálová galaxia zhora, ukrytá za prachom Mliečnej cesty. Preto je bledá a červenkastá.
+C6|Hmlovina Mačacie oko|Malá, veľmi jasná planetárna hmlovina. Dlhé expozície ukážu zvyšky slabého vonkajšieho obalu.
+C7||Špirálová galaxia v Žirafe s voľnými ramenami a viacerými ružovými škvrnami hmlovín, podobná M33.
+C8||Malá, hustá hviezdokopa v Kasiopeji, ktorá vyniká ako zrnitá škvrna.
+C9|Hmlovina Jaskyňa|Slabá červená hmlovina v Kefeovi s tmavým výrezom ako vchod do jaskyne.
+C10||Bohatá hviezdokopa v Kasiopeji, jasnejšia než niektoré Messierove objekty v okolí.
+C11|Hmlovina Bublina|Horúca hviezda vyfukuje prúdom častíc okrúhlu bublinu do plynu. Na fotkách je vo väčšom červenom oblaku.
+C12|Ohňostrojová galaxia|Špirálová galaxia zhora s mnohými výbuchmi hviezd za posledných sto rokov. Do záberu sa zmestí hviezdokopa NGC 6939.
+C13|Sovia hviezdokopa|Hviezdokopa, ktorej vzor pripomína sovu s roztiahnutými krídlami, dve najjasnejšie hviezdy sú oči.
+C14|Dvojitá hviezdokopa h a chí Persei|Dve mladé hviezdokopy vedľa seba, viditeľné voľným okom ako svetelná škvrna. Fotky ukážu modré a niekoľko oranžových hviezd.
+C15|Blikajúca planetárna hmlovina|Malá okrúhla hmlovina v Labuti. Pri priamom pohľade do okulára akoby zmizla, na fotkách žiari modrozeleno.
+C16||Riedka, trochu nepravidelná hviezdokopa v Jašterici, prevažne z modrých hviezd.
+C17||Bledá trpasličia galaxia, ktorá patrí ku galaxii Andromeda. Dlhé expozície ju rozložia na jemnú hmlu hviezd.
+C18||Trpasličia galaxia v okolí galaxie Andromeda, o niečo jasnejšia a kompaktnejšia než suseda NGC 147.
+C19|Hmlovina Kukla|Okrúhla červená hmlovina na konci dlhého tmavého oblaku prachu. V širokom poli dobre vynikne tmavý chvost.
+C20|Hmlovina Severná Amerika|Veľká červená plynná hmlovina pri Denebe s obrysom Severnej Ameriky. „Mexický záliv“ je tmavý oblak prachu pred ňou.
+C21||Malá, nepravidelná galaxia s takmer obdĺžnikovým obrysom a mnohými ružovými oblasťami vzniku hviezd.
+C22|Modrá snehová guľa|Maličká, jasná planetárna hmlovina v Andromede. Na fotkách sa ukáže ako modrozelený kotúčik.
+C23||Špirálová galaxia presne z hrany, po celej dĺžke ju pretína tmavý pás prachu.
+C24|Perseus A|Centrálna galaxia Kopy v Perzeovi. Úzkopásmové zábery s dlhým ohniskom ukážu jemné červené vlákna plynu.
+C25|Medzigalaktický tulák|Mimoriadne vzdialená guľová hviezdokopa na okraji našej Mliečnej cesty. Na fotkách zostáva malou, matnou škvrnou.
+C26|Galaxia Strieborná ihla|Úzka galaxia, ktorú vidíme presne z boku, s takmer nevýrazným stredom.
+C27|Hmlovina Polmesiac|Plynný obal, ktorý odvrhla horúca, hmotná hviezda. Úzkopásmové filtre ukážu červené vlákna a jemný modrozelený lem.
+C28||Veľká, riedka a stará hviezdokopa v Andromede, ideálna pre teleobjektívy.
+C29||Šikmo viditeľná špirála v Poľovných psoch s jasným stredom. S NGC 5033 tvorí široký pár.
+C30||Šikmá špirálová galaxia v Pegasovi, obklopená viacerými malými galaxiami v pozadí. Blízko je Stephanov kvintet.
+C31|Hmlovina Horiaca hviezda|Rýchla hviezda AE Aurigae rozžiaruje plyn načerveno a farbí okolitý prach namodro.
+C32|Galaxia Veľryba|Galaxia videná z boku, obrysom pripomína veľrybu. Vedľa pláva malá sprievodkyňa.
+C33|Východná Riasnatá hmlovina|Jasný východný oblúk obalu hviezdy, ktorá vybuchla pred tisíckami rokov. Fotky ukážu skrútené červené a modrozelené vlákna.
+C34|Západná Riasnatá hmlovina (Čarodejnícka metla)|Západný oblúk Riasnatej hmloviny, ktorý prechádza popri jasnej hviezde 52 Cygni. Filter potlačí svetlo hviezd.
+C35||Obrovská eliptická galaxia v strede Kopy vo Vlasoch Bereniky, obklopená nespočetnými menšími galaxiami.
+C36||Šikmá špirálová galaxia vo Vlasoch Bereniky s voľnými ramenami a výraznými oblasťami vzniku hviezd.
+C37||Riedka hviezdokopa v Líške okolo jasnejšej hviezdy, vložená do hustého hviezdneho poľa.
+C38|Galaxia Ihla|Špirálová galaxia presne z hrany, úzka ako ihla. Pás prachu delí jasný stred.
+C39|Hmlovina Klaun|Malá planetárna hmlovina, predtým nazývaná Eskimák. Okolo jasného jadra je strapatý prstenec.
+C40||Kompaktná galaxia v Levovi s jasným jadrom a tesne zavinutými, jemnými ramenami.
+C41|Hyády|Veľmi blízka hviezdokopa v tvare V na hlave Býka. Oranžový Aldebaran je pred ňou len náhodou.
+C42||Ďaleká guľová hviezdokopa v Delfínovi, na fotkách malá a hustá.
+C43||Galaxia z boku s veľkým, okrúhlym stredom a jemným pásom prachu, taký malý Sombrero.
+C44||Špirála s priečkou v Pegasovi so silným ramenom, ktoré jej dáva tvar zakriveného S.
+C45||Špirálová galaxia v Pastierovi s dvoma zreteľnými vnútornými ramenami a slabým vonkajším diskom.
+C46|Hubblova premenná hmlovina|Malá vejárovitá hmlovina, ktorej jasnosť a tvar sa menia v priebehu týždňov. Pekný cieľ pre série snímok.
+C47||Malá guľová hviezdokopa v Delfínovi s jasným stredom, tesne pri hviezde v popredí.
+C48||Špirálová galaxia v Rakovi s hladkým, veľkým stredom a jemnými, vločkovitými ramenami vonku.
+C49|Hmlovina Rozeta|Veľká plynná hmlovina v tvare kvetu v Jednorožcovi. V strede mladé hviezdy vyfúkli do plynu dieru.
+C50||Mladá hviezdokopa v srdci Rozety, ktorej horúce hviezdy rozžiarujú hmlovinu.
+C51||Slabá, nepravidelná trpasličia galaxia v našom susedstve, na dlhých expozíciách sa rozpadne na hviezdy.
+C52||Eliptická galaxia v Panne, jasná v strede a smerom von rovnomerne slabšia.
+C53|Galaxia Vreteno|Šošovková galaxia z hrany v Sextante, bez viditeľného pásu prachu. Zreteľná aj pri krátkej expozícii.
+C54||Stará, bohatá hviezdokopa v Jednorožcovi s mnohými slabými, tesne stojacimi hviezdami.
+C55|Hmlovina Saturn|Malá planetárna hmlovina s dvoma bočnými výbežkami, ktoré pripomínajú prstence Saturna.
+C56|Hmlovina Lebka|Rozľahlá, tenká plynná bublina vo Veľrybe. Tmavé diery v nej pripomínajú lebku.
+C57|Barnardova galaxia|Blízka trpasličia galaxia v Strelcovi s dvoma malými ružovými prstencami hmlovín na severnom okraji.
+C58|Karolínina hviezdokopa|Hviezdokopa vo Veľkom psovi, ktorú objavila Caroline Herschelová, s mnohými rovnako jasnými hviezdami.
+C59|Duch Jupitera|Jasná planetárna hmlovina v Hydre. Je asi taká veľká ako Jupiter a má oválny vnútorný obal.
+C60|Tykadlové galaxie (severná časť)|Severná z dvoch zrážajúcich sa galaxií. Dlhé expozície ukážu dva zahnuté chvosty hviezd ako tykadlá.
+C61|Tykadlové galaxie (južná časť)|Južná partnerka páru galaxií v Havranovi. Sú už tak splynuté, že sú vždy spolu na zábere.
+C62||Pretiahnutá špirálová galaxia vo Veľrybe, na severnom okraji má nápadnú medzeru s málo hviezdami.
+C63|Hmlovina Helix|Blízka planetárna hmlovina, ktorá vyzerá ako veľké oko. Vo Vodnárovi je nízko, preto sa vyhni oparu pri obzore.
+C64|Hviezdokopa Tau Canis Majoris|Malá, mladá hviezdokopa tesne okolo jasnej hviezdy Tau vo Veľkom psovi.
+C65|Galaxia v Sochárovi|Veľká, jasná špirálová galaxia v šikmom pohľade s množstvom prachu. V strednej Európe je tesne nad južným obzorom.
+C66||Vzdialená, malá guľová hviezdokopa v Hydre, rozlíšiteľná len s dlhým ohniskom.
+C67||Špirála s priečkou v Peci s dvoma dlhými ramenami a jasným prstencom okolo jadra.
+C68|Hmlovina Corona Australis (R CrA)|Malá, premenná hmlovina pri mladej hviezde R Coronae Australis. Okolo sú modré hmloviny a hustý tmavý prach.
+C69|Hmlovina Chrobák|Planetárna hmlovina v Škorpiónovi s dvoma strapatými krídlami, nazývaná aj Motýlia.
+C70||Blízka špirálová galaxia v Sochárovi, voľnými ramenami a ružovými hmlovinami pripomína M33.
+C71||Mimoriadne hustá otvorená hviezdokopa v Korme, pôsobí takmer ako guľová.
+C72||Úzka, šikmá galaxia južnej oblohy, ktorej jasný stred akoby neležal uprostred.
+C73||Hustá guľová hviezdokopa v Holubici s jasným stredom. Pohodlne dostupná len z juhu.
+C74|Južná prstencová hmlovina|Oválna planetárna hmlovina južnej oblohy s modrastým stredom a červenkastým okrajom.
+C75||Riedka hviezdokopa v Škorpiónovi, ktorej najjasnejšie hviezdy sú v strede.
+C76||Jasná, mladá hviezdokopa v chvoste Škorpióna. S blízkou hmlovinou IC 4628 je to pekný motív pre široké pole.
+C77|Centaurus A|Jasná galaxia so širokým, tmavým pásom prachu, následok splynutia. Z južnej Európy tesne nad obzorom.
+C78||Guľová hviezdokopa v Južnej korune s jasným jadrom a riedkym okrajom.
+C79||Riedka guľová hviezdokopa v Plachtách, ktorej hviezdy tvoria krátke oblúky.
+C80|Omega Centauri|Obrovská guľová hviezdokopa, voľným okom viditeľná ako neostrá hviezda. Pravdepodobne jadro bývalej trpasličej galaxie.
+C81||Riedka, na hviezdy chudobná guľová hviezdokopa v Oltári pred hustým pozadím Mliečnej cesty.
+C82||Mladá hviezdokopa v Oltári, ktorá rozžiaruje susednú hmlovinu NGC 6188.
+C83||Špirála v Kentaurovi videná takmer z hrany, prachom škvrnitá a žltkastá.
+C84||Kompaktná guľová hviezdokopa v Kentaurovi, hneď vedľa jasnej hviezdy M Centauri.
+C85|Hviezdokopa Omicron Velorum|Blízka, jasná hviezdokopa v Plachtách, viditeľná voľným okom a vhodná pre krátke teleobjektívy.
+C86||Blízka guľová hviezdokopa v Oltári, ktorá sa ľahko rozlíši na jednotlivé hviezdy.
+C87||Guľová hviezdokopa v Hodinách mimo Mliečnej cesty, preto pred pokojným pozadím s málo hviezdami.
+C88||Nenápadná hviezdokopa v Kružidle, ktorej slabé hviezdy sú rovnomerne rozložené.
+C89|Hviezdokopa S Normae|Hviezdokopa v Pravítku okolo žltkastej, pravidelne pulzujúcej hviezdy S Normae.
+C90||Maličká planetárna hmlovina v Kýle. Bez dlhého ohniska ju sotva odlíšiš od hviezdy.
+C91||Veľká, bohatá hviezdokopa blízko hmloviny Carina s modrými a oranžovými hviezdami.
+C92|Hmlovina Carina|Obrovská oblasť vzniku hviezd na južnej oblohe s nestabilnou hviezdou Eta Carinae. Tmavé pásy prachu delia červený plyn.
+C93||Jasná, veľká guľová hviezdokopa v Pávovi, ktorá sa už malou technikou rozpadne na hviezdy.
+C94|Klenotnica|Mladá hviezdokopa v Južnom kríži. Červená hviezda vyniká medzi modrými.
+C95||Riedka hviezdokopa modrých hviezd v Južnom trojuholníku, usporiadaná do retiazky.
+C96||Jasná hviezdokopa v Kýle s viacerými červenými obrami, viditeľná voľným okom.
+C97|Perlová hviezdokopa|Hustá, mladá hviezdokopa v Kentaurovi s dvoma nápadnými červenými hviezdami medzi mnohými modrými.
+C98||Malá hviezdokopa pred tmavým Uhoľným vrecom pri Južnom kríži.
+C99|Uhoľné vrece|Tmavý oblak prachu pri Južnom kríži, ktorý pohlcuje svetlo Mliečnej cesty. Klasický širokouhlý motív.
+C100|Hmlovina Lambda Centauri|Červený oblak plynu s mladou hviezdokopou v Kentaurovi. Pred ním sa rysujú malé, sýto čierne guľôčky prachu.
+C101||Veľká špirálová galaxia v Pávovi, ktorá sa zrejme podobá našej Mliečnej ceste, s mnohými jemnými ramenami.
+C102|Južné Plejády|Jasná, blízka hviezdokopa okolo hviezdy Theta Carinae, pekný cieľ pre teleobjektívy.
+C103|Hmlovina Tarantula|Obrovská továreň na hviezdy vo Veľkom Magellanovom oblaku. Jasné oblúky plynu pripomínajú pavúčie nohy.
+C104||Guľová hviezdokopa v Tukanovi, na oblohe tesne vedľa Malého Magellanovho oblaku.
+C105||Riedka guľová hviezdokopa v Muche, trochu stlmená prachom v popredí.
+C106|47 Tucanae|Jasná guľová hviezdokopa s veľmi hustým, žltkastým jadrom. Na južnej oblohe viditeľná voľným okom.
+C107||Slabá, riedka guľová hviezdokopa v Rajke blízko južného nebeského pólu.
+C108||Matná, široko rozptýlená guľová hviezdokopa v Muche vedľa dlhého tmavého pásu prachu.
+C109||Malá planetárna hmlovina v Chameleónovi, blízko južného nebeského pólu a viditeľná len z južnej pologule.
+NGC1499|Hmlovina Kalifornia|Dlhá červená hmlovina v Perzeovi, obrysom pripomína Kaliforniu. Žiari takmer len v Hα a potrebuje vhodný fotoaparát alebo filter.
+NGC281|Hmlovina Pacman|Okrúhla červená hmlovina v Kasiopeji. Tmavý záliv prachu tvorí ústa hernej postavičky.
+NGC7822||Rozľahlý červený oblak vodíka v Kefeovi s tmavými stĺpmi prachu vo vnútri.
+NGC1333||Modrá hmlovina v hustom oblaku prachu v Perzeovi, kde práve vznikajú hviezdy. Malé červené škvrny prezrádzajú výtrysky plynu.
+NGC2024|Hmlovina Plameň|Žltooranžová hmlovina vedľa jasnej hviezdy Alnitak v páse, prerastená tmavými vetvami prachu.
+B33|Hmlovina Konská hlava|Tmavý oblak prachu v tvare konskej hlavy pred červenou hmlovinou IC 434. Hα filter obrys zreteľne zvýrazní.
+IC434||Červený pás plynu južne od hviezdy Alnitak, ktorý tvorí pozadie Konskej hlavy.
+NGC2264|Hmlovina Kužeľ a hviezdokopa Vianočný stromček|Mladá hviezdokopa v tvare jedličky, vložená do červeného plynu. Na špici sa týči tmavý kužeľ prachu.
+NGC2174|Hmlovina Opičia hlava|Červená hmlovina v Orióne s profilom opičej hlavy. Na okraji sa ukazujú tmavé hrany prachu.
+NGC6334|Hmlovina Mačacia laba|Viacero okrúhlych červených škvŕn v Škorpiónovi, usporiadaných ako odtlačok laby. U nás je veľmi nízko.
+NGC6357|Hmlovina Homár|Veľká oblasť vzniku hviezd v Škorpiónovi s jasnými okrajmi plynu, dobre sa fotí spolu s Mačacou labou.
+NGC1977|Hmlovina Bežec|Modrá hmlovina hneď severne od Hmloviny Orion. Tmavé pásy prachu kreslia postavu bežca.
+NGC7380|Hmlovina Čarodejník|Hmlovina okolo mladej hviezdokopy v Kefeovi. Na úzkopásmových záberoch pripomína čarodejníka v plášti.
+NGC2359|Thorova prilba|Plynná bublina okolo horúcej, hmotnej hviezdy vo Veľkom psovi. Bočné oblúky vyzerajú ako krídla na prilbe.
+NGC3576|Hmlovina Socha slobody|Jasná hmlovina v Kýle s veľkými slučkami plynu. Vo vnútri sa dá nájsť malá postava so zdvihnutou rukou.
+NGC6188||Hmlovina v Oltári, ktorej jasné a tmavé hrany pôsobia ako dva bojujúce draky.
+NGC2170||Skupina modrých hmlovín vo veľkom oblaku prachu v Jednorožcovi, medzi nimi jednotlivé červené miesta.
+NGC1931|Hmlovina Mucha|Malá, jasná hmlovina v Povozníkovi s červenou a modrou časťou. Tvorí pár s hmlovinou Pavúk IC 417.
+IC417|Hmlovina Pavúk|Slabá červená hmlovina v Povozníkovi s vláknitými výbežkami. Vedľa je jasná hviezda Phi Aurigae.
+NGC6820||Červená hmlovina v Líške okolo hviezdokopy NGC 6823. Dlhý tmavý stĺp prachu ukazuje na mladé hviezdy.
+NGC2736|Hmlovina Ceruzka|Úzky, rovný pás žiariaceho plynu, časť zvyšku supernovy Vela.
+NGC1788||Modrá reflexná hmlovina v Orióne v tmavom oblaku prachu, na okraji s červenkastým lemom.
+NGC7129||Mladá hviezdokopa v Kefeovi v modrej hmlovine s malými červenými oblúkmi plynu.
+NGC7538||Malá jasná hmlovina v Kefeovi, kde vznikajú veľmi hmotné hviezdy. Leží blízko hmloviny Bublina.
+IC1805|Hmlovina Srdce|Veľká červená hmlovina v Kasiopeji, ktorej obrys naznačuje srdce. V strede sú mladé hviezdy medzi stĺpmi prachu.
+IC1848|Hmlovina Duša|Pretiahnutá suseda hmloviny Srdce. Mnohé stĺpy prachu ukazujú dovnútra k horúcim hviezdam.
+IC1795|Hmlovina Rybia hlava|Jasná časť v rohu hmloviny Srdce so silnými tmavými pásmi prachu.
+IC1396||Veľmi rozľahlá okrúhla hmlovina v Kefeovi. Pred červeným plynom vynikajú tmavé oblaky prachu, medzi nimi Sloní chobot.
+IC1396A|Hmlovina Sloní chobot|Vinutý stĺp prachu v IC 1396 so žiariacim okrajom. Vo vnútri vznikajú nové hviezdy.
+IC5070|Hmlovina Pelikán|Červená hmlovina vedľa Severnej Ameriky s profilom pelikána. Pri krku sa týčia malé stĺpy prachu.
+IC2118|Hmlovina Čarodejnícka hlava|Bledá modrá hmlovina osvetlená hviezdou Rigel. Podobá sa tvári so špicatou bradou.
+IC443|Hmlovina Medúza|Zvyšok výbuchu hviezdy v Blížencoch. Jasný klobúk s vláknami pod ním pripomína medúzu.
+IC410|Hmlovina Žubrienky|Červená hmlovina v Povozníkovi s dvoma malými zhlukmi plynu, ktoré vyzerajú ako žubrienky.
+IC63|Duch Kasiopeje|Slabá, kužeľovitá hmlovina pri jasnej hviezde Gamma Cassiopeiae. Hrana žiari načerveno, za ňou presvitá modrá.
+IC1318|Hmlovina Gamma Cygni (Motýlia hmlovina)|Široké pole červeného plynu okolo hviezdy Sadr uprostred Labute. Tmavý oblak oddeľuje dve jasné „krídla“.
+IC4592|Modrá konská hlava|Veľká modrá prachová hmlovina v Škorpiónovi, podobná konskej hlave s uchom. Oko je hviezda Ny Scorpii.
+IC4604|Hmlovina Rho Ophiuchi|Modrá hmlovina okolo viacnásobnej hviezdy Rho Ophiuchi, časť veľkého oblaku prachu.
+RhoOph|Komplex oblakov Rho Ophiuchi|Farebné pole s modrou, žltou a červenou hmlovinou okolo Antaresa. Pôsobivé už so svetelným teleobjektívom, ak je obloha tmavá.
+IC2177|Hmlovina Čajka|Veľká červená hmlovina medzi Jednorožcom a Veľkým psom s roztiahnutými krídlami a okrúhlou hlavou.
+IC4628|Hmlovina Kreveta|Rozľahlá červená hmlovina v Škorpiónovi blízko hviezdokopy NGC 6231, prestúpená prachom.
+IC10||Malá nepravidelná galaxia zakrytá prachom Mliečnej cesty. Zábery v Hα ukážu veľa červených bublín plynu.
+NGC2841||Šikmá špirálová galaxia vo Veľkej medvedici s jasným jadrom a mnohými krátkymi, vločkovitými kúskami ramien.
+NGC2903||Jasná špirála s priečkou pred hlavou Leva so silnými ramenami a ružovými hmlovinami.
+NGC3628|Hamburgerová galaxia|Galaxia z hrany v triplete v Levovi so širokým pásom prachu. Dlhé expozície ukážu slabý chvost hviezd.
+NGC3521||Špirálová galaxia v Levovi s vločkovitými ramenami a širokým, matným obalom hviezd.
+NGC4216||Úzka galaxia v Panne so zreteľným pásom prachu, sprevádzaná dvoma ďalšími galaxiami z boku.
+NGC4656|Galaxia Hokejka|Ohnutá galaxia blízko galaxie Veľryba, na jednom konci zalomená ako hokejka.
+NGC5907|Galaxia Trieska|Veľmi tenká galaxia z hrany v Drakovi. Extrémne dlhé expozície ukážu slabé oblúky hviezd dookola.
+NGC1365||Veľká špirála v Kope v Peci s rovnou priečkou a dvoma rozmáchlými ramenami.
+NGC1300||Učebnicová špirála s priečkou v Eridane, ktorej ramená začínajú na koncoch priečky.
+NGC2683|Galaxia UFO|Špirála v Rysovi videná takmer z hrany, tvarom ako lietajúci tanier.
+NGC3344||Špirálová galaxia zhora v Malom levovi s malou priečkou a dvoma jasnými hviezdami v popredí.
+NGC3718||Nezvyčajne skrútená galaxia vo Veľkej medvedici s ohnutým pásom prachu. Na zábere je často aj malá skupina galaxií.
+NGC4490|Galaxia Kukla|Deformovaná galaxia v Poľovných psoch, ktorá pôsobí s menšou NGC 4485.
+NGC5033||Šikmá špirálová galaxia s jasným jadrom a ďaleko siahajúcimi, slabými ramenami.
+NGC925||Voľná špirála s priečkou v Trojuholníku s modrými, nerovnomernými ramenami a malým kontrastom.
+NGC4725||Galaxia vo Vlasoch Bereniky s priečkou a jediným ramenom, ktoré obieha ako prstenec.
+NGC4395||Veľmi bledá špirálová galaxia v Poľovných psoch s maličkým jadrom a škvrnitými ramenami.
+IC2574|Coddingtonova hmlovina|Trpasličia galaxia blízko M81 napriek názvu „hmlovina“. Ružové oblasti vzniku hviezd sú na jednom konci.
+LMC|Veľký Magellanov oblak|Sprievodná galaxia Mliečnej cesty na južnej oblohe, viditeľná voľným okom. Fotky ukážu hviezdnu priečku a veľa ružových hmlovín.
+SMC|Malý Magellanov oblak|Menšia z dvoch južných sprievodných galaxií. Jasná guľová hviezdokopa 47 Tucanae je v tom istom poli.
+HCG92|Stephanov kvintet|Päť tesných galaxií v Pegasovi, z ktorých jedna je pred ostatnými len náhodou. Ostatné spájajú slapové chvosty.
+HCG44|Hickson 44 (skupina NGC 3190)|Štyri rôzne galaxie tesne pri sebe v Levovi, jedna z nich s ohnutým pásom prachu.
+Markarjan|Markarianova reťaz|Zakrivený rad galaxií v Kope v Panne na čele s M84 a M86. Vďačný jarný motív pre stredné ohniská.
+LeoTriplett|Triplet v Levovi|Tri galaxie na jednej fotke: M65, M66 a NGC 3628, každá z iného uhla.
+Virgohaufen||Najbližšia veľká kopa galaxií s vyše tisíc členmi. Na záberoch teleobjektívom sú desiatky malých škvŕn okolo M87.
+Abell1656|Kopa vo Vlasoch Bereniky|Vzdialená, husto obsadená kopa galaxií. Takmer každý neostrý bod na snímke je samostatná galaxia.
+Abell426|Kopa v Perzeovi|Kopa galaxií s nápadným radom žltkastých galaxií, tesne pri páse Mliečnej cesty.
+NGC1360||Veľký, jemný plynný obal v Peci. Pôsobí ako modrozelené vajce s jasnou hviezdou v strede.
+NGC1514|Hmlovina Krištáľová guľa|Slabý okrúhly obal okolo nápadne jasnej hviezdy v Býkovi.
+NGC2438||Malá prstencová hmlovina, ktorá stojí pred hviezdokopou M46 a nepatrí k nej.
+NGC5189||Planetárna hmlovina v tvare S, ktorá vyzerá ako malá špirála s priečkou.
+NGC6781||Okrúhla, bledá bublina v Orlovi, ktorej južný okraj žiari jasnejšie.
+NGC7008|Hmlovina Fetus|Planetárna hmlovina v Labuti so zakriveným tvarom a jasnými uzlami, vedľa farebný pár hviezd.
+Abell21|Hmlovina Medúza (Abell 21)|Stará, veľká planetárna hmlovina v Blížencoch. Jej kosák z červeného plynu pripomína hadie vlasy.
+Abell31||Veľmi veľký a slabý plynný obal v Rakovi, ktorý žiada mnoho hodín s úzkopásmovým filtrom.
+Abell39||Takmer dokonale okrúhly, jemný guľový obal v Herkulovi, žiari najmä vo svetle kyslíka.
+Jones1||Veľký, slabý prstenec v Pegasovi s dvoma jasnejšími oblúkmi na protiľahlých stranách.
+Sh2-188|Sh2-188 (hmlovina Krevetka)|Stará planetárna hmlovina, ktorá sa rýchlo pohybuje vesmírom. Preto žiari najmä jedna kosákovitá strana.
+Cirrusnebel|Riasnatá hmlovina (celý komplex)|Kompletný zvyšok výbuchu hviezdy v Labuti. S teleobjektívom a úzkopásmovým filtrom sa všetky oblúky zmestia na jednu fotku.
+Simeis3-188|Pickeringov trojuholník|Stredná, klinovitá časť Riasnatej hmloviny z jemných, prepletených vlákien.
+Simeis147|Simeis 147 (Sh2-240)|Obrovský, veľmi slabý zvyšok výbuchu hviezdy medzi Býkom a Povozníkom. Pavučinu vlákien ukážu len úzkopásmové filtre a mnoho hodín.
+Vela-SNR|Zvyšok supernovy Vela|Rozsiahla sieť plynných vlákien na južnej oblohe, ktorá vznikla výbuchom hmotnej hviezdy.
+CTB1||Takmer okrúhly, veľmi slabý zvyšok výbuchu v Kasiopeji, ľahko zameniteľný s planetárnou hmlovinou.
+Sh2-276|Barnardova slučka|Obrovský červený oblúk plynu okolo Orióna. S krátkym ohniskom, tmavou oblohou a Hα filtrom vynikne najmä východná strana.
+Sh2-264|Hmlovina Lambda Orionis|Veľká, okrúhla vodíková hmlovina okolo hlavy Orióna. Je veľmi slabá a vyplní pole teleobjektívu.
+Sh2-261|Lowerova hmlovina|Slabá červená hmlovina na severe Orióna s tmavými pásmi prachu, pomenovaná po dvoch amatérskych astronómoch.
+Sh2-308|Hmlovina Delfín|Modrá plynná bublina okolo veľmi horúcej hviezdy vo Veľkom psovi. Žiari najmä vo svetle kyslíka a podobá sa hlave delfína.
+Sh2-101|Hmlovina Tulipán|Červená hmlovina v Labuti v tvare kvetu tulipánu. Blízko je čierna diera Cygnus X-1.
+Sh2-129|Hmlovina Netopier|Oblúkovitá červená hmlovina v Kefeovi. V nej leží mimoriadne slabý, modrý „Obrovský kalmár“ Ou4.
+Sh2-132|Hmlovina Lev|Vrstevnatá hmlovina v Kefeovi, obrysom pripomína ležiaceho leva.
+Sh2-157|Hmlovina Homárie klepeto|Slabá červená hmlovina v Kasiopeji s dvoma ohnutými ramenami ako klepeto, neďaleko hmloviny Bublina.
+vdB141|Hmlovina Duch|Hnedastý oblak prachu v Kefeovi s výbežkami, ktoré pôsobia ako postavy so zdvihnutými rukami.
+vdB152||Dlhý, úzky oblak prachu v Kefeovi, na jeho špici hviezda vytvára modrú hmlovinu.
+B72|Hadia hmlovina|Úzky oblak prachu v tvare S v Hadonosovi pred hustými hviezdami Mliečnej cesty.
+B78|Hmlovina Fajka|Veľký tmavý oblak prachu v tvare fajky. Ukáže ju už širokouhlý záber letnej Mliečnej cesty.
+B68|Barnard 68|Malá, sýto čierna guľa prachu v Hadonosovi, ktorá zakrýva všetky hviezdy za sebou. Pôsobí ako diera v oblohe.
+B86|Atramentová škvrna|Malý tmavý oblak pred hustým hviezdnym poľom v Strelcovi, hneď vedľa hviezdokopy NGC 6520.
+B143|Barnardovo E (B142/B143)|Dva tmavé oblaky pri Altaire, ktoré spolu tvoria veľké E. Dobre sa zachytia teleobjektívom.
+B150|Hmlovina Morský koník|Zakrivený tmavý oblak prachu v Kefeovi s obrysom morského koníka.
+LDN1235|Hmlovina Žralok|Hnedastý oblak prachu v Kefeovi s profilom žraloka a dvoma malými modrými hmlovinami. Potrebuje tmavú oblohu a trpezlivosť.
+LDN1495|Molekulový oblak v Býkovi (LDN 1495)|Rozvetvené tmavé vlákna prachu v Býkovi, jedno z najbližších rodísk hviezd.
+SagittariusWolke|Veľký oblak v Strelcovi|Jasná časť Mliečnej cesty nad hubicou „Čajníka“. Tu sa medzi oblakmi prachu pozeráme smerom k stredu.
+Schildwolke||Hustý hviezdny oblak letnej Mliečnej cesty s tmavými zálivmi prachu. Na okraji je hviezdokopa Divoká kačica.
+Cr399|Vešiak|Náhodný vzor hviezd v Líške v tvare vešiaka. Jednoduchý cieľ na začiatok.
+Kemble1|Kembleho kaskáda|Rovná retiazka mnohých hviezd v Žirafe, ktorá sa končí pri malej hviezdokope NGC 1502.
+Albireo||Farebný pár hviezd na hlave Labute, jedna hviezda zlatá, druhá modrá. Pri miernom rozostrení farby vyniknú lepšie.
+Mizar|Mizar a Alkor|Známy pár hviezd v oji Veľkého voza, dobré oko ich rozlíši. Samotný Mizar sú v teleskope dve hviezdy.
+Mel111|Hviezdokopa Coma Berenices|Veľmi blízka, široko rozptýlená hviezdokopa, ktorá dáva Vlasom Bereniky ich obrys.
+Mel20|Hviezdokopa Alpha Persei|Jasná hviezdokopa okolo hviezdy Mirfak so zakrivenou retiazkou hviezd, ideálna pre krátke teleobjektívy.
+NGC7789|Karolínina ruža|Stará, bohatá hviezdokopa v Kasiopeji. Retiazky hviezd a tmavé medzery pôsobia ako lupene ruže.
+NGC2169|Hviezdokopa 37|Malá hviezdokopa v Orióne, ktorej hviezdy tvoria číslice 3 a 7.
+NGC6633||Jasná, pretiahnutá hviezdokopa v Hadonosovi, s IC 4756 široký pár.
+IC4665||Riedka hviezdokopa jasných hviezd v Hadonosovi, ľahko sa fotí teleobjektívom.
+NGC6791||Veľmi stará, bohatá hviezdokopa v Lýre z mnohých slabých, žltkastých hviezd.
+NGC6940||Bohatá, staršia hviezdokopa v Líške s červenkastou hviezdou blízko stredu.

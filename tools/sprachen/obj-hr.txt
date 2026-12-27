@@ -1,0 +1,335 @@
+M1|Rakova maglica|Ostatak zvijezde čija je eksplozija opažena 1054. godine. Fotografije pokazuju ovalni sjaj s crvenkastim nitima.
+M2||Gust, malo ovalan kuglasti skup. Na rubu se već kratkim ekspozicijama razdvajaju pojedine zvijezde.
+M3||Kuglasti skup proljetnog neba sa sjajnom jezgrom i širokim rubom zvijezda.
+M4||Bliz, rahli kuglasti skup odmah uz Antares. Ističe se lanac zvijezda preko sredine.
+M5||Kuglasti skup u Zmiji s kompaktnom jezgrom. Dobar za vježbu s ekspozicijama različitog trajanja.
+M6|Skup Leptir|Otvoreni skup čije zvijezde podsjećaju na leptira. Jedna narančasta zvijezda ističe se među plavima.
+M7|Ptolemejev skup|Velik, sjajan skup blizu žalca Škorpiona, usred guste Mliječne staze.
+M8|Maglica Laguna|Svijetli oblak plina podijeljen tamnom prugom prašine. Na slikama jako ružičast do crven, s mladim skupom unutra.
+M9||Mali kuglasti skup; na rubu tamni oblaci prašine prorjeđuju zvjezdano polje.
+M10||Kuglasti skup u Zmijonoscu s lako razlučivim rubom. Zajedno s M12 stane u široko vidno polje.
+M11|Divlja patka|Vrlo bogat otvoreni skup ispred oblaka u Štitu. Oblikom podsjeća na jato pataka u letu.
+M12||Rahlo građen kuglasti skup, susjed M10. Zvijezde se razdvajaju gotovo do sredine.
+M13|Herkulov skup|Prekrasan kuglasti skup ljetnog neba. Fotografije pokazuju gustu jezgru i zavijene lance zvijezda na rubu.
+M14||Kuglasti skup jednolikog izgleda, malo požutio od prašine. Treba veću žarišnu duljinu od susjeda.
+M15|Pegazov skup|Kuglasti skup s neobično gustim središtem. Kratke ekspozicije sprječavaju da jezgra pregori.
+M16|Maglica Orao|Područje nastanka zvijezda s poznatim „Stupovima stvaranja“. Tamni stupovi vide se već sa srednjom žarišnom duljinom.
+M17|Maglica Omega|Sjajna plinska maglica, zvana i Labud. Svijetla greda sa savijenim vratom dobro se vidi na slikama.
+M18||Mali, siromašan skup između maglice Omega i Malog oblaka u Strijelcu. Lijep kao dio širokog polja.
+M19||Kuglasti skup blizu središta Mliječne staze, jasno ovalan umjesto okrugao.
+M20|Maglica Trifid|Ružičasti plin tamnim prugama podijeljen na tri dijela. Pokraj njega prosijava plavo područje koje odbija svjetlo zvijezda.
+M21||Mlad, kompaktan skup koji je često na istoj slici s maglicom Trifid.
+M22|Skup u Strijelcu|Velik kuglasti skup ispred guste zvjezdane pozadine. Već mali teleobjektiv pokazuje ga kao zrnatu kuglu svjetla.
+M23||Jednoliko raspoređen skup mnogo podjednako sjajnih zvijezda koji se dobro ističe.
+M24|Mali oblak u Strijelcu|Nije skup, nego prozor kroz prašinu na daleki dio Mliječne staze. Na rubu upadaju u oči mali tamni oblaci.
+M25||Rahli skup s nekoliko žućkastih zvijezda u sredini, lijep ispred Mliječne staze u Strijelcu.
+M26||Neupadljiv skup u Štitu čije se zvijezde tek s većom žarišnom duljinom odvajaju od okoline.
+M27|Maglica Bučica|Odbačeni omotač umiruće zvijezde. Na slikama sredina svijetli plavozeleno, rub crvenkasto, oblikom poput pješčanog sata.
+M28||Kompaktan kuglasti skup tik do sjajne zvijezde Kaus Borealis u poklopcu „Čajnika“.
+M29||Mali skup čije su najsjajnije zvijezde poredane kao sićušan lonac. Okružen slabom crvenom maglicom u Labudu.
+M30||Kuglasti skup u Jarcu s vrlo gustom jezgrom i kratkim lancima zvijezda na rubu.
+M31|Galaksija Andromeda|Najbliža velika susjedna galaksija. Već teleobjektiv pokazuje svijetlo središte, tamne pruge prašine i dvije pratilje.
+M32||Mala, okrugla pratilja galaksije Andromede. Na slikama izgleda kao neoštra zvijezda na rubu velike susjede.
+M33|Galaksija u Trokutu|Spiralna galaksija viđena gotovo odozgo. Dulje ekspozicije pokazuju rahle krakove s ružičastim mrljama maglica.
+M34||Rahli skup u Perzeju s više bliskih parova zvijezda, dobar za mali teleobjektiv.
+M35||Bogat skup kod nogu Blizanaca. Tik do njega je mnogo dalji skup NGC 2158.
+M36||Mladi skup plavičastih zvijezda u Kočijašu, manji partner M37 i M38.
+M37||Bogat skup u Kočijašu s narančastom zvijezdom u sredini.
+M38||Otvoreni skup čije zvijezde naznačuju kosi križ. Mali skup NGC 1907 odmah je pokraj.
+M39||Široko raspršen skup nekoliko sjajnih zvijezda u Labudu, najbolji s mnogo okoline.
+M40|Winnecke 4|Dvije zvijezde koje su samo slučajno jedna do druge. Messier je ovdje tražio maglicu i par upisao na svoj popis.
+M41||Skup južno od Siriusa s nekoliko crvenkastih zvijezda. U srednjoj Europi je nisko, pazi na slobodan jug.
+M42|Orionova maglica|Sjajno područje nastanka zvijezda u Orionovu maču. Već kratke ekspozicije pokazuju ružičasti plin i zavijena krila, jezgra lako pregori.
+M43|De Mairanova maglica|Sjeverni dio Orionove maglice, odvojen tamnom prugom prašine. Pali je jedna jedina zvijezda.
+M44|Jaslice (Praesepe)|Velik, bliz skup u Raku. Zahvalan cilj za teleobjektive, osobito kad prolazi planet.
+M45|Plejade (Vlašići)|Mladi skup vidljiv golim okom. Dulje ekspozicije pokazuju plave koprene prašine oko sjajnih zvijezda.
+M46||Gust skup mnogo slabih zvijezda. Ispred njega je mala planetarna maglica NGC 2438 kao zelenkasti prsten.
+M47||Sjajan, rahli skup odmah uz M46. Zajedno daju sliku punu kontrasta.
+M48||Prostran skup u Hidri s trokutastim zgusnućem u sredini.
+M49||Velika eliptična galaksija u skupu u Djevici. Ima svijetlu jezgru i jednoliko slabeći halo bez krakova.
+M50||Skup u Jednorogu s pretežno plavim zvijezdama i upadljivom crvenom na rubu.
+M51|Galaksija Vrtlog|Spiralna galaksija plimnim silama povezana s manjom susjedom. Krakovi se vide već sa srednjom žarišnom duljinom.
+M52||Bogat skup u Kasiopeji. S obližnjom maglicom Mjehur čini omiljen par.
+M53||Daleki kuglasti skup u Berenikinoj kosi. Na sliku stane i slabi skup NGC 5053.
+M54||Vrlo daleki kuglasti skup koji pripada maloj susjednoj galaksiji Mliječne staze. Na slikama ostaje malen i kompaktan.
+M55||Velik, rahli kuglasti skup koji se do sredine raspada na zvijezde. Kod nas je nisko na jugu.
+M56||Mali kuglasti skup u Liri ispred gustog polja zvijezda Mliječne staze.
+M57|Prstenasta maglica|Plinski omotač stare zvijezde, sa Zemlje vidljiv kao obojen prsten. Malen, ali dovoljno sjajan za kratke ekspozicije s dugom žarišnom duljinom.
+M58||Prečkasta spirala u skupu u Djevici sa svijetlom jezgrom i nježnim, tijesnim krakovima.
+M59||Eliptična galaksija u skupu u Djevici, jasno izdužena. S M60 stane u isto vidno polje.
+M60||Velika eliptična galaksija na čijem je rubu spirala NGC 4647. Nejednaki par dobro se razdvaja na slikama.
+M61||Spiralna galaksija odozgo s prelomljenim krakovima i mnogo mladih zvjezdanih područja.
+M62||Kuglasti skup s malo pomaknutim središtem, pa izgleda pomalo nesimetrično.
+M63|Galaksija Suncokret|Spiralna galaksija s mnogo kratkih, pahuljastih dijelova krakova koji podsjećaju na cvijet suncokreta.
+M64|Galaksija Crno oko|Galaksija sa širokom tamnom prugom prašine točno ispred svijetle jezgre, na slikama kao masnica na oku.
+M65||Koso viđena spiralna galaksija u Lavu s tankom prugom prašine. S M66 i NGC 3628 čini Lavov triplet.
+M66||Spiralna galaksija s iskrivljenim krakovima, oblikovana privlačenjem susjeda u Lavovu tripletu.
+M67||Za otvoreni skup vrlo star, zato ima mnogo žutih i narančastih zvijezda. Dobar cilj za prirodne boje zvijezda.
+M68||Kuglasti skup u Hidri koji je kod nas samo nisko nad obzorom.
+M69||Mali kuglasti skup na dnu „Čajnika“. U srednjoj Europi treba vrlo bistar jug.
+M70||Kompaktan kuglasti skup uz M69 s malim, svijetlim središtem.
+M71||Vrlo rahli kuglasti skup u Strelici koji na slikama izgleda gotovo kao otvoreni.
+M72||Slab, dalek kuglasti skup u Vodenjaku, zrnat tek s većom žarišnom duljinom.
+M73||Četiri zvijezde u obliku slova Y koje ne pripadaju zajedno. Mali asterizam blizu M72.
+M74||Spiralna galaksija točno odozgo s pravilnim krakovima. Svjetlo joj je jako raspršeno, pa pomažu duge ukupne ekspozicije.
+M75||Vrlo dalek, jako zgusnut kuglasti skup. Na slikama mala svijetla točka mekog ruba.
+M76|Mala Bučica|Mala planetarna maglica u Perzeju. Ima svijetlu gredu i slabe lukove s obje strane.
+M77|Cetus A|Spiralna galaksija s vrlo sjajnom jezgrom u kojoj je aktivna crna rupa. Središte na slikama lako pregori.
+M78||Oblak prašine u Orionu koji plavičasto odbija svjetlo mladih zvijezda. Preko slike idu tamne pruge.
+M79||Kuglasti skup zimskog neba, što je rijetko. Nalazi se u Zecu ispod Oriona.
+M80||Vrlo gust kuglasti skup u Škorpionu, u zvijezde se razlučuje samo na rubu.
+M81|Bodeova galaksija|Velika spiralna galaksija u Velikom medvjedu sa žućkastom jezgrom i finim plavim krakovima. M82 je tik do nje.
+M82|Galaksija Cigara|Izdužena galaksija s burnim nastankom zvijezda. Iz sredine struji crveni plin, jasan na Hα snimkama.
+M83|Južna Vjetrenjača|Prečkasta spirala s jakim krakovima i mnogo ružičastih maglica. Iz srednje Europe vrlo je nisko.
+M84||Gotovo okrugla galaksija na početku Markarjanova lanca. Izgleda kao svijetla, meka mrlja.
+M85||Lećasta galaksija na sjevernom rubu skupa u Djevici, uz manju NGC 4394.
+M86||Velika, izdužena galaksija u Markarjanovu lancu. Duge ekspozicije pokazuju širok halo.
+M87|Virgo A|Golema eliptična galaksija u skupu u Djevici. Iz jezgre izbija mlaz tvari koji duge žarišne duljine mogu pokazati.
+M88||Koso položena spiralna galaksija s pravilnim krakovima, pomalo kao mala Andromeda.
+M89||Gotovo kružna eliptična galaksija. Duge ekspozicije pokazuju nježne lukove ranijih spajanja.
+M90||Koso viđena spirala u skupu u Djevici koja je izgubila plin. Krakovi su joj glatki i blijedi.
+M91||Spirala s izrazito ravnom prečkom i dva slaba kraka.
+M92||Sjajan kuglasti skup u Herkulu, često u sjeni M13, ali jednako lak za snimanje.
+M93||Skup u Krmi sa sjajnim zvijezdama poredanim u klin.
+M94||Galaksija sa svijetlim unutarnjim prstenom mladih zvijezda. Duge ekspozicije pokazuju drugi, slabi prsten izvana.
+M95||Prečkasta spirala u Lavu čiji se krakovi gotovo zatvaraju u krug.
+M96||Malo nagnuta spiralna galaksija s nejednakim krakovima. S M95 i M105 stane u jedno vidno polje.
+M97|Maglica Sova|Okrugao plinski omotač s dvije tamne mrlje kao sovine oči. U blizini je galaksija M108.
+M98||Spirala viđena gotovo s ruba u Berenikinoj kosi s mrljastim prugama prašine.
+M99||Spiralna galaksija odozgo s jednim krakom koji seže dalje od ostalih.
+M100||Spiralna galaksija u skupu u Djevici s dva jasna glavna kraka i više malih pratilja.
+M101|Galaksija Vjetrenjača|Velika spiralna galaksija odozgo sa široko otvorenim krakovima. Površinski je slaba i koristi joj tamno nebo.
+M102|Galaksija Vreteno|Galaksija točno s ruba s tankom, tamnom crtom prašine. Nije sasvim sigurno da je to Messierov upis.
+M103||Mali skup u Kasiopeji trokutastog obrisa s crvenkastom zvijezdom u sredini.
+M104|Galaksija Sombrero|Galaksija gotovo sa strane, s velikim svijetlim središtem i tamnom prugom kao obod šešira.
+M105||Eliptična galaksija u Lavu koja s NGC 3384 i NGC 3389 čini mali trokut.
+M106||Spiralna galaksija s aktivnom jezgrom. Hα snimke pokazuju dodatne crvenkaste krakove plina.
+M107||Rahli kuglasti skup u Zmijonoscu s nejednoliko raspoređenim zvijezdama.
+M108||Uska spiralna galaksija sa strane s mnogo mrlja prašine, na nebu susjeda maglice Sova.
+M109||Prečkasta spirala kod zvijezde Phecda u Velikim kolima. Prečka i krakovi podsjećaju na grčko slovo theta.
+M110||Izdužena pratilja galaksije Andromede, bljeđa od M32 i mekog ruba.
+C1||Vrlo star skup blizu nebeskog pola, kod nas vidljiv cijele godine. Mnoge zvijezde su žućkaste.
+C2||Mala planetarna maglica u Cefeju. Oko sjajne središnje zvijezde je crvenkast omotač otvoren sa strane.
+C3||Velika, blijeda prečkasta spirala u Zmaju, viđena koso. Slabo svjetlo traži dugu ukupnu ekspoziciju.
+C4|Maglica Iris|Oblak prašine koji plavo odbija svjetlo mlade zvijezde. Široke snimke pokazuju smeđe koprene prašine uokolo.
+C5|Skrivena galaksija|Spiralna galaksija odozgo iza prašine Mliječne staze. Zato je blijeda i crvenkasta.
+C6|Maglica Mačje oko|Mala, vrlo sjajna planetarna maglica. Duge ekspozicije otkrivaju ostatke slabog vanjskog omotača.
+C7||Spiralna galaksija u Žirafi s rahlim krakovima i više ružičastih mrlja, slična M33.
+C8||Mali, gust skup u Kasiopeji koji se ističe kao zrnata mrlja.
+C9|Maglica Špilja|Slaba crvena maglica u Cefeju s tamnim urezom kao ulaz u špilju.
+C10||Bogat skup u Kasiopeji, sjajniji od nekih obližnjih Messierovih objekata.
+C11|Maglica Mjehur|Vruća zvijezda vjetrom čestica puše okrugao mjehur u plin. Na slikama je unutar većeg crvenog oblaka.
+C12|Galaksija Vatromet|Spiralna galaksija odozgo s mnogo zvjezdanih eksplozija u zadnjih sto godina. Na sliku stane i skup NGC 6939.
+C13|Skup Sova|Skup čiji uzorak podsjeća na sovu raširenih krila, dvije najsjajnije zvijezde su oči.
+C14|Dvostruki skup h i hi Persei|Dva mlada skupa jedan do drugoga, golim okom vidljiva kao svijetla mrlja. Slike pokazuju plave i nekoliko narančastih zvijezda.
+C15|Treptava maglica|Mala okrugla maglica u Labudu. Kad gledaš ravno u okular kao da nestane, na slikama svijetli plavozeleno.
+C16||Rahli, malo nepravilan skup u Gušterici, pretežno od plavih zvijezda.
+C17||Blijeda patuljasta galaksija vezana uz Andromedu. Duge ekspozicije razluče je u finu maglu zvijezda.
+C18||Patuljasta galaksija u okolini Andromede, malo sjajnija i kompaktnija od susjede NGC 147.
+C19|Maglica Čahura|Okrugla crvena maglica na kraju dugog tamnog oblaka. U širokom polju tamni rep dobro dolazi do izražaja.
+C20|Maglica Sjeverna Amerika|Velika crvena maglica kod Deneba s obrisom Sjeverne Amerike. „Meksički zaljev“ je tamni oblak prašine ispred nje.
+C21||Mala, nepravilna galaksija gotovo pravokutnog obrisa s mnogo ružičastih područja nastanka zvijezda.
+C22|Plava gruda|Sićušna, sjajna planetarna maglica u Andromedi. Na slikama je plavozeleni diskić.
+C23||Spiralna galaksija točno s ruba, cijelom duljinom prorezana tamnom prugom.
+C24|Perseus A|Središnja galaksija skupa u Perzeju. Uskopojasne snimke s dugom žarišnom duljinom pokazuju fine crvene niti plina.
+C25|Međugalaktički lutalica|Iznimno dalek kuglasti skup na rubu naše Mliječne staze. Na slikama ostaje mala, mutna mrlja.
+C26|Galaksija Srebrna igla|Uska galaksija viđena točno sa strane, s jedva izraženim središtem.
+C27|Maglica Polumjesec|Plinski omotač koji je odbacila vruća, masivna zvijezda. Uskopojasni filtri pokazuju crvene niti i fin plavozeleni rub.
+C28||Velik, rahli i star skup u Andromedi, idealan za teleobjektive.
+C29||Koso viđena spirala u Lovačkim psima sa svijetlim središtem. S NGC 5033 čini širok par.
+C30||Kosa spiralna galaksija u Pegazu, okružena s više malih galaksija u pozadini. Blizu je Stephanov kvintet.
+C31|Maglica Plamteća zvijezda|Brza zvijezda AE Aurigae pali plin crveno i boji prašinu u blizini plavo.
+C32|Galaksija Kit|Galaksija sa strane čiji obris nalikuje kitu. Pokraj nje pliva mala pratilja.
+C33|Istočna Koprenasta maglica|Sjajan istočni luk omotača zvijezde koja je eksplodirala prije tisuća godina. Slike pokazuju uvijene crvene i plavozelene niti.
+C34|Zapadna Koprenasta maglica (Vještičja metla)|Zapadni luk Koprenaste maglice, prolazi kraj sjajne zvijezde 52 Cygni. Filtar priguši svjetlo zvijezda.
+C35||Golema eliptična galaksija u središtu skupa u Komi, okružena bezbrojnim manjim galaksijama.
+C36||Kosa spiralna galaksija u Berenikinoj kosi s rahlim krakovima i jasnim područjima nastanka zvijezda.
+C37||Rahli skup u Lisici oko sjajnije zvijezde, u gustom zvjezdanom polju.
+C38|Galaksija Igla|Spiralna galaksija točno s ruba, uska kao igla. Pruga prašine dijeli svijetlo središte.
+C39|Maglica Klaun|Mala planetarna maglica, prije zvana Eskim. Oko svijetle jezgre je iskrzani prsten.
+C40||Kompaktna galaksija u Lavu sa svijetlom jezgrom i tijesno ovijenim, nježnim krakovima.
+C41|Hijade|Vrlo bliz skup u obliku slova V na glavi Bika. Narančasti Aldebaran samo je slučajno ispred.
+C42||Vrlo dalek kuglasti skup u Dupinu, na slikama malen i gust.
+C43||Galaksija sa strane s velikim, okruglim središtem i tankom prugom prašine, svojevrsni mali Sombrero.
+C44||Prečkasta spirala u Pegazu s jakim krakom koji joj daje oblik zavijenog slova S.
+C45||Spiralna galaksija u Volaru s dva jasna unutarnja kraka i slabim vanjskim diskom.
+C46|Hubbleova promjenjiva maglica|Mala lepezasta maglica čiji se sjaj i oblik mijenjaju unutar tjedana. Lijep cilj za serije slika.
+C47||Mali kuglasti skup u Dupinu sa svijetlim središtem, tik do zvijezde u prednjem planu.
+C48||Spiralna galaksija u Raku s glatkim, velikim središtem i finim, pahuljastim krakovima izvana.
+C49|Maglica Rozeta|Velika plinska maglica u obliku cvijeta u Jednorogu. U sredini su mlade zvijezde otpuhale rupu u plinu.
+C50||Mladi skup u srcu Rozete čije vruće zvijezde pale maglicu.
+C51||Slaba, nepravilna patuljasta galaksija u našem susjedstvu koja se na dugim ekspozicijama raspada na zvijezde.
+C52||Eliptična galaksija u Djevici, svijetla u sredini i prema van jednoliko slabija.
+C53|Galaksija Vreteno|Lećasta galaksija s ruba u Sekstantu, bez vidljive pruge prašine. Jasna i na kratkoj ekspoziciji.
+C54||Star, bogat skup u Jednorogu s mnogo slabih, gustih zvijezda.
+C55|Maglica Saturn|Mala planetarna maglica s dva bočna izdanka koji podsjećaju na Saturnove prstene.
+C56|Maglica Lubanja|Prostran, tanak plinski mjehur u Kitu. Tamne rupe u njemu podsjećaju na lubanju.
+C57|Barnardova galaksija|Bliza patuljasta galaksija u Strijelcu s dva mala ružičasta prstena maglica na sjevernom rubu.
+C58|Karolinin skup|Skup u Velikom psu koji je otkrila Caroline Herschel, s mnogo jednako sjajnih zvijezda.
+C59|Jupiterov duh|Sjajna planetarna maglica u Hidri. Izgleda velika otprilike kao Jupiter i ima ovalan unutarnji omotač.
+C60|Galaksije Antene (sjeverni dio)|Sjevernija od dviju galaksija u sudaru. Duge ekspozicije pokazuju dva savijena zvjezdana repa kao ticala.
+C61|Galaksije Antene (južni dio)|Južna partnerica para u Gavranu. Već su toliko spojene da su uvijek zajedno na slici.
+C62||Izdužena spiralna galaksija u Kitu s upadljivom prazninom na sjevernom rubu.
+C63|Maglica Helix|Bliza planetarna maglica koja izgleda kao veliko oko. Nisko je u Vodenjaku, zato izbjegavaj izmaglicu pri obzoru.
+C64|Skup Tau Canis Majoris|Mali, mladi skup tijesno oko sjajne zvijezde Tau u Velikom psu.
+C65|Galaksija u Kiparu|Velika, sjajna kosa spiralna galaksija s mnogo prašine. U srednjoj Europi je tik iznad južnog obzora.
+C66||Dalek, malen kuglasti skup u Hidri koji se razlučuje samo s dugom žarišnom duljinom.
+C67||Prečkasta spirala u Kemijskoj peći s dva duga kraka i svijetlim prstenom oko jezgre.
+C68|Maglica Corona Australis (R CrA)|Mala, promjenjiva maglica kod mlade zvijezde R Coronae Australis. Uokolo su plave maglice i gusta tamna prašina.
+C69|Maglica Kukac|Planetarna maglica u Škorpionu s dva iskrzana krila, zvana i Leptir.
+C70||Bliza spiralna galaksija u Kiparu, rahlim krakovima i ružičastim maglicama podsjeća na M33.
+C71||Neobično gust otvoreni skup u Krmi koji izgleda gotovo kao kuglasti.
+C72||Uska, kosa galaksija južnog neba čije svijetlo središte kao da nije u sredini.
+C73||Gust kuglasti skup u Golubici sa svijetlim središtem. Udobno dostupan samo s juga.
+C74|Južna prstenasta maglica|Ovalna planetarna maglica južnog neba s plavičastom sredinom i crvenkastim rubom.
+C75||Rahli skup u Škorpionu čije su najsjajnije zvijezde u sredini.
+C76||Sjajan, mladi skup u repu Škorpiona. S obližnjom maglicom IC 4628 lijep je motiv za široko polje.
+C77|Centaurus A|Sjajna galaksija sa širokom, tamnom prugom, posljedica spajanja. Iz južne Europe tik iznad obzora.
+C78||Kuglasti skup u Južnoj kruni sa svijetlom jezgrom i rahlim rubom.
+C79||Rahli kuglasti skup u Jedrima čije su zvijezde poredane u kratke lukove.
+C80|Omega Centauri|Golem kuglasti skup, golim okom vidljiv kao neoštra zvijezda. Vjerojatno jezgra nekadašnje patuljaste galaksije.
+C81||Rahli, siromašan kuglasti skup u Žrtveniku ispred guste Mliječne staze.
+C82||Mladi skup u Žrtveniku koji pali susjednu maglicu NGC 6188.
+C83||Spirala viđena gotovo s ruba u Kentauru, od prašine mrljasta i žućkasta.
+C84||Kompaktan kuglasti skup u Kentauru, odmah uz sjajnu zvijezdu M Centauri.
+C85|Skup Omicron Velorum|Bliz, sjajan skup u Jedrima, vidljiv golim okom i dobar za kratke teleobjektive.
+C86||Bliz kuglasti skup u Žrtveniku koji se lako razlučuje u pojedine zvijezde.
+C87||Kuglasti skup u Satu daleko od Mliječne staze, zato pred mirnom pozadinom s malo zvijezda.
+C88||Neupadljiv skup u Šestaru čije su slabe zvijezde jednoliko raspoređene.
+C89|Skup S Normae|Skup u Kutomjeru oko žućkaste zvijezde S Normae koja pravilno pulsira.
+C90||Sićušna planetarna maglica u Kobilici. Bez duge žarišne duljine jedva se razlikuje od zvijezde.
+C91||Velik, bogat skup blizu maglice Carina s plavim i narančastim zvijezdama.
+C92|Maglica Carina|Golemo područje nastanka zvijezda južnog neba s nestabilnom zvijezdom Eta Carinae. Tamne pruge dijele crveni plin.
+C93||Sjajan, velik kuglasti skup u Paunu koji se već malom opremom raspada na zvijezde.
+C94|Kutija s draguljima|Mladi skup u Južnom križu. Crvena zvijezda ističe se među plavima.
+C95||Rahli skup plavih zvijezda u Južnom trokutu, poredanih u lanac.
+C96||Sjajan skup u Kobilici s više crvenih divova, vidljiv golim okom.
+C97|Biserni skup|Gust, mladi skup u Kentauru s dvije upadljive crvene zvijezde među mnogo plavih.
+C98||Mali skup ispred tamne Vreće ugljena kod Južnog križa.
+C99|Vreća ugljena|Tamni oblak prašine kod Južnog križa koji guta svjetlo Mliječne staze. Klasičan širokokutni motiv.
+C100|Maglica Lambda Centauri|Crveni oblak plina s mladim skupom u Kentauru. Pred njim se ocrtavaju male, posve crne kugle prašine.
+C101||Velika spiralna galaksija u Paunu, vjerojatno slična našoj Mliječnoj stazi, s mnogo finih krakova.
+C102|Južne Plejade|Sjajan, bliz skup oko zvijezde Theta Carinae, lijep cilj za teleobjektive.
+C103|Maglica Tarantula|Golema tvornica zvijezda u Velikom Magellanovu oblaku. Svijetli lukovi plina podsjećaju na paukove noge.
+C104||Kuglasti skup u Tukanu, na nebu tik do Malog Magellanova oblaka.
+C105||Rahli kuglasti skup u Muhi, malo prigušen prašinom u prednjem planu.
+C106|47 Tucanae|Sjajan kuglasti skup s vrlo gustom, žućkastom jezgrom. Na južnom nebu vidljiv golim okom.
+C107||Slab, rahli kuglasti skup u Rajskoj ptici blizu južnog nebeskog pola.
+C108||Mutan, široko raspršen kuglasti skup u Muhi uz dugu tamnu prugu prašine.
+C109||Mala planetarna maglica u Kameleonu, blizu južnog nebeskog pola i vidljiva samo s južne polutke.
+NGC1499|Maglica Kalifornija|Duga crvena maglica u Perzeju čiji obris podsjeća na Kaliforniju. Svijetli gotovo samo u Hα i treba prikladan aparat ili filtar.
+NGC281|Maglica Pacman|Okrugla crvena maglica u Kasiopeji. Tamni zaljev prašine čini usta lika iz igre.
+NGC7822||Prostran crveni oblak vodika u Cefeju s tamnim stupovima prašine unutra.
+NGC1333||Plava maglica u gustom oblaku prašine u Perzeju gdje nastaju zvijezde. Male crvene mrlje odaju mlazove plina.
+NGC2024|Maglica Plamen|Žućkasto narančasta maglica uz sjajnu zvijezdu Alnitak u pojasu, prožeta tamnim granama prašine.
+B33|Maglica Konjska glava|Tamni oblak prašine u obliku konjske glave ispred crvene maglice IC 434. Hα filtri jasno istaknu obris.
+IC434||Crvena pruga plina južno od Alnitaka, pozadina maglice Konjska glava.
+NGC2264|Maglica Stožac i skup Božićno drvce|Mladi skup u obliku jele u crvenom plinu. Na vrhu se diže tamni stožac prašine.
+NGC2174|Maglica Majmunska glava|Crvena maglica u Orionu s profilom majmunske glave. Na rubu se vide tamni bridovi prašine.
+NGC6334|Maglica Mačja šapa|Više okruglih crvenih mrlja u Škorpionu, poredanih kao otisak šape. Kod nas je vrlo nisko.
+NGC6357|Maglica Jastog|Veliko područje nastanka zvijezda u Škorpionu sa svijetlim rubovima plina, dobro ide zajedno s Mačjom šapom.
+NGC1977|Maglica Trkač|Plava maglica odmah sjeverno od Orionove. Tamne pruge crtaju lik trkača.
+NGC7380|Maglica Čarobnjak|Maglica oko mladog skupa u Cefeju. Na uskopojasnim slikama podsjeća na čarobnjaka s plaštem.
+NGC2359|Thorova kaciga|Plinski mjehur oko vruće, masivne zvijezde u Velikom psu. Bočni lukovi izgledaju kao krila na kacigi.
+NGC3576|Maglica Kip slobode|Sjajna maglica u Kobilici s velikim petljama plina. Unutra se nazire mali lik s podignutom rukom.
+NGC6188||Maglica u Žrtveniku čiji svijetli i tamni rubovi izgledaju kao dva zmaja u borbi.
+NGC2170||Skupina plavih maglica u velikom oblaku prašine u Jednorogu, među njima pojedina crvena mjesta.
+NGC1931|Maglica Muha|Mala, sjajna maglica u Kočijašu s crvenim i plavim dijelom. Čini par s maglicom Pauk IC 417.
+IC417|Maglica Pauk|Slaba crvena maglica u Kočijašu s nitastim izdancima. Uz nju je sjajna zvijezda Phi Aurigae.
+NGC6820||Crvena maglica u Lisici oko skupa NGC 6823. Dug tamni stup prašine pokazuje na mlade zvijezde.
+NGC2736|Maglica Olovka|Uska, ravna pruga svijetlog plina, dio ostatka supernove Vela.
+NGC1788||Plava refleksijska maglica u Orionu u tamnom oblaku, s crvenkastim rubom.
+NGC7129||Mladi skup u Cefeju u plavoj maglici s malim crvenim lukovima plina.
+NGC7538||Mala sjajna maglica u Cefeju u kojoj nastaju vrlo masivne zvijezde. Blizu je maglice Mjehur.
+IC1805|Maglica Srce|Velika crvena maglica u Kasiopeji čiji obris naznačuje srce. U sredini su mlade zvijezde među stupovima prašine.
+IC1848|Maglica Duša|Izdužena susjeda maglice Srce. Mnogi stupovi prašine pokazuju prema unutra, na vruće zvijezde.
+IC1795|Maglica Riblja glava|Svijetli dio u kutu maglice Srce s jakim tamnim prugama prašine.
+IC1396||Vrlo prostrana okrugla maglica u Cefeju. Pred crvenim plinom ističu se tamni oblaci, među njima Slonova surla.
+IC1396A|Maglica Slonova surla|Vijugav stup prašine u IC 1396 sa svijetlim rubom. U njemu nastaju nove zvijezde.
+IC5070|Maglica Pelikan|Crvena maglica uz Sjevernu Ameriku s profilom pelikana. Na vratu se dižu mali stupovi prašine.
+IC2118|Maglica Vještičja glava|Blijeda plava maglica koju obasjava zvijezda Rigel. Nalikuje licu sa šiljastom bradom.
+IC443|Maglica Meduza|Ostatak eksplozije zvijezde u Blizancima. Svijetla kapa s nitima ispod podsjeća na meduzu.
+IC410|Maglica Punoglavci|Crvena maglica u Kočijašu s dvije male nakupine plina koje izgledaju kao punoglavci.
+IC63|Duh Kasiopeje|Slaba, stožasta maglica kod sjajne zvijezde Gamma Cassiopeiae. Rub svijetli crveno, iza prosijava plavo.
+IC1318|Maglica Gamma Cygni (maglica Leptir)|Široko polje crvenog plina oko zvijezde Sadr u sredini Labuda. Tamni oblak razdvaja dva svijetla „krila“.
+IC4592|Plava konjska glava|Velika plava prašna maglica u Škorpionu nalik konjskoj glavi s uhom. Oko je zvijezda Ni Scorpii.
+IC4604|Maglica Rho Ophiuchi|Plava maglica oko višestruke zvijezde Rho Ophiuchi, dio velikog oblaka prašine.
+RhoOph|Kompleks oblaka Rho Ophiuchi|Šareno polje s plavom, žutom i crvenom maglicom oko Antaresa. Dojmljivo već sa svjetlosno jakim teleobjektivom ako je nebo tamno.
+IC2177|Maglica Galeb|Velika crvena maglica između Jednoroga i Velikog psa s raširenim krilima i okruglom glavom.
+IC4628|Maglica Kozica|Prostrana crvena maglica u Škorpionu blizu skupa NGC 6231, prožeta prašinom.
+IC10||Mala nepravilna galaksija zaklonjena prašinom Mliječne staze. Hα snimke pokazuju mnogo crvenih mjehura.
+NGC2841||Kosa spiralna galaksija u Velikom medvjedu sa svijetlom jezgrom i mnogo kratkih, pahuljastih dijelova krakova.
+NGC2903||Sjajna prečkasta spirala ispred Lavove glave s jakim krakovima i ružičastim maglicama.
+NGC3628|Galaksija Hamburger|Galaksija s ruba u Lavovu tripletu sa širokom prugom prašine. Duge ekspozicije pokazuju slab rep zvijezda.
+NGC3521||Spiralna galaksija u Lavu s pahuljastim krakovima i širokim, mutnim omotačem zvijezda.
+NGC4216||Uska galaksija u Djevici s jasnom prugom prašine, u društvu još dviju galaksija sa strane.
+NGC4656|Galaksija Hokejaška palica|Savijena galaksija blizu galaksije Kit, na jednom kraju prelomljena kao hokejaška palica.
+NGC5907|Galaksija Iver|Vrlo tanka galaksija s ruba u Zmaju. Iznimno duge ekspozicije pokazuju slabe lukove zvijezda uokolo.
+NGC1365||Velika spirala u skupu u Kemijskoj peći s ravnom prečkom i dva zamašna kraka.
+NGC1300||Udžbenička prečkasta spirala u Eridanu čiji krakovi kreću s krajeva prečke.
+NGC2683|Galaksija NLO|Spirala viđena gotovo s ruba u Risu, oblika letećeg tanjura.
+NGC3344||Spiralna galaksija odozgo u Malom lavu s malom prečkom i dvije sjajne zvijezde u prednjem planu.
+NGC3718||Neobično uvijena galaksija u Velikom medvjedu sa savijenom prugom prašine. Na slici je često i mala skupina galaksija.
+NGC4490|Galaksija Čahura|Izobličena galaksija u Lovačkim psima koja međudjeluje s manjom NGC 4485.
+NGC5033||Kosa spiralna galaksija sa svijetlom jezgrom i dalekosežnim, slabim krakovima.
+NGC925||Rahla prečkasta spirala u Trokutu s plavim, nejednolikim krakovima i malim kontrastom.
+NGC4725||Galaksija u Berenikinoj kosi s prečkom i jednim jedinim krakom koji je obavija kao prsten.
+NGC4395||Vrlo blijeda spiralna galaksija u Lovačkim psima sa sićušnom jezgrom i mrljastim krakovima.
+IC2574|Coddingtonova maglica|Patuljasta galaksija blizu M81 unatoč imenu „maglica“. Ružičasta područja nastanka zvijezda skupljena su na jednom kraju.
+LMC|Veliki Magellanov oblak|Pratilja Mliječne staze na južnom nebu, vidljiva golim okom. Slike pokazuju zvjezdanu prečku i mnogo ružičastih maglica.
+SMC|Mali Magellanov oblak|Manja od dviju južnih pratilja. Sjajni kuglasti skup 47 Tucanae u istom je vidnom polju.
+HCG92|Stephanov kvintet|Pet zbijenih galaksija u Pegazu, od kojih je jedna samo slučajno ispred. Ostale povezuju plimni repovi.
+HCG44|Hickson 44 (skupina NGC 3190)|Četiri različite galaksije tijesno zajedno u Lavu, jedna sa savijenom prugom prašine.
+Markarjan|Markarjanov lanac|Zavijen niz galaksija u skupu u Djevici, na čelu s M84 i M86. Zahvalan proljetni motiv za srednje žarišne duljine.
+LeoTriplett|Lavov triplet|Tri galaksije na jednoj slici: M65, M66 i NGC 3628, svaka iz drugog kuta.
+Virgohaufen||Najbliži velik skup galaksija s mnogo više od tisuću članova. Na snimkama teleobjektivom deseci su mrljica oko M87.
+Abell1656|Skup u Komi|Dalek, gusto popunjen skup galaksija. Gotovo svaka neoštra točka na slici zasebna je galaksija.
+Abell426|Skup u Perzeju|Skup galaksija s upadljivim nizom žućkastih galaksija, blizu pojasa Mliječne staze.
+NGC1360||Velik, nježan plinski omotač u Kemijskoj peći. Izgleda kao plavozeleno jaje sa sjajnom zvijezdom u sredini.
+NGC1514|Maglica Kristalna kugla|Slab okrugao omotač oko upadljivo sjajne zvijezde u Biku.
+NGC2438||Mala prstenasta maglica ispred skupa M46, kojem ne pripada.
+NGC5189||Planetarna maglica u obliku slova S koja izgleda kao mala prečkasta spirala.
+NGC6781||Okrugao, blijed mjehur u Orlu čiji južni rub jače svijetli.
+NGC7008|Maglica Fetus|Planetarna maglica u Labudu zavijenog oblika sa svijetlim čvorovima, uz šaren par zvijezda.
+Abell21|Maglica Meduza (Abell 21)|Stara, velika planetarna maglica u Blizancima. Srp crvenog plina podsjeća na zmijsku kosu.
+Abell31||Vrlo velik i slab plinski omotač u Raku koji traži mnogo sati s uskopojasnim filtrom.
+Abell39||Gotovo savršeno okrugla, nježna kuglasta ljuska u Herkulu koja svijetli uglavnom u svjetlu kisika.
+Jones1||Velik, slab prsten u Pegazu s dva svjetlija luka na suprotnim stranama.
+Sh2-188|Sh2-188 (maglica Škampić)|Stara planetarna maglica koja se brzo giba svemirom. Zato svijetli uglavnom jedna srpasta strana.
+Cirrusnebel|Koprenasta maglica (cijeli kompleks)|Cjelovit ostatak eksplozije zvijezde u Labudu. S teleobjektivom i uskopojasnim filtrom svi lukovi stanu na jednu sliku.
+Simeis3-188|Pickeringov trokut|Srednji, klinasti dio Koprenaste maglice od finih, isprepletenih niti.
+Simeis147|Simeis 147 (Sh2-240)|Golem, vrlo slab ostatak eksplozije zvijezde između Bika i Kočijaša. Splet niti pokazuju samo uskopojasni filtri i mnogo sati.
+Vela-SNR|Ostatak supernove Vela|Prostrana mreža plinskih niti na južnom nebu, nastala eksplozijom masivne zvijezde.
+CTB1||Gotovo okrugao, vrlo slab ostatak eksplozije u Kasiopeji, lako ga je zamijeniti s planetarnom maglicom.
+Sh2-276|Barnardova petlja|Golem crveni luk plina oko Oriona. S kratkom žarišnom duljinom, tamnim nebom i Hα filtrom ističe se uglavnom istočna strana.
+Sh2-264|Maglica Lambda Orionis|Velika, okrugla vodikova maglica oko Orionove glave. Vrlo je slaba i ispunjava polje teleobjektiva.
+Sh2-261|Lowerova maglica|Slaba crvena maglica na sjeveru Oriona s tamnim prugama, nazvana po dvojici astronoma amatera.
+Sh2-308|Maglica Dupin|Plavi plinski mjehur oko vrlo vruće zvijezde u Velikom psu. Svijetli uglavnom u svjetlu kisika i nalikuje glavi dupina.
+Sh2-101|Maglica Tulipan|Crvena maglica u Labudu u obliku cvijeta tulipana. U blizini je crna rupa Cygnus X-1.
+Sh2-129|Maglica Šišmiš|Lučna crvena maglica u Cefeju. U njoj je iznimno slaba, plava „Divovska lignja“ Ou4.
+Sh2-132|Maglica Lav|Slojevita maglica u Cefeju čiji obris podsjeća na ležećeg lava.
+Sh2-157|Maglica Kliješta jastoga|Slaba crvena maglica u Kasiopeji s dva savijena kraka kao kliješta, nedaleko od maglice Mjehur.
+vdB141|Maglica Duh|Smećkast oblak prašine u Cefeju s izdancima koji izgledaju kao likovi s podignutim rukama.
+vdB152||Dug, uzak oblak prašine u Cefeju na čijem vrhu zvijezda stvara plavu maglicu.
+B72|Maglica Zmija|Uzak oblak prašine u obliku slova S u Zmijonoscu ispred gustih zvijezda Mliječne staze.
+B78|Maglica Lula|Velik tamni oblak u obliku lule. Pokazuje ga već širokokutna slika ljetne Mliječne staze.
+B68|Barnard 68|Mala, posve crna kugla prašine u Zmijonoscu koja zaklanja sve zvijezde iza sebe. Izgleda kao rupa u nebu.
+B86|Mrlja tinte|Mali tamni oblak ispred gustog zvjezdanog polja u Strijelcu, odmah uz skup NGC 6520.
+B143|Barnardovo E (B142/B143)|Dva tamna oblaka kod Altaira koja zajedno čine veliko E. Lako se snimi teleobjektivom.
+B150|Maglica Morski konjic|Zavijen tamni oblak u Cefeju s obrisom morskog konjica.
+LDN1235|Maglica Morski pas|Smećkast oblak u Cefeju s profilom morskog psa i dvije male plave maglice. Treba tamno nebo i strpljenje.
+LDN1495|Molekularni oblak u Biku (LDN 1495)|Razgranate tamne niti prašine u Biku, jedno od najbližih rodilišta zvijezda.
+SagittariusWolke|Veliki oblak u Strijelcu|Svijetli dio Mliječne staze iznad izljeva „Čajnika“. Ovdje između oblaka prašine gledamo prema središtu.
+Schildwolke||Gust zvjezdani oblak ljetne Mliječne staze s tamnim zaljevima prašine. Na rubu je skup Divlja patka.
+Cr399|Vješalica|Slučajan uzorak zvijezda u Lisici u obliku vješalice. Lagan cilj za početak.
+Kemble1|Kembleova kaskada|Ravan lanac mnogo zvijezda u Žirafi koji završava kod malog skupa NGC 1502.
+Albireo||Šaren par zvijezda na glavi Labuda, jedna zlatna, druga plava. Malo izvan fokusa boje se bolje vide.
+Mizar|Mizar i Alkor|Poznat par zvijezda u rudu Velikih kola, dobro ga oko razdvaja. Sam Mizar u teleskopu su dvije zvijezde.
+Mel111|Skup Berenikina kosa|Vrlo bliz, široko raspršen skup koji Berenikinoj kosi daje obris.
+Mel20|Skup Alpha Persei|Sjajan skup oko zvijezde Mirfak sa zavijenim lancem zvijezda, idealan za kratke teleobjektive.
+NGC7789|Karolinina ruža|Star, bogat skup u Kasiopeji. Lanci zvijezda i tamne praznine izgledaju kao latice ruže.
+NGC2169|Skup 37|Mali skup u Orionu čije zvijezde čine znamenke 3 i 7.
+NGC6633||Sjajan, izdužen skup u Zmijonoscu, širok par s IC 4756.
+IC4665||Rahli skup sjajnih zvijezda u Zmijonoscu, lako se snimi teleobjektivom.
+NGC6791||Vrlo star, bogat skup u Liri od mnogo slabih, žućkastih zvijezda.
+NGC6940||Bogat, stariji skup u Lisici s crvenkastom zvijezdom blizu sredine.
