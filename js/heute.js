@@ -166,7 +166,7 @@
   function teile(s) { s = s.toLowerCase().replace(/α/g, 'a').replace(/,(\d)/g, '.$1'); return (s.normalize ? s.normalize('NFD').replace(/[\u0300-\u036f]/g, '') : s).replace(/f\/(?=\d)/g, ' ').split(/[^a-z0-9.]+/).filter(Boolean); }
   function punkte(x, q, ga) {      /* Treffer: jedes Wort muss passen, genaue Wörter zählen mehr */
     var T = x.w || (x.w = teile(x.t + ' ' + (x.u || ''))), s = 0, ok = q.every(function (y) { var b = 0; T.forEach(function (z) { b = Math.max(b, z === y || z === y + 'mm' ? 3 : z.indexOf(y) === 0 && !(/^[\d.]+$/.test(y) && /^[\d.]/.test(z.slice(y.length))) ? 1 : 0); }); s += b; return b; });
-    if (ok && q.length) { return 10 + s; } return ga.length > 2 && !/^\d+$/.test(ga) && (x.s || (x.s = norm(x.t))).indexOf(ga) >= 0 ? 5 : 0;
+    var g2 = ga.length > 2 && (x.s || (x.s = norm(x.t))).indexOf(ga) >= 0; if (ok && q.length) { return 10 + s + (g2 ? 5 : 0); } return ga.length > 2 && !/^\d+$/.test(ga) && (x.s || (x.s = norm(x.t))).indexOf(ga) >= 0 ? 5 : 0;
   }
   function zeigen() {
     var q = $('hb-s').value.trim(), w = teile(q), ga = norm(q), l = BL.liste(q ? '' : BL.chip).filter(function (x) { x.p0 = q ? punkte(x, w, ga) : 1; return x.p0; }), u = $('hb-l'), gr = null; u.textContent = '';
