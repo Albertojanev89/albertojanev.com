@@ -1,0 +1,32 @@
+name: Satelliten-Bahndaten
+on:
+  schedule:
+    - cron: '47 4 * * *'   # einmal täglich gegen 5:47 Uhr (Winterzeit)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: webseite-aendern
+jobs:
+  aktualisieren:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/observatorium/bahnen_aktualisieren.py
+      - run: python3 tools/build_extra.py
+      - run: python3 tools/build_pages.py
+      - run: python3 tools/pruefen.py
+      - name: Speichern und veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "Nichts zu tun"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Satelliten-Bahndaten aktualisiert"
+          git pull --rebase origin main
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Veröffentlichung nicht angestoßen"

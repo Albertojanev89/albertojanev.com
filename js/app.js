@@ -247,7 +247,7 @@ bu.addEventListener('click',function(){drawer(true)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&dr.classList.contains('open')){drawer(false);bu.focus()}});
 dr.addEventListener('click',function(e){if(e.target.closest('[data-close]')||e.target.closest('a'))drawer(false)});
 /* Seiten – jede Adresse (/astro/ …) ist eine eigene Datei mit nur ihrem eigenen Inhalt.
-   Welche Adresse zu welcher Seite gehört, steht in <body data-seiten="dreieck:belichtungsdreieck …"> (von tools/build_pages.py).
+   Welche Adresse zu welcher Seite gehört, steht in <body data-seiten="bilder:bilder …"> (von tools/build_pages.py).
    Alte Links mit # (z. B. /#astro) werden auf die neue Adresse umgeleitet. Anker wie #kontakt bleiben Anker. */
 var PS={},SL={};(document.body.getAttribute('data-seiten')||'').split(' ').forEach(function(x){var k=x.indexOf(':');if(k>0){PS[x.slice(0,k)]=x.slice(k+1);SL[x.slice(k+1)]=x.slice(0,k)}});
 var LQ=LANG==='de'?'':'?lang='+LANG,HIER=document.querySelector('[data-page]').getAttribute('data-page');
@@ -265,10 +265,10 @@ function route(){
 [].forEach.call(document.querySelectorAll('[data-back]'),function(b){b.addEventListener('click',function(){
   if(history.length>1&&document.referrer.indexOf(location.origin+'/')===0)history.back();else location.href='/'+LQ})});
 addEventListener('hashchange',route);
-/* Principium-Seite: außer auf Deutsch die englische Fassung */
-if(LQ)[].forEach.call(document.querySelectorAll('a[href="/principium/"]'),function(a){a.setAttribute('href','/en/principium/')});
+/* Principium: auf Englisch die eigene englische Seite, sonst wird die deutsche Seite im Browser übersetzt */
+if(LANG==='en')[].forEach.call(document.querySelectorAll('a[href="/principium/"]'),function(a){a.setAttribute('href','/en/principium/')});
 /* Interne Links behalten die Sprache (?lang=en) – auch beim Öffnen in neuem Tab */
-function langLink(a){var h=a.getAttribute('href');if(LQ&&h.indexOf('/astro/lernen/')===0){a.setAttribute('href','/'+LANG+h);return}if(LQ&&h.charAt(0)==='/'&&h.charAt(1)!=='/'&&pageOf(a.pathname)!==null&&!a.search)a.setAttribute('href',a.pathname+LQ+a.hash)}
+function langLink(a){var h=a.getAttribute('href');if(LQ&&h.indexOf('/astro/lernen/')===0){a.setAttribute('href','/'+LANG+h);return}if(LQ&&h.charAt(0)==='/'&&h.charAt(1)!=='/'&&(pageOf(a.pathname)!==null||/^\/(astro|milchstrassen-kalender-2027|principium)\//.test(a.pathname))&&!/\.\w+$/.test(a.pathname)&&!a.search)a.setAttribute('href',a.pathname+LQ+a.hash)}
 [].forEach.call(document.querySelectorAll('a[href^="/"]'),langLink);
 /* Menü: aktuelle Seite markieren, ihre Gruppe aufklappen */
 [].forEach.call(dr.querySelectorAll('nav a[href^="/"]'),function(a){if(pageOf(a.pathname)!==HIER)return;a.setAttribute('aria-current','page');var d=a.closest('details');if(d)d.open=true});
@@ -290,16 +290,7 @@ document.getElementById('copy').addEventListener('click',function(){
 route();ajFire();
 }
 
-/* ===== Drehregler (gemeinsam für Quiz und Belichtungsdreieck) ===== */
-var STOPS={
-  F:[1.4,1.6,1.8,2,2.2,2.5,2.8,3.2,3.5,4,4.5,5,5.6,6.3,7.1,8,9,10,11,13,14,16,18,20,22],
-  T:['30"','15"','8"','4"','2"','1"','1/2','1/4','1/8','1/15','1/30','1/60','1/125','1/250','1/500','1/1000','1/2000','1/4000'],
-  TS:[30,15,8,4,2,1,1/2,1/4,1/8,1/15,1/30,1/60,1/125,1/250,1/500,1/1000,1/2000,1/4000],
-  ISO:[100,125,160,200,250,320,400,500,640,800,1000,1250,1600,2000,2500,3200,4000,5000,6400],
-  LAB:{f:[1.4,2.8,5.6,11,22],t:['30"','2"','1/8','1/60','1/500','1/4000'],iso:[100,200,400,800,1600,3200,6400]},
-  PER:{f:3,t:1,iso:3}
-};
-function EV(f,t,iso){return Math.log(f*f/t)/Math.LN2-Math.log(iso/100)/Math.LN2}
+/* ===== Klickton (YouTube-Karussell, Astro-Labor) ===== */
 var AC=null,CLK={},lastTick=0;
 function mkClick(f1,f2){var sr=AC.sampleRate,n=Math.floor(sr*.045),b=AC.createBuffer(1,n,sr),d=b.getChannelData(0);
   for(var i=0;i<n;i++){var t=i/sr;d[i]=(Math.random()*2-1)*Math.exp(-t/.0012)*.9+Math.sin(2*Math.PI*f1*t)*Math.exp(-t/.005)*.45+Math.sin(2*Math.PI*f2*t)*Math.exp(-t/.012)*.3}
@@ -328,197 +319,6 @@ function tick(hi){
 }
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#sndHint');if(b){audioInit();setTimeout(function(){tick(true);sndHint()},60)}});
 document.addEventListener('visibilitychange',function(){if(!document.hidden&&AC&&AC.state!=='running'){try{AC.resume()}catch(_){}}});
-function makeKnob(el,k,i0,onChange,o){
-  o=o||{};var list=o.list||(k==='f'?STOPS.F:k==='t'?STOPS.T:STOPS.ISO),labs=o.lab||STOPS.LAB[k]||list,n=list.length,st={i:i0,locked:false};
-  el.innerHTML='<div class="hud"></div><div class="arc"></div><div class="ring"></div><div class="halo"></div><div class="dial"><div class="cap"></div><i></i></div>';
-  var ring=el.querySelector('.ring');
-  for(var j=0;j<n;j++){
-    var a=(-135+j/(n-1)*270)*Math.PI/180,big=labs.indexOf(list[j])>=0,m=document.createElement('b');
-    m.className=big?'big':'dot';m.dataset.i=j;if(big)m.textContent=list[j];
-    var r=big?40:32;m.style.left=(50+Math.sin(a)*r)+'%';m.style.top=(50-Math.cos(a)*r)+'%';ring.appendChild(m);
-  }
-  function draw(){
-    el.querySelector('.dial').style.transform='rotate('+(-135+st.i/(n-1)*270)+'deg)';
-    el.style.setProperty('--p',(st.i/(n-1)).toFixed(4));
-    el.setAttribute('aria-valuenow',st.i);el.setAttribute('aria-valuemin',0);el.setAttribute('aria-valuemax',n-1);
-    el.setAttribute('aria-valuetext',(k==='f'?'f/':k==='iso'?'ISO ':'')+list[st.i]);
-    [].forEach.call(ring.children,function(m){m.classList.toggle('on',+m.dataset.i===st.i)});
-  }
-  function set(i,quiet){i=Math.max(0,Math.min(n-1,i));if(i===st.i||st.locked)return;var old=st.i;st.i=i;draw();if(!quiet){tick(i>old);if(navigator.vibrate)navigator.vibrate(3)}onChange&&onChange(i,old)}
-  var drag=false,acc=0,lastA=null;
-  function ang(e){var r=el.getBoundingClientRect();return Math.atan2(e.clientX-r.left-r.width/2,-(e.clientY-r.top-r.height/2))*180/Math.PI}
-  el.addEventListener('pointerdown',function(e){audioInit();drag=true;lastA=ang(e);acc=0;try{el.setPointerCapture(e.pointerId)}catch(_){}e.preventDefault();el.classList.add('grab')});
-  el.addEventListener('pointermove',function(e){
-    if(!drag)return;var a=ang(e),d=a-lastA;if(d>180)d-=360;if(d<-180)d+=360;lastA=a;acc+=d;
-    var stepDeg=Math.max(9,270/(n-1));
-    while(acc>=stepDeg){acc-=stepDeg;set(st.i+1)}while(acc<=-stepDeg){acc+=stepDeg;set(st.i-1)}
-  });
-  function up(){audioInit();drag=false;el.classList.remove('grab')}
-  el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);
-  var wacc=0,wt=0;el.addEventListener('wheel',function(e){e.preventDefault();var now=performance.now();if(now-wt>300)wacc=0;wt=now;var dy=e.deltaMode===1?e.deltaY*30:e.deltaY;wacc+=dy;var th=Math.abs(dy)>=60?1:40;while(wacc<=-th){wacc+=th;set(st.i+1)}while(wacc>=th){wacc-=th;set(st.i-1)}},{passive:false});
-  el.addEventListener('keydown',function(e){var d={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1}[e.key];if(d){e.preventDefault();set(st.i+d)}});
-  draw();
-  return{get:function(){return st.i},val:function(){return list[st.i]},set:function(i){st.i=Math.max(0,Math.min(n-1,i));draw()},lock:function(b){st.locked=b},
-    glow:function(h,s){el.style.setProperty('--gh',h);el.style.setProperty('--gs',s==null?'90%':s)}};
-}
-
-var KLICKI={say:function(){},hop:function(){},wrong:function(){}};
-/* ===== Quiz: Was hätte Alberto eingestellt? ===== */
-(function(){
-var sec=document.querySelector('[data-page="quiz"]');if(!sec)return;
-var F=STOPS.F,T=STOPS.T,TS=STOPS.TS,ISO=STOPS.ISO;
-var Q=[
- {bild:'/galerie/austria-DSC4676HDR.jpg',ort:'Bergsee · Österreich',cam:'Sony a6000',obj:'Sony FE 85 mm F1.8',mm:'85 mm',f:8,t:'1/250',iso:100,tipp:'Für Landschaften ist Blende 8 der Klassiker: von vorne bis hinten scharf. Bei so viel Licht reicht ISO 100 für die beste Bildqualität, und 1/250 Sekunde geht locker aus der Hand.'},
- {bild:'/galerie/austria-DSC4682.jpg',ort:'Waldsee · Österreich',cam:'Sony a6000',obj:'Sony FE 85 mm F1.8',mm:'85 mm',f:3.5,t:'1/500',iso:100,tipp:'Das Foto wirkt dunkel und ruhig, aber draußen war es hell. Mit offener Blende und 1/500 Sekunde bleibt ISO 100 möglich und die Schatten im Wald bleiben schön tief.'},
- {bild:'/galerie/florida-DSC0022.jpg',ort:'Wandbild · Florida',cam:'Sony a6000',obj:'Sony FE 50 mm F1.8',mm:'50 mm',f:2,t:'1/60',iso:3200,tipp:'Abends gibt es kaum Licht. Blende 2 holt so viel Licht wie möglich herein, ISO 3200 hilft nach, und 1/60 Sekunde ist gerade noch kurz genug, um aus der Hand nicht zu verwackeln.'},
- {bild:'/galerie/new-york-DSC0514.jpg',ort:'Manhattan von oben · New York',cam:'Sony a6000',obj:'Sony E PZ 16–50 mm F3.5–5.6 OSS',mm:'50 mm',f:11,t:'1/250',iso:125,tipp:'Von oben soll die ganze Stadt scharf sein, deshalb Blende 11. Das helle Tageslicht erlaubt trotzdem eine kurze Zeit und eine niedrige ISO.'},
- {bild:'/galerie/florida-DSC9992.jpg',ort:'Straße · Florida',cam:'Sony a6000',obj:'Sony E PZ 16–50 mm F3.5–5.6 OSS',mm:'16 mm',f:8,t:'1/125',iso:100,tipp:'Pralle Sonne in Florida: Blende 8, 1/125 Sekunde und ISO 100 sind fast schon das Lehrbuch. Die Zeit reicht, um den Skater scharf einzufangen.'}
-];
-var img=document.getElementById('qzImg'),cv=document.getElementById('qzNoise'),ort=document.getElementById('qzOrt'),cam=document.getElementById('qzCam'),
-    nr=document.getElementById('qzNr'),ptsEl=document.getElementById('qzPts'),needle=document.getElementById('qzNeedle'),
-    res=document.getElementById('qzRes'),go=document.getElementById('qzGo'),hint=document.getElementById('qzHint');
-var START={f:15,t:12,iso:6},q=0,pts=0,done=false,finished=false,touched={};
-function tgtIdx(k){var x=Q[q];return k==='f'?F.indexOf(x.f):k==='t'?T.indexOf(x.t):ISO.indexOf(x.iso)}
-function dist(k){return Math.abs(KN[k].get()-tgtIdx(k))/STOPS.PER[k]}
-var KN={};
-['f','t','iso'].forEach(function(k){
-  var el=sec.querySelector('.knob[data-k="'+k+'"]');
-  KN[k]=makeKnob(el,k,START[k],function(i,old){
-    if(done)return;touched[k]=true;
-    var before=Math.abs(old-tgtIdx(k)),after=Math.abs(i-tgtIdx(k));
-    if(after>before){el.classList.remove('wrong');void el.offsetWidth;el.classList.add('wrong');KLICKI.wrong()}else if(after===0){KLICKI.hop()}
-    update();
-  });
-});
-(function(){var c=cv.getContext('2d');cv.width=360;cv.height=240;var d=c.createImageData(360,240);for(var i=0;i<d.data.length;i+=4){var v=Math.random()*255|0;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}c.putImageData(d,0,0)})();
-function update(){
-  var x=Q[q],c={f:F[KN.f.get()],t:TS[KN.t.get()],iso:ISO[KN.iso.get()]};
-  var diff=EV(x.f,TS[T.indexOf(x.t)],x.iso)-EV(c.f,c.t,c.iso);
-  var b=Math.max(.06,Math.min(4,Math.pow(2,diff*.55)));
-  img.style.filter='brightness('+b.toFixed(3)+')'+(diff>1.5?' contrast('+(1-Math.min(.35,(diff-1.5)*.12)).toFixed(2)+')':'');
-  cv.style.opacity=Math.min(.55,Math.max(0,(Math.log(c.iso/100)/Math.LN2-1)*.09)).toFixed(2);
-  var p=Math.max(-3,Math.min(3,diff));needle.style.left=(50+p/3*50)+'%';
-  needle.style.setProperty('--nh',Math.round(Math.max(0,1-Math.abs(diff)/3)*120));
-  ['f','t','iso'].forEach(function(k){
-    var lab=(k==='f'?'f/':k==='iso'?'ISO ':'')+KN[k].val(),v=document.getElementById('kv-'+k);v.textContent=lab;
-    if(done){KN[k].glow(120);v.style.color=''}
-    else if(!touched[k]){KN[k].glow(42);v.style.color=''}
-    else{var h=Math.round(Math.max(0,1-dist(k)/3)*120);KN[k].glow(h);v.style.color='hsl('+h+',85%,62%)'}
-  });
-}
-function load(){
-  var x=Q[q];done=false;finished=false;touched={};img.src=x.bild;img.alt=L('Foto von Alberto Janev: '+x.ort);ort.textContent=x.ort;
-  cam.innerHTML='<span><em>Kamera</em>'+x.cam+'</span><span><em>Objektiv</em>'+x.obj+'</span><span><em>Brennweite</em>'+x.mm+'</span>';
-  nr.textContent='Foto '+(q+1)+' / '+Q.length;ptsEl.textContent=pts+' Punkte';
-  ['f','t','iso'].forEach(function(k){KN[k].lock(false);KN[k].set(START[k])});
-  res.hidden=true;res.className='qz-res';hint.hidden=false;go.textContent='Auslösen';update();
-}
-function score(){
-  var x=Q[q],c={f:F[KN.f.get()],t:TS[KN.t.get()],iso:ISO[KN.iso.get()]};
-  var dEv=Math.abs(EV(x.f,TS[T.indexOf(x.t)],x.iso)-EV(c.f,c.t,c.iso));
-  function p(d){return Math.max(0,100-d*30)}
-  var s=Math.round(p(dist('f'))*.25+p(dist('t'))*.25+p(dist('iso'))*.2+Math.max(0,100-dEv*35)*.3);
-  pts+=s;ptsEl.textContent=pts+' Punkte';hint.hidden=true;
-  var v=s>=90?'Volltreffer!':s>=70?'Sehr nah dran!':s>=45?'Gar nicht schlecht.':'Da geht noch was.';
-  res.innerHTML='<div class="big">'+s+' / 100</div><p class="v">'+v+'</p><table><tr><th></th><th>Du</th><th>Alberto</th></tr>'+
-   '<tr><td>Blende</td><td>f/'+c.f+'</td><td class="a">f/'+x.f+'</td></tr><tr><td>Zeit</td><td>'+T[KN.t.get()]+'</td><td class="a">'+x.t+'</td></tr><tr><td>ISO</td><td>'+c.iso+'</td><td class="a">'+x.iso+'</td></tr></table><p>'+x.tipp+'</p>';
-  res.hidden=false;done=true;KLICKI.hop();KLICKI.say(s>=90?'Volltreffer! Du denkst wie Alberto!':s>=70?'Wow, richtig nah dran!':s>=45?'Nicht schlecht! Schau dir Albertos Werte an.':'Uff! Aber keine Sorge, Übung macht den Profi.',3800);
-  KN.f.set(F.indexOf(x.f));KN.t.set(T.indexOf(x.t));KN.iso.set(ISO.indexOf(x.iso));
-  ['f','t','iso'].forEach(function(k){KN[k].lock(true)});update();
-  go.textContent=q<Q.length-1?'Nächstes Foto':'Ergebnis';
-}
-function end(){
-  var max=Q.length*100,v=pts>=max*.85?'Du denkst wie ein Profi.':pts>=max*.6?'Starke Leistung, du hast ein gutes Gefühl für Licht.':'Jedes Foto ist eine Entscheidung. Übung macht den Unterschied.';
-  res.className='qz-res qz-end';res.innerHTML='<div class="big">'+pts+' / '+max+'</div><p class="v">'+v+'</p><p>Wie Blende, Zeit und ISO zusammenhängen, siehst du beim <a href="/belichtungsdreieck/">Belichtungsdreieck</a>. Mehr zeige ich auf meinem <a href="/youtube/">YouTube-Kanal</a>.</p>';
-  res.hidden=false;go.textContent='Nochmal spielen';finished=true;KLICKI.hop();KLICKI.say('Geschafft! '+pts+' Punkte. Nochmal?',5000);
-}
-go.addEventListener('click',function(){
-  if(finished){q=0;pts=0;load();sec.querySelector('.qz').scrollIntoView({behavior:RM?'auto':'smooth'});return}
-  if(!done){score();res.scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'});return}
-  if(q<Q.length-1){q++;load();KLICKI.say(['Und dieses hier? Wie würdest du es einstellen?','Neues Foto! Was hätte Alberto gewählt?','Schau aufs Licht. Hell oder dunkel?','Na, was meinst du diesmal?'][q%4],3400);sec.querySelector('.qz').scrollIntoView({behavior:RM?'auto':'smooth'})}else end();
-});
-load();
-})();
-
-/* ===== Belichtungsdreieck ===== */
-(function(){
-var sec=document.querySelector('[data-page="dreieck"]');if(!sec)return;
-var F=STOPS.F,TS=STOPS.TS,T=STOPS.T,ISO=STOPS.ISO,REF=EV(8,1/250,100),NS='http://www.w3.org/2000/svg';
-function $(id){return document.getElementById(id)}
-var poly=$('triPoly'),glow=$('triGlow'),flow=$('triFlow'),parts=[].slice.call($('triParts').children),ring=$('triRing'),evT=$('triEv'),
-    tin=$('triIn'),ghosts=[].slice.call(sec.querySelectorAll('.tp-g')),nz=$('triNoise'),nzs=$('isoNoise'),stat=$('triStat'),hud=$('triHud'),
-    irisHole=$('irisHole'),irisLines=$('irisLines'),gh=$('ghosts'),cF=$('capF'),cT=$('capT'),cI=$('capI'),
-    tvF=$('tvF'),tvT=$('tvT'),tvI=$('tvI'),VX=[].slice.call(sec.querySelectorAll('.tri-v')),
-    bkW=$('bkWater'),bkWave=$('bkWave'),bkS=$('bkStream'),bkD=$('bkDrops'),bkG=$('bkG'),bkOut=$('bkOut'),bkClip=$('bkShape'),bkFull=$('bkFull'),bkLive=$('bkLive');
-var C={x:200,y:225},DIR=[[0,-1],[-.866,.5],[.866,.5]],cur=[0,0,0],goal=[0,0,0],KN={},t0=0,running=false;
-function c01(k){var i=KN[k].get();return k==='f'?1-i/(F.length-1):k==='t'?1-i/(TS.length-1):i/(ISO.length-1)}
-function P(j){return[C.x+DIR[j][0]*cur[j],C.y+DIR[j][1]*cur[j]]}
-function loop(ts){
-  if(!running)return;
-  for(var j=0;j<3;j++){var d=goal[j]-cur[j];cur[j]=Math.abs(d)>.2?cur[j]+d*.16:goal[j]}
-  var p=[P(0),P(1),P(2)],s=p.map(function(a){return a[0].toFixed(1)+','+a[1].toFixed(1)}).join(' ');
-  poly.setAttribute('points',s);glow.setAttribute('points',s);flow.setAttribute('points',s);
-  VX.forEach(function(v,j){v.setAttribute('transform','translate('+p[j][0].toFixed(1)+','+p[j][1].toFixed(1)+')')});
-  /* Lichtpunkte wandern am Rand entlang */
-  var L=[0,0,0],tot=0;for(j=0;j<3;j++){var a=p[j],b=p[(j+1)%3];L[j]=Math.hypot(b[0]-a[0],b[1]-a[1]);tot+=L[j]}
-  parts.forEach(function(c,k){var u=(((ts||0)/1000*.11+k/3)%1)*tot,e=0;while(u>L[e]&&e<2){u-=L[e];e++}var a=p[e],b=p[(e+1)%3],r=Math.min(1,u/L[e]);
-    c.setAttribute('cx',(a[0]+(b[0]-a[0])*r).toFixed(1));c.setAttribute('cy',(a[1]+(b[1]-a[1])*r).toFixed(1))});
-  if(document.hidden){running=false;return}
-  requestAnimationFrame(loop);
-}
-document.addEventListener('visibilitychange',function(){if(!document.hidden)vis()});
-function start(){if(running)return;running=true;sec.classList.remove('drawn');void sec.offsetWidth;sec.classList.add('drawn');requestAnimationFrame(loop)}
-function stop(){running=false}
-function vis(){if(window.AJ_PAGE==='dreieck')start();else stop()}
-addEventListener('ajroute',vis);
-(function(){[nz,nzs].forEach(function(cv){var c=cv.getContext('2d');cv.width=320;cv.height=180;var d=c.createImageData(320,180);for(var i=0;i<d.data.length;i+=4){var v=Math.random()*255|0;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}c.putImageData(d,0,0)})})();
-function fmt(x){return Math.abs(x)<.05?'±0':(x>0?'+':'−')+Math.abs(x).toFixed(1).replace('.',',')}
-function update(changed){
-  var f=F[KN.f.get()],t=TS[KN.t.get()],iso=ISO[KN.iso.get()],ts=T[KN.t.get()],diff=REF-EV(f,t,iso),ad=Math.abs(diff);
-  goal=['f','t','iso'].map(function(k){return 84+70*c01(k)});
-  var h=Math.round(Math.max(0,1-ad/3)*120);sec.style.setProperty('--th',h);
-  ['f','t','iso'].forEach(function(k){KN[k].glow(h)});
-  evT.textContent=fmt(diff);ring.style.strokeDasharray=Math.max(4,100-ad/3*100).toFixed(1)+' 100';
-  var st=ad<.4?'Perfekt belichtet':diff>0?(ad>2?'Viel zu hell':'Zu hell'):(ad>2?'Viel zu dunkel':'Zu dunkel');stat.textContent=st;
-  tvF.textContent='f/'+f;tvT.textContent=ts;tvI.textContent=iso;
-  hud.innerHTML='<span>f/'+f+'</span><span>'+ts+(t>=1?' s':'')+'</span><span>ISO '+iso+'</span>';
-  if(changed!=null){var v=VX[changed];v.classList.remove('pop');void v.offsetWidth;v.classList.add('pop')}
-  /* Foto */
-  tin.style.filter='brightness('+Math.max(.05,Math.min(4.5,Math.pow(2,diff*.6))).toFixed(3)+')'+(diff>1.5?' contrast('+(1-Math.min(.35,(diff-1.5)*.12)).toFixed(2)+')':'');
-  var blur=t>1/250?Math.min(26,(Math.log(t*250)/Math.LN2)*3.4):0;
-  ghosts.forEach(function(g,j){g.style.opacity=blur>0?(.32-j*.05).toFixed(2):'0';g.style.transform='translateX('+((j+1)*blur/4).toFixed(1)+'px)'});
-  var no=Math.min(.6,Math.max(0,(Math.log(iso/100)/Math.LN2-.5)*.1));nz.style.opacity=no.toFixed(2);nzs.style.opacity=(no*1.4+.03).toFixed(2);
-  /* Blende */
-  var open=1-KN.f.get()/(F.length-1),r=6+40*open,rot=open*40,hp=[],ln='';
-  for(var j=0;j<6;j++){var a=(rot+j*60)*Math.PI/180,x=60+Math.cos(a)*r,y=60+Math.sin(a)*r;hp.push(x.toFixed(1)+','+y.toFixed(1));var a2=a+Math.PI/2;ln+='M'+x.toFixed(1)+' '+y.toFixed(1)+'L'+(x+Math.cos(a2)*60).toFixed(1)+' '+(y+Math.sin(a2)*60).toFixed(1)}
-  irisHole.setAttribute('points',hp.join(' '));irisLines.setAttribute('d',ln);
-  cF.textContent='f/'+f+' → '+(f<=2.8?'großes Loch: viel Licht, Hintergrund unscharf':f<=8?'mittleres Loch: ausgewogen':'kleines Loch: wenig Licht, alles scharf');
-  /* Zeit */
-  var n=t>=1/15?10:t>=1/60?7:t>=1/250?4:1,sp=t>=1/15?14:t>=1/60?10:6;gh.innerHTML='';
-  for(j=n-1;j>=0;j--){var c=document.createElementNS(NS,'circle');c.setAttribute('cx',160-j*sp);c.setAttribute('cy',66);c.setAttribute('r',18);c.setAttribute('opacity',(j===0?1:.45*(1-j/n)).toFixed(2));gh.appendChild(c)}
-  cT.textContent=ts+(t>=1?' Sekunden':' Sekunde')+' → '+(t<=1/500?'eingefroren, gestochen scharf':t<=1/60?'aus der Hand scharf':t<1?'Bewegung verwischt':'nur mit Stativ');
-  cI.textContent='ISO '+iso+' → '+(iso<=200?'sauber, kein Rauschen':iso<=1600?'ein bisschen Korn':'deutlich körnig');
-  /* Eimer */
-  var lvl=Math.max(.04,Math.min(1.08,.82*Math.pow(2,diff*.5))),s=1-KN.iso.get()/(ISO.length-1)*.42,
-      w=100*s,x0=80-w/2,x1=80+w/2,top=160-100*s,ins=10*s,full=160-(160-top)*.82;
-  var shape='M'+x0.toFixed(1)+' '+top.toFixed(1)+'H'+x1.toFixed(1)+'L'+(x1-ins).toFixed(1)+' 160H'+(x0+ins).toFixed(1)+'Z';
-  bkOut.setAttribute('d',shape);bkClip.setAttribute('d',shape);
-  bkFull.setAttribute('d','M'+(x0+2).toFixed(1)+' '+full.toFixed(1)+'H'+(x1-2).toFixed(1));
-  var wy=160-(160-top)*Math.min(1,lvl);bkW.setAttribute('y',wy.toFixed(1));bkW.setAttribute('height',(160-wy+2).toFixed(1));
-  var wv='M-40 '+(wy+1);for(var q=-40;q<200;q+=20)wv+=' q5 -4 10 0 t10 0';bkWave.setAttribute('d',wv+' V'+(wy+6)+' H-40Z');
-  var sw=2+9*open;bkS.setAttribute('width',sw.toFixed(1));bkS.setAttribute('x',(80-sw/2).toFixed(1));bkS.setAttribute('height',(wy-30).toFixed(1));
-  bkD.classList.toggle('on',diff>.4);
-  bkLive.textContent=ad<.4?'Genau voll: perfekt belichtet.':diff>0?'Läuft über: Das Foto ist zu hell.':'Noch nicht voll: Das Foto ist zu dunkel.';
-}
-[].forEach.call(sec.querySelectorAll('.tri-c'),function(c){c.addEventListener('click',function(){
-  var v=JSON.parse(c.dataset.v);KN.f.set(F.indexOf(v[0]));KN.t.set(T.indexOf(v[1]));KN.iso.set(ISO.indexOf(v[2]));tick(true);update();
-  [].forEach.call(sec.querySelectorAll('.tri-c'),function(b){b.classList.toggle('on',b===c)});
-})});
-['f','t','iso'].forEach(function(k,j){
-  KN[k]=makeKnob(sec.querySelector('.knob[data-k="'+k+'"]'),k,k==='f'?15:k==='t'?13:0,function(){[].forEach.call(sec.querySelectorAll('.tri-c'),function(b){b.classList.remove('on')});update(j)});
-});
-update();cur=goal.slice();vis();
-})();
 
 /* ===== Astro: Schwarzes Loch mit Akkretionsscheibe ===== */
 (function(){

@@ -1,0 +1,22 @@
+# de|en|sk|it|es|hr|ru
+Passt|It works|Sedí|Va bene|Encaja|Odgovara|Подходит
+Passt nicht|Does not work|Nesedí|Non va bene|No encaja|Ne odgovara|Не подходит
+Passt mit Abstrichen|Works with limits|Sedí s výhradami|Va bene con riserva|Encaja con reservas|Odgovara uz ograničenja|Подходит с оговорками
+Nächste passende Nacht|Next good night|Najbližšia vhodná noc|Prossima notte adatta|Próxima noche adecuada|Sljedeća pogodna noć|Ближайшая подходящая ночь
+Dunkel von {a} bis {b} Uhr (Sonne mindestens 15° unter dem Horizont).|Dark from {a} to {b} (Sun at least 15° below the horizon).|Tma od {a} do {b} (Slnko najmenej 15° pod obzorom).|Buio dalle {a} alle {b} (Sole almeno 15° sotto l’orizzonte).|Oscuro de {a} a {b} (Sol al menos 15° bajo el horizonte).|Mrak od {a} do {b} (Sunce najmanje 15° ispod obzora).|Темно с {a} до {b} (Солнце минимум на 15° ниже горизонта).
+In dieser Nacht wird es hier nicht dunkel genug.|It does not get dark enough here tonight.|V túto noc sa tu dostatočne nezotmie.|In questa notte qui non diventa abbastanza buio.|Esta noche aquí no oscurece lo suficiente.|Ove noći ovdje nije dovoljno mračno.|Этой ночью здесь недостаточно темно.
+Der Mond ist zu {n} % beleuchtet: Schwache Nebel und Galaxien gelingen kaum, Sternhaufen eher.|The Moon is {n}% lit: faint nebulae and galaxies will hardly work, star clusters are easier.|Mesiac je osvetlený na {n} %: slabé hmloviny a galaxie sa sotva podaria, hviezdokopy skôr.|La Luna è illuminata al {n} %: nebulose e galassie deboli riescono a fatica, gli ammassi stellari meglio.|La Luna está iluminada al {n} %: las nebulosas y galaxias débiles apenas salen, los cúmulos mejor.|Mjesec je osvijetljen {n} %: slabe maglice i galaksije teško uspijevaju, zvjezdani skupovi lakše.|Луна освещена на {n} %: слабые туманности и галактики почти не получатся, скопления скорее.
+{n} Tage {a}|{n} days {a}|{n} dní {a}|{n} giorni {a}|{n} días {a}|{n} dana {a}|{n} дн. {a}
+1 Tage {a}|1 day {a}|1 deň {a}|1 giorno {a}|1 día {a}|1 dan {a}|1 день {a}
+Schildwolke|Scutum Star Cloud|Oblak v Štíte|Nube dello Scudo|Nube del Escudo|Oblak u Štitu|Облако Щита
+Virgohaufen|Virgo Cluster|Kopa v Panne|Ammasso della Vergine|Cúmulo de Virgo|Skup u Djevici|Скопление Девы
+SagittariusWolke|Sagittarius Star Cloud|Oblak v Strelcovi|Nube del Sagittario|Nube de Sagitario|Oblak u Strijelcu|Облако Стрельца
+Cirrusnebel|Veil Nebula|Riasnatá hmlovina|Nebulosa Velo|Nebulosa del Velo|Koprenasta maglica|Туманность Вуаль
+Markarjan|Markarian’s Chain|Markarianova reťaz|Catena di Markarian|Cadena de Markarian|Markarjanov lanac|Цепочка Маркаряна
+LeoTriplett|Leo Triplet|Triplet v Levovi|Tripletto del Leone|Triplete de Leo|Lavov triplet|Триплет Льва
+Süden|South|Juh|Sud|Sur|Jug|Юг
+<1>Mission: Sky<2>: Nachtfotos planen, Einstellungen berechnen|<1>Mission: Sky<2>: plan night photos and calculate settings|<1>Mission: Sky<2>: naplánuj nočné fotky, vypočítaj nastavenia|<1>Mission: Sky<2>: pianificare foto notturne, calcolare le impostazioni|<1>Mission: Sky<2>: planificar fotos nocturnas, calcular ajustes|<1>Mission: Sky<2>: planiraj noćne fotografije, izračunaj postavke|<1>Mission: Sky<2>: планирование ночных фото и расчёт настроек
+<1>Astro-Labor<2>: vom Photon zum Pixel|<1>Astro lab<2>: from photon to pixel|<1>Astro laboratórium<2>: od fotónu k pixelu|<1>Laboratorio astro<2>: dal fotone al pixel|<1>Laboratorio astro<2>: del fotón al píxel|<1>Astro laboratorij<2>: od fotona do piksela|<1>Астролаборатория<2>: от фотона к пикселю
+Mond am Himmel|Moon in the sky|Mesiac na oblohe|Luna in cielo|Luna en el cielo|Mjesec na nebu|Луна на небе
+ca. {a}|approx. {a}|cca {a}|ca. {a}|aprox. {a}|oko {a}|около {a}
+Bahnelemente: <1>CelesTrak<2><3><4>.|Orbital elements: <1>CelesTrak<2><3><4>.|Dráhové prvky: <1>CelesTrak<2><3><4>.|Elementi orbitali: <1>CelesTrak<2><3><4>.|Elementos orbitales: <1>CelesTrak<2><3><4>.|Elementi putanje: <1>CelesTrak<2><3><4>.|Элементы орбит: <1>CelesTrak<2><3><4>.

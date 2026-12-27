@@ -1,0 +1,26 @@
+/* Countdown zum nächsten Himmelsereignis auf der Startseite (js/countdown.js) */
+.cdw{padding:clamp(22px,4vw,56px) clamp(14px,4vw,40px);background:#000}.cdw[hidden]{display:none}
+.cd{--or:#d2601a;position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto 1fr;gap:26px clamp(24px,4vw,64px);max-width:1240px;min-height:min(56vw,620px);margin:0 auto;padding:clamp(22px,3vw,40px) clamp(22px,4.5vw,64px) clamp(28px,5vw,72px);border:3px solid var(--or);border-radius:30px;background:#000;color:#fff;overflow:hidden}
+.cd-b{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:0 40%}
+.cd::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.66),rgba(0,0,0,.34) 52%,rgba(0,0,0,0) 80%)}
+.cd-m{grid-column:1/-1;display:flex;align-items:center;gap:14px;margin:0;font:600 1.12rem/1.2 "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif}.cd-m img{width:62px;height:62px}
+.cd-t{align-self:center;max-width:33rem}
+.cd-t h2{margin:0 0 14px;color:#fff;font:600 clamp(1.8rem,3.7vw,3.05rem)/1.12 "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif;text-wrap:balance;overflow-wrap:anywhere;text-shadow:0 2px 18px #000}
+.cd-t p{margin:0 0 26px;color:#fff;font-size:1.08rem;line-height:1.6;text-shadow:0 1px 10px #000,0 0 3px #000}
+.cd-k{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:2px solid var(--or);background:rgba(0,0,0,.5);color:#fff;font-weight:600;text-decoration:none}.cd-k:hover{background:var(--or);color:#000}.cd-k:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.cd-z{display:grid;grid-template-columns:repeat(3,clamp(86px,10.5vw,142px));gap:clamp(10px,2.2vw,34px);align-self:center;text-align:center}
+.cd-z b{display:grid;place-items:center;aspect-ratio:1;background:rgba(128,54,14,.66);color:#fff;font:700 clamp(2.7rem,6.2vw,5.3rem)/1 "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.cd-z span{display:block;margin-top:14px;font:500 clamp(1rem,1.7vw,1.32rem)/1.2 "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif;text-shadow:0 1px 8px #000,0 0 3px #000}
+@media (max-width:900px){
+  .cd{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;gap:22px;min-height:0;padding:20px 20px 30px;border-radius:24px}
+  .cd-b{height:100%;object-position:22% 0}.cd::before{background:linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.5) 45%,rgba(0,0,0,.35))}
+  .cd-m img{width:50px;height:50px}.cd-t{margin-top:clamp(40px,14vw,110px)}.cd-t p{margin-bottom:0}.cd-k{margin-top:22px}
+  .cd-z{grid-template-columns:repeat(3,minmax(0,150px));justify-content:start;order:3}.cd-z span{margin-top:9px}
+}
+/* Band „Mission: Sky“ */
+.ms-band{position:relative;display:flex;align-items:center;gap:clamp(18px,4vw,56px);min-height:300px;padding:clamp(24px,4vw,52px);border:1px solid #fff;border-radius:8px;background:#000;color:#fff;text-decoration:none;overflow:hidden;box-shadow:0 0 26px rgba(255,255,255,.12)}
+.ms-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transition:opacity .3s}.ms-band:hover .ms-bg{opacity:.75}.ms-band:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.ms-l{position:relative;flex:none;width:clamp(120px,21vw,250px);height:auto}
+.ms-t{position:relative;display:grid;gap:12px;justify-items:start;text-shadow:0 1px 12px #000}.ms-t b{font:700 clamp(2rem,4.6vw,3.5rem)/1.05 "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif}.ms-t small{color:#fff;font-size:clamp(1rem,1.7vw,1.25rem);line-height:1.45;text-wrap:balance}
+.ms-t i{display:inline-flex;align-items:center;min-height:48px;margin-top:8px;padding:0 22px;border:1px solid #fff;border-radius:4px;background:rgba(0,0,0,.55);color:#e6c67e;font-style:normal;font-weight:600}
+@media (max-width:620px){.ms-band{flex-direction:column;align-items:flex-start;padding:26px 20px}.ms-l{width:150px}}

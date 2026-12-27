@@ -139,7 +139,7 @@
   function nahe(a, b, l) { var best = null, w = 1e9; l.forEach(function (o) { var x = mod(o.lon - b + 180, 360) - 180, y = o.lat - a; x *= cos(a * R); var q = x * x + y * y; if (q < w) { w = q; best = o; } }); return best; }
   H.ortswahl = function (ort, cb) {
     var feld = document.getElementById('o-ort'), box = document.getElementById('o-liste'), info = document.getElementById('o-info'), treffer = [], aktiv = -1, jetzt = ort;
-    function meldung(t) { info.textContent = t; }
+    function meldung(t) { window.KEINORT = /^Kein Ort/.test(t); info.textContent = t; }
     function zeig(o) { meldung((o.land ? o.land + ', ' : '') + H.zahl(Math.abs(o.lat), 2) + '° ' + (o.lat < 0 ? 'S' : 'N') + ', ' + H.zahl(Math.abs(o.lon), 2) + '° ' + (o.lon < 0 ? 'W' : 'O')); }
     function zu() { box.hidden = true; aktiv = -1; feld.setAttribute('aria-expanded', 'false'); feld.removeAttribute('aria-activedescendant'); }
     function setze(o) { jetzt = o; feld.value = o.name; zu(); zeig(o); cb(o); }
@@ -158,7 +158,7 @@
     }
     feld.value = ort.name; zeig(ort);
     feld.addEventListener('focus', function () { feld.select(); laden(function () {}); }); feld.addEventListener('input', suche);
-    feld.addEventListener('blur', function () { setTimeout(function () { zu(); feld.value = jetzt.name; if (/^Kein Ort/.test(info.textContent)) { zeig(jetzt); } }, 180); });
+    feld.addEventListener('blur', function () { setTimeout(function () { zu(); feld.value = jetzt.name; if (window.KEINORT) { zeig(jetzt); } }, 180); });
     feld.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { zu(); } else if (e.key === 'ArrowDown' && box.hidden) { suche(); } else if (e.key === 'Enter') { e.preventDefault(); if (!box.hidden) { nimm(Math.max(0, aktiv)); } } else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && !box.hidden) {
         e.preventDefault(); aktiv = mod(aktiv + (e.key === 'ArrowDown' ? 1 : -1), treffer.length); [].forEach.call(box.children, function (li, i) { li.setAttribute('aria-selected', String(i === aktiv)); }); feld.setAttribute('aria-activedescendant', 'ol' + aktiv);

@@ -5,33 +5,36 @@ und /astro/milchstrassen-planer/ (Rechnung: js/planer.js, Orte: tools/orte_bauen
 Aufruf:  python3 tools/build_extra.py  und danach  python3 tools/build_pages.py  (Sitemap)
 Kalenderdaten: tools/milchstrasse-2027.json (aus tools/milchstrassen_kalender.py)
 """
-import hashlib, html, json, os
+import hashlib, html, json, os, sys
 from datetime import date, timedelta
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'tools/sprachen'))
+import woerter; woerter.bauen()
 SITE = 'https://albertojanev.com'
 APPLE = 'https://books.apple.com/at/book/principium/id6777663924'
 SKY = 'https://marketplace.skylum.com/classes/principium-bundle'
 VER = lambda f: hashlib.sha1(open(os.path.join(ROOT, f), 'rb').read()).hexdigest()[:8]
 V = VER('css/artikel.css')
+SV = hashlib.sha1(''.join(VER('js/sprachen/' + n) for n in sorted(os.listdir(os.path.join(ROOT, 'js/sprachen')))).encode()).hexdigest()[:8]
 E = lambda s: html.escape(s, quote=True)
 ASNAV = (('/astro/', 'Heute'), ('/astro/milchstrasse/', 'Milchstraße'), ('/astro/live/', 'Live-Himmel'), ('/astro/#werkzeuge', 'Alles'))
 PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Alberto Janev", "url": SITE + "/"}
 
 
 # Kopf, Menü und Fuß der übersetzten Lernseiten (/en/astro/lernen/ …)
-RAHMEN = {'en': ('Home', 'Photos', 'Astrophotography', 'Privacy', 'Legal notice', 'Contact', 'Menu', ('Tonight', 'Milky Way', 'Live sky', 'Everything')),
-          'sk': ('Domov', 'Fotky', 'Astrofotografia', 'Ochrana súkromia', 'Tiráž', 'Kontakt', 'Ponuka', ('Dnes', 'Mliečna cesta', 'Obloha naživo', 'Všetko')),
-          'it': ('Home', 'Foto', 'Astrofotografia', 'Privacy', 'Note legali', 'Contatti', 'Menu', ('Stanotte', 'Via Lattea', 'Cielo dal vivo', 'Tutto')),
-          'es': ('Inicio', 'Fotos', 'Astrofotografía', 'Privacidad', 'Aviso legal', 'Contacto', 'Menú', ('Hoy', 'Vía Láctea', 'Cielo en vivo', 'Todo')),
-          'hr': ('Početna', 'Fotografije', 'Astrofotografija', 'Zaštita podataka', 'Impresum', 'Kontakt', 'Izbornik', ('Danas', 'Mliječna staza', 'Nebo uživo', 'Sve')),
-          'ru': ('Главная', 'Фото', 'Астрофотография', 'Конфиденциальность', 'Выходные данные', 'Контакты', 'Меню', ('Сегодня', 'Млечный Путь', 'Живое небо', 'Всё'))}
+RAHMEN = {'en': ('Home', 'Photos', 'Mission: Sky', 'Privacy', 'Legal notice', 'Contact', 'Menu', ('Tonight', 'Milky Way', 'Live sky', 'Everything')),
+          'sk': ('Domov', 'Fotky', 'Mission: Sky', 'Ochrana súkromia', 'Tiráž', 'Kontakt', 'Ponuka', ('Dnes', 'Mliečna cesta', 'Obloha naživo', 'Všetko')),
+          'it': ('Home', 'Foto', 'Mission: Sky', 'Privacy', 'Note legali', 'Contatti', 'Menu', ('Stanotte', 'Via Lattea', 'Cielo dal vivo', 'Tutto')),
+          'es': ('Inicio', 'Fotos', 'Mission: Sky', 'Privacidad', 'Aviso legal', 'Contacto', 'Menú', ('Hoy', 'Vía Láctea', 'Cielo en vivo', 'Todo')),
+          'hr': ('Početna', 'Fotografije', 'Mission: Sky', 'Zaštita podataka', 'Impresum', 'Kontakt', 'Izbornik', ('Danas', 'Mliječna staza', 'Nebo uživo', 'Sve')),
+          'ru': ('Главная', 'Фото', 'Mission: Sky', 'Конфиденциальность', 'Выходные данные', 'Контакты', 'Меню', ('Сегодня', 'Млечный Путь', 'Живое небо', 'Всё'))}
 OGL = {'de': 'de_AT', 'en': 'en_US', 'sk': 'sk_SK', 'it': 'it_IT', 'es': 'es_ES', 'hr': 'hr_HR', 'ru': 'ru_RU'}
 
 
 def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js='', netz='', astro=''):
     de = lang == 'de'
-    nav = ([('/', 'Start'), ('/bilder/', 'Bilder'), ('/principium/', 'Principium'), ('/astro/', 'Astrofotografie'), ('/youtube/', 'YouTube')] if de else
-           [('/?lang=en', 'Home'), ('/bilder/?lang=en', 'Photos'), ('/en/principium/', 'Principium'), ('/astro/?lang=en', 'Astrophotography'), ('/youtube/?lang=en', 'YouTube'), ('/principium/', 'Deutsch')])
+    nav = ([('/', 'Start'), ('/bilder/', 'Bilder'), ('/principium/', 'Principium'), ('/astro/', 'Mission: Sky'), ('/youtube/', 'YouTube')] if de else
+           [('/?lang=en', 'Home'), ('/bilder/?lang=en', 'Photos'), ('/en/principium/', 'Principium'), ('/astro/?lang=en', 'Mission: Sky'), ('/youtube/?lang=en', 'YouTube'), ('/principium/', 'Deutsch')])
     foot = ([('/datenschutz/', 'Datenschutz'), ('/impressum/', 'Impressum'), ('/#kontakt', 'Kontakt')] if de else
             [('/datenschutz/?lang=en', 'Privacy'), ('/impressum/?lang=en', 'Legal notice'), ('/?lang=en#kontakt', 'Contact')])
     asn, R = ASNAV, None
@@ -46,6 +49,10 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
         css = css + ' css/hud.css'
     else:
         css = css + ' css/neu.css'
+    lern = '/lernen/' in path
+    if not lern:   # Übersetzung im Browser, Sprachwahl im Kopf
+        js = 'js/uebersetzen.js ' + js
+    lade = '' if lern or not de else '<script src="/js/sprachen/laden-a.js?v=%s" data-v="%s" data-w="%s"></script>\n' % (VER('js/sprachen/laden-a.js'), SV, 'a o' if 'objekte.js' in js else 'a')
     zus = ''.join(f'<link rel="stylesheet" href="/{x}?v={VER(x)}">\n' for x in css.split()) + ''.join(f'<script src="/{x}?v={VER(x)}" defer></script>\n' for x in js.split())
     a = ''.join('<link rel="alternate" hreflang="%s" href="%s">\n' % (l, SITE + p) for l, p in alts)
     n = ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (astro and h.split('?')[0] == '/astro/') else '', t) for h, t in nav)
@@ -53,8 +60,8 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
         n += '<a href="/en/principium/" lang="en">English</a>'
     unter = ''
     if astro:
-        unter = '<nav class="as-nav" aria-label="' + (R[2] if R else 'Astrofotografie') + '"><a class="hm-k" href="' + nav[0][0] + '" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 9.800V20h4.5v-5.5h3V20H18V9.800"/></svg></a>' + ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (h.endswith('#werkzeuge') and path not in [x for x, _ in ASNAV]) else '', t) for h, t in asn) + '</nav>\n'
-    crumb = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start" if de else R[0] if R else "Home", "item": SITE + "/"}, *([{"@type": "ListItem", "position": 2, "name": R[2] if R else "Astrofotografie", "item": SITE + "/astro/"}] if astro else []), {"@type": "ListItem", "position": 3 if astro else 2, "name": cur, "item": u}]}
+        unter = '<nav class="as-nav" aria-label="' + (R[2] if R else 'Mission: Sky') + '"><a class="hm-k" href="' + nav[0][0] + '" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 9.800V20h4.5v-5.5h3V20H18V9.800"/></svg></a>' + ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (h.endswith('#werkzeuge') and path not in [x for x, _ in ASNAV]) else '', t) for h, t in asn) + '</nav>\n'
+    crumb = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start" if de else R[0] if R else "Home", "item": SITE + "/"}, *([{"@type": "ListItem", "position": 2, "name": R[2] if R else "Mission: Sky", "item": SITE + "/astro/"}] if astro else []), {"@type": "ListItem", "position": 3 if astro else 2, "name": cur, "item": u}]}
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph + [PERSON, crumb]}, ensure_ascii=False).replace('</', '<\\/')
     out = f'''<!DOCTYPE html>
 <html lang="{'de-AT' if de else lang}"><head><meta charset="utf-8">
@@ -79,7 +86,7 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{ld}</script>
 <link rel="stylesheet" href="/css/artikel.css?v={V}">
-{zus}</head><body{' class="as"' if astro else ''}>
+{lade}{zus}</head><body{' class="as"' if astro else ''}>
 <header class="top"><div class="w wide"><a href="{nav[0][0]}"><img src="/logo.png" width="184" height="240" alt="Alberto Janev"></a><nav aria-label="{'Menü' if de else R[6] if R else 'Menu'}">{n}</nav></div></header>
 {unter}<main>
 {body}
@@ -140,7 +147,7 @@ page('/principium/', 'de', 'Principium: Fotobuch über Licht von Alberto Janev',
 <h3>Worum geht es in den Videos des Bundles?</h3>
 <p>Unter anderem um RAW-Dateien und Presets, die Wahl der Kamera, die beste Zeit für Aufnahmen draußen, das Belichtungsdreieck und die Bearbeitung eines Milchstraßenfotos.</p>
 <h2>Vorher gratis ausprobieren</h2>
-<ul class="l"><li><a href="/belichtungsdreieck/">Belichtungsdreieck</a>: drei Regler, ein Foto</li><li><a href="/quiz/">Foto-Quiz</a>: Was hätte Alberto eingestellt?</li><li><a href="/astro/">Astro-Labor</a>: vom Photon zum Pixel</li><li><a href="/milchstrassen-kalender-2027/">Milchstraßen-Kalender 2027 für Österreich</a></li></ul>
+<ul class="l"><li><a href="/astro/">Mission: Sky</a>: Nachtfotos planen, Einstellungen berechnen</li><li><a href="/astro/#labor">Astro-Labor</a>: vom Photon zum Pixel</li><li><a href="/milchstrassen-kalender-2027/">Milchstraßen-Kalender 2027 für Österreich</a></li></ul>
 </div>''', book('de'), '/og.jpg', ALT, 'Principium')
 
 page('/en/principium/', 'en', 'Principium: A Photography Book About Light by Alberto Janev', 'Principium explains light, aperture, shutter speed and ISO in plain words, from physics to Milky Way photos. English eBook bundle with videos and presets.', f'''
@@ -161,7 +168,7 @@ page('/en/principium/', 'en', 'Principium: A Photography Book About Light by Alb
 <h3>Is Principium suitable for beginners?</h3><p>Yes. It is written for people who no longer want to shoot in automatic mode, and it explains aperture, shutter speed and ISO from the start.</p>
 <h3>Do I need an expensive camera?</h3><p>No. Knowledge, preparation and seeing matter more than expensive gear.</p>
 <h2>Try it for free first</h2>
-<ul class="l"><li><a href="/belichtungsdreieck/?lang=en">Exposure triangle</a>: three dials, one photo</li><li><a href="/quiz/?lang=en">Photo quiz</a>: what would Alberto have set?</li><li><a href="/astro/?lang=en">Astro lab</a>: from photon to pixel</li></ul>
+<ul class="l"><li><a href="/astro/?lang=en">Mission: Sky</a>: plan night photos and calculate settings</li><li><a href="/astro/?lang=en#labor">Astro lab</a>: from photon to pixel</li></ul>
 </div>''', book('en'), '/og.jpg', ALT, 'Principium')
 
 # ------------------------------------------------------------------ Kalender
@@ -225,8 +232,8 @@ page('/milchstrassen-kalender-2027/', 'de', 'Milchstraßen-Kalender 2027 für Ö
 <p>Der Planer rechnet dir jede Nacht für jeden Ort aus, mit Wetter, Mondkalender und Animation.</p>
 <p class="as-mehr"><a href="/astro/milchstrassen-planer/">Planer starten</a></p>
 <h2>Weiter üben</h2>
-<p>Im Astro-Labor siehst du, warum mehrere Aufnahmen weniger rauschen als eine. Blende, Zeit und ISO erklärt das Belichtungsdreieck. Ausführlich steht die Planung in meinem Buch.</p>
-<p class="as-mehr"><a href="/astro/#labor">Astro-Labor</a><a href="/belichtungsdreieck/">Belichtungsdreieck</a><a href="/principium/">Buch Principium</a></p>
+<p>Im Astro-Labor siehst du, warum mehrere Aufnahmen weniger rauschen als eine. Ausführlich steht die Planung in meinem Buch.</p>
+<p class="as-mehr"><a href="/astro/#labor">Astro-Labor</a><a href="/principium/">Buch Principium</a></p>
 <h2>Wie der Kalender berechnet ist</h2>
 <p class="sm">Berechnet mit der offenen Astronomie-Bibliothek Astropy in Schritten von 5 Minuten für Schärding (48,46° N, 13,43° O). Gezeigt wird je Neumond die Nacht mit langem Zeitfenster, die dem Neumond am nächsten liegt. „Gute Abende“ erreichen mindestens 80 % des längsten Zeitfensters. Stand: Dezember 2026.</p>
 </div>''', [{"@type": "Article", "headline": "Milchstraßen-Kalender 2027 für Österreich", "inLanguage": "de-AT", "author": {"@id": SITE + "/#person"}, "datePublished": "2026-12-26", "image": SITE + "/bilder/astro/p2-final.jpg", "mainEntityOfPage": SITE + "/milchstrassen-kalender-2027/"}], '/bilder/astro/p2-final.jpg', (), 'Milchstraßen-Kalender 2027', 'css/astro.css', 'js/leiste.js', astro='kalender')
@@ -309,7 +316,7 @@ Q_OR = 'Ortsdaten: <a href="https://www.geonames.org/" target="_blank" rel="noop
 kn = lambda an, t, on=True, i='': f'<button type="button" data-an="{an}"{" id=" + chr(34) + i + chr(34) if i else ""} aria-pressed="{str(on).lower()}">{t}</button>'
 dl = lambda *a: '<dl>' + ''.join(f'<div><dt>{t}</dt><dd id="{i}"></dd></div>' for i, t in a) + '</dl>'
 
-WELT_Q = 'Satelliten: Daten aus <a href="https://planet4589.org/space/gcat" target="_blank" rel="noopener noreferrer">GCAT</a> (J. McDowell, planet4589.org/space/gcat), <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, Auswahl und gekürzt. Bahnelemente: <a href="https://celestrak.org/" target="_blank" rel="noopener noreferrer">CelesTrak</a>. Planetenkarten: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener noreferrer">Solar System Scope</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, angepasst. Mondkarte: NASA/LRO, gemeinfrei. Galaxie und Flugbahnen der Sonden: eigene Berechnung. Diese Webseite gehört nicht zur NASA.'
+WELT_Q = 'Satelliten: Daten aus <a href="https://planet4589.org/space/gcat" target="_blank" rel="noopener noreferrer">GCAT</a> (J. McDowell, planet4589.org/space/gcat), <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, Auswahl und gekürzt. Bahnelemente: <a href="https://celestrak.org/" target="_blank" rel="noopener noreferrer">CelesTrak</a><span id="bahn-stand"></span>. Planetenkarten: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener noreferrer">Solar System Scope</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, angepasst. Mondkarte: NASA/LRO, gemeinfrei. Galaxie und Flugbahnen der Sonden: eigene Berechnung. Diese Webseite gehört nicht zur NASA.'
 ob('milchstrasse', 'Milchstraße in Echtzeit: Planeten, Satelliten und Sonden der NASA · Alberto Janev', 'Von der Galaxie bis zur Raumstation: Planeten an ihrer genauen Position, alle Satelliten und Sonden der NASA seit 1958 mit Flugbahn. Zeit vor- und zurückspulen.', f'''
 <div class="vo-k"><h1 id="welt-h">Milchstraße in Echtzeit</h1><p id="welt-p">Von der Galaxie bis zur Raumstation. Dreh die Zeit zurück und sieh jede Mission der NASA starten.</p></div>{NOJS}
 <div class="vo"><div class="we-l-w" id="welt-l"></div>
@@ -396,7 +403,7 @@ ob('rechner', 'Astrofotografie-Rechner: Bildfeld, Belichtung, Startrails · Albe
 <details class="fe" open><summary>Zeitraffer</summary><div class="ein">{fld('z-s', 'Länge des Films in Sekunden', '10')}<div><label for="z-fps">Bilder je Sekunde</label><select id="z-fps"><option>24</option><option selected>25</option><option>30</option><option>60</option></select></div>{fld('z-i', 'Abstand zwischen zwei Bildern in Sekunden', '15')}{fld('z-mb', 'Größe einer Aufnahme in MB', '40')}</div>{dl(('z-n', 'Anzahl'), ('z-d', 'So lange stehst du draußen'), ('z-g', 'Speicherplatz'))}</details>
 <details class="fe" open><summary>Stacking</summary><div class="ein">{fld('k-n', 'Anzahl der Aufnahmen', '15')}{fld('k-t', 'Belichtung je Bild in Sekunden', '8')}</div>{dl(('k-g', 'Gesamtbelichtung'), ('k-r', 'Rauschen sinkt'), ('k-m', 'Für halb so viel Rauschen'))}<p class="tx">Das Rauschen sinkt mit der Wurzel aus der Anzahl. Viermal so viele Bilder halbieren es.</p></details>
 <details class="fe" open><summary>Teleskop</summary><div class="ein">{fld('t-d', 'Öffnung in mm', '80')}{fld('t-f', 'Brennweite in mm', '480')}{fld('t-p', 'Pixelgröße in µm', '3,76')}{fld('t-s', 'Luftunruhe in Bogensekunden', '3')}</div>{dl(('t-o', 'Öffnungsverhältnis'), ('t-r', 'Kleinstes Detail'), ('t-k', 'Bildmaßstab'), ('t-u', 'Pixel zur Luftunruhe'), ('t-l', 'Lichtsammlung'))}</details>
-</div></div><div class="w ob"><h2>So wird gerechnet</h2><ul class="l"><li>Bildfeld: 2 × arctan(Sensorseite ÷ 2 ÷ Brennweite), für Motive im Unendlichen.</li><li>NPF-Regel nach Frédéric Michaud, in der genauen Fassung mit Blende, Brennweite, Pixelgröße und Himmelsgegend.</li><li>Kleinstes Detail: Rayleigh-Grenze bei grünem Licht. In der Praxis begrenzt fast immer die Luftunruhe.</li><li>Vergleich mit dem Auge: Pupille mit 7 mm Durchmesser.</li></ul><p class="as-mehr"><a href="/astro/arten/">Alle Arten der Astrofotografie</a><a href="/belichtungsdreieck/">Belichtungsdreieck</a></p></div>''', 'Astrofotografie-Rechner', 'js/leiste.js js/rechner.js js/bewegung.js')
+</div></div><div class="w ob"><h2>So wird gerechnet</h2><ul class="l"><li>Bildfeld: 2 × arctan(Sensorseite ÷ 2 ÷ Brennweite), für Motive im Unendlichen.</li><li>NPF-Regel nach Frédéric Michaud, in der genauen Fassung mit Blende, Brennweite, Pixelgröße und Himmelsgegend.</li><li>Kleinstes Detail: Rayleigh-Grenze bei grünem Licht. In der Praxis begrenzt fast immer die Luftunruhe.</li><li>Vergleich mit dem Auge: Pupille mit 7 mm Durchmesser.</li></ul><p class="as-mehr"><a href="/astro/arten/">Alle Arten der Astrofotografie</a></p></div>''', 'Astrofotografie-Rechner', 'js/leiste.js js/rechner.js js/bewegung.js')
 
 ART = [
  ('milchstrasse', 'Milchstraße mit Landschaft', 'Der beste Einstieg. Du brauchst nur Kamera, Stativ und einen dunklen Platz.', [('Ausrüstung', 'Weitwinkel mit großer Blende, Stativ'), ('Brennweite', '12 bis 35 mm'), ('Startwerte', 'f/2 bis f/2,8, 10 bis 20 s, ISO 1600 bis 6400'), ('Beste Zeit', 'Neumond, März bis September'), ('Wichtig', 'Für scharfe Sterne von Hand auf einen hellen Stern fokussieren')], '', [('/astro/milchstrassen-planer/', 'Nacht planen'), ('/astro/rechner/', 'Belichtung ausrechnen')]),

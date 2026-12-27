@@ -29,13 +29,17 @@ python3 tools/pruefen.py        # findet kaputte Links und fehlende Bilder
 
 - **Webseite prüfen:** nach jeder Änderung.
 - **YouTube-Aufrufzahlen:** täglich, für die Seite YouTube.
+- **Satelliten-Bahndaten:** täglich eine Abfrage bei CelesTrak (`tools/observatorium/bahnen_aktualisieren.py`, Katalognummern in `daten/satnr.json`).
 - **Weihnachtsgeschenk entfernen:** am 7. Jänner 2027. Danach kann die Datei `.github/workflows/geschenk-entfernen.yml` gelöscht werden.
 
 ## Rechte
 
 © 2026 Alberto Janev. Alle Rechte vorbehalten, siehe [LICENSE](LICENSE).
 
-## Intergalaktisches Observatorium für Astrofotografen (/astro/)
+## Mission: Sky (/astro/)
+- Abzeichen `bilder/astro/mission-sky.svg` (Entwurf in `tools/marke/logo.py`), Auftakt `js/intro.js` + `css/intro.css`: nur beim Öffnen von außen, überspringbar, nichts gespeichert.
+- **Countdown** auf der Startseite: `js/countdown.js`, `css/countdown.css`. Erscheint 7 Tage vor dem nächsten Ereignis und verschwindet bei Beginn. Liste bis 2035: `tools/observatorium/countdown.py` erzeugt `js/countdown-daten.js`, Bilder `countdown_bilder.py`. Vorschau mit `/?jetzt=2027-02-19T12:00:00Z`.
+- **Übersetzung der Unterseiten** (live, atlas, objekte, ereignisse, rechner, arten, wissen, Planer, Kalender, Principium): `js/uebersetzen.js` mit `js/sprachen/a-<l>.js` und `o-<l>.js`, gebaut von `tools/sprachen/woerter.py` aus `de.txt` (Zeilennummer = Schlüssel), `<l>.txt`, `obj-<l>.txt`, `sternbilder.txt`. Neue Texte kommen in `zusatz.txt`. Fehlendes zeigt `window.__fehlt` in der Konsole.
 - **Heute-Planer** auf der Übersicht: `js/heute.js` (Rechnung, Texte in vier Sprachen), `css/heute.css`. Motiv, Ort und Nacht wählen, Antwort lesen. Belichtung, ISO, Himmelshelligkeit: `js/belichtung.js`. Kameras, Objektive, Teleskope: `tools/observatorium/ausruestung.py` erzeugt `js/ausruestung.js` (Objektive teils Lensfun, CC BY-SA 3.0, Nennung nicht entfernen). Milchstraßen-Regeln müssen gleich bleiben wie in `js/planer.js`.
 - `js/buehne.js`: Fenster ins All (WebGL, eine Szene je Motiv). `js/warum.js`: Erklärung „Warum dieses Ergebnis?“ mit den eigenen Zahlen.
 - **Sprachen** DE, EN, SK, IT, ES, HR, RU: Wörterbücher in `js/sprachen/<sprache>.js` (Teile `seite`, `heute`, `warum`, `namen`), geladen von `js/sprachen/laden.js`. Schlüssel in `seite` = deutscher Text; wer Deutsch ändert, ändert den Schlüssel in allen sechs Dateien mit. EN/SK/IT des Planers stehen direkt in `js/heute.js`.

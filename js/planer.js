@@ -588,7 +588,7 @@
     s.onerror = function () { var alle = warten; warten = []; alle.forEach(function (f) { f(false); }); meldung('Die Ortsliste konnte nicht geladen werden. Du kannst Koordinaten eingeben, zum Beispiel 48,46 13,43.'); };
     document.head.appendChild(s);
   }
-  function meldung(t) { $('p-info').textContent = t; }
+  function meldung(t) { window.KEINORT = /^Kein Ort/.test(t); $('p-info').textContent = t; }
   function koord(s) {             /* 48,46 13,43 | 48.46, 13.43 | 48.46 N 13.43 O | 48°27' N 13°26' O */
     if (!/^[\d\s.,;°'′’"″”\-NSOEW]+$/i.test(s) || !/\d/.test(s)) { return null; }
     s = s.indexOf('.') >= 0 ? s.replace(/,/g, ' ') : s.replace(/,(?=\s)/g, ' ').replace(/,/g, '.');
@@ -631,7 +631,7 @@
   function nimm(i) { var o = treffer[i]; if (!o) { return; } if (o.k) { ausKoord(o.k); } else { setze(o); } }
   feld.addEventListener('focus', function () { feld.select(); laden(function () {}); });
   feld.addEventListener('input', suche);
-  feld.addEventListener('blur', function () { setTimeout(function () { zu(); feld.value = S.ort.name; if (/^Kein Ort/.test($('p-info').textContent)) { meldung(S.info); } }, 180); });
+  feld.addEventListener('blur', function () { setTimeout(function () { zu(); feld.value = S.ort.name; if (window.KEINORT) { meldung(S.info); } }, 180); });
   feld.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') { zu(); } else if (e.key === 'ArrowDown' && box.hidden) { suche(); } else if (e.key === 'Enter') { e.preventDefault(); if (!box.hidden) { nimm(Math.max(0, aktiv)); } } else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && !box.hidden) {
       e.preventDefault(); aktiv = mod(aktiv + (e.key === 'ArrowDown' ? 1 : -1), treffer.length);
