@@ -5,7 +5,7 @@
 .w.pl{max-width:1240px}
 .pl button{min-width:46px}.pl [hidden]{display:none!important}
 .pl button{font:600 .92rem/1.2 var(--sans);color:#eee;background:#030405;border:1px solid #0c1118;border-radius:8px;min-height:48px;padding:10px 16px;cursor:pointer}
-.pl button:hover{border-color:var(--gold)}
+.pl button:hover{border-color:#fff}
 .pl button:focus-visible,.pl input:focus-visible,.pl-u:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .pl-wahl{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px 24px;align-items:end}
 .pl-wahl label{display:block;color:var(--mut);font-size:.88rem;margin:0 0 6px}
@@ -24,15 +24,15 @@
 #p-nacht{color:#e4e4e4;font-size:.95rem}
 #p-wort{display:flex;align-items:center;gap:.32em;margin:4px 0 6px;color:#fff;font:300 clamp(2rem,5vw,3.4rem)/1.1 var(--sans)}
 #p-wort::before{content:"";flex:none;width:.62em;height:.62em;border-radius:50%;border:3px solid #9a9a9a}
-.u2 #p-wort{color:var(--gold)}.u2 #p-wort::before{background:var(--gold);border-color:var(--gold)}
-.u1 #p-wort::before{border-color:var(--gold);background:linear-gradient(90deg,var(--gold) 50%,transparent 50%)}
+.u2 #p-wort{color:var(--gold)}.u2 #p-wort::before{background:var(--gold);border-color:#fff}
+.u1 #p-wort::before{border-color:#fff;background:linear-gradient(90deg,var(--gold) 50%,transparent 50%)}
 #p-grund{color:#f0f0f0;max-width:52ch;line-height:1.5}
-#p-weiter{pointer-events:auto;margin-top:14px;background:var(--gold);border-color:var(--gold);color:#020304;border-radius:5px;text-shadow:none}
+#p-weiter{pointer-events:auto;margin-top:14px;background:var(--gold);border-color:#fff;color:#020304;border-radius:5px;text-shadow:none}
 #p-weiter:hover{background:#afe4fd}
 /* Zeitleiste */
 .pl-leiste{background:#020304;border-radius:0 0 22px 22px;padding:18px clamp(14px,2.4vw,30px) 22px}
 .pl-jetzt{display:flex;align-items:center;gap:14px;margin:0 0 14px}
-#p-play{flex:none;width:56px;height:56px;padding:0;border-radius:50%;background:var(--gold);border-color:var(--gold);display:grid;place-items:center}
+#p-play{flex:none;width:56px;height:56px;padding:0;border-radius:50%;background:var(--gold);border-color:#fff;display:grid;place-items:center}
 #p-play:hover{background:#afe4fd}
 #p-play svg{width:22px;height:22px;fill:#020304}#p-play .pa,#p-play[aria-pressed=true] .pp{display:none}#p-play[aria-pressed=true] .pa{display:block}
 .pl-jetzt p{margin:0;line-height:1.35}
@@ -75,7 +75,7 @@
 /* Wetter */
 .pl-w{padding:clamp(18px,2.4vw,28px);border-radius:8px;background:#020304}
 .pl-w p{max-width:none}#w-text{margin:0 0 16px;color:#eee}
-#w-knopf{background:var(--gold);border-color:var(--gold);color:#020304;border-radius:5px;padding:10px 26px}#w-knopf:hover{background:#afe4fd}
+#w-knopf{background:var(--gold);border-color:#fff;color:#020304;border-radius:5px;padding:10px 26px}#w-knopf:hover{background:#afe4fd}
 #w-hinweis{margin:14px 0 0}#w-stand{margin:18px 0 0}
 #w-werte{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px 24px;margin:0}
 #w-werte dt{color:var(--mut);font-size:.88rem}#w-werte dd{margin:0;color:#fff;font-size:1.25rem;font-weight:300;line-height:1.35}#w-werte .kl{color:#bdbdbd;font-size:.84rem;font-weight:400}
@@ -84,7 +84,7 @@
 #w-tage button{display:grid;justify-items:start;align-content:start;gap:4px;padding:12px;border-radius:8px;border-color:#0a0d13;background:#030506;text-align:left}
 #w-tage b{font-weight:600}#w-tage i{width:100%;height:8px;border-radius:4px;margin:4px 0;background:linear-gradient(90deg,#7bd3fc var(--w),#22324b var(--w))}
 #w-tage span{font-weight:500;font-size:.86rem;color:#eee}#w-tage small,#w-tage em{font:400 .8rem/1.3 var(--sans);color:#b9b9b9}
-#w-tage .top{border-color:var(--gold);background:#090c10}#w-tage [aria-pressed=true]{outline:2px solid #fff;outline-offset:1px}
+#w-tage .top{border-color:#fff;background:#090c10}#w-tage [aria-pressed=true]{outline:2px solid #fff;outline-offset:1px}
 #b-wolken i{background:#75d1fb}
 /* Mondkalender */
 .pl-mk{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:clamp(44px,6vw,68px) 0 14px}
@@ -95,14 +95,14 @@
 #k-tage button{display:grid;justify-items:center;align-content:center;gap:5px;min-height:98px;padding:8px 2px;border-color:#080a0f;background:#020304;border-radius:8px}
 #k-tage b{font-weight:500;font-size:1rem;line-height:1}
 #k-tage small{font-weight:400;font-size:.8rem;color:#b9b9b9;line-height:1}
-#k-tage .u2{background:#090c10;border-color:var(--gold)}#k-tage .u2 b{color:#afe4fd}
-#k-tage .u1{border-color:#3aa3d3;border-style:dashed}
+#k-tage .u2{background:#090c10;border-color:#fff}#k-tage .u2 b{color:#afe4fd}
+#k-tage .u1{border-color:#fff;border-style:dashed}
 #k-tage .heute b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
 #k-tage [aria-pressed=true]{outline:2px solid #fff;outline-offset:1px}
 .mo0{fill:#0c1117}.mo1{fill:#cbeefe}
 .pl-leg{display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 0;color:#cfcfcf;font-size:.88rem;max-width:none}
 .pl-leg span::before{content:"";display:inline-block;width:14px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px;border:1px solid #080a0f;background:#020304}
-.pl-leg .a::before{background:#090c10;border-color:var(--gold)}.pl-leg .b::before{border:1px dashed #3aa3d3}.pl-leg .c::before{border-color:#263854}
+.pl-leg .a::before{background:#090c10;border-color:#fff}.pl-leg .b::before{border:1px dashed #fff}.pl-leg .c::before{border-color:#263854}
 @media (max-width:760px){
 .w.pl{padding-left:14px;padding-right:14px}#k-tage small span{display:none}.pl-wahl{grid-template-columns:minmax(0,1fr)}
 .pl-buehne{height:clamp(480px,74vh,620px)}

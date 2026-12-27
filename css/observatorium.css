@@ -38,7 +38,7 @@
 #l-kurve{padding:12px 12px 4px}#l-kurve svg{display:block;width:100%;height:auto}#l-kurve text{fill:#9ddefc;font:14px var(--mo)}
 #l-kurve .k0{fill:#293d5b}#l-kurve .k1{fill:#0c1117}#l-kurve .k2{fill:#090c11}#l-kurve .k3{fill:#06080b}#l-kurve .k4{fill:#010203}#l-kurve .gl{stroke:rgba(255,255,255,.14);fill:none}
 #l-kurve .c-s,#l-kurve .c-m,#l-kurve .c-g{fill:none;stroke-width:2.6}.c-s{stroke:#85d6fc}.c-m{stroke:#e8eef6;stroke-dasharray:7 5}.c-g{stroke:#75d1fb}#l-kurve .jetzt{stroke:var(--ok);stroke-width:2}
-.leg{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:4px 16px 14px;max-width:none;color:#a4e0fd;font-size:.96rem}.leg i{display:inline-block;width:26px;height:0;margin:0 8px 5px 0;border-top:3px solid #85d6fc}.leg .m{border-top:3px dashed #e8eef6}.leg .z{border-color:#75d1fb}.leg .j{border-color:var(--ok)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:4px 16px 14px;max-width:none;color:#a4e0fd;font-size:.96rem}.leg i{display:inline-block;width:26px;height:0;margin:0 8px 5px 0;border-top:3px solid #fff}.leg .m{border-top:3px dashed #fff}.leg .z{border-color:#fff}.leg .j{border-color:var(--ok)}
 .pol{display:grid;grid-template-columns:150px 1fr;gap:8px 18px;padding:14px 16px}.pol svg{width:150px;height:150px}.pol p{margin:0;font-size:.98rem;color:#a4e0fd}.pol dl{padding:0}
 /* Wetter */
 .wet{padding:14px 16px 16px}.wet p{max-width:none}#w-werte{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;padding:1px;background:none}#w-werte div{box-shadow:0 0 0 1px var(--line);display:block;padding:12px 14px;border:0;background:var(--w1)}#w-werte dd{text-align:left;font-size:1.2rem}#w-werte dd.kl{font-size:.92rem}

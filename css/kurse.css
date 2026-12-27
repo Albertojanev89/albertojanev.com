@@ -13,24 +13,24 @@
 .ku-k span{padding-left:.42em}
 .ku-k i{display:block;width:clamp(28px,6vw,64px);height:1px;background:linear-gradient(90deg,transparent,#fbbf24)}
 .ku-k i:last-child{background:linear-gradient(90deg,#fbbf24,transparent)}
-.ku-t{margin:0;font:200 clamp(2.6rem,10vw,7.6rem)/.95 var(--sans);letter-spacing:clamp(.04em,1.2vw,.16em);text-transform:uppercase;color:#fff;text-shadow:0 0 50px rgba(251,191,36,.28);padding-left:clamp(.04em,1.2vw,.16em)}
+.ku-t{margin:0;font:200 clamp(2.6rem,10vw,7.6rem)/.95 var(--sans);letter-spacing:clamp(.04em,1.2vw,.16em);text-transform:uppercase;color:#fff;text-shadow:0 0 50px rgba(255,255,255,.28);padding-left:clamp(.04em,1.2vw,.16em)}
 .ku-sub{margin:22px auto 0;max-width:34em;font:400 clamp(.95rem,1.6vw,1.12rem)/1.6 var(--sans);color:rgba(255,255,255,.72)}
 
 /* Bühne */
 .ku-stage{position:relative;margin:0 auto;max-width:1240px;padding:10px}
-.ku .ku-anim{position:relative;display:block;width:100%;aspect-ratio:16/9;max-height:calc(100svh - var(--hh) - 40px);min-height:300px;overflow:hidden;isolation:isolate;border-radius:18px;background:radial-gradient(ellipse 70% 60% at 50% 55%,#040402,#010101 70%);border:1px solid rgba(251,191,36,.18);box-shadow:0 40px 120px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.03)}
+.ku .ku-anim{position:relative;display:block;width:100%;aspect-ratio:16/9;max-height:calc(100svh - var(--hh) - 40px);min-height:300px;overflow:hidden;isolation:isolate;border-radius:18px;background:radial-gradient(ellipse 70% 60% at 50% 55%,#040402,#010101 70%);border:1px solid rgba(255,255,255,.18);box-shadow:0 40px 120px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.03)}
 /* Leer (ohne JS oder bevor das Modul lädt): ruhiges Raster statt schwarzer Fläche */
 .ku .ku-anim:empty{background-image:linear-gradient(rgba(251,191,36,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(251,191,36,.06) 1px,transparent 1px),radial-gradient(ellipse 70% 60% at 50% 55%,#040402,#010101 70%);background-size:32px 32px,32px 32px,auto;background-position:center}
 .ku .ku-anim:empty::after{content:"";position:absolute;left:50%;top:50%;width:min(34%,260px);aspect-ratio:3/2;transform:translate(-50%,-50%);border:1px dashed rgba(251,191,36,.45);border-radius:14px;box-shadow:0 0 0 10px rgba(251,191,36,.03)}
 /* Eckmarken */
-.ku-c{position:absolute;width:22px;height:22px;border:0 solid #fbbf24;opacity:.75;pointer-events:none;z-index:1}
+.ku-c{position:absolute;width:22px;height:22px;border:0 solid #fff;opacity:.75;pointer-events:none;z-index:1}
 .ku-c1{top:0;left:0;border-top-width:2px;border-left-width:2px;border-top-left-radius:6px}
 .ku-c2{top:0;right:0;border-top-width:2px;border-right-width:2px;border-top-right-radius:6px}
 .ku-c3{bottom:0;left:0;border-bottom-width:2px;border-left-width:2px;border-bottom-left-radius:6px}
 .ku-c4{bottom:0;right:0;border-bottom-width:2px;border-right-width:2px;border-bottom-right-radius:6px}
 /* Etikett „In Arbeit“ */
-.ku-tag{max-width:none;position:absolute;left:34px;top:10px;transform:translateY(-50%);z-index:2;display:inline-flex;align-items:center;gap:10px;margin:0;padding:8px 14px 8px 12px;border-radius:999px;background:#010101;border:1px solid rgba(251,191,36,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font:600 .84rem/1 var(--sans);letter-spacing:.015em;text-transform:none;color:#fbbf24;pointer-events:none}
-.ku-tag b{display:block;width:7px;height:7px;border-radius:50%;background:#fbbf24;box-shadow:0 0 10px #fbbf24;animation:kuBeacon 1.6s ease-in-out infinite}
+.ku-tag{max-width:none;position:absolute;left:34px;top:10px;transform:translateY(-50%);z-index:2;display:inline-flex;align-items:center;gap:10px;margin:0;padding:8px 14px 8px 12px;border-radius:999px;background:#010101;border:1px solid rgba(255,255,255,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font:600 .84rem/1 var(--sans);letter-spacing:.015em;text-transform:none;color:#fbbf24;pointer-events:none}
+.ku-tag b{display:block;width:7px;height:7px;border-radius:50%;background:#fbbf24;box-shadow:0 0 10px #fff;animation:kuBeacon 1.6s ease-in-out infinite}
 @keyframes kuBeacon{0%,100%{opacity:1}50%{opacity:.25}}
 
 /* Fuß */
