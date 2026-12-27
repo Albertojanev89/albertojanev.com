@@ -247,3 +247,8 @@ body.as ::placeholder{color:#8fb7c6;opacity:1}
 body.as .ob :is(.fe,.at-w){border:0!important;border-radius:8px!important;background:linear-gradient(160deg,rgba(255,255,255,.05),transparent 32%),#0a1016!important;box-shadow:0 0 0 3px #08090a,0 0 0 9px #3a3d41,0 0 0 10px #595d62,0 0 0 12px #131416,0 10px 26px rgba(0,0,0,.6)!important}
 body.as .ob :is(.chips,.ob-leiste){gap:14px}
 body.as .ob [id$=gps]{margin-top:12px}
+/* Ruhiges Scrollen: nur die Tastenleiste bleibt stehen, die Kopfzeile rollt mit; kein Nachfedern */
+html{overscroll-behavior-y:none;color-scheme:dark}body{overscroll-behavior-y:none}
+.head{position:relative!important;background:#0b0c0d!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.astro>.as-nav,body .as-nav{top:0!important;padding-top:max(8px,env(safe-area-inset-top,0px));-webkit-transform:translateZ(0);transform:translateZ(0)}
+#werkzeuge,.astro .ax-panel,.astro #labor{scroll-margin-top:78px!important}

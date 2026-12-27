@@ -88,3 +88,11 @@
 @media (min-width:901px) and (max-width:1100px){#cockpit .ins{margin:0 26px 18px}#cockpit .drs{max-width:560px;width:100%;margin:0 auto}}
 @media (min-width:1101px) and (max-width:1400px){#astro #cockpit{grid-template-columns:270px minmax(0,1fr) 270px}#cockpit .il .tm{padding:16px 14px;gap:10px;grid-template-columns:auto auto}#astro #cockpit .tm dd{font-size:.88rem}#astro #cockpit .tm dt{font-size:.82rem}#cockpit .il{margin-left:14px}#cockpit .ir{margin-right:14px}}
 @media (min-width:1101px) and (max-width:1400px){#astro #cockpit .tm{grid-template-columns:1fr!important;gap:5px!important}#astro #cockpit .tm div{display:flex!important;justify-content:space-between;align-items:baseline}}
+#astro .hg>.ha{top:78px}
+/* Handy quer: Monitor links, Bedienung rechts */
+@media (max-width:1100px) and (max-height:520px) and (orientation:landscape){
+.head .wrap{height:52px}#cockpit .fen{display:none}#astro #cockpit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:start;padding-top:4px}
+#astro #cockpit .bo{grid-column:1;grid-row:1;order:0;height:calc(100svh - 112px);min-height:0;margin:20px 12px 16px 22px}#astro #cockpit .hn.wrap{grid-column:2;grid-row:1;margin:8px 16px 14px 8px}
+#cockpit .il{grid-column:1;grid-row:2;margin:6px 6px 14px 14px}#cockpit .ir{grid-column:2;grid-row:2;margin:6px 14px 14px 6px}
+#astro #cockpit .hn.ob .hd-l,#astro #cockpit .hn.ob .hd-l:not(.gross){--weg:translateX(calc(100% + 24px));inset:0 0 0 auto;width:55vw;height:100dvh;border-radius:14px 0 0 14px}#astro #cockpit .hn.ob .hd-l.gross{width:100vw;border-radius:0}
+#cockpit.c-flug .bo{height:calc(100svh - 112px);margin-top:20px}#cockpit .hd-k{padding-top:10px!important}#cockpit.c-mot .hms{grid-template-columns:repeat(3,minmax(0,1fr))}#cockpit #h-tz{font-size:1.15rem}#cockpit #h-tt{font-size:.8rem}}

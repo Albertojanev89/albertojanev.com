@@ -494,7 +494,7 @@ bedienung();
     var b = this, n = nacht(S.m, S.d), u = location.href.split('#')[0] + H.adresse(S.ort, adr()), tx = $('h-nacht').textContent + (n.w ? ': ' + $('h-zeit').textContent + ', ' + $('h-richt').textContent : ''); function kop() { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(tx + '\n' + u).then(function () { b.textContent = t('kop'); setTimeout(function () { b.textContent = t('teil'); }, 2500); }, function () { window.prompt(t('teil'), u); }); } else { window.prompt(t('teil'), u); } }
     if (navigator.share) { navigator.share({ title: 'Alberto Janev', text: tx, url: u }).catch(function (e) { if (e && e.name !== 'AbortError') { kop(); } }); } else { kop(); }
   });
-  texte(); ortKnopf(); if (g.ort) { H.schreiben(S.ort, adr()); } alles(); if (hs.k || hs.zi) { wieder(); } if (!hs.k && !hs.m && !g.d) { $('h-hg').classList.add('start', 'ort1'); } stand(); fenster(); window.addEventListener('resize', stand);
+  texte(); ortKnopf(); if (g.ort) { H.schreiben(S.ort, adr()); } alles(); if (hs.k || hs.zi) { wieder(); } if (!hs.k && !hs.m && !g.d) { $('h-hg').classList.add('start', 'ort1'); } stand(); fenster(); var brW = window.innerWidth; window.addEventListener('resize', function () { if (window.innerWidth !== brW) { brW = window.innerWidth; stand(); } });
   if (/(^#|&)werkzeuge$/.test(location.hash) || hs.werkzeuge !== undefined) { setTimeout(function () { $('werkzeuge').scrollIntoView(); }, 60); }
   window.addEventListener('hashchange', function () { if (/werkzeuge$/.test(location.hash)) { $('werkzeuge').scrollIntoView(); } });
   (function takt() {               /* Telemetrie: echte Werte für den gewählten Ort, jede Sekunde */
