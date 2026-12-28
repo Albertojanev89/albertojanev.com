@@ -24,7 +24,7 @@
   function bau(e) {
     var t = N[e[2]][i], d = new Date(e[0] * 60000), k, a, r, o, zeit; box.textContent = ''; Z = []; k = mk('section', 'cd', '', box); k.setAttribute('data-noi18n', ''); k.setAttribute('aria-labelledby', 'cdH');
     a = mk('img', 'cd-b', '', k); a.src = '/bilder/countdown/' + e[1] + '.webp'; a.alt = ''; a.width = 1800; a.height = 1000; a.decoding = 'async';
-    a = mk('p', 'cd-m', '', k); o = mk('img', '', '', a); o.src = '/bilder/astro/mission-sky.svg'; o.alt = ''; o.width = o.height = 400; mk('span', '', 'Mission: Sky', a);
+    a = mk('p', 'cd-m', '', k); o = mk('img', '', '', a); o.src = '/bilder/astro/mission-janev.svg'; o.alt = ''; o.width = o.height = 400; mk('span', '', 'Mission: Janev', a);
     r = mk('div', 'cd-t', '', k); a = mk('h2', '', t, r); a.id = 'cdH';
     try { zeit = d.toLocaleString(l === 'de' ? 'de-AT' : l, { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }); } catch (x) { zeit = d.toLocaleString(); }
     mk('p', '', T.art[e[4]][i] + ': ' + zeit + (T.ort[e[3]][i] ? '. ' + T.ort[e[3]][i] : ''), r);

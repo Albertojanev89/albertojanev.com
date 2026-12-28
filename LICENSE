@@ -14,8 +14,10 @@ Ausgenommen sind freie Quellen, für die ihre eigenen Lizenzen gelten
 - js/orte.js: GeoNames, CC BY 4.0, gekürzt
 - js/raumfahrt.js: Daten aus GCAT (J. McDowell, planet4589.org/space/gcat), CC BY 4.0, Auswahl und gekürzt; Bahnelemente: CelesTrak; Sondenbahnen: eigene Berechnung
 - bilder/astro/p-*.webp, p-ring.png, planeten.webp: Solar System Scope, CC BY 4.0, angepasst (p-venus.webp: eigene Berechnung)
+- bilder/countdown/*.webp: aus diesen Karten berechnet, CC BY 4.0 für die Kartengrundlage; mond.webp und blutmond.webp aus der gemeinfreien Mondkarte; finsternis.webp: eigene Berechnung
+- js/ausruestung.js: Objektivliste ergänzt aus Lensfun, CC BY-SA 3.0, geändert
 - bilder/astro/mond-farbe.jpg, mond-hoehe.jpg: NASA/GSFC/ASU, gemeinfrei
-- schrift/: Mulish, SIL Open Font License 1.1
+- schrift/: Mulish, Exo 2 und JetBrains Mono, SIL Open Font License 1.1 (Umrisse von Exo 2 auch in bilder/astro/mission-janev.svg)
 
 Dass dieses Repository öffentlich sichtbar ist, erlaubt keine Nutzung. Jede
 Vervielfältigung, Bearbeitung oder Veröffentlichung, auch auszugsweise,

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Holt einmal am Tag die aktuellen Bahnelemente von CelesTrak und schreibt sie in js/raumfahrt.js (GitHub-Workflow bahndaten.yml).
-Eine einzige Abfrage (alle aktiven Satelliten als CSV, komprimiert), wie es die Nutzungsregeln von CelesTrak verlangen. Bei einem
+Eine einzige Abfrage (alle aktiven Satelliten als CSV, komprimiert), wie es die Nutzungsregeln von CelesTrak verlangen. Regeln: https://celestrak.org/usage-policy.php
+Jede Antwort außer 200 bricht ab, ohne neuen Versuch; GitHub meldet den Fehler per E-Mail. Bei einem
 Fehler bleibt die alte Datei unverändert. Aufruf: python3 tools/observatorium/bahnen_aktualisieren.py [lokale.csv]"""
 import csv, gzip, io, json, os, sys, urllib.request
 from datetime import datetime, timezone
@@ -9,7 +10,9 @@ URL = 'https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=csv'
 if len(sys.argv) > 1: roh = open(sys.argv[1], 'rb').read()
 else:
     r = urllib.request.Request(URL, headers={'Accept-Encoding': 'gzip', 'User-Agent': 'albertojanev.com (taegliche Aktualisierung, albertojanev35@gmail.com)'})
-    with urllib.request.urlopen(r, timeout=90) as a: roh = a.read(); roh = gzip.decompress(roh) if a.headers.get('Content-Encoding') == 'gzip' else roh
+    class Halt(urllib.request.HTTPRedirectHandler):   # Regel von CelesTrak: bei 301 die Adresse im Skript ändern
+        def redirect_request(self, *x): return None
+    with urllib.request.build_opener(Halt).open(r, timeout=90) as a: roh = a.read(); roh = gzip.decompress(roh) if a.headers.get('Content-Encoding') == 'gzip' else roh
 N = {}
 for z in csv.DictReader(io.StringIO(roh.decode('utf-8'))):
     e = datetime.fromisoformat(z['EPOCH']); ep = (e - datetime(2000, 1, 1, 12)).total_seconds() / 86400

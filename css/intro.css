@@ -1,4 +1,4 @@
-/* Auftakt „Mission: Sky“ (js/intro.js) */
+/* Auftakt „Mission: Janev“ (js/intro.js) */
 .mi{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;background:#000;color:#fff;text-align:center;cursor:pointer;transition:opacity .5s}
 .mi.aus{opacity:0;pointer-events:none}
 .mi-b{position:relative;width:min(64vw,46vh,380px);aspect-ratio:1;margin-bottom:44px}

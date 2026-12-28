@@ -17,10 +17,14 @@
   .cd-m img{width:50px;height:50px}.cd-t{margin-top:clamp(40px,14vw,110px)}.cd-t p{margin-bottom:0}.cd-k{margin-top:22px}
   .cd-z{grid-template-columns:repeat(3,minmax(0,150px));justify-content:start;order:3}.cd-z span{margin-top:9px}
 }
-/* Band „Mission: Sky“ */
+/* Band „Mission: Janev“ */
 .ms-band{position:relative;display:flex;align-items:center;gap:clamp(18px,4vw,56px);min-height:300px;padding:clamp(24px,4vw,52px);border:1px solid #fff;border-radius:8px;background:#000;color:#fff;text-decoration:none;overflow:hidden;box-shadow:0 0 26px rgba(255,255,255,.12)}
 .ms-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transition:opacity .3s}.ms-band:hover .ms-bg{opacity:.75}.ms-band:focus-visible{outline:3px solid #fff;outline-offset:4px}
 .ms-l{position:relative;flex:none;width:clamp(120px,21vw,250px);height:auto}
 .ms-t{position:relative;display:grid;gap:12px;justify-items:start;text-shadow:0 1px 12px #000}.ms-t b{font:700 clamp(2rem,4.6vw,3.5rem)/1.05 "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif}.ms-t small{color:#fff;font-size:clamp(1rem,1.7vw,1.25rem);line-height:1.45;text-wrap:balance}
 .ms-t i{display:inline-flex;align-items:center;min-height:48px;margin-top:8px;padding:0 22px;border:1px solid #fff;border-radius:4px;background:rgba(0,0,0,.55);color:#e6c67e;font-style:normal;font-weight:600}
 @media (max-width:620px){.ms-band{flex-direction:column;align-items:flex-start;padding:26px 20px}.ms-l{width:150px}}
+/* Eigene Gestaltung im Stil der Webseite: weiße Leuchtkante, Ziffern in Messkreisen, Gold als Akzent */
+.cd{--or:#e6c67e;border:1px solid #fff;border-radius:8px;box-shadow:0 0 26px rgba(255,255,255,.16)}
+.cd-k{border-width:1px;border-radius:4px}
+.cd-z b{border:1px solid rgba(255,255,255,.85);border-radius:50%;background:rgba(0,0,0,.58);color:#e6c67e;font-size:clamp(2.2rem,4.6vw,4rem);box-shadow:0 0 18px rgba(255,255,255,.18),inset 0 0 0 7px rgba(0,0,0,.35),inset 0 0 0 8px rgba(230,198,126,.55)}
