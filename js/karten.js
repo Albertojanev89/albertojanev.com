@@ -6,7 +6,7 @@
   function mk(g, k, zu) { var e = document.createElement(g); if (k) { e.className = k; } if (zu) { zu.appendChild(e); } return e; }
   function buehne(el) {
     var q = el.getAttribute('data-quelle'), L = [], K = {}, pos = 0, ziel = 0, raf = 0, W = 0, H = 0, zug = null, v = 0, alt = 0;
-    el.setAttribute('role', 'group'); el.setAttribute('aria-roledescription', 'Karussell'); el.setAttribute('aria-label', T[2]); el.tabIndex = 0;
+    el.setAttribute('role', 'group'); el.setAttribute('aria-roledescription', (window.SPRACHE && window.SPRACHE.seite && window.SPRACHE.seite.Karussell) || 'Karussell'); el.setAttribute('aria-label', T[2]); el.tabIndex = 0;
     var raum = mk('div', 'k3-r', el), boden = mk('div', 'k3-g', raum), welt = mk('div', 'k3-w', raum), leiste = mk('div', 'k3-l', el), zu = mk('button', 'k3-p', leiste), tx = mk('p', 'k3-t', leiste), vor = mk('button', 'k3-p', leiste); boden.setAttribute('aria-hidden', 'true');
     zu.type = vor.type = 'button'; zu.setAttribute('aria-label', T[0]); vor.setAttribute('aria-label', T[1]); zu.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>'; vor.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>'; tx.setAttribute('aria-live', 'polite');
     function lies() {

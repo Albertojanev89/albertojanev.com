@@ -137,21 +137,32 @@
     return Math.abs(w[0][0]) <= 90 && Math.abs(w[1][0]) <= 180 ? { lat: w[0][0], lon: w[1][0] } : null;
   }
   function nahe(a, b, l) { var best = null, w = 1e9; l.forEach(function (o) { var x = mod(o.lon - b + 180, 360) - 180, y = o.lat - a; x *= cos(a * R); var q = x * x + y * y; if (q < w) { w = q; best = o; } }); return best; }
+  /* Ortsangaben in der gewählten Sprache, wo js/uebersetzen.js nicht läuft (/astro/) */
+  var OL = null;
+  function ot(s) {
+    var P = window.SPRACHE, D = P && P.seite, LG = P && P.lang, m, k; if (!D || !LG || LG === 'de' || window.UEBERSETZEN || !s) { return s; }
+    if (!OL) { OL = {}; try { var d = new Intl.DisplayNames(['de'], { type: 'region', fallback: 'none' }), z = new Intl.DisplayNames([LG], { type: 'region', fallback: 'none' }), i, c, n; for (i = 0; i < 676; i++) { c = String.fromCharCode(65 + Math.floor(i / 26), 65 + i % 26); n = d.of(c); if (n && z.of(c)) { OL[n] = OL[n] || z.of(c); } } } catch (e) { OL = {}; } }
+    if (D[s]) { return D[s]; } if (OL[s]) { return OL[s]; }
+    if ((m = /^(bei|nahe|Koordinaten) (.+)$/.exec(s)) && D[m[1] + ' {a}']) { return D[m[1] + ' {a}'].replace('{a}', m[2]); }
+    k = s.lastIndexOf(', '); return k > 0 ? ot(s.slice(0, k)) + ', ' + ot(s.slice(k + 2)) : s;
+  }
+  function hr(c) { var P = window.SPRACHE, X = P && !window.UEBERSETZEN && { en: 'NESW', sk: 'SVJZ', it: 'NESO', es: 'NESO', hr: 'SIJZ', ru: ['с. ш.', 'в. д.', 'ю. ш.', 'з. д.'] }[P.lang]; return X ? X['NOSW'.indexOf(c)] : c; }
   H.ortswahl = function (ort, cb) {
     var feld = document.getElementById('o-ort'), box = document.getElementById('o-liste'), info = document.getElementById('o-info'), treffer = [], aktiv = -1, jetzt = ort;
     function meldung(t) { window.KEINORT = /^Kein Ort/.test(t); info.textContent = t; }
-    function zeig(o) { meldung((o.land ? o.land + ', ' : '') + H.zahl(Math.abs(o.lat), 2) + '° ' + (o.lat < 0 ? 'S' : 'N') + ', ' + H.zahl(Math.abs(o.lon), 2) + '° ' + (o.lon < 0 ? 'W' : 'O')); }
+    function gz(x, n) { var q = H.zahl(x, n); return window.SPRACHE && window.SPRACHE.lang === 'en' && !window.UEBERSETZEN ? q.replace(',', '.') : q; }
+    function zeig(o) { meldung((o.land ? ot(o.land) + ', ' : '') + gz(Math.abs(o.lat), 2) + '° ' + hr(o.lat < 0 ? 'S' : 'N') + ', ' + gz(Math.abs(o.lon), 2) + '° ' + hr(o.lon < 0 ? 'W' : 'O')); }
     function zu() { box.hidden = true; aktiv = -1; feld.setAttribute('aria-expanded', 'false'); feld.removeAttribute('aria-activedescendant'); }
     function setze(o) { jetzt = o; feld.value = o.name; zu(); zeig(o); cb(o); }
     function eigene() { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || jetzt.tz; } catch (e) { return jetzt.tz; } }
-    function ausKoord(k, name) { laden(function (ok) { if (!ok) { setze({ name: name || 'Koordinaten', land: 'Uhrzeiten in deiner Zeitzone', lat: k.lat, lon: k.lon, tz: eigene() }); return; } var o = nahe(k.lat, k.lon, liste); setze({ name: name || 'bei ' + o.name, land: name ? 'nahe ' + o.name : o.land, lat: k.lat, lon: k.lon, tz: name ? eigene() : nahe(k.lat, k.lon, liste.concat(zonen)).tz }); }); }
+    function ausKoord(k, name) { laden(function (ok) { if (!ok) { setze({ name: ot(name || 'Koordinaten'), land: 'Uhrzeiten in deiner Zeitzone', lat: k.lat, lon: k.lon, tz: eigene() }); return; } var o = nahe(k.lat, k.lon, liste); setze({ name: ot(name || 'bei ' + o.name), land: name ? 'nahe ' + o.name : o.land, lat: k.lat, lon: k.lon, tz: name ? eigene() : nahe(k.lat, k.lon, liste.concat(zonen)).tz }); }); }
     function nimm(i) { var o = treffer[i]; if (o) { if (o.k) { ausKoord(o.k); } else { setze({ name: o.name, land: o.land, lat: o.lat, lon: o.lon, tz: o.tz }); } } }
     function suche() {
       var s = feld.value, k = koord(s); laden(function (da) {
         if (feld.value !== s) { return; } if (!da && !k) { meldung('Die Ortsliste lädt gerade nicht. Koordinaten gehen auch, zum Beispiel 48,46 13,43.'); return; }
         var f = falt(s.trim()), ex = [], an = [], mi = []; treffer = [];
         if (k) { treffer = [{ name: 'Koordinaten ' + s.trim(), land: da ? 'nahe ' + nahe(k.lat, k.lon, liste).name : '', k: k }]; } else if (f.length > 1) { liste.forEach(function (o) { if (o.f === f || o.f2 === f || o.f3 === f) { ex.push(o); } else if (o.f.indexOf(f) === 0 || o.f3.indexOf(f) === 0 || (o.f2 && o.f2.indexOf(f) === 0)) { an.push(o); } else if (o.f.indexOf(' ' + f) > 0) { mi.push(o); } }); treffer = ex.concat(an, mi).slice(0, 7); }
-        box.textContent = ''; aktiv = -1; treffer.forEach(function (o, i) { var li = document.createElement('li'), g = document.createElement('span'); li.id = 'ol' + i; li.setAttribute('role', 'option'); li.setAttribute('data-i', i); li.textContent = o.name; g.textContent = o.land; li.appendChild(g); box.appendChild(li); });
+        box.textContent = ''; aktiv = -1; treffer.forEach(function (o, i) { var li = document.createElement('li'), g = document.createElement('span'); li.id = 'ol' + i; li.setAttribute('role', 'option'); li.setAttribute('data-i', i); li.textContent = o.k ? ot(o.name) : o.name; g.textContent = ot(o.land); li.appendChild(g); box.appendChild(li); });
         if (!treffer.length && f.length > 1) { meldung('Kein Ort gefunden. Nimm die nächste größere Stadt oder gib Koordinaten ein, zum Beispiel 48,46 13,43.'); } else { zeig(jetzt); }
         box.hidden = !treffer.length; feld.setAttribute('aria-expanded', String(!!treffer.length));
       });

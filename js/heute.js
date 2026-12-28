@@ -423,6 +423,7 @@
     var g2 = ga.length > 2 && (x.s || (x.s = norm(x.t))).indexOf(ga) >= 0; if (ok && q.length) { return 10 + s + (g2 ? 5 : 0); } return ga.length > 2 && !/^\d+$/.test(ga) && (x.s || (x.s = norm(x.t))).indexOf(ga) >= 0 ? 5 : 0;
   }
   function zeigen() {
+    if (!BL || !BL.liste) { return; }
     var q = $('hb-s').value.trim(), w = teile(q), ga = norm(q), l = BL.liste(q ? '' : BL.chip).filter(function (x) { x.p0 = q ? punkte(x, w, ga) : 1; return x.p0; }), u = $('hb-l'), gr = null; u.textContent = '';
     if (q) { l.sort(function (a, b) { return b.p0 - a.p0 || (a.p || 0) - (b.p || 0) || a.t.length - b.t.length; }); [].forEach.call($('hb-c').children, function (b) { b.setAttribute('aria-pressed', 'false'); }); } else { [].forEach.call($('hb-c').children, function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-c') === BL.chip)); }); }
     l.slice(0, BL.n).forEach(function (x) { if (!q && x.g && x.g !== gr) { gr = x.g; mk('li', 'hb-g', gr, u); } var li = mk('li', '', undefined, u), b = mk('button', '', undefined, li); b.type = 'button'; if (x.b) { b.className = 'mb'; mk('i', x.b, undefined, b).setAttribute('aria-hidden', 'true'); } mk('b', '', x.t, b); if (x.u) { mk('span', '', x.u, b); } if (x.an) { b.setAttribute('aria-current', 'true'); } b.addEventListener('click', function () { b.classList.add('an'); taste(); spaeter(function () { x.tu(); weiter(BL.s); }, 170); }); });

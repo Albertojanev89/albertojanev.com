@@ -199,7 +199,7 @@
 202 Všetky galaxie
 203 Všetky Messierove objekty
 204 Tvoj fotoaparát
-205 Full frame
+205 Plný formát
 209 1/1,2 palca
 210 Ohnisko v mm
 211 napríklad 200

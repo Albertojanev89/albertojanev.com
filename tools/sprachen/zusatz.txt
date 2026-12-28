@@ -21,3 +21,14 @@ Mond am Himmel|Moon in the sky|Mesiac na oblohe|Luna in cielo|Luna en el cielo|M
 ca. {a}|approx. {a}|cca {a}|ca. {a}|aprox. {a}|oko {a}|около {a}
 Bahnelemente: <1>CelesTrak<2><3><4>.|Orbital elements: <1>CelesTrak<2><3><4>.|Dráhové prvky: <1>CelesTrak<2><3><4>.|Elementi orbitali: <1>CelesTrak<2><3><4>.|Elementos orbitales: <1>CelesTrak<2><3><4>.|Elementi putanje: <1>CelesTrak<2><3><4>.|Элементы орбит: <1>CelesTrak<2><3><4>.
 Foto planen|Plan photo|Plán fotky|Pianifica foto|Planear foto|Planiraj foto|План съёмки
+Hessen|Hesse|Hesensko|Assia|Hesse|Hessen|Гессен
+Baden-Württemberg|Baden-Württemberg|Bádensko-Württembersko|Baden-Württemberg|Baden-Wurtemberg|Baden-Württemberg|Баден-Вюртемберг
+Hamburg|Hamburg|Hamburg|Amburgo|Hamburgo|Hamburg|Гамбург
+Schleswig-Holstein|Schleswig-Holstein|Šlezvicko-Holštajnsko|Schleswig-Holstein|Schleswig-Holstein|Schleswig-Holstein|Шлезвиг-Гольштейн
+Brandenburg|Brandenburg|Brandenbursko|Brandeburgo|Brandeburgo|Brandenburg|Бранденбург
+Saarland|Saarland|Sársko|Saarland|Sarre|Saarland|Саар
+Berlin|Berlin|Berlín|Berlino|Berlín|Berlin|Берлин
+Bremen|Bremen|Brémy|Brema|Bremen|Bremen|Бремен
+Burgenland|Burgenland|Burgenland|Burgenland|Burgenland|Gradišće|Бургенланд
+Vorarlberg|Vorarlberg|Vorarlbersko|Vorarlberg|Vorarlberg|Vorarlberg|Форарльберг
+Salzburg|Salzburg|Salzburg|Salisburgo|Salzburgo|Salzburg|Зальцбург

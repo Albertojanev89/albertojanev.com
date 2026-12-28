@@ -90,13 +90,13 @@ Handy|iPhone 17 Pro|9.8x7.3|48|6400|1.5|6.8|1.78|1.78
 Handy|iPhone 16 Pro|9.8x7.3|48|6400|1.5|6.8|1.78|1.78
 Handy|iPhone 15 Pro|9.8x7.3|48|6400|1.5|6.8|1.78|1.78
 Handy|iPhone 14 Pro|9.8x7.3|48|6400|1.6|6.9|1.78|1.78
-Handy|iPhone 16 und 17|8.2x6.1|48|6400|1.5|6|1.6|1.6
+Handy|iPhone 16/17|8.2x6.1|48|6400|1.5|6|1.6|1.6
 Handy|iPhone 15|8.2x6.1|48|6400|1.5|6|1.6|1.6
 Handy|iPhone 13 Pro|7.6x5.7|12|6400|1.6|5.7|1.5|1.5
 Handy|Samsung Galaxy S25 Ultra|9.8x7.4|200|3200|1.5|6.3|1.7|1.7
 Handy|Samsung Galaxy S24 Ultra|9.8x7.4|200|3200|1.5|6.3|1.7|1.7
 Handy|Samsung Galaxy S23 Ultra|9.8x7.4|200|3200|1.5|6.3|1.7|1.7
-Handy|Samsung Galaxy S24 und S25|8.2x6.1|50|3200|1.5|5.4|1.8|1.8
+Handy|Samsung Galaxy S24/S25|8.2x6.1|50|3200|1.5|5.4|1.8|1.8
 Handy|Google Pixel 10 Pro|9.8x7.4|50|6400|1.5|6.9|1.68|1.68
 Handy|Google Pixel 9 Pro|9.8x7.4|50|6400|1.5|6.9|1.68|1.68
 Handy|Google Pixel 8 Pro|9.8x7.4|50|6400|1.5|6.9|1.68|1.68

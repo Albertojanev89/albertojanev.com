@@ -199,7 +199,7 @@
 202 Sve galaksije
 203 Svi Messierovi objekti
 204 Tvoj aparat
-205 Full frame
+205 Puni format
 209 1/1,2 inča
 210 Žarišna duljina u mm
 211 na primjer 200

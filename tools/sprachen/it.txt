@@ -221,9 +221,9 @@
 235 Il debole chiarore delle innumerevoli stelle lontane è aggiunto seguendo i contorni della Via Lattea, i colori sono rinforzati.
 236 Cerca oggetti
 237 Cielo dal vivo
-238 Oggetti deep sky: 335 nebulose, ammassi e galassie · Alberto Janev
+238 Oggetti del cielo profondo: 335 nebulose, ammassi e galassie · Alberto Janev
 239 Database con 335 nebulose, ammassi stellari e galassie: tutti gli oggetti Messier e Caldwell con altezza di stanotte, periodo migliore e focale adatta.
-240 Oggetti deep sky
+240 Oggetti del cielo profondo
 241 335 soggetti per la tua fotocamera, compresi tutti gli oggetti Messier e Caldwell.
 242 L’altezza vale per il tuo luogo e la tua data.
 243 Cerca

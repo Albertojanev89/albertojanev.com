@@ -73,7 +73,7 @@
       if (gut) { return u.z.replace(/\{(\w)\}/g, function (x, q) { return w[q]; }); }
     } return null;
   }
-  function teile(s) { var aus = [], a = 0, re = /[.!?]\s+(?=[A-ZÄÖÜ„<\d])/g, m, v; while ((m = re.exec(s))) { v = s.slice(a, m.index); if (/(\d|ca|Std|Min|Mio|J|\bz|\bB)$/.test(v) || (v.match(/<\d+>/g) || []).length % 2) { continue; } aus.push(s.slice(a, m.index + 1)); a = m.index + m[0].length; } aus.push(s.slice(a)); return aus; }
+  function teile(s) { var aus = [], a = 0, re = /[.!?]\s+(?=[A-ZÄÖÜ„<\d])/g, m, v; while ((m = re.exec(s))) { v = s.slice(a, m.index); if (!/\b(?:19|20)\d\d$/.test(v) && /(\d|ca|Std|Min|Mio|J|\bz|\bB)$/.test(v) || (v.match(/<\d+>/g) || []).length % 2) { continue; } aus.push(s.slice(a, m.index + 1)); a = m.index + m[0].length; } aus.push(s.slice(a)); return aus; }
   function lokal(s) { var n = {}, z = 0; return s.replace(/<(\d+)>/g, function (x, k) { if (!n[k]) { n[k] = ++z; } return '<' + n[k] + '>'; }); }
   function tagsZurueck(orig, neu) { var l = [], n = {}; orig.replace(/<(\d+)>/g, function (x, k) { if (!n[k]) { n[k] = 1; l.push(k); } }); return neu.replace(/<(\d+)>/g, function (x, k) { return '<' + l[k - 1] + '>'; }); }
   function such(s, t) {                     /* Übersetzung oder null */
@@ -106,7 +106,7 @@
   function trT(s) { var m = /^(\s*)([\s\S]*?)(\s*)$/.exec(s); if (!m[2]) { return s; } var n = norm(m[2]), r = tr(n); return r === n ? s : m[1] + r + m[3]; }
 
   /* Seite durchgehen */
-  var BL = /^(P|LI|H1|H2|H3|H4|H5|H6|DIV|UL|OL|TABLE|TR|SECTION|ARTICLE|NAV|HEADER|FOOTER|BLOCKQUOTE|FIGURE|FORM|MAIN|DETAILS|SUMMARY|DL)$/, AT = ['aria-label', 'alt', 'title', 'placeholder', 'data-l', 'data-n'], WAR = new WeakMap(), TAG = /<[^>]+>/g;
+  var BL = /^(P|LI|H1|H2|H3|H4|H5|H6|DIV|UL|OL|TABLE|TR|SECTION|ARTICLE|NAV|HEADER|FOOTER|BLOCKQUOTE|FIGURE|FORM|MAIN|DETAILS|SUMMARY|DL)$/, AT = ['aria-label', 'alt', 'title', 'placeholder', 'data-l', 'data-n', 'aria-valuetext', 'aria-roledescription'], WAR = new WeakMap(), TAG = /<[^>]+>/g;
   function block(el) { for (var c = el.firstElementChild; c; c = c.nextElementSibling) { if (BL.test(c.tagName) || block(c)) { return true; } } return false; }
   function attr(el) { AT.forEach(function (a) { var v = el.getAttribute(a), w; if (!v) { return; } w = WAR.get(el) || {}; if (w[a] === v) { return; } v = trT(v); w[a] = v; WAR.set(el, w); if (v !== el.getAttribute(a)) { el.setAttribute(a, v); } }); }
   function text(n) { if (WAR.get(n) === n.nodeValue) { return; } var v = trT(n.nodeValue); WAR.set(n, v); if (v !== n.nodeValue) { n.nodeValue = v; } }
