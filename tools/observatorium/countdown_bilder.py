@@ -67,7 +67,7 @@ J = {
  'mond': lambda: bild('mond', 'mond-farbe.jpg', 10, 45, ton=grau((1.25, 1.22, 1.16), 1.25), dunst=(.9, .88, .84), d=.0025, kr=900, tiefe=.9),
  'blutmond': lambda: bild('blutmond', 'mond-farbe.jpg', 10, 45, ton=grau((1.5, .5, .24), 1.25), dunst=(1., .42, .16), d=.003, kr=900, tiefe=.8, licht=(.3, .86, -.42), kraft=1.6),
  'merkur': lambda: bild('merkur', 'p-merkur.webp', 60, 40, ton=grau((1.3, 1.16, 1.), 1.3), dunst=(.95, .85, .7), d=.0025, kr=1200, tiefe=.9),
- 'venus': lambda: bild('venus', 'p-venus.webp', 0, 10, 'gas', ton=farbe((1.35, 1.05, .62)), dunst=(1., .82, .5), d=.02),
+ 'venus': lambda: bild('venus', 'p-venus.webp', 0, 10, 'gas', ton=farbe((.84, .80, .72), .22), dunst=(1., .96, .86), d=.02),
  'jupiter': lambda: bild('jupiter', 'p-jupiter.webp', 110, 38, 'gas', mitte=(.27, 1.52), rad=.74, ton=farbe((1.3, 1.05, .85), 1.2), dunst=(1., .8, .6), d=.012, licht=(.34, .84, -.3)),
  'uranus': lambda: bild('uranus', 'p-uranus.webp', 0, 0, 'gas', ton=farbe((.8, 1.05, 1.1)), dunst=(.65, .95, 1.), d=.018),
  'neptun': lambda: bild('neptun', 'p-neptun.webp', 0, 0, 'gas', ton=farbe((.9, 1.05, 1.3)), dunst=(.45, .65, 1.), d=.018),
