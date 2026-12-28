@@ -762,7 +762,7 @@ window.SPRACHE={
 "<strong>Wetter</strong> (nur nach deinem Tipp): MET Norway, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, sowie Deutscher Wetterdienst über Bright Sky. Werte teils gemittelt.": "<strong>Tiempo</strong> (solo si lo tocas): MET Norway, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, y el Servicio Meteorológico Alemán (Deutscher Wetterdienst) a través de Bright Sky. Algunos valores son promedios.",
 "Alle Zeiten, Höhen und Wetterangaben sind Berechnungen oder Vorhersagen ohne Gewähr. Prüfe Wetter und Gelände selbst, bevor du nachts losfährst. Schau nie ohne geprüften Sonnenfilter in die Sonne.": "Todas las horas, alturas y datos del tiempo son cálculos o previsiones sin garantía. Comprueba tú mismo el tiempo y el terreno antes de salir de noche. No mires nunca al Sol sin un filtro solar homologado.",
 "11. Änderungen": "11. Cambios",
-"Heute": "Hoy",
+"Foto planen": "Planear foto",
 "Alles": "Todo",
 "Ort, Motiv und Kamera wählen. Du liest sofort, ob es klappt, wann du losgehst und wie du die Kamera einstellst.": "Elige lugar, motivo y cámara. Verás enseguida si sale bien, cuándo salir y cómo ajustar la cámara.",
 "Was willst du fotografieren?": "¿Qué quieres fotografiar?",

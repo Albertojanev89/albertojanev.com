@@ -17,17 +17,17 @@ VER = lambda f: hashlib.sha1(open(os.path.join(ROOT, f), 'rb').read()).hexdigest
 V = VER('css/artikel.css')
 SV = hashlib.sha1(''.join(VER('js/sprachen/' + n) for n in sorted(os.listdir(os.path.join(ROOT, 'js/sprachen')))).encode()).hexdigest()[:8]
 E = lambda s: html.escape(s, quote=True)
-ASNAV = (('/astro/', 'Heute'), ('/astro/milchstrasse/', 'Milchstraße'), ('/astro/live/', 'Live-Himmel'), ('/astro/#werkzeuge', 'Alles'))
+ASNAV = (('/astro/', 'Foto planen'), ('/astro/milchstrasse/', 'Milchstraße'), ('/astro/live/', 'Live-Himmel'), ('/astro/#werkzeuge', 'Alles'))
 PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Alberto Janev", "url": SITE + "/"}
 
 
 # Kopf, Menü und Fuß der übersetzten Lernseiten (/en/astro/lernen/ …)
-RAHMEN = {'en': ('Home', 'Photos', 'Astronomical Visibility Model', 'Privacy', 'Legal notice', 'Contact', 'Menu', ('Tonight', 'Milky Way', 'Live sky', 'Everything')),
-          'sk': ('Domov', 'Fotky', 'Astronomical Visibility Model', 'Ochrana súkromia', 'Tiráž', 'Kontakt', 'Ponuka', ('Dnes', 'Mliečna cesta', 'Obloha naživo', 'Všetko')),
-          'it': ('Home', 'Foto', 'Astronomical Visibility Model', 'Privacy', 'Note legali', 'Contatti', 'Menu', ('Stanotte', 'Via Lattea', 'Cielo dal vivo', 'Tutto')),
-          'es': ('Inicio', 'Fotos', 'Astronomical Visibility Model', 'Privacidad', 'Aviso legal', 'Contacto', 'Menú', ('Hoy', 'Vía Láctea', 'Cielo en vivo', 'Todo')),
-          'hr': ('Početna', 'Fotografije', 'Astronomical Visibility Model', 'Zaštita podataka', 'Impresum', 'Kontakt', 'Izbornik', ('Danas', 'Mliječna staza', 'Nebo uživo', 'Sve')),
-          'ru': ('Главная', 'Фото', 'Astronomical Visibility Model', 'Конфиденциальность', 'Выходные данные', 'Контакты', 'Меню', ('Сегодня', 'Млечный Путь', 'Живое небо', 'Всё'))}
+RAHMEN = {'en': ('Home', 'Photos', 'Astronomical Visibility Model', 'Privacy', 'Legal notice', 'Contact', 'Menu', ('Plan photo', 'Milky Way', 'Live sky', 'Everything')),
+          'sk': ('Domov', 'Fotky', 'Astronomical Visibility Model', 'Ochrana súkromia', 'Tiráž', 'Kontakt', 'Ponuka', ('Plán fotky', 'Mliečna cesta', 'Obloha naživo', 'Všetko')),
+          'it': ('Home', 'Foto', 'Astronomical Visibility Model', 'Privacy', 'Note legali', 'Contatti', 'Menu', ('Pianifica foto', 'Via Lattea', 'Cielo dal vivo', 'Tutto')),
+          'es': ('Inicio', 'Fotos', 'Astronomical Visibility Model', 'Privacidad', 'Aviso legal', 'Contacto', 'Menú', ('Planear foto', 'Vía Láctea', 'Cielo en vivo', 'Todo')),
+          'hr': ('Početna', 'Fotografije', 'Astronomical Visibility Model', 'Zaštita podataka', 'Impresum', 'Kontakt', 'Izbornik', ('Planiraj foto', 'Mliječna staza', 'Nebo uživo', 'Sve')),
+          'ru': ('Главная', 'Фото', 'Astronomical Visibility Model', 'Конфиденциальность', 'Выходные данные', 'Контакты', 'Меню', ('План съёмки', 'Млечный Путь', 'Живое небо', 'Всё'))}
 OGL = {'de': 'de_AT', 'en': 'en_US', 'sk': 'sk_SK', 'it': 'it_IT', 'es': 'es_ES', 'hr': 'hr_HR', 'ru': 'ru_RU'}
 
 

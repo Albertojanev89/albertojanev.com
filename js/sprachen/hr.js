@@ -762,7 +762,7 @@ window.SPRACHE={
 "<strong>Wetter</strong> (nur nach deinem Tipp): MET Norway, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, sowie Deutscher Wetterdienst über Bright Sky. Werte teils gemittelt.": "<strong>Vremenska prognoza</strong> (samo nakon tvog dodira): MET Norway, <a href=\"https://creativecommons.org/licenses/by/4.0/deed.de\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>, te Njemačka meteorološka služba (Deutscher Wetterdienst) putem usluge Bright Sky. Vrijednosti su djelomično prosječne.",
 "Alle Zeiten, Höhen und Wetterangaben sind Berechnungen oder Vorhersagen ohne Gewähr. Prüfe Wetter und Gelände selbst, bevor du nachts losfährst. Schau nie ohne geprüften Sonnenfilter in die Sonne.": "Sva vremena, visine i podaci o vremenskim prilikama izračuni su ili prognoze bez jamstva. Prije noćnog polaska obavezno provjeri vrijeme i teren. Nikad ne gledaj u Sunce bez provjerenog solarnog filtra.",
 "11. Änderungen": "11. Izmjene",
-"Heute": "Danas",
+"Foto planen": "Planiraj foto",
 "Alles": "Sve",
 "Ort, Motiv und Kamera wählen. Du liest sofort, ob es klappt, wann du losgehst und wie du die Kamera einstellst.": "Odaberi mjesto, motiv i fotoaparat. Odmah ćeš pročitati hoće li uspjeti, kada trebaš krenuti i kako namjestiti fotoaparat.",
 "Was willst du fotografieren?": "Što želiš fotografirati?",
