@@ -1,4 +1,4 @@
-/* Auftakt „Mission: Photo“ (js/intro.js) */
+/* Auftakt „Astronomical Visibility Model“ (js/intro.js) */
 .mi{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;background:#000;color:#fff;text-align:center;cursor:pointer;transition:opacity .5s}
 .mi.aus{opacity:0;pointer-events:none}
 .mi-b{position:relative;width:min(64vw,46vh,380px);aspect-ratio:1;margin-bottom:44px}
@@ -6,7 +6,7 @@
 .mi-r{position:absolute;inset:-9%;border:1px solid rgba(230,198,126,.55);border-radius:50%;animation:mi-ring 2.6s both}
 .mi-s{position:absolute;inset:-9%;border-radius:50%;animation:mi-dreh 2.8s .1s cubic-bezier(.45,.05,.3,1) both}
 .mi-s::before{content:"";position:absolute;left:50%;top:-4px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#e6c67e;box-shadow:0 0 14px 4px rgba(230,198,126,.75)}
-.mi p{margin:0}.mi-t{font:700 clamp(1.9rem,6vw,3.1rem)/1.1 "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif;animation:mi-text .7s 1.25s both}
+.mi p{margin:0}.mi-t{text-wrap:balance;font:700 clamp(1.9rem,6vw,3.1rem)/1.1 "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif;animation:mi-text .7s 1.25s both}
 .mi-u{max-width:26em;color:#e6c67e;font:500 clamp(1rem,2.6vw,1.2rem)/1.45 Mulish,"Avenir Next","Segoe UI",Arial,sans-serif;text-wrap:balance;animation:mi-text .7s 1.55s both}
 .mi-x{position:absolute;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));min-height:44px;padding:0 18px;border:1px solid rgba(255,255,255,.45);border-radius:4px;background:#000;color:#fff;font:500 .95rem/1 Mulish,"Segoe UI",Arial,sans-serif;cursor:pointer}
 .mi-x:focus-visible{outline:3px solid #fff;outline-offset:3px}
