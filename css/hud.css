@@ -276,3 +276,17 @@ body.as .fe.mehr dl.ob-stat>div{display:block;min-width:0;padding:12px 16px}body
 /* Schmale Handys: lange Namen in der Tastenleiste zweizeilig */
 @media (max-width:500px){body .as-nav a:not(.hm-k),body.as .as-nav a:not(.hm-k){flex:1 1 auto;width:min-content;min-width:min-content;padding:0 2px!important;font-size:.82rem!important;line-height:1.15!important;white-space:normal}body .as-nav,body.as .as-nav{gap:3px!important}}
 @media (max-width:350px){body.as .as-nav .bf{display:none!important}}
+/* ---------- Ort zuerst, dann Wetter, am Ende der Plan (Wunsch 28.12., 15:02 Uhr) ---------- */
+#astro .hg:not(.ort1) :is(#h-ort2,#h-ort3){display:none!important}#cockpit #h-ort1{margin-top:18px}#cockpit #h-ort2{width:100%;margin-top:14px}#cockpit #h-ort3{margin:14px 0 0}
+#cockpit .hn .wlad{margin:26px 0;color:var(--wei);font:500 1.1rem/1.4 var(--ds);text-align:center}#cockpit .hn .wtx{margin:16px 0 12px;color:var(--txt)}#cockpit #hb-e .breit:not(.haupt){width:100%;margin:16px 0 12px}
+#astro #cockpit .hn .naechte.wn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px}#astro #cockpit .hn .naechte.wn .kap,#astro #cockpit .hn .naechte.wn .kap svg{width:58px!important;height:48px!important}#cockpit .wn .kap{border:0!important;background:none!important;box-shadow:none!important}#cockpit .wn .kappe{min-height:112px}#cockpit .wn .kappe b{font-size:.88rem}#cockpit .wn .kappe small{font:600 1.08rem/1.2 var(--mn);color:var(--ok)}#cockpit .wn .a1 small{color:var(--gd)}#cockpit .wn .a0 small{color:var(--ro)}
+.wb .wo{fill:#aab6c6;stroke:#000;stroke-width:1.500}.wb .w2{fill:#7d899a}.wb .wr{fill:none;stroke:#7dd3fc;stroke-width:2;stroke-linecap:round}
+#cockpit .pl-v[hidden],#cockpit .pl-t[hidden]{display:none!important}#cockpit .pl-v{padding:var(--ab)}#cockpit .pl-v .pl-b{display:block;width:100%;margin:0 0 18px;padding:0;border:0;background:none;cursor:pointer}#cockpit .pl-v canvas{display:block;width:100%;height:auto;border:1px solid var(--linie);box-shadow:0 0 26px rgba(255,255,255,.2)}#cockpit .pl-v .haupt{width:100%;margin:0 0 14px}#cockpit .pl-v .hkl{min-height:1.5em;margin:10px 0 0;text-align:center}
+#cockpit .pl-t{display:grid;gap:14px;margin:20px 0 4px}#cockpit .pl-t .haupt{width:100%}#cockpit .pl-t .hkl:empty{display:none}#cockpit .pl-t .hkl{margin:0;text-align:center}
+#cockpit #h-kurz{margin:14px 0 0}#cockpit #h-kurz div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--linie)}#cockpit #h-kurz :is(dt,dd){margin:0}#cockpit #h-kurz dd{text-align:right}#cockpit .alle #h-warum{width:100%;margin:14px 0 18px}#cockpit .alle{margin:18px 0}
+#cockpit:not(.c-auf) .pl-v,#cockpit.c-flug .pl-v{display:none!important}
+@media (min-width:1101px){#cockpit .pl-t{display:none!important}}
+.mbahn .mb-w{fill-opacity:.2}
+@media (max-width:1100px){#cockpit.c-ort .bk,#cockpit.c-ort #h-tipp0{display:none!important}}
+#cockpit:is(.c-ort,.c-mot) .fkr{display:none}
+#cockpit .hg.ort1 #h-ort2{order:2}#cockpit .hg.ort1 #h-ort3{order:3}

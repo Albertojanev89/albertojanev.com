@@ -21,6 +21,7 @@
   "js/befehl.js": ["astro"],
   "js/buehne.js": ["astro"],
   "js/warum.js": ["astro"],
+  "js/plan.js": ["astro"],
   "js/belichtung.js": ["astro"],
   "js/astro.js": ["astro"],
   "js/himmel.js": ["astro"],
