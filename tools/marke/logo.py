@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zeichnet das Abzeichen „Mission: Janev“ (bilder/astro/mission-janev.svg). Eigener Entwurf: Objektivblende, dahinter
+"""Zeichnet das Abzeichen „Mission: Photo“ (bilder/astro/mission-photo.svg). Eigener Entwurf: Objektivblende, dahinter
 Milchstraße und Berge, ein Stativ mit Kamera und eine Umlaufbahn. Schrift Exo 2 (OFL) als Umrisse.
 Aufruf: python3 tools/marke/logo.py"""
 import math, os, random
@@ -62,7 +62,7 @@ def bahn(a0, a1):
     p, q = e(a0), e(a1); return 'M%sA%d %d 0 %d 1 %s' % (pt(p), RX, RY, 1 if a1 - a0 > 180 else 0, pt(q))
 sat = '<g transform="translate(%s) rotate(24)"><path d="M-5-5H5V5H-5ZM-20-4H-8V4H-20ZM8-4H20V4H8Z" fill="#e6c67e"/><path d="M-8 0H8M0 5V10M-4 11Q0 8 4 11" stroke="#e6c67e" stroke-width="1.500" fill="none"/></g>' % pt((RX * math.cos(math.radians(38)), RY * math.sin(math.radians(38))))
 striche = ''.join('M%sL%s' % (pt(P(RI + 1, a)), pt(P(RI + (9 if a % 30 == 0 else 5), a))) for a in range(0, 360, 6))
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"><!-- Mission: Janev, Entwurf für Alberto Janev; erzeugt mit tools/marke/logo.py -->
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"><!-- Mission: Photo, Entwurf für Alberto Janev; erzeugt mit tools/marke/logo.py -->
 <defs><clipPath id="h"><path d="{hx}"/></clipPath><linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#000"/><stop offset=".62" stop-color="#15110a"/><stop offset="1" stop-color="#6b4a1c"/></linearGradient><linearGradient id="l" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#262626"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient><radialGradient id="g"><stop stop-color="#ffe2a0" stop-opacity=".62"/><stop offset=".45" stop-color="#d9a24e" stop-opacity=".3"/><stop offset="1" stop-color="#8a5a1c" stop-opacity="0"/></radialGradient></defs>
 <circle cx="200" cy="200" r="194" fill="#000" stroke="#fff" stroke-width="4"/>
 <circle cx="200" cy="200" r="{RI}" fill="url(#l)" stroke="#e6c67e" stroke-width="2.500"/>
@@ -70,7 +70,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="4
 <g clip-path="url(#h)"><path d="M90 90H310V310H90Z" fill="url(#n)"/><path d="{hell}" fill="#fff" opacity=".8"/><ellipse cx="212" cy="172" rx="106" ry="34" transform="rotate(-49 212 172)" fill="url(#g)"/><path d="{band}" fill="#f6e3b4"/><path d="{funkel(150, 146, 9)}{funkel(258, 168, 6)}" fill="#fff"/><path d="{berg}" fill="#2b2620"/><path d="{berg2}" fill="#000"/>{kam}</g>
 <path d="{lam}" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="{hx}" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
 <g transform="translate(200 200) rotate({DREH})" fill="none"><path d="{bahn(8, 172)}" stroke="#000" stroke-width="7"/><path d="{bahn(8, 172)}" stroke="#e6c67e" stroke-width="2.500" stroke-linecap="round"/>{sat}</g>
-<path d="{bogen('MISSION: JANEV', 154, 33, 0, 5)}" fill="#fff"/><path d="{bogen('ORBIT', 178, 21, 213, 4, True)}{bogen('PHOTO', 178, 21, 147, 4, True)}" fill="#e6c67e"/><path d="{funkel(200, 364, 10)}" fill="#fff"/>
+<path d="{bogen('MISSION: PHOTO', 154, 33, 0, 5)}" fill="#fff"/><path d="{bogen('ORBIT', 178, 21, 213, 4, True)}{bogen('ASTRO', 178, 21, 147, 4, True)}" fill="#e6c67e"/><path d="{funkel(200, 364, 10)}" fill="#fff"/>
 </svg>
 '''
-open(R + '/bilder/astro/mission-janev.svg', 'w', encoding='utf-8').write(svg); print(len(svg))
+open(R + '/bilder/astro/mission-photo.svg', 'w', encoding='utf-8').write(svg); print(len(svg))

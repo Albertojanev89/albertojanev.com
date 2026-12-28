@@ -15,7 +15,7 @@ Cirrusnebel|Veil Nebula|Riasnatá hmlovina|Nebulosa Velo|Nebulosa del Velo|Kopre
 Markarjan|Markarian’s Chain|Markarianova reťaz|Catena di Markarian|Cadena de Markarian|Markarjanov lanac|Цепочка Маркаряна
 LeoTriplett|Leo Triplet|Triplet v Levovi|Tripletto del Leone|Triplete de Leo|Lavov triplet|Триплет Льва
 Süden|South|Juh|Sud|Sur|Jug|Юг
-<1>Mission: Janev<2>: Nachtfotos planen, Einstellungen berechnen|<1>Mission: Janev<2>: plan night photos and calculate settings|<1>Mission: Janev<2>: naplánuj nočné fotky, vypočítaj nastavenia|<1>Mission: Janev<2>: pianificare foto notturne, calcolare le impostazioni|<1>Mission: Janev<2>: planificar fotos nocturnas, calcular ajustes|<1>Mission: Janev<2>: planiraj noćne fotografije, izračunaj postavke|<1>Mission: Janev<2>: планирование ночных фото и расчёт настроек
+<1>Mission: Photo<2>: Nachtfotos planen, Einstellungen berechnen|<1>Mission: Photo<2>: plan night photos and calculate settings|<1>Mission: Photo<2>: naplánuj nočné fotky, vypočítaj nastavenia|<1>Mission: Photo<2>: pianificare foto notturne, calcolare le impostazioni|<1>Mission: Photo<2>: planificar fotos nocturnas, calcular ajustes|<1>Mission: Photo<2>: planiraj noćne fotografije, izračunaj postavke|<1>Mission: Photo<2>: планирование ночных фото и расчёт настроек
 <1>Astro-Labor<2>: vom Photon zum Pixel|<1>Astro lab<2>: from photon to pixel|<1>Astro laboratórium<2>: od fotónu k pixelu|<1>Laboratorio astro<2>: dal fotone al pixel|<1>Laboratorio astro<2>: del fotón al píxel|<1>Astro laboratorij<2>: od fotona do piksela|<1>Астролаборатория<2>: от фотона к пикселю
 Mond am Himmel|Moon in the sky|Mesiac na oblohe|Luna in cielo|Luna en el cielo|Mjesec na nebu|Луна на небе
 ca. {a}|approx. {a}|cca {a}|ca. {a}|aprox. {a}|oko {a}|около {a}

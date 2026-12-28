@@ -65,7 +65,7 @@
   var EIG = {}, voll = 0; function eig(s) { if (!voll && window.KATALOG && window.OBJEKTE) { voll = 1; (KATALOG.namen || []).forEach(function (n) { EIG[n[3]] = 1; }); OBJEKTE.forEach(function (o) { EIG[o[0]] = 1; }); } return hat(EIG, s); }
   ['Apple Books', 'Skylum Marketplace', 'Principium Bundle', 'English', 'Micro Four Thirds', 'APS-C (Sony, Nikon, Fuji)', 'APS-C (Canon)', 'Sydney'].forEach(function (n) { EIG[n] = 1; });
   function ortname() { var f = document.querySelector('main [role=combobox]'); return f && f.value || 'Schärding'; }
-  function neutral(s) { return !/[A-Za-zÄÖÜäöüß]{3}/.test(s.replace(/\b(?:NGC|HCG|Abell|UTC|MESZ|MEZ|GPS|ISO|APS|Mission|Sky|Alberto|Janev|Principium|YouTube|NASA|km\/h|hPa|mag)\b/g, '')); }
+  function neutral(s) { return !/[A-Za-zÄÖÜäöüß]{3}/.test(s.replace(/\b(?:NGC|HCG|Abell|UTC|MESZ|MEZ|GPS|ISO|APS|Mission|Photo|Sky|Alberto|Janev|Principium|YouTube|NASA|km\/h|hPa|mag)\b/g, '')); }
   function muster(s, streng, t) {
     var i, k, m, u, w, r, gut; for (i = 0; i < MU.length; i++) {
       u = MU[i]; if (!streng && u.g < 6) { break; } m = u.r.exec(s); if (!m) { continue; } w = {}; gut = true;
