@@ -106,7 +106,7 @@
   function trT(s) { var m = /^(\s*)([\s\S]*?)(\s*)$/.exec(s); if (!m[2]) { return s; } var n = norm(m[2]), r = tr(n); return r === n ? s : m[1] + r + m[3]; }
 
   /* Seite durchgehen */
-  var BL = /^(P|LI|H1|H2|H3|H4|H5|H6|DIV|UL|OL|TABLE|TR|SECTION|ARTICLE|NAV|HEADER|FOOTER|BLOCKQUOTE|FIGURE|FORM|MAIN|DETAILS|SUMMARY|DL)$/, AT = ['aria-label', 'alt', 'title', 'placeholder', 'data-l'], WAR = new WeakMap(), TAG = /<[^>]+>/g;
+  var BL = /^(P|LI|H1|H2|H3|H4|H5|H6|DIV|UL|OL|TABLE|TR|SECTION|ARTICLE|NAV|HEADER|FOOTER|BLOCKQUOTE|FIGURE|FORM|MAIN|DETAILS|SUMMARY|DL)$/, AT = ['aria-label', 'alt', 'title', 'placeholder', 'data-l', 'data-n'], WAR = new WeakMap(), TAG = /<[^>]+>/g;
   function block(el) { for (var c = el.firstElementChild; c; c = c.nextElementSibling) { if (BL.test(c.tagName) || block(c)) { return true; } } return false; }
   function attr(el) { AT.forEach(function (a) { var v = el.getAttribute(a), w; if (!v) { return; } w = WAR.get(el) || {}; if (w[a] === v) { return; } v = trT(v); w[a] = v; WAR.set(el, w); if (v !== el.getAttribute(a)) { el.setAttribute(a, v); } }); }
   function text(n) { if (WAR.get(n) === n.nodeValue) { return; } var v = trT(n.nodeValue); WAR.set(n, v); if (v !== n.nodeValue) { n.nodeValue = v; } }
