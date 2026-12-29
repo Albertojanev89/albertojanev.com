@@ -16,7 +16,7 @@
   /* Film füllt den Bildschirm (cover): Punkt im Film -> Punkt auf dem Bildschirm */
   function pkt(x, y) { var m = Math.max(innerWidth / VW, innerHeight / VH); return [innerWidth / 2 + (x - .5) * VW * m, innerHeight / 2 + (y - .5) * VH * m]; }
   function mass() {
-    cv.width = innerWidth * d; cv.height = innerHeight * d; var br = Math.min(innerWidth * (quer ? .56 : .84), 900), x, i; fs = 100; g.font = '700 100px "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif'; fs = Math.min(quer ? 130 : 92, 100 * br / g.measureText(T[0]).width); g.font = '700 ' + fs + 'px "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif';
+    cv.width = innerWidth * d; cv.height = innerHeight * d; var br = Math.min(innerWidth * (quer ? .56 : .84), 900), x, i; fs = 100; g.font = '700 100px "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif'; fs = Math.min(quer ? Math.min(130, innerHeight * .125) : 92, 100 * br / g.measureText(T[0]).width); g.font = '700 ' + fs + 'px "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif';
     B = []; x = innerWidth / 2 - g.measureText(T[0]).width / 2; for (i = 0; i < T[0].length; i++) { B.push({ c: T[0][i], x: x + g.measureText(T[0].slice(0, i)).width, b: g.measureText(T[0][i]).width }); }
   }
   function schrift(t) {
