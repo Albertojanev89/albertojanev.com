@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["pg"]=["|gmina Bytom Odrzański|gmina Wołczyn|gmina Kietrz|Konoshsky District","PG An Đồng|8jxm492067\nPGR|axmf4110yq1\nPgr Baringin|714lle20bq\nPgr Beringin|70nllz20bq\nPGR Brynica|avpfa011p52\nPgr Jalu Jalu|71all920bq\nPGR Wojnowice|at9f9n11p53\nPgr. Tulasan|72rlk220bq\nPGS|bneh00203n4"];

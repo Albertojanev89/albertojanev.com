@@ -613,7 +613,7 @@
     });
   }
   function suche() {
-    var s = feld.value, k = koord(s);
+    var s = feld.value, k = koord(s); if (!k && window.STANDORT && window.STANDORT.suchen) { laden(function () { window.STANDORT.suchen(s, function (l, fertig) { if (feld.value !== s) { return; } treffer = l; meldung(S.info || ''); malen(fertig && s.trim().length > 1); }); }); return; }
     laden(function (da) {
       if (feld.value !== s || (!da && !k)) { return; }
       var f = falt(s.trim()); treffer = []; meldung(S.info || '');
@@ -622,11 +622,14 @@
         liste.forEach(function (o) { if (o.f === f || o.f2 === f || o.f3 === f) { ex.push(o); } else if (o.f.indexOf(f) === 0 || o.f3.indexOf(f) === 0 || (o.f2 && o.f2.indexOf(f) === 0)) { an.push(o); } else if (o.f.indexOf(' ' + f) > 0) { mi.push(o); } });
         treffer = ex.concat(an, mi).slice(0, 7);
       }
+      malen(f.length > 1);
+    });
+  }
+  function malen(leer) {
       box.textContent = ''; aktiv = -1;
       treffer.forEach(function (o, i) { var li = document.createElement('li'), g = document.createElement('span'); li.id = 'ol' + i; li.setAttribute('role', 'option'); li.setAttribute('data-i', i); li.textContent = o.name; g.textContent = o.land; li.appendChild(g); box.appendChild(li); });
-      if (!treffer.length && f.length > 1) { meldung('Kein Ort gefunden. Nimm die nächste größere Stadt oder gib Koordinaten ein, zum Beispiel 48,46 13,43.'); }
+      if (!treffer.length && leer) { meldung('Kein Ort gefunden. Nimm die nächste größere Stadt oder gib Koordinaten ein, zum Beispiel 48,46 13,43.'); }
       box.hidden = !treffer.length; feld.setAttribute('aria-expanded', String(!!treffer.length));
-    });
   }
   function nimm(i) { var o = treffer[i]; if (!o) { return; } if (o.k) { ausKoord(o.k); } else { setze(o); } }
   feld.addEventListener('focus', function () { feld.select(); laden(function () {}); });

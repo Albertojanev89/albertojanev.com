@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["~25"]=["Western Tigray|Awi","እንዳባጉና/Inda Aba Guna|80rgu240an0\nከተማ ሕብረት/Hibret town|811gtn40an0\nከተማ ሕፃፅ/Hitsats town|816gtg40an0\nከተማ ማይሓንሰ/Mayhansse town|819gt840an0\nከተማ ክሳድ ጋባ/Kisad Gaba town|818gtu40an0\nከተማ ዓዲ መሓመዳይ/Adi Mehameday town|80vgt340an0\nከተማ ደደቢት/Dedebit town|813gsw40an0\nኩሻባ/Kushaba|818gtj20an0\nዋህሳ አቦ (Wahisa Abo/ዋህሳ አቦ)|7s9gqp40c31"];

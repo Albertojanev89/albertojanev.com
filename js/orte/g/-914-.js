@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["औ"]=["","औअरगाये (Ouargaye)|7tydw65011\nऔकी (Auki)|69nqae4094\nऔग्स्बुर्ग (Augsburg)|aodeqa703d\nऔटागाभिल (Autaugaville)|9g377b30aa\nऔरंगाबाद (Aurangabad)|8h8jpa8053\nऔरंगाबाद शहर (Aurangabad)|8h8jpa8053\nऔरया (Auraiya)|8zjk0v6053\nऔराइया (Auraiya)|8zjk0v6053\nऔरे (Ouray)|9vm5kx30bz\nऔरैया (Auraiya)|8zjk0v6053\nऔरोरा (Aurora)|a0d5st70bz\nऔशकोश (Oshkosh)|aca72260bm\nऔसा (Ausa)|8cpjsi5053"];

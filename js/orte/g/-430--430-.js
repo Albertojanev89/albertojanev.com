@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["аа"]=["","Аавадж (‘Awaj)|9mzgp4009o\nАазаз (I‘zāz)|9rngqx609o\nАален (Aalen)|apoeo1603d\nАарау (Aarau)|alneic502p\nАарберг (Aarberg)|akoeg8402p\nАарванген (Aarwangen)|al8ehl402p\nАарденбург (Aardenburg)|awfe5l307h\nАаршот (Aarschot)|avne9g5010\nАасиаат (Aasiaat)|c8v9t6404e\nАасіат (Aasiaat)|c8v9t6404e\nАахен (Aachen)|av2ecw703d"];

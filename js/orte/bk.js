@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["bk"]=["|Pelalawan Regency|Ghazaouet District|Gulmi","BK Block|8orkpn207m\nBk Gado Gado|6valmt20x1\nBkarrama|9oegoc210n\nBkas|9ovgo4210n\nBKG131 Kijang Mati|6z8lqa213i1\nBkhata|9nfdqm110o2\nBkoa|9efgl120y8\nBKT Ward 1|94ekar20dt3\nBKT Ward 5|94bkar20dt3\nBKT Ward 7|94bkar20dt3\nBKT Ward 9|94akas20dt3\nBkut|9mcgo820xg"];

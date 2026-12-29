@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["ђ"]=["City of Prijedor|Pljevlja Municipality|Kraljevo City|North Banat District||Moravica District|Municipality of Klina|Kolubara District","Ђаковићи|aevf6e10rl0\nЂаковићи|aavfde10ru1\nЂаково|aaxfgz205h2\nЂала|ai7ffv20n43\nЂеновићи Đenovići|a7wfbp20ru\nЂокићи|accfg4105h5\nЂуричић|a8afh4204z6\nЂуровићи|acqffh105h7\nЂурђевац|acyffm205h7"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["lesb"]=["Aurillac|Dax|Laurel County||Vannes|Quimper|Quay County|Lorient|Brioude|Péronne|Mayenne|Northumberland","Lesbaldie|aege2k11nr0\nLesbarres|ab0dsd10wg1\nLesbas|9t07eo10612\nLesbeholden|7f39gt20t2\nLesben|amqdob10rv4\nLesbervet|an0dk310rv5\nLesbia|9no5wa102j6\nLesbin|amwdmj10rv7\nLesbinières|af3e5j11nr8\nLesbœufs|at0e3y40rv9\nLesbois|aoldtt40rva\nLesbury|b7wdrh2000b"];

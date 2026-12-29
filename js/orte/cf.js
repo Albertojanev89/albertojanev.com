@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["cf"]=["|Census Division No. 11|Sunbury County|Renfrew|Bashkia Mallakastër","CF Block|8orkpm207m\nCFB Alert|db692t20cr\nCFB Dundurn|ay15o120361\nCFB Gagetown|ahc8rg204f2\nCFB Petawawa|ahj7xb404u3\nCFB Shilo|asd678406x\nCfir|a2vff2206b4"];

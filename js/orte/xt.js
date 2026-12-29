@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["xt"]=["Tahmek|Chemax|Dzemul|Umán|Ucú|Sudzal|Chankom|Yaxcabá|Progreso|Sucilá|Tinum","Xtabay|8jy70221i00\nXtabil|8jc73l11i01\nXtampú|8l96zt11i02\nXtepén|8ju6yq21i03\nXtobó|8kb6yn11i04\nXtóhil|8k170y11i05\nXtohil|8ja71x11i06\nXtojil|8ik71111i07\nXtul|8l16yh10728\nXtul|8kw72n11i09\nXtulín (Tulín)|8je73j21i01\nXtupdzonot|8jk71r11i0a"];

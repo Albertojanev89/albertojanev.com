@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["~2f"]=["","កំពង់ព្រៀង|7y7luy20af\nក្បាលថ្នល់|7xslv620af\nបឹងទំពុន|7u0lzf21py\nភូមិ ត្រពាំងជួន|7u0lyx10n9\nភូមិ ត្រពាំងវែង|7tzlyx10n9\nភូមិ ព្រៃរការ|7tzlyx10n9\nភូមិ សាំងដំរី|7u0lyx10n9\nភូមិកំពង់ជ្រៃថ្មី|7rzlz610ln\nភូមិក្រាំងសេរី|7tklxy20uv\nភូមិបាក់ខែង|7uhlzh11py\nភូមិ​គ្រួស|7z4lwf20bi\nលំ ភូមិ.ទួលត្នោត|7tylzt20n9\nសង្កាត់ផ្សារកណ្ដាលទី ២|7u5lzh21py\nស្រះកែវ|7y5luz20af"];

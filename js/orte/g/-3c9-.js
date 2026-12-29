@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ω"]=["","Ώκλαντ (Auckland)|43nrdg807m\nΏλμπανυ (Albany)|9v94ga50bv\nΩραιόκαστρο (Oraiókastro)|a35fno504k\nΩραιόκαστρον (Oraiókastro)|a35fno504k\nΩρεοί (Oreoí)|9y7fo5304k\nΩρωπός (Oropós)|9ysfhk304k\nΩρωπός (Oropós)|9wefq0304k\nΏστιν (Austin)|9a36ci80ab\nΩτόν-ντυ-Περς (Authon-du-Perche)|anwdyh3042"];

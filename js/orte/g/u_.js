@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["u "]=["","U-ciu (Fuzhou)|93omv5802y\nU-hai (Wuhai)|a08m4q702y\nU-hang (Wuhan)|9aympf902y\nU-hu (Wuhu)|9d3n0z802y\nU-i-sang-che (Wuyishan)|934mzv602y\nU-ling (Yulinshi)|9wdmcu602y\nU Minh|7o5lzl40cx\nU of S Lands South Management Area|ayt5nu3022\nU Orlean (New Orleans)|9976xs70al\nU-sek (Wuxi)|9dpn65902y\nU-song (Fushun)|a6dnga802y\nU Thong|81yllh009u\nU Yin|885lbu306j"];

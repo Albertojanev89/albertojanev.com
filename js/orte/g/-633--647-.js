@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["سه"]=["","سه تلون (Seh Talvan)|9cohqm3057\nسه تولون (Seh Talvan)|9cohqm3057\nسه گل (Seh Gel)|921iat3057\nسهارسا (Saharsa)|8xvkkk6053\nسهران (Sohran)|9kjhmo3057\nسهلاور (Sahlāvar)|93eic53057\nسهلوان (Bahārān Shahr)|9gbhv64057\nسهند (Sahand)|9vfhg36057\nسهوآریتا، آریزونا (Sahuarita)|9es5bs50bu\nسهور (Sehore)|8qgju46053\nسهيل (Fuengirola)|9ridj6603r"];

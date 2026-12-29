@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["41"]=["Caloocan||Tomsk municipal region|Sri Ganganagar|городской округ Казань|Petukhovsky District|городской округ Улан-Удэ","41|82on82209y0\n41|9a7gc620jh\n№ 41|b8vgsh101o\n41 km|bagkhc102c2\n41 PS|97wjjf205y3\n41-й квартал|b93hoe101h4\n41-й километр|b6yj4p102p5\n41 кв.|axxm73102c6"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["lax"]=["","Laxå|bhvf0m4097\nLaxe|aa2d6z303r\nLaxenburg|anjf5g300l\nLaxey|b4ndjs3052\nLaxfield|azadzt3045\nLaxi|9eol59002y\nLaxiong|9pelsg002y\nLaxmangarh|93ajof6053\nLaxmidevipally|8atk3y5053\nLaxolo|ah9emo3059\nLaxou|ap8ed35042\nLaxti (Lahti)|bnefva603v\nLaxton|b38dts0045"];

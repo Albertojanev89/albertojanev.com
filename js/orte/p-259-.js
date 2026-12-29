@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["pə"]=["|Mayo-Kani","Pəbame|7pjezn20lv\nPəbamme|7ozeyz20lv\nPədamme|7q3f0420l91\nPəgere|7peezv20lv\nPəkoro|7ppezz20lv\nPəlikəş|9x0hn511hr\nPənahlar|a2ohh621eg\nPərdi|9yuhm520ga\nPərdiqıran|a5shn710qk\nPərioğlular|a1dhjk218q\nPərizamanli|a39hf221eh\nPərvanlı|a1nhk6218r\nPətalle|7p2ez220lv\nPətəfomme|7q3f0420l91\nPəzəəserri|7pdezf20lv"];

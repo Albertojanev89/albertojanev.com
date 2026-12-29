@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["gox"]=["A Coruña|Region Hannover|Lugo|Kreis Coesfeld|North Lincolnshire|East Riding of Yorkshire|Ceel Buur|Rao|Sélestat-Erstein","Goxán Grande (Abeancos)|a9ad9t10540\nGoxán Pequeno (Abeancos)|a9ad9t10540\nGöxe|azeemj201i1\nGoxe (Piñeira)|a9rdc210542\nGoxel|ay9efs200q3\nGoxhill|b34dv320004\nGoxhill|b3odvg10005\nGoxhill Haven|b37dv610004\nGoxoo|7c1hjl11326\nGoxumbaac|86kcm521dd7\nGoxwiller|aojegs40rv8"];

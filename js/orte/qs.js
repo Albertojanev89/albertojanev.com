@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["qs"]=["باكي Baki|Guenzet District|caïdat d'Amellagou|caïdat de Oulad Ali Youssef|","Qsali|7r0h9f207e0\nQsamtina|9qze9o21r91\nQsar Agoudim ⵉⵖⵕⵎ ⵏ ⴰⴳⵓⴷⵉⵎ|9f9dih212d2\nQsar Lakbir ⵇⵚⵕ ⵍⴽⴱⵉⵔ|9j0dku10p13\nQsiabura|7fqdwj211g\nQsouba|9jkgme20ox"];

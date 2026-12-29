@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["66"]=["Caloocan||городской округ Казань|городской округ Набережные Челны|Rouiba District|Jim Wells County|Aldansky Ulus","66|82pn82209y0\n66|9a8gc820jh\n66 -й квартал|b92hoh101h2\n66-й участок|b21gkz201o\n66 комплекс|b8xhxo201h3\n664 (262/664)|9s2e5b11ht4\n665 Site Colonia|9316bp100h5\n666 км|bhcnko201u6"];

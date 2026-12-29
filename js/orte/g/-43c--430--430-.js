@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["маа"]=["","Маабіт (Moabit)|azxex2603d\nМаалон (Mahalon)|anfdjo3042\nМаалот-Таршиха (maalot Tarshīhā)|9hqglz5051\nМаалюля (Ma‘lūlā)|9k1gpj409o\nМаарду (Maardu)|bj7fte503m\nМаасейк (Maaseik)|avyec25010\nМаасмехелен (Maasmechelen)|avlebt5010\nМаасмехелене (Maasmechelen)|avlebt5010\nМаастрихт (Maastricht)|av9ebt607h\nМаастрыхт (Maastricht)|av9ebt607h"];

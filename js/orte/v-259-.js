@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["və"]=["","Vəliuşağı|a28hj920gg\nVəlixanlı|9y5hm310gb\nVəlvələ|a4uhni216m\nVələsli|a4ahnx10qi\nVəndam|a3shl72192\nVəng|a3dhl51194\nVənlik|9ylhmo10ga\nVənədi|9xbhn211mv\nVənənd|9y6hfk208g\nVənəşikəş|9x2hnc11hr\nVərdah|a3mhnz11j0\nVərəzət|a4ehj711s4\nVəznəş|9wwhni21hr"];

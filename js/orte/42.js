@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["42"]=["Caloocan||Sri Ganganagar|городской округ Казань|городской округ Улан-Удэ|городской округ Краснотурьинск|Thabo Mofutsanyana District Municipality","42|82on82209y0\n№ 42|b8vgsh101o\n42 F|98ujk9205y2\n42 H|98zjjz205y2\n42 MB|9fkjgf204y\n42-й квартал|b93hod101h3\n42 кв.|axxm73102c4\n42 квартал|bk0ij1202p5\n42nd Hill|4rjg4u20e16"];

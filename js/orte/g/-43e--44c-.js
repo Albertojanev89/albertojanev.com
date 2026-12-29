@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["оь"]=["","ОьгӀуьрлуь (Ogurlu)|a46glp30a2\nОьгӀуьтлуь (Kemolar)|9uxgtk20a2\nОьДоннелл (O'Donnell)|9hk61530ab\nОьзбек (Özbek)|9spgl230a2\nОьзбек (Özbek)|9wuh1q20a2\nОьмербейли (Ömerbeyli)|9v8g0u20a2\nОьренджик (Örencik)|a0igf730a2\nОьрентахӀт (Örentaht)|9u9g2s20a2\nОьреншехӀир (Örenşehir)|9rygby30a2\nОьФеллон (O'Fallon)|9x76y950aw"];

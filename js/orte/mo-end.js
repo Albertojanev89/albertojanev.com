@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["mo$"]=["Shenmu City|Bassar|Nordmalings kommun|Nord-Odal|Modalen|Lam Mam District|Houameuang District|Xuanzhou District|Hudiksvalls kommun|Oliveira de Azeméis|Sollefteå kommun|Vegårshei|Tokke","Mo|9wfmf3306m0\nMô|7n2dxx20xk1\nMo|bukfdw204b2\nMo|bluesc21633\nMo|bmyec420oa4\nMo|84mm4e21vt5\nMo|8hqlvw21fx6\nMo|9cbn2c20b87\nMo|bpkf7i204b8\nMó|a3cd8j11h99\nMo|buwf6z104ba\nMo|bhfeko11agb\nMo|bj8ehs10x0c"];

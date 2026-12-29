@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["~125"]=["Ruili City||Miaoli County","銀井|8sklfn107z0\n銀同里|8pvn5x20xd\n銀山町|9ljo3z10xa\n銀座1|9p3oo910xa\n銀票坑|8sun7k10xd\n銅山里|8vqnai20xd\n銅座町|9gynws20xa\n銅鑼村|8u0n7j20xd\n銅鑼鄉|8tyn7j30xd2\n銘德里|8vin9h20xd\n銭原|9n0och10xa\n鋼管通1|9oooo310xa\n鋼管通2|9oooo410xa\n鋼管通3|9onoo310xa\n鋼管通4|9onoo310xa\n鋼管通5|9onoo310xa"];

@@ -97,7 +97,7 @@ Sterne: <1>ATHYG-Katalog<2> (Gaia, Hipparcos, Tycho-2), <3>CC BY-SA 4.0<4>.
 Sternbilder: <1>d3-celestial<2> von Olaf Frohn, BSD-Lizenz.
 Objekte: <1>OpenNGC<2> von Mattia Verga, <3>CC BY-SA 4.0<4>, ergänzt.
 Entfernungen sind gerundet, besonders bei Nebeln schwanken die Angaben.
-Ortsdaten: <1>GeoNames<2>, <3>CC BY 4.0<4>, gekürzt.
+Ortsdaten: © <1>OpenStreetMap-Mitwirkende<2>, <3>ODbL 1.0<4>, <5>GeoNames<6>, <7>CC BY 4.0<8>, gekürzt.
 Mondkarte: NASA/GSFC/Arizona State University.
 Datenschutz
 Impressum

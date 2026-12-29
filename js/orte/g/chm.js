@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["chm"]=["","Chmel'nyc'kyj (Khmelnytskyi)|arafyy70a8\nChmelnyzkyj (Khmelnytskyi)|arafyy70a8\nChmielnicius (Khmelnytskyi)|arafyy70a8\nChmielnicki (Khmelnytskyi)|arafyy70a8\nChmielnik (Khmilnyk)|arog1o50a8\nChmielnik|aulfhn407z\nChmielnik|astflj407z\nChmielno|b4xfaa307z\nChmielowice|aupf9n307z\nChmilnyk (Khmilnyk)|arog1o50a8\nChminianska Nová Ves|aq4fik309c\nChmistâr|9kcgo2505x\nChmyrivka|aqxgw640a8"];

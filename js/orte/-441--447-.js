@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["сч"]=["Ilyinsky District|Mtsensky District|Prikubansky District|Bolsheuluysky Rayon|Buysky District|городской округ Киров|Lyakhavichy District","Счастливка|bcmgyx101o0\nСчастливка|b1ygp2101o1\nСчастливое|acnh5f203x2\nСчастливое|bb2kub102c3\nСчастливое|bgxh4t101o4\nСчастливцевы|bgmhpm101h5\nСчастновичи|b19fxd105i6"];

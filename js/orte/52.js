@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["52"]=["Wayanad|Caloocan||Rudaki District|Lensky District|imeni Lazo Rayon|Galichsky District|Tashtagolsky District","52|7uujr620630\n52|82pn82209y1\n№ 52|b8wgsh101o\n52-й микрорайон|9x2j6z20pl3\n52-й участок|b20gkv201o\n52 квартала|bp3hl8203n4\n52 км|anood1101u5\n524 км|bg2h6i101o6\n527 км|b10kn2102c7"];

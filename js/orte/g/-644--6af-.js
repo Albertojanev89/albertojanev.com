@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["لگ"]=["","لگانویل، جورجیا (Loganville)|9k07ey40ag\nلگراند (Le Grand)|9tf4lz30bv\nلگرن کولمب (La Garenne-Colombes)|apue295042\nلگرنیو (Logroño)|a7zdp7603r\nلگلیز (Léglise)|ascebe4010\nلگنیتسا (Legnica)|aw9f4w607z\nلگونیتاس-فارست نلز (Lagunitas-Forest Knolls)|9vm4f730bv"];

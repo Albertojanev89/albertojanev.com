@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["هَ"]=["","هَانَو (Hanau am Main)|at9ekr603d\nهَشتجِرد (Hashtgerd)|9pwhss6057\nهَشتَل (Bālā Hashtal)|9rdhxn2057\nهَشتَلِ پائين (Hashtal)|9rehxn3057\nهَفت جوب (Haft Jūy)|9p9htr4057\nهَلپَهئی (Halpah’ī)|97phu53057\nهَلپِهی (Halpah’ī)|97phu53057\nهَوِه (Āveh)|9mnhs24057\nهَگان (Ḩakān)|9ohhoh3057"];

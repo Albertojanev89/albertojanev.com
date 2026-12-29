@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["al o"]=["|caïdat de Bni Hassan|caïdat d'Al Ouidane|فرطونة","Al-Obour|99vgbd60q5\nAl Ogala|7zzhad21f6\nAl-Omda|85ige9207g\nAL Orobah|8qki8y20ty\nAl Orosh|8foh4v21fe\nAl O'shoosh|8uki5r2015\nAl Otouriya|8wvhu921ky\nAl Oued (Al Oued الواد)|9nzdha30li1\nAl Oued الواد|9nzdha30li1\nAl Ouidane|9dvda420q02\nAl Oustra|9dxevf20kx\nAl oyour (العيور)|9s5epv20wd3"];

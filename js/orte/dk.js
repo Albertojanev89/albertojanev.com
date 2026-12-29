@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["dk"]=["|Draria District|caïdat d'Oulad Jerrar|هيبون|caïdat de Sidi Moussa Lhamri|دخيلة توجان|caïdat de Dkhissa","DK 27|7ttlz411py\nDK Block|8orkpm207m\nDkaika|9d6glv1043\nD'Kakna|9rse4321ht1\nD'kar|5a8fky40f1\nDkheila|98kd5h21812\nDkhila|9ooeqh20xn3\nDkhila (Dkhila ⴷⵅⵉⵍⴰ دخيلة)|9awd6821814\nDkhila ⴷⵅⵉⵍⴰ دخيلة|9awd6821814\nDkhilet Toujene|9iweoc20d75\nDkhissa|9kadgp20p16"];

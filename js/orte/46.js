@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["46"]=["Caloocan|Nazyvayevsky District||Khvastovichsky District|городской округ Назарово|Rudaki District|городской округ Улан-Удэ|Юргинский район","46|82on82209y0\n№ 46|b8njde102c1\n№ 46|b8wgsg101o\n46-й километр|b29gli101o3\n46-й км|b9okv6202c4\n46-й микрорайон|9x1j7120pl5\n46 кв.|axxm71102c6\n46 км|b7zkfz102c7"];

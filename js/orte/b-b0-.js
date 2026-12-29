@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["b°"]=["Partido de Azul|Distrito Russell|Departamento Capital|Municipio de San Salvador de Jujuy|Departamento Doctor Manuel Belgrano","B° 18 de Abril (Empleados de Comercio)|43t99r20n30\nB° 28 de Julio II|4eb8kx211u1\nB° La Dorotea|4iu8xx211j2\nB° Los Molinos|52v8uf213q3\nB° Villa Jardín de Reyes|52v8ud213q4"];

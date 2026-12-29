@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["bz"]=["","Bžany|aujeyk203c\nBzega (Brzeg)|avaf8j507z\nBzegas (Brzeg)|avaf8j507z\nBzenec|aq1f7z403c\nBzheg (Brzeg)|avaf8j507z\nBzhehg (Brzeg)|avaf8j507z\nBzhesko (Brzesko)|astfh9507z\nBzibta|aa5h044048\nBzipi|aa3h064048\nBziv|atsgap30a8\nBzou|9f5dcf4067"];

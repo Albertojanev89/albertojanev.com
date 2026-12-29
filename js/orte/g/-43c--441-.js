@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["мс"]=["","Мсакен (Msaken)|9p9epe609z\nМсида (Imsida)|9ppf08506s\nМсила (M'Sila)|9p7e8m603j\nМстера (Mstera)|bamh4g408f\nМстиславль (Mscislau)|b42gc4401v\nМстиславъл (Mscislau)|b42gc4401v\nМстихино (Mstikhino)|b5kgod308f\nМсцислав (Mscislau)|b42gc4401v\nМсціслаў (Mscislau)|b42gc4401v"];

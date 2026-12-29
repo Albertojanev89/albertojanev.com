@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["dd"]=["South East Delhi|Đăk Hà District|Baghlia District||Shropshire","DDA Flats|959jum200m0\nDĐắk Uy|82im8121dy1\nDdar Lbiḍa|9s5e6w21ud2\nD'Datsi|72og8821ak\nDdebo|7bifiz20py\nDdido|731g9621ak\nDdmasar|a22h9r20gd\nDdmashen|a2phci2017\nDdôl|b13dnm10004"];

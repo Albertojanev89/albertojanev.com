@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["paa"]=["","Paagahan|824n98407x\nPaakunamu (Samut Prakan)|7zslng709u\nPaal|avsead5010\nPaamiut|bq7a21304e\nPaane (Peine)|azceog603d\nPaarl|4cbfcq70d6\nPåarp|b9nevm3097\nPaarys (Paris)|appe2j8042\nPaas Girang|6crm7a004v\nPaasdorf|aotf5x200l\nPääskyvuori|blxfm1403v\nPaatan|7hsnj0407x\nPaatogo|7n9ddp302q\nPaattinen|bmcfm7303v"];

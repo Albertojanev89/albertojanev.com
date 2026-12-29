@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["مص"]=["","مصراتة (Misratah)|9fyf1x7066\nمصراته (Misratah)|9fyf1x7066\nمصراتہ (Misratah)|9fyf1x7066\nمصطفى آباد (Moşţafáābād)|9fphsq3057\nمصطفی‌بیلی (Mustafabeyli)|9t0go730a2\nمصفح (Musaffah)|8toi3c7001\nمصوع (Massawa)|85dgxn503q\nمصياف (Maşyāf)|9nfgoy509o\nمصیری (Maşīrī)|9a0hv40057"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["гэ"]=["Dzhidinsky Rayon|Ukhta Urban Okrug|городской округ Рыбинск|городской округ Набережные Челны|Vologodsky District|Buysky District|Lensky District|Laukaa District","Гэгэтуйское сельское поселение|avhlzt302c0\nГэрдъёль|budhzx103n1\nГЭС|bfbgvu201o2\nГЭС|b8phxa201h3\nГЭС|biwgxq203n4\nГЭС|bgeh2z101o5\nГЭС|bqrhob103n6\nГЭС-1|bgug70103n7\nГэсовская промзона|bfcgvt201o2"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["o."]=["Landkreis Görlitz|Großpostwitz/Oberlausitz|Rothenburg/Oberlausitz||Viterbo","O.L. (Boxberg/O.L. - Hamor)|awsf0i200a0\nO.L. (Boxberg/O.L.)|awrf0j300a0\nO.L. (Großpostwitz/O.L.)|aw1f05300a1\nO.L. (Rothenburg/O.L.)|awlf1l500a2\nO.L. (Weißwasser/O.L.)|ax0f0l400a\nO.N.P.I.|a88etc10w44"];

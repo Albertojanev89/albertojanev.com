@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["brj"]=["|Burg (Spreewald)|Landkreis Dahme-Spreewald|Goriška|Upravna enota Sežana","Brjánslækur|c01c3k101q\nBrjazyna (Briesen - Brjazyna)|axyezl20181\nBrjazynka (Birkenhainchen - Brjazynka)|ayhez110182\nBrje|ahfeye21013\nBrje pri Komnu|ah6ey420vu4\nBrje pri Koprivi|ah6eyg20vu4"];

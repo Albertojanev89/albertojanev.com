@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ој"]=["","Ој-Мителберг (Oy-Mittelberg)|ambeoz403d\nОјама (Oyama)|9quooc605d\nОјербах (Euerbach)|at2eo6403d\nОјердорф (Euerdorf)|atbenu303d\nОјл Сити (Oil City)|a537ql40ba\nОјлдејл (Oildale)|9oe4pe50bv\nОјонакс (Oyonnax)|aiiebq5042\nОјсенхајм (Eußenheim)|asven9403d\nОјсертал (Eußerthal)|aqtei5303d\nОјскирхен (Euskirchen)|auqeev603d\nОјстер Крик (Oyster Creek)|96k6j730ab\nОјтен (Oyten)|b1del2503d\nОјтин (Eutin)|b4eeph503d"];

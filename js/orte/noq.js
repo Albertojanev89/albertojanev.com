@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["noq"]=["بخش مرکزی|بخش طرقبه|Departamento Figueroa|Departamento Alberdi|Provincia de José María Avilés|Departamento Rosario Vera Peñaloza||Provincia Méndez","Noqab|9lfif540si0\nNoqondar|9r0igq20si1\nNoque|4sz903113m2\nNoqueoj|4vi8zo113m3\nÑoquera|59y8v320me4\nÑoqueve|4jc8ql21nc5\nNoqui|6hpexb20w1\nNoquis|5bb8w620me7"];

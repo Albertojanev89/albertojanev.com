@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ձ"]=["","Ձագիձոր (Tumanyan)|a3whc13006\nՁալանդհար (Jalandhar)|9d1jpy8053\nՁաղիձոր (Tumanyan)|a3whc13006\nՁամբանա (Zambana)|ai7equ3059\nՁերի (Zeri)|ad7en43059\nՁիթհանքով (Dzithankov)|a2jh9q3006\nՁորագյուղ (Dzoragyugh)|a1lhdj4006\nՁորակապ (Dzorakap)|a2ph9w3006\nՁորաղբյուր (Dzoraghbyur)|a1ohbz3006\nՁրական (Jabrayil)|9zghin400w"];

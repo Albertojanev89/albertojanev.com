@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["гъ"]=["","Гъазиантеп (Gaziantep)|9sygru80a2\nГъданьскъ (Gdańsk)|b4zfbt707z\nГъдооута (Gudauta)|a9qh0u4048\nГълфпорт (Gulfport)|9ad70j60b8\nГълъбово (Gŭlŭbovo)|a71fvt4012\nГъмзиград (Gamzigrad)|abzflm208e\nГънисън (Gunnison)|9x35mz40bz\nГънисън (Gunnison)|9ys59e40bx\nГърмен (Garmen)|a5kfq63012\nГъстайн (Gustine)|9ti4jw40bv\nГъудэмэз (Gudermes)|aafhg2508f\nГъюзвилл (Hughesville)|9x17yq30am\nГъюлетт (Hewlett)|a2w87a40bk"];

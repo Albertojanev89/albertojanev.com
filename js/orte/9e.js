@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["9e"]=["|Arrondissement de Jérémie|Arrondissement de La Gonâve","9e Bizoton|8d98ar20t4\n9e Citronnier|8d78ad20t4\n9e des Palmes|8cu89k20t4\n9e Fonds des Blancs|8ct88v20t4\n9e Fonds Rouge Torberck|8dt85y21ui1\n9e Haut Coq Chante|8cv8ab20t4\n9e Pointe à Raquette|8e8894209q2"];

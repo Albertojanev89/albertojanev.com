@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["сє"]=["","Сєверодвінськ (Severodvinsk)|bxcgyn708f\nСєверська (Severskaya)|aelgvg508f\nСєвськ (Sevsk)|ayvgjt408f\nСєвєрний (Severnyy)|ausgpk408f\nСєвєродонецьк (Siverskodonetsk)|apygux60a8\nСєвєроморськ (Severomorsk)|c9vggt608f\nСєвєрськ (Seversk)|bb8kft608p\nСєдове (Siedove)|aksgtz30a8\nСєров (Serov)|bjkikb608g\nСєртолово (Sertolovo)|bl2g7w508f"];

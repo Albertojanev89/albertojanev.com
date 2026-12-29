@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["тя"]=["","Тягинка (Tiahynka)|ajygfu00a8\nТяжинский (Tyazhinskiy)|b9vkpw508o\nТяньцзинь (Tianjin)|9yqmxi902y\nТяньцзінь (Tianjin)|9yqmxi902y\nТярлево (Tyarlevo)|bjvg8l308f\nТячeв (Tyachiv)|andfph40a8\nТячів (Tyachiv)|andfph40a8\nТячівка (Tiachivka)|angfpj30a8"];

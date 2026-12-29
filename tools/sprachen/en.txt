@@ -94,7 +94,7 @@
 97 Constellations: <1>d3-celestial<2> by Olaf Frohn, BSD licence.
 98 Objects: <1>OpenNGC<2> by Mattia Verga, <3>CC BY-SA 4.0<4>, extended.
 99 Distances are rounded; for nebulae in particular the figures vary.
-100 Place data: <1>GeoNames<2>, <3>CC BY 4.0<4>, shortened.
+100 Place data: © <1>OpenStreetMap contributors<2>, <3>ODbL 1.0<4>, <5>GeoNames<6>, <7>CC BY 4.0<8>, shortened.
 101 Moon map: NASA/GSFC/Arizona State University.
 102 Privacy
 103 Legal notice

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["вп"]=["Davlekanovsky District|Tikhoretsky District|Kuvshinovsky District|Omsky District|Makhachkala Urban Okrug|Volgograd","Вперёд|b4ti54201h0\nВперёд|ahjh0f101x1\nВперед|bc6gjn101o2\nВперед|b71jkw102c3\nВПЧ|a9hhjt203x4\nВПЭЛС №5|apbhbg201x5"];

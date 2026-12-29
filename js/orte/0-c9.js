@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["~c9"]=["Yongji County||林山乡|Deqing County|Tongdao Dong Autonomous County|Beichuan Qiang Autonomous County|Jian'ou City","撂车沟|abknmn10930\n撒烏瓦知部落|8v5n8x10xd\n撩车坝|96tn11106i2\n播磨町一丁目|9m6ocf10xa\n播磨町三丁目|9m6ocf10xa\n播磨町二丁目|9m6ocf10xa\n播荫村|8qsmjp201c3\n播阳镇|8ysmc8407c4\n撮落村|aaunmv20930\n撮落沟|aaznmi10930\n擂鼓村|9ealy4206r5\n擂鼓镇|9e8lxy306r5\n擎天岩村|91vn19204o6"];

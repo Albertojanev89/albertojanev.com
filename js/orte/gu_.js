@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["gu "]=["Pima County|Hong|Maungdaw District|남구|Thandwe District|경산시|Kathmandu|","Gu Chuapo|9el59u102a0\nGu-Cika|7qxew820la1\nGu Dar Pyin|8jnl13211v2\nGu-dong|9nnnoj21vn3\nGu Gyi Khon|8dal66211v4\nGu-il-ri|9pgntk21435\nGu Mi Yar|8l8l0c211v2\nGu-na|92wkgw10du6\nGu Oidak|9eo58s102a0\nGu-ta-pau|92wkgw10du6\nGu Vo|9f357c102a0\nGu-Win|9ka73y403a"];

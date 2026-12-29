@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["као"]=["","Као Банг (Cao Bằng)|8ozm3660cw\nКао Ланх (Cao Lãnh)|7r2m1f70cx\nКаобанг (Cao Bằng)|8ozm3660cw\nКаолак (Kaolack)|81bcnd709g\nКаолиново (Kaolinovo)|ab6fzc3012\nКаор (Cahors)|adhe005042\nКаосюн (Kaohsiung)|8oun6790a5\nКаошанг (Kaohsiung)|8oun6790a5"];

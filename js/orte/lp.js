@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["lp"]=["|Parañaque|Garr-Bain|Cheraga District|Dar El Beida District","LP Cipinang|6gqm4w208k\nLP Leviste Subdivision|829n88109y1\nLPMC|7i1d7121cx2\nLpp Ain Benian (Djnan nouar louz)|9s7e4411ht3\nLpp Bordj el Bahri Faizi|9s7e5121ht4\nLPRC|7i0d7321cx2"];

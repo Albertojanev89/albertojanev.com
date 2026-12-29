@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["saz"]=["","Saz (Sasovo)|b4zh4g508f\nSazaire (Soyo)|6gzeud7007\nSázava|asjf1e403c\nSázava|asnf68203c\nSázava|arof42203c\nSaze|ac2e903042\nSazhubxi|9qslmk002y\nŞaziye|a3gga930a2\nSazlıdere|a5lfy420a2\nSazonivka|asige530a8\nSazonovo|bi5glv408f\nSazovice|aqsf8t203c"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["vaf"]=["بخش نظرکهریزی|Δήμος Αβδήρων|Δήμος Λέσβου|Region of Crete|Bafing||Δήμος Παιονίας|Δήμος Λευκάδας|بخش مرکزی","Vafadar|9tqhid20n50\nVafeika|a45ftc20nd1\nVafeios|9zafwu20nk2\nVafes|9o8fr520vi3\nVafindougou|7mddan21eo4\nVafio|7j6fbj20zk\nVafiochori|a3xfmy20nd6\nVafkerí|9xlfhe206j7\nVafs|9mthp6308b8"];

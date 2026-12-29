@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ند"]=["","ند الحمر (Nadd al Ḩumr)|8w0i5u5001\nندافیه (Naddāfīyeh)|9dthns3057\nندالاتاندو (N'dalatando)|686f1f6007\nندرلند، کلرادو (Nederland)|a105qx30bz\nندرو (Nedrow)|a9e80i30bk\nندرو، نیویورک (Nedrow)|a9e80i30bk\nندولا (Ndola)|5y0g3k70d7\nنديلي (Ndélé)|7ldfhd502n\nندیوم (Ndioum)|87vcrb509g"];

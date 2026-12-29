@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["рж"]=["","Ржавинцы (Rzhavyntsi)|aorfwg40a8\nРжавинці (Rzhavyntsi)|aorfwg40a8\nРжавки (Rzhavki)|b9mgrf408f\nРжакса (Rzhaksa)|ayuh4r408f\nРжаница (Rzhanitsa)|b2fgi8408f\nРжев (Rzhev)|baagjd608f\nРжешув (Rzeszów)|at0fl4707z\nРжичани (Říčany)|asvf0p503c\nРжищев (Rzhyshchiv)|astga840a8\nРжищів (Rzhyshchiv)|astga840a8\nРжэў (Rzhev)|baagjd608f"];

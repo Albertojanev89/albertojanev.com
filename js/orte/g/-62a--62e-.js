@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["تخ"]=["","تخت (Takht)|92ei9c4057\nتخت استالف (Istālif)|9mrj7w5002\nتخت قیصر (Takht-e Qeyşar)|9f2hnr3057\nتخت محل (Taḩt-e Maḩal)|9kjhp32057\nتخت پور (Takhatpur)|8nhk7f5053\nتخت گڑھ (Takhatgarh)|8wcjis5053\nتخته پوری (Pālāsī)|9w4hnr2057\nتخته‌بازار (Takhta-Bazar)|9pwiqs409y\nتخماق (Tokmok)|a90jp6605f\nتخپ (Trappes)|aphe1m5042"];

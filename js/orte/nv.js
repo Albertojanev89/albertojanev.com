@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["nv"]=["Mvila||Ouidah|Mayo-Banyo|San Rafael","Nvamvende|76kerx21c60\nNvelenu|7c3doy20a6\nN'vènanfidé|7fle1u11bg2\nNver|7gkesf21h63\nNvio|76gg9n20t6\nNvo. Centro de Pob. Pdte. Benito Juárez|8i26el10ix4\nNvouna|7bofn521an\nNvuba|6z2gdn208p\nNvubu|6whgbl208p\nNvunano|6zogdj208p\nNvungi à Mbando|6b4f67115y\nNvunwa|6z9gh920ec\nNvunwa|6ztgg020ec\nNvunza|6bsf4i10w2\nNvuze|5o5ggs20te"];

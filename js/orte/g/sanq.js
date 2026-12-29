@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["sanq"]=["","Sanqaçal|a1lhpe400w\nSanqiao|9l9mac002y\nSanqiao|96qm6m002y\nSanqing|96dn01002y\nSanqishi|99fn92002y\nSanqu|98cm1e502y\nSanqu|9m1mah002y\nSanqu Zhen (Sanqu)|98cm1e502y\nSanquan|96xm5s502y\nSanquan|9p4mgs002y\nSanquelim|858jll5053\nSanquhar|b7tdl43045\nSanquilly (Sanniquellie)|7igd7t5061"];

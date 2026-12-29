@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["zm"]=["","Zmajevac|ah8fc9204s\nZmajevo|ag9fep408e\nZmeinogorsk|aw4k8b508r\nZmerinka (Zhmerynka)|aq8g2350a8\nZmeu|al3fzi308d\nZmeyka|acmh7s308f\nZmeyskaya|aaehao408f\nZmiennica|as0fl1307z\nŻmigród|awzf6z407z\nZmiiv|as2gp050a8\nZmijavci|aalf7t304s\nŽminj|afeeyn304s\nZminjak|aecfe3308e\nZmiwrnia (İzmir)|9wpfze90a2\nZmiyëvka|b0bgp2408f\nZmjibar (Zinjibār)|7yhhe250d4\nŻmudź|avqfps207z"];

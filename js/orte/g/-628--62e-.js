@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["بخ"]=["","بخارا (Bukhara)|a0hiuz70co\nبخارست (Bucharest)|adffwj808d\nبخارى (Bukhara)|a0hiuz70co\nبختاجرد (Bakhtājerd)|95ti373057\nبختار (Bokhtar)|9v4j72609v\nبختيار (Bakhtīār)|9prhsn4057\nبخش کمّه (Kommeh)|9cbhvb3057\nبخش کوسنکت (Küssnacht)|aktejg502p\nبخشایش (Bakhshāyesh)|9vxhif4057\nبخشی (Ālūnī)|9dnhtu4057"];

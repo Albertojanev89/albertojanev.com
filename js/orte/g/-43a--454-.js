@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["кє"]=["","Кє-сюр-Безонд (Quiers-sur-Bézonde)|ance2s3042\nКєврешен (Quiévrechain)|atze674042\nКєві (Quiévy)|atde5j3042\nКєза-ін-Вальмаленко (Chiesa in Valmalenco)|aijend3059\nК'єзануова (Poggio di Chiesanuova)|abyeui309f\nКєиданꙑ (Kėdainiai)|b7lfql5063\nКєнес (Chienes)|ak1esw2059\nК'єрі (Chieri)|af1ehq5059\nКєстед (Quiestède)|ause2h2042"];

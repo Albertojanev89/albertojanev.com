@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["00"]=["Emeishan City|","001|988luy206r0\n001 (RT/RW 001/001)|6gwm6m208k\n001 (RT/RW 002/001)|6gwm6l208k\n001 (RT/RW 003/001)|6gwm6l208k\n001 (RT/RW 004/001)|6gwm6l208k\n002 (Kalimantan Barat, Melawi, Nanga Pinoh, Desa Sidomulyo, Dusun Rondah Permai, RT/RW 001 /002)|6x1mie20am\n003|985luy206r0"];

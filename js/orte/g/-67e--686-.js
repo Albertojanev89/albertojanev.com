@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["پچ"]=["","پچ (Pécs)|ai0fan604u\nپچ (Pejë)|a8ifgd60d3\nپچمڑھی (Pachmarhi)|8ofjxv5053\nپچورا (Pechora)|byziay608f\nپچوری (Pechory)|bemg0p508f\nپچير و آگام (Pachīr wa Āgām)|9l0jb80002\nپچير وا اګم (Pachīr wa Āgām)|9l0jb80002\nپچیر و اگم (Pachīr wa Āgām)|9l0jb80002\nپچیر وا آگم (Pachīr wa Āgām)|9l0jb80002\nپچیرو اگام (Pachīr wa Āgām)|9l0jb80002\nپچین (Peqin)|a41fev5005"];

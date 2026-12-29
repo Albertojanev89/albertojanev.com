@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["لٹ"]=["","لٹل راک (Little Rock)|9mj6rn70ad\nلٹل راک، آرکنساس (Little Rock)|9mj6rn70ad\nلٹل راک، بیلٹرامی کاؤنٹی، مینیسوٹا (Little Rock)|amz6jt30bq\nلٹل راک، کیلیفورنیا (Littlerock)|9lw4sa30bv\nلٹلٹن، نیو ہیمپشائر (Littleton)|ad38cn40bj\nلٹلٹن، کولوراڈو (Littleton)|a015sa60bz"];

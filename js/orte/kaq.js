@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["kaq"]=["بخش مرکزی||Tirana Municipally|Andahuaylas|Fray Bartolomé de las Casas|Yarkant","Kaqalaq|9wnhip20n50\nKaqavasar|a3ohaa205c\nKaqët (Mëzez)|a4tfev108x2\nKaqoli|9pshih20yl0\nKaquereua|5ylf3m20vv\nKaquiabamba|5wf88f20zg3\nKaquitul|8646z511d64\nKaqung|9vjjti40595"];

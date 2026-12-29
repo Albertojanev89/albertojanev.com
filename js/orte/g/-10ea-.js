@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ც"]=["","ცაგერი (Tsageri)|a8hh6t3048\nცეგლედი (Cegléd)|al1ff0504u\nცელიე (Celje)|aiff2e509a\nცენტარ-ჟუპა (Centar Župa)|a58fh4606f\nცერმატი (Zermatt)|ahuehj402p\nცინცინატი (Cincinnati)|9yp7d970ao\nციუიფუ (Qufu)|9owmwz602y\nციურიხი (Zürich)|allejr702p\nციხისძირი (Tsikhisdziri)|a61h403048\nცრესი (Cres)|aewf01304s\nცუგარუ (Tsugaru)|a3coq0505d\nცფათი (Safed)|9hkgmm5051\nცხინვალი (Ts’khinvali)|a7bha55048"];

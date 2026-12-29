@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["وش"]=["","وشاکاپاتنم (Visakhapatnam)|8b4kb48053\nوشاکھ پٹنم (Visakhapatnam)|8b4kb48053\nوشاکھاپٹنم (Visakhapatnam)|8b4kb48053\nوشحة (Washḩah)|87bh8l00d4\nوشقة (Huesca)|a72duv603r\nوشن، واشینگتن (Vashon)|alt4fu40c8\nوشپریم (Veszprém)|aktf9r604u\nوشی (Vichy)|ai5e5j5042"];

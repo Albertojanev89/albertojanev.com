@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["فد"]=["","فدا (Fada)|89rfjy509r\nفدر سوند (Feather Sound)|93i7id40af\nفدر سوند، فلوریدا (Feather Sound)|93i7id40af\nفدراسیون (Federación)|4jx9f45009\nفدرال (Federal)|4k09cq5009\nفدرال وی، واشینگتن (Federal Way)|alg4g960c8\nفدرالسبورگ، مریلند (Federalsburg)|9xh81j30am"];

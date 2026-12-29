@@ -11,7 +11,9 @@ Ausgenommen sind freie Quellen, für die ihre eigenen Lizenzen gelten
   bilder/astro/himmelskarte.jpg, bilder/astro/band.webp: CC BY-SA 4.0
   (Quellen: ATHYG/astronexus, OpenNGC/Mattia Verga; geändert)
 - Sternbilddaten in js/katalog.js: d3-celestial, (c) 2015 Olaf Frohn, BSD
-- js/orte.js: GeoNames, CC BY 4.0, gekürzt
+- js/orte.js, js/orte/g/: GeoNames, CC BY 4.0, gekürzt
+- js/orte/ (ohne g/): © OpenStreetMap-Mitwirkende, über OSMNames, gekürzt; diese Dateien stehen unter der ODbL 1.0
+  (https://opendatacommons.org/licenses/odbl/1-0/), Erzeugung: tools/orte_welt.py
 - js/raumfahrt.js: Daten aus GCAT (J. McDowell, planet4589.org/space/gcat), CC BY 4.0, Auswahl und gekürzt; Bahnelemente: CelesTrak; Sondenbahnen: eigene Berechnung
 - bilder/astro/klein/67p.bin: Form ESA/Rosetta/NAVCAM, CC BY-SA 3.0 IGO, vereinfacht; 67p-k.webp: ItzImcool, ESA/Rosetta, CC BY-SA 4.0, angepasst
 - bilder/astro/klein/bennu-k.webp, eros-k.webp: Askaniy Anpilogov (Univ. of Arizona; NASA PDS, P. Stooke), CC BY 3.0, angepasst

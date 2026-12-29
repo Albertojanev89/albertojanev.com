@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["prl"]=["Grude municipality|Lukavac municipality|Novi Grad municipality|Zajecar City|Zlatibor District|okres Vsetín","Prlici|aalf8510ry0\nPrline|adufbc20ry1\nPrline|aerf5e10rl2\nPrlita|abtfm4305h3\nPrlo|ac2feg105h4\nPrlov|aqtf9w31nw5"];

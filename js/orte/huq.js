@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["huq"]=["|Kinmen|Xiayi County|Jin'an District|Liyang City|Fengyang County|Millau","Huqan|7z3ha321f6\nHuqat|7ylhba11dg\nHuqaybah|7zlhao21f6\nHuqayf|89vi20209f\nHuqayfanah|802h9a11f6\nHuqayla|821h9521kf\nHuqian|8twn0x104o1\nHuqiao|9kwmus403h2\nHuqiao|9ejmvv207t3\nHuqiao|9dbn3p205b4\nHuqiao|9h6mxw207t5\nHuqiao Xiang;Huqiao|9kwmus403h2\nHuqoq|9hcgmm2004\nHuquefol|acae3e10rv6\nHuqul|8ikifb20uw"];

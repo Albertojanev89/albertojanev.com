@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["пт"]=["","Птаховка (Oleksandrivka)|ailgfx30a8\nПтахівка (Oleksandrivka)|ailgfx30a8\nПтелеос (Pteleós)|9yhfnr304k\nПти Бур (Petit-Bourg)|86z94x504i\nПти-Бург (Petit-Bourg)|86z94x504i\nПтит-Ривьер (Petite Rivière)|5dwibl406t\nПтицесовхоз (Çärjew)|9ylisd309y\nПтолемаида (Ptolemaḯda)|a2jfk8504k\nПтолемеда (Ptolemaḯda)|a2jfk8504k\nПтуй (Ptuj)|aiyf43509a\nПтхаван (Ptghavan)|a4jhcl3006\nПтхни (Ptghni)|a1uhbu3006"];

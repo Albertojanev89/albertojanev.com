@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["mv"]=["","Mvanda (Moanda)|6tnewo6043\nMvangué|769es0302x\nMvanza (Mwanza)|6r0gfe80a6\nMveka (Mweka)|6kjfjw602l\nMvelaphanda|55xg8g30d6\nMvene-Ditu (Mwene-Ditu)|6ejfp5702l\nMvinilunga (Mwinilunga)|61efrv50d7\nMvita (Mombasa)|6mrgy6805e\nMvomero|6gngvf50a6\nMvomero|6gigs000a6\nMvouni|61gh88405j\nMvouti|6m7eup302o\nMvuma|5ggg8t40d8\nMvurwi|5mpg9p50d8"];

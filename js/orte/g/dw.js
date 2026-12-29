@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["dw"]=["","Dwah Manḏay|9igj9b0002\nDwārāhāt|98qk0n3053\nDwāraka Tirumala|893k5q4053\nDwārka|8nsj7l5053\nDwarsloop|515gae50d6\nDwellingup|4f5mue200n\nDwight|a4572d40aw\nDwikozy|auyfkj307z\nDwingeloo|b0redp307h\nDwinsk (Daugavpils)|b98fxp6065\nDworc (Hof)|atret3603d\nDworp|auxe7y4010\nDwyran|b1pdk02045"];

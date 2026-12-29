@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["بُ"]=["","بُروجان (Borūjen)|9ethuh6057\nبُرَزدجَن (Borāzjān)|97bhua6057\nبُرَيدَة (Buraydah)|8z5ha58093\nبُزبُز (Bozbāz)|92bhyg3057\nبُل خِير (Bū ol Kheyr)|959hty3057\nبُناب (Benab-e Marand)|9wrhfj4057\nبُنجی (Banjī Meskī)|8xyib72057\nبُنياب (Bonyād)|94ohv73057\nبُنِی (Buni)|9qrjgq607y\nبُهراز (Bohrāz)|9mdhll3057\nبُولخَير (Bū ol Kheyr)|959hty3057"];

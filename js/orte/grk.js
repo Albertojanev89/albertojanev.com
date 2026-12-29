@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["grk"]=["Opština Bosanski Brod|City of Trebinje|Međimurje|Šibenik-Knin|Gadzin Han Municipality|Municipality of Debarca|Bosansko Grahovo municipality|Mojkovac Municipality","Grk|af3fa420rl0\nGrkavci|a8ufav20rl1\nGrkaveščak|aj6f5e20rn2\nGrkinići|ac4f4y10rn3\nGrkinja|aa2fl3305h4\nGrko Pole|a4pfhy20n25\nGrkovci|achf6120ry6\nGrkovo|a9afds10ru7"];

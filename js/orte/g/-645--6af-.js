@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["مگ"]=["","مگدالنا (Magdalena)|48k9g95008\nمگزین (Magazine)|9nn6nf30ad\nمگلین (Mglin)|b1egf9408f\nمگنولیا (Magnolia)|9if6p050ad\nمگنولیا، میسیسیپی (Magnolia)|9ci6wq30b8\nمگنولیا، نیوجرسی (Magnolia)|a0p83k40b9\nمگورا (Magura)|8r9kse000z\nمگوو (Megève)|aheeee4042\nمگڈیبرگ (Magdeburg)|aytesb703d\nمگی، میسیسیپی (Magee)|9ej6yr40b8\nمگیون (Megion)|bnjjrf608g"];

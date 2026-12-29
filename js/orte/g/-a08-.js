@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ਈ"]=["","ਈਕਾ (Ica)|5uw81n707r\nਈਜ਼ਿਆ (Ezeiza)|4979dg6008\nਈਨਹਾਨਾ (Eenhana)|5lff5d407b\nਈਵੋ (Ewo)|6vlf16502o\nਈਵੋਰਾ (Évora)|9x5da26086\nਈਸਕਾਈਨਾ (Esquina)|4mn9an5009\nਈਸਟ ਐਂਡ ਵਿਲਜ (East End Village)|8cn9102004\nਈਸ਼ਨ (Eschen)|al5emg405z\nਈਸਿਰੋ (Isiro)|75pg0q702l"];

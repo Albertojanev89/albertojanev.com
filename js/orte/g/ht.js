@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ht"]=["","Hta Min Ma Sar|7ygli0306j\nHtan Pin Chaung|87wlar206j\nHtan Ta Pin|87tlb9306j\nHtantabin|89llag406j\nHtauk Kyant Toe Cheit|89blb2406j\nHtaw Lower|88glb0306j\nHtaw Tho|88elam406j\nHtein Hnit Pin|895lan406j\nHtein Ta Pin|88ulak206j\nHti Pha|87vlaj306j\nHtu Gyi|88elay306j"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["sanf"]=["","Sanfang|90nmsl002y\nSanfelipe (San Felipe)|9c75105075\nSanfins|a3pd8b3086\nSanford|9607m960af\nSanford|9ok7s250an\nSanford|aao8ff50bg\nSanford|abb7dm30bh\nSanford|9ti5pu30bz\nSanfrancisko (San Francisco)|9ux4fy80bv\nSanfrè|aebeho3059\nSanfront|ae1egc3059\nSanfutan|9aemmg002y"];

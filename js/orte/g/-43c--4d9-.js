@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["мә"]=["","Мәгилев (Mahilyow)|b3rg8a701v\nМәдинә (Madinah)|8tzgy18093\nМәкит (Mekit)|9y2jvo002z\nМәккә (Makkah)|8ljgyn8093\nМәләвез (Meleuz)|b14i7d608g\nМәләкәс (Dimitrovgrad)|b4lhpu608l\nМәләүез (Meleuz)|b14i7d608g\nМәмлүт (Mamlyutka)|b6mj6e005t\nМәртөк (Martuk)|auzi8z405r\nМәскеу (Moscow)|b8vgsi908f\nМәскәү (Moscow)|b8vgsi908f\nМәшһәд (Mashhad)|9quihl8057\nМәҗидия (Medgidia)|acxg2k508d"];

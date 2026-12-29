@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["vif"]=["Grenoble||Château-Thierry|León|Sundsvall Municipality","Vif|af4ebq31nr0\nVifanjoni|6n1gy320jk\nViffort|aq0e5n40rv2\nViforâta|aexfuq20qo\nViforâta|afxfxy20qp\nViforcos|a84deo10q13\nViforeni|ajefza20hh\nViforeni|ampfyu10qr\nViforoasa|aizfsx305a\nViforsen|br3f7o104b4\nViforsen, Vi och Tunbyn|br3f7r104b4"];

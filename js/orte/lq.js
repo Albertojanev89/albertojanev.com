@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["lq"]=["Beni Ouartilane District|Ain El Hammam District|Tigzirt District|Azeffoun District|Pachalik de Lqliaa","Lqaâ Ouzrou|9r7e9g21r90\nLqarn Ufella|9rme7y21n61\nLqelɛa|9sde7g21n62\nLqelɛa|9sce8b21n63\nLqliaa (Lqliaa ⴰⵍⵇⵍⵉⵄⴰ القليعة)|9a7d5f21814\nLqliaa ⴰⵍⵇⵍⵉⵄⴰ القليعة|9a7d5f21814"];

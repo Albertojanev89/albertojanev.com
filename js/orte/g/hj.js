@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["hj"]=["","Hjallerup|bcseo7403g\nHjärnarp|bagevw3097\nHjärup|b8newi4097\nHjelmelandsvågen|biked6007i\nHjelset|bseegt307i\nHjo|bfyezp4097\nHjoerring (Hjørring)|bdmenq503g\nHjordkær|b6velv303g\nHjørring|bdmenq503g\nHjortshøj|ba9eoj403g\nHjuston (Houston)|98o6j480ab\nHjustona (Houston)|98o6j480ab\nHjuvik|beaesk4097"];

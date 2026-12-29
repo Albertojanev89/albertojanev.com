@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["съ"]=["|Bratya Daskalovi|Bogatovsky District|City district Stupino|Serpukhovsky District","Съдийски|a71fss20nv\nСъединение|a7qfuc30oi1\nСъезжее|b19hu8201h2\nСърневец|a7tfue30oi1\nСъяново|b6rgt7101o3\nСъяново|b6rgry101o4\nСъяново 2|b6wgrh101o4"];

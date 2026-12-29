@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["38"]=["Caloocan||Sri Ganganagar|Kavrepalanchok|городской округ Казань|Khabarovsk|Centenario|Dar El Beida District|Third District","38|82on82209y0\n№ 38|b8vgsh101o\n38 BB|98djk2205y2\n38 GG-II|98qjkk205y2\n38 Kilo|92rkht10du3\n38-й квартал|azzlwk202c\n38-й квартал|b93hoi101h4\n38-я школа|aorob4201u5\n380 Viviendas|3y68mq212k6\n381 logts|9s6e5111ht7\n383|82kn82209y8\n384|82kn82209y8"];

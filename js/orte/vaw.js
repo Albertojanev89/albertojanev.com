@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["vaw"]=["Pujehun District|Yeallequelleh||Vawkavysk District|Falam District|Bradford County|Morrison County|Louisa County|Kosciusko County","Vawahun|7j5czy20sw0\nVawahun|7idczi10sw0\nVawainan|7gmd5211141\nVawinana|69ynjl108k\nVawkavysk|b1mfrv403i3\nVawklak|8qfl4e21ai4\nVawter|a6h7zr10065\nVawter|ahj6m810116\nVawter Corner|9vx7vb102h7\nVawter Park|a4z79z100z8"];

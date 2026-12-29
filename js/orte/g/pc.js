@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["pc"]=["","Pchel’niki|afugkm20a7\nPchenjanas (Pyongyang)|9yfnlb905l\nPchery|atfez8303c\nPching-liang (Pingliang)|9oqm4d702y\nPching-siang (Pingxiang)|92qmo9802y\nPching-ting-san (Pingdingshan)|9jpmms802y\nPchjongjang (Pyongyang)|9yfnlb905l\nPchu-jang (Puyang)|9pcmrk702y\nPchu-tchien (Putian)|8won2l802y\nPchumko (Péhonko)|7qfe1k5015\nPcim|as7ffh407z"];

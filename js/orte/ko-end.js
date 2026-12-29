@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["ko$"]=["Haut-Nyong||Ouallam|Ushongo|Xam Neua District|Xaisathan District|Yi County|Bankass Cercle","Ko|76qeyb21c80\nKo|7ewfhs20ka\nKô|816e1k214y2\nKo|7hxeki21bf3\nKo|8islwy21fx4\nKo|8fzlp721w05\nKo|99rmz5207t6\nKō|9kto8f20xa\nKo|7zwdl710ym7"];

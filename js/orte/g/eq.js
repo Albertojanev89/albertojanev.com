@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["eq"]=["","Eqbālābād|984hyb2057\nEqbālīyeh|9qnhqo6057\nEqbālīyeh|9o2hv65057\nEqbālīyeh|9pihsn2057\nEqiao|9cmn0k002y\nEqlīd|9buhye5057\nEquador|6eqb20401c\nEquality|9ut72m20aw\nÉquemauville|ar7dwl3042\nEqueurdreville (Équeurdreville-Hainneville)|arxdrf5042\nÉqueurdreville-Hainneville|arxdrf5042\nÉquevillon|ajweci2042\nÉquihen-Plage|ause0d4042\nEquus Albus (Whitehorse)|bmo3gv502a"];

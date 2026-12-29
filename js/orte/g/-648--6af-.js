@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["وگ"]=["","وگا آلتا، پورتوریکو (Vega Alta)|8d58rr5082\nوگا باجا، پورتوریکو (Vega Baja)|8d88rl5082\nوگبرگ (Wegberg)|aw2edg503d\nوگرویل، آلبرتا (Vegreville)|b2m58r401y\nوگشاید (Wegscheid)|ap0eyb403d\nوگل (Veghel)|axeebf507h\nوگلبن (Wegeleben)|ay4er1403d\nوگنر، اکلاهما (Wagoner)|9pw6j340ap\nوگنر، داکوتای جنوبی (Wagner)|a9o6az30bl\nوگو (Vigo)|a7bd7s703r"];

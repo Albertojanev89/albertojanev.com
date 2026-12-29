@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["el w"]=["|Pachalik d'Ouarzazate|La Trinidad (Municipio)|Mazatlán|Sidi Bel Abbès District|Casas Grandes","El Wadi Resort|98fgdv21bt\nEl Wahbe|86lh9w21c9\nEl Wahda|9bxdcu212d1\nEl Wailo|7xz78c11is2\nEl-Waily|99jgaw20hm\nEl Wak|75th1p418j\nEl Walamo|8qa5ov40723\nEl Wiam|9ntdua21pb4\nEl Willy|99u5j3208h5"];

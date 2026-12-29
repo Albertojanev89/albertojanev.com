@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["45"]=["Caloocan|Nazyvayevsky District||Municipio de Rincón de los Sauces|Nikopol Municipality|городской округ Улан-Удэ|Laghouat District","45|82on82209y0\n№ 45|b8sjcz102c1\n№ 45|b8wgsg101o\n45 Viviendas|4258kj212k3\n45-й квартал|am5gji105n4\n45 кв.|axxm71102c5\n450/128 logts|9jve3x21u86"];

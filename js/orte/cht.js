@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["cht"]=["Songololo|Souk El-Tenine District|caïdat de Tassaout|caïdat de Bni Khaled|Amoucha District||caïdat de Jraifia","Cht Malele|6jmezw20c00\nChta|9rqeaq11ns1\nChtaiba|9ffdbo20q02\nChtaita (Chtaita ⵛⵟⴰⵢⵟⴰ)|9mzdqe20pp3\nChtaita ⵛⵟⴰⵢⵟⴰ|9mzdqe20pp3\nChtaoua|9r4eb611r94\nChtelnica|aoyf8v21cq\nChtoukane (Chtoukane ⵛⵜⵓⴽⴰⵏ)|8umcqo11pd6\nChtoukane ⵛⵜⵓⴽⴰⵏ|8umcqo11pd6\nChtoura|9jxgnl409i"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["pq"]=["Microrregião de Campos dos Goytacazes|Microrregião de Osasco|Microrregião Itapecerica da Serra|Microrregião Londrina","PQ Alphaville|59iap9203b0\nPq Suburbano|54ka9n203b1\nPq. Assunção|54gaa4203b2\nPq. Flamboyant II|59jap9203b0\nPq. Ind. Castelo Branco|55c9y6208l3\nPq. Nova Jandira|54la9q203b1\nPq. Res. Estoril|55e9y6208l3\nPq. Res. Granville|55d9y6208l3\nPq. Res. Itamarati|55d9y5208l3"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["cha$"]=["|Samzhubzê District|Montalegre|Microrregião da Serra do Teixeira|Arcos de Valdevez|Lugo|Alijó|Vale de Cambra","Cha|9icju92097\nCha|97nkr620id1\nChã|a62dae20y62\nChã|6dzb0s118d3\nChã|a6hd8k10nw4\nCha|aaidav10545\nChã|a4sdb910y66\nChã|a3cd8s11h97\nChã|a3kd8r11h97"];

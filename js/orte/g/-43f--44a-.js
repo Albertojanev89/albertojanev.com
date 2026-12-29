@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["пъ"]=["","Пъдси (Pudsey)|b3gdre5045\nПъкипсий (Poughkeepsie)|a5u86o50bk\nПълва (Põlva)|bfafz7403m\nПървомай (Parvomay)|a6yfu25012\nПървомайци (Parvomaytsi)|a9vfv93012\nПърл Сити (Pearl City)|8lg1p660ck\nПърмет (Përmet)|a1rfgj4005\nПърт (Perth)|4h9mtu800n\nПърт (Perth)|baodmh6045\nПърт Амбой (Perth Amboy)|a2j85p60b9\nПътеле (Ágios Panteleímonas)|a34fkf304k\nПътни (Putney)|a9d8ak20bt"];

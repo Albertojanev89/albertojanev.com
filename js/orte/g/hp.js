@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["hp"]=["","Hpa-An|88xlf7606j\nHpa Yar Gyi|88alaq406j\nHpa Yar Gyi Su|88ilau406j\nHpa Yar Ngoke To North|88glar206j\nHpa Yar Ngoke To South|88flar206j\nHpākān|8x5lbj606j\nHpakant (Hpākān)|8x5lbj606j\nHpaung Gyi East|8a5lb6506j\nHpaung Gyi West|8a5lb5406j\nHpaung Saing|8ydla3206j\nHpawt Kan (Pawgan)|88zlay506j\nHpawt Kan Ward (Pawgan)|88zlay506j\nHpe Kha Me|89glbr306j\nHpoe Nat Pay|89ela7306j\nHpyeng-yang (Pyongyang)|9yfnlb905l"];

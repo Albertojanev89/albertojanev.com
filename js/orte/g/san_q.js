@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["san q"]=["","San Qabriel (San Gabriel)|9kq4rx50bv\nSan Quintín|9ax4xx4075\nSan Quintín|87l6u9306x\nSan Quintin|8aqn6s007x\nSan Quintin|86fn7l007x\nSan Quirico|agwerb3059\nSan Quirico de Tarrasa (Sant Quirze del Vallès)|a5de1s503r\nSan Quirico d'Orcia|a9mes93059\nSan Quirico in Collina|ab9eqx2059\nSan Quirino|ahvev83059"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["لپ"]=["","لپسی (Lepsi)|aifjza305t\nلپن میربو (Les Pennes-Mirabeau)|aalear5042\nلپنتو (Lepanto)|9ox6x330ad\nلپوای، آیداهو (Lapwai)|aiw4vk30c3\nلپوسسیون (La Possession)|5bvi5p508c\nلپوه (Lipova)|ai1fka408d\nلپوئی (Lapū’ī)|98shy94057\nلپٹسک (Lipetsk)|b03gxv708f\nلپکووو (Lipkovo)|a74fjz506f\nلپگلاوا (Lepoglava)|aidf4k404s\nلپیتسک (Lipetsk)|b03gxv708f\nلپیر، میشیگان (Lapeer)|a9l7gk40bh\nلپین رنتا (Lappeenranta)|bnmg2b603v"];

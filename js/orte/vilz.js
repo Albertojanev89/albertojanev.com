@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["vilz"]=["Tessin|Tirana Municipally|Grieskirchen|Bashkia Shkodër|Alojas novads|Comunità Alta Valsugana e Bersntol|Landkreis Cham","Vilz|b42eup20rp0\nVilza|a55fff208x1\nVilzbach|aogeyb10rt2\nVilzë|a6xfej204i3\nVilzēni|becfti10wr4\nVilzer|ai4eri11085\nVilzing|aqmev8200o6"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["sa."]=["Landkreis Mittelsachsen|Rochlitz|Microrregião Palmeira dos Indios|Microrregião do Alto Mearim e Grajaú","Sa. (Mulda/Sa.)|av5ex9300a0\nSa. (Neuwerder / Sa.)|avuevo200a1\nSa. da Manduca|67wb2i118d2\nSa. Grande|6jjae0118d3"];

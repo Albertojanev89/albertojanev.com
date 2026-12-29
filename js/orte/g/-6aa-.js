@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ڪ"]=["","ڪبير والا (Kabirwala)|9agjfm607y\nڪرائسٽ چرچ، ڊورسٽ (Christchurch)|auydr25045\nڪراچي (Karachi)|8v2j25907y\nڪربلا (Karbala)|9gmhaa8056\nڪماليه (Kamalia)|9bdjht607y\nڪوٽ راڌا ڪشن (Kot Radha Kishan)|9cljlu607y\nڪيٽي بندر (Keti Bandar)|8t2j3d307y"];

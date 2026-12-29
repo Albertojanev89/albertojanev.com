@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["elj"]=["Charouine District|Shibar|Sala kommun|Tomelilla kommun|Cáceres|Kvinesdal|Amatepec|Tejupilco","Eljam|977du921rl0\nEljanak|9mwj5d21lk1\nEljansbo|bkhf6c103o2\nEljaröd|b8qez0102y3\nEljas|a1qdcz40p74\nEljestraum|bfzefc10vr5\nElJucual|8dy65320mr6\nElJumate|8e765e20mr7"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["mn"]=["","M'Nabha|9ejd9a3067\nMnelabano|671nib004w\nMnelalete|66jnhb004w\nMnich|aslfc9407z\nMnichov (Munich)|anqes6803d\nMnichova Lehota|apofa6309c\nMnichovice|asqf0v303c\nMnichovo Hradiště|audf1l403c\nMnichow (Munich)|anqes6803d\nMnihla|9sdeo3609z\nMników|at2fet307z\nMniów|avpfgw307z\nMníšek|av7f1u303c\nMníšek pod Brdy|asjezm403c\nMniszków|awpffo207z\nMnogoudobnoye|aaro3z308x\nMnogovershinnyy|b3toop308x\nMnoungou|620h8h305j"];

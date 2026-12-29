@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["~18"]=["Jogulamba Gadwal District|Anantapur|Kurnool|Guntur","ఇందువాసి|86kjvd20xu0\nకాకి|80bju820661\nకోగిలతోట|84vju020662\nగుడిబండ|80uju720661\nచౌకురు|80wjv220661\nనరసాంబుధి|80dju120661\nనాగరకన్వి|851jtv20662\nపాగుంట|878jvf20xu0\nమంచాల|86xk3q20663\nమద్దనకుంట|817jtt20661\nముద్దటమాగి|84yjtz20662\nమెచ్చిరి|832jtc20661\nలింగదహళ్లి|84zjtx20662\nవెల్లటూరు|86vk3q20663\nసమ్మతగిరి|84xju420662"];

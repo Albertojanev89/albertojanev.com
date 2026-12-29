@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["dg"]=["|El Karimia District|Tskaltubo Municipality|Shuakhevi Municipality|Dusheti Municipality|Borjomi Municipality","DG Block|8orkpm207m\nDghabdja|9qee0a11u01\nDghana|9etjnb204y\nDghnorisa|a7zh6y20x42\nDghvani|a5ih5921k93\nDgnali|a7ahc2216l4\nDgvari|a5yh8720yz5"];

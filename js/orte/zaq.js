@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["zaq"]=["|Zadoi County|بخش کاخک|بخش مرکزی|Ourense","Zaqatala|a5nhhl418x\nZaqen|9hvl8d40ae1\nZaqich|9kwiei10si2\nZaqir|84ih8f21jw\nZaqma|80fhbm112i\nZaqmarz|9s9i02204a3\nZaqrah|822hh121de\nZaqueiradas|a72d9c10544\nZaqzaqaniyah|9opgnh210n"];

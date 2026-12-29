@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["san y"]=["Zapata County|San Diego County|Sandoval County|Doña Ana County|El Paso County||Provincia de Mamoré|Morlaix","San Ygnacio|91467s100h0\nSan Ysidro|9gf4uw201e1\nSan Ysidro|9os5nf202j2\nSan Ysidro|9fv5nb102j3\nSan Ysidro Colonia|9dv5ot100h4\nSan Ysiro Valley|82tn8z20bk\nSan Yuca|5ys8vo10r66\nSan Yves|ap5dl010rv7"];

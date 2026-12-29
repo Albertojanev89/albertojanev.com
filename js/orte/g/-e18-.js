@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ธ"]=["","ธนบุรี (Thon Buri)|804ln5609u\nธรรมศาลา (Dharamsala)|9fijs05053\nธวัชบุรี (Thawat Buri)|86klw7009u\nธอมป์สัน (Thompson)|b8u6c65024\nธัญบุรี (Thanyaburi)|80ylnt009u\nธากา (Dhaka)|8rvkv5900z\nธาตุพนม (That Phanom)|892lyv509u\nธานจาวูร์ (Thanjavur)|7rzjzu7053\nธารี (Taree)|4hdpnh500r\nธารโต (Than To)|7f5lp2009u\nธาโลดิ (Talodi)|7rjg8e5096"];

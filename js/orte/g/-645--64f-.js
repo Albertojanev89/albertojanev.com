@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["مُ"]=["","مُبارَك (Mobārakeh)|9dui604057\nمُبَرَكِه بَفغ (Mobārakeh)|9dui604057\nمُحَمَّد آباد (Peyghambar)|9oqhts3057\nمُحَمَّدابادِ اَربَعِه (Moḩammadābād)|9pjhsm3057\nمُشكين آباد (Meshkīn Dasht)|9pbhti6057\nمُعَيْذِر أَبُو اَلدَّوْم (Mu‘aydhir Rawḑat Rāshid)|8w6hus508b\nمُلتان (Multan)|99wjek807y\nمُلّا پَری (Mollā Pīrī)|9r3hlg3057\nمُهر (Mohr)|92jhyw4057"];

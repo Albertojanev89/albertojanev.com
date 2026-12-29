@@ -94,7 +94,7 @@
 97 Constelaciones: <1>d3-celestial<2> de Olaf Frohn, licencia BSD.
 98 Objetos: <1>OpenNGC<2> de Mattia Verga, <3>CC BY-SA 4.0<4>, ampliado.
 99 Las distancias están redondeadas; sobre todo en las nebulosas los datos varían.
-100 Datos de lugares: <1>GeoNames<2>, <3>CC BY 4.0<4>, reducidos.
+100 Datos de lugares: © <1>colaboradores de OpenStreetMap<2>, <3>ODbL 1.0<4>, <5>GeoNames<6>, <7>CC BY 4.0<8>, reducidos.
 101 Mapa de la Luna: NASA/GSFC/Arizona State University.
 102 Privacidad
 103 Aviso legal

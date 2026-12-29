@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["8."]=["","8.R (Chak 10/8.R)|9aljga404y\n8.R (Chak 11/8.R)|9amjg7404y\n8.R (Chak 11A/8.R)|9apjgc404y\n8.R (Chak 11B/8.R)|9apjga404y\n8.R (Chak 12/8.R)|9amjg8404y\n8.R (Chak 13/8.R)|9akjg6204y\n8.R Gull Abad (Chak 14/8.R Gull Abad)|9amjgd404y\n8.R Sharki (Chak 14/8.R Sharki)|9amjgg404y"];

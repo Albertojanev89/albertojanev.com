@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["بغ"]=["","بغ ميدان (Bāgh-e Maīdān)|9nuj890002\nبغاو (Pegau)|aw5eu1403d\nبغداد (Baghdad)|9imhbc9056\nبغدادجق (Kumköy)|a4lg4o40a2\nبغداده (Baghdādeh)|9jtie03057\nبغدانی (Baghdānī)|91iikn2057\nبغلان (Baghlān)|9qdj6v6002\nبغلان جديد (Baghlān)|9qdj6v6002"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["h."]=["Mayo-Rey||Eşme|Davanagere taluku|Balışeyh|Municipio de San Antonio Oeste|Asturias|Klay","H. Douï|7m5f0f20ve0\nH. Gahol|80mn8020bk\nH. Hasan|9x8g4h201s2\nH. Kalapanahalli|822jr220493\nH. Mahmutlar|a0rghy203q4\nH. Scott|3sw8uk11el5\nH. Waïmba|7m8f0h20ve0\nH. Yahannas|854hlj212q\nH.elgueres|aagdhs10686\nH.Q. Taylor Farm|7gbd1r11cw7\nH.uentes|aaldh810686\nH.ueyo|aagdg110686"];

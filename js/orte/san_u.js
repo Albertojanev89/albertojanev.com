@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["san u"]=["|New Territories|Kwai Tsing District","San Ubaldo|8nb7en111x\nSan Ugol|714mhv202k\nSan Uk|8o7mpe10s71\nSan Uk Ka|8obmp410s71\nSan Uk Ling|8olmp110s71\nSan Uk Pai|8oemp210s71\nSan Uk Resite Village|8o3moy10s72\nSan Uk Tsai|8ojmp610s71\nSan Uk Tsai|8oemp210s71\nSan Uk Tsuen|8oimp310s71\nSan Uncap Undop|714mhz202k"];

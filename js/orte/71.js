@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["71"]=["Caloocan||Mogoytuysky District|Sri Ganganagar|Семей Г.А.|городской округ Казань|Tolyatti|городской округ Набережные Челны","71|82pn82209y0\n71|9a8gc420jh\n71 (71 разъезд)|avxms0102c2\n71 JB Nago Ki Sarli|9d6jif204y\n71 RB|988jk1205y3\n71-й квартал|au2k2w20ol4\n71-й квартал|b92hoj101h5\n71 квартал|b2mhpa201h6\n71 квартал|an0ggq205n\n71 комплекс|b8xhxq201h7\n71 разъезд|avxms0102c2"];

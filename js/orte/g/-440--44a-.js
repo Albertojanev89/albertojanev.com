@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ръ"]=["","Ръбница (Rîbniţa)|ampg4l6069\nРъджли (Rugeley)|b0kdqm5045\nРъдъуц (Rădăuți)|amxfw0508d\nРъмнику Вълча (Râmnicu Vâlcea)|afafrp608d\nРъмнику Сърат (Râmnicu Sărat)|ag2fz5508d\nРъселвил (Russellville)|9lv74b40aa\nРъстън (Ruston)|ale4fp30c8\nРътланд (Rutland)|ab589b50bt\nРъшдън (Rushden)|az9duc5045\nРъшен (Rrëshen)|a61ff84005\nРъшнов (Râşnov)|agmfup508d"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["69"]=["Caloocan|Mogoytuysky District||городской округ Казань|Жанааркинский район|Buysky District","69|82pn82209y0\n69 (разъезд 69)|awpmr1102c1\n69 Junction|7izk6220z3\n69-й квартал|b92hoi101h3\n69 км|apbjfv10on4\n697 км|bh0h2l101o5"];

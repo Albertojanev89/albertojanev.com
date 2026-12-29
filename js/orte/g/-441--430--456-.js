@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["саі"]=["","Саї (Sai)|aurgin30a8\nСаї-ан-Остреван (Sailly-en-Ostrevent)|atpe4b2042\nСаї-Лабурс (Sailly-Labourse)|auae3i3042\nСаї-ле-Ланнуа (Sailly-lez-Lannoy)|aupe4y3042\nСаї-сюр-ла-Ліс (Sailly-sur-la-Lys)|auqe3p4042\nСаїда (Saïda)|9mrdwf603j\nСаІдин-КІотар (Goy-Chu)|a9mhep408f\nСаїкі (Saiki)|9hjo2e605d"];

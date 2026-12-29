@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ته"]=["","تهانه فو با ریا (Thành Phố Bà Rịa)|7r6m5p70cx\nتهاچاپی، کالیفرنیا (Tehachapi)|9nl4qz50bv\nتهاچاپی، کالیفورنیا (Tehachapi)|9nl4qz50bv\nتهران (Tehran)|9p5huu9057\nتهرون (Tehran)|9p5huu9057\nتهواکان (Tehuacán)|8da6dg706x\nتهورمونت، مریلند (Thurmont)|a027wz40am\nتهول (Thul)|94gj72607y\nتهوماستون، مین (Thomaston)|acg8ju30bg"];

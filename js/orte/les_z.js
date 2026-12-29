@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["les z"]=["Albertville|La Roche-sur-Yon|Vannes|Le Blanc|Pontivy|Aubusson|Thonon-les-Bains","Les Zacs|ah0edq11nr0\nLes Zais|akhdte10rv1\nLes Zéoles|ajxdra10rv1\nLes Zéreux|amodpv10rv2\nLes Zéros|ajkdz610rv3\nLes Zournes|anddp710rv4\nLes Zugauds|ahwe2n10wg5\nLes Zys|aigedv11nr6"];

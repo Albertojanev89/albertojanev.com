@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ws"]=["","Wschodnia Jerozolima (East Jerusalem)|9eaglv7084\nWschowa|axxf5c507z\nWsetin (Vsetín)|ar2fa0503c\nWsewoloschsk (Vsevolozhsk)|bkqg97608f\nWsewolozsk (Vsevolozhsk)|bkqg97608f\nWsiewolozsk (Vsevolozhsk)|bkqg97608f\nWszetyn (Vsetín)|ar2fa0503c"];

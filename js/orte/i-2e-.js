@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["i."]=["Keszthelyi járás|Libreville Department|Moree Plains Shire Council||Microrregião de Seridó Ocidental|Municipio de Allen|Departamento General Roca","I. körzet|ak1f7t112x0\nI.A.I-Golf|6z1emc11eq1\nI.B. Bore Camp|4pxphb10ag2\nI.C. Brătianu|ag5g1x2051\nI.P.E.|6g0b10218d4\nI.P.P.V.|3xq8nn21el5\nI.P.P.V.|3y58my21el6"];

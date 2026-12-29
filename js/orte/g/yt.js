@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["yt"]=["","Ytaygua (Itauguá)|4zh9gp608a\nYterzen (Uetersen)|b35emu503d\nYterzenas (Uetersen)|b35emu503d\nYtrac|aere2k4042\nYtre Arna|blyeb3307i\nYtrebygda|bljeao507i\nYtri Skáli|bqodd62041\nYtterby|bl5ffm400v\nYtteresse|buqfnv303v\nYtterhogdal|bqqf1i2097\nYtternäs|bk2f8w3097\nYtu (Itu)|55ea8m601m\nYtua (Itu)|55ea8m601m\nYtyk-Kyuyël’|br8o70408w"];

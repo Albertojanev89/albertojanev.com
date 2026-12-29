@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["cw"]=["","Cwlen (Köln)|avhefb803d\nCwm|axqdn63045\nCwm|b20dmk0045\nCwm-bran (Cwmbran)|axhdnm6045\nCwmafan|axedlk4045\nCwmann|ayqdkq3045\nCwmbach|axndmj4045\nCwmbran|axhdnm6045\nCwmtillery|axqdnb4045\nCwngcouh (Zhengzhou)|9mkmnp902y\nCwngzduh (Chengdu)|9b7lx3902y"];

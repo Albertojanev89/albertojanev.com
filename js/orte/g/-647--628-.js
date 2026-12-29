@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["هب"]=["","هبا آن (Hpa-An)|88xlf7606j\nهبر (Heber)|9gx4z340bv\nهبر سیتی، یوتا (Heber City)|a2j5aj40bx\nهبر، کالیفورنیا (Heber)|9gx4z340bv\nهبر، یوتا (Heber City)|a2j5aj40bx\nهبراسپرینگز (Heber Springs)|9ol6sd40ad\nهبراورقارد، آریزونا (Heber-Overgaard)|9ll5cv30bu\nهبراورگارد (Heber-Overgaard)|9ll5cv30bu\nهبرتسفلدن (Hebertsfelden)|aohevm403d"];

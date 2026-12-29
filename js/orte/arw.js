@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["arw"]=["|Mobbar|Jehanabad|Valledupar|Aqrah District|بخش اروندکنار|Darwaz-e Pa'in","Arw|895h8s21q4\nArwa|8sfhc020ib\nArwai|7yyeva20l61\nArwal|8w4kf6209o2\nArwal|80mcna20c6\nArwala|6cono940dh\nArwamake|7rm87z111h3\nArwan|89qh8421q4\nArwan|9s9har20mt4\nArwandkenar|99bhms40p65\nArwandop|6mgofz219u\nArward|9wijcz21f16\nArwerd|b27ef010kz\nArwerd|b21ee610kz\nArwos|6ykgls21w1"];

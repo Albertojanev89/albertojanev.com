@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["гд"]=["","Гданск (Gdańsk)|b4zfbt707z\nГданськ (Gdańsk)|b4zfbt707z\nГданьск (Gdańsk)|b4zfbt707z\nГдањск (Gdańsk)|b4zfbt707z\nГдиня (Gdynia)|b5gfbh707z\nГдиња (Gdynia)|b5gfbh707z\nГдов (Gdov)|bh6g1a408f\nГдоў (Gdov)|bh6g1a408f\nГдыня (Gdynia)|b5gfbh707z"];

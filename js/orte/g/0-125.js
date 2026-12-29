@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["~125"]=["","銀川 (Yinchuan)|9wvm37802y\n銀川市 (Yinchuan)|9wvm37802y\n銀座 (Ginza)|9p3oo9405d\n銀泉岸 (Silver Springs Shores)|96u7k640af\n銀湖 (Silver Lake)|9647ks30af\n銀石 (Silverstone)|aypdt53045\n銅川 (Tongchuanshi)|9nfmb0702y\n銅川市 (Tongchuanshi)|9nfmb0702y\n銅鑼湾 (Causeway Bay)|8nwmp7504q\n銅鑼灣 (Causeway Bay)|8nwmp7504q\n銚子 (Choshi)|9p9or7605d\n銚子市 (Choshi)|9p9or7605d"];

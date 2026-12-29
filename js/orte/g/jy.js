@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["jy"]=["","Jyangju shehiri (Zhangzhou)|8u3myu702y\nJyderup|b94es3403g\nJyderup|b8merq403g\nJyekundo (Yushu)|9holdh602y\nJyllinge|b8vetm403g\nJystrup|b88esy303g\nJytkavitchy (Žytkavičy)|az2g1e501v\nJytomyr (Zhytomyr)|atmg3o70a8\nJyvaeskylae (Jyväskylä)|bqwfvg603v\nJyvaeskylae linn (Jyväskylä)|bqwfvg603v\nJyväskylä|bqwfvg603v\nJyväskylä linn (Jyväskylä)|bqwfvg603v"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["пм"]=["Yartsevsky District|Drahichyn District|Taganrog City District|Кызылорда Г.А.|Klinsky District|Arzamas","ПМК|b7fgfa201o0\nПМК|az0ftx205i1\nПМК|alcgw5201x2\nПМК-12|ae8iyc10ok3\nПМК-29|ae9iye20ok3\nПМК-29 дачи|ae9iye10ok3\nПМК-66|aebiy310ok3\nПМК-8|bapgqf101o4\nПМС 73|b7zh9v201h5"];

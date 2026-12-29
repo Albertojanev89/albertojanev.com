@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["لَ"]=["","لَبتگاه (Les̄gā’)|9n7hmu3057\nلَتجاه (Les̄gā’)|9n7hmu3057\nلَتگاء (Les̄gā’)|9n7hmu3057\nلَتگاه (Les̄gā’)|9n7hmu3057\nلَز (Laz)|90ii043057\nلَستَك (Bastak)|91ki314057\nلَشكَر آباد (Lashkarābād)|9pmhsz4057\nلَلين (Lālejīn)|9n5hmo5057\nلَلَكلو (Lalaklū)|9swhfk3057\nلَلَگلو (Lalaklū)|9swhfk3057\nلَهارُم تَلوك (Lahārem Talūk)|9rahz02057"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["каж"]=["","Кажа (Kaz̲h̲ah)|9l4jay0002\nКажазейрас (Cajazeiras)|6evaww601c\nКажан-Гарадок (Kazhan-Haradok)|az1fz1301v\nКажар (Cajarc)|adle143042\nКажаран (Kajaran)|9yrhg84006\nКажарк (Cajarc)|adle143042\nКажимежа Велка (Kazimierza Wielka)|atnfgx407z\nКажран (Kajrān)|9i8ixv0002"];

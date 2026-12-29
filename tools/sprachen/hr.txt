@@ -94,7 +94,7 @@
 97 Zviježđa: <1>d3-celestial<2>, autor Olaf Frohn, licencija BSD.
 98 Objekti: <1>OpenNGC<2>, autor Mattia Verga, <3>CC BY-SA 4.0<4>, dopunjeno.
 99 Udaljenosti su zaokružene, osobito kod maglica podaci se razlikuju.
-100 Podaci o mjestima: <1>GeoNames<2>, <3>CC BY 4.0<4>, skraćeno.
+100 Podaci o mjestima: © <1>suradnici OpenStreetMapa<2>, <3>ODbL 1.0<4>, <5>GeoNames<6>, <7>CC BY 4.0<8>, skraćeno.
 101 Karta Mjeseca: NASA/GSFC/Arizona State University.
 102 Zaštita podataka
 103 Impresum

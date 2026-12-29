@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["43"]=["Caloocan||Sri Ganganagar|Uzlovsky District|городской округ Улан-Удэ|Korolyov|imeni Lazo Rayon|Yeletsky District|Adamovsky District|Huli District","43|82on82209y0\n№ 43|b8vgsg101o\n43 PS|97ujjh205y2\n43 Каменецкая|b3wgu7101o3\n43 кв.|axxm72102c4\n43 квартал г.Королев|b9egt2101o5\n43 км|anloct101u6\n434 км|b02gve101o7\n435 км|axuihw101h8\n4399游家网络|8u1n08104o9"];

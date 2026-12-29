@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["сая"]=["","Сая (Sizovka)|afzgi430a7\nСаягаз (Sāyagaz)|9ghj270002\nСаягуз (Saillagouse)|a7ye1o3042\nСаяд (Şayād)|9qeiyv0002\nСаялонга (Sayalonga)|9s8dkv303r\nСаяма (Sayama)|9plon9605d\nСаяногорск (Sayanogorsk)|b1ikxx608q\nСаянск (Sayansk)|b4blru508u\nСаянск (Sayansk)|b4fkz8408q\nСаянский (Sayansk)|b4fkz8408q\nСаяқ (Sayaq)|akkjun405t"];

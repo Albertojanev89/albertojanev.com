@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["کب"]=["","کبارید (Kobarid)|aihexq309a\nکبه (Cobh)|ay1d8z5050\nکبودر آهنگ (Kabūdarāhang)|9nthnc5057\nکبورق، اورقن (Coburg)|acm4e530c7\nکبورگ، اورگن (Coburg)|acm4e530c7\nکبولتی (Kobuleti)|a67h425048\nکبک (Québec)|ak18e7701z\nکبیر والا (Kabirwala)|9agjfm607y\nکبین جان، مریلند (Cabin John)|9ya7xo30am\nکبینتیلی (Cabinteely)|b1zdew4050"];

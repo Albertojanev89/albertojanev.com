@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["biq"]=["Municipality of Kaçanik||Ninglang Yi Autonomous County|Langxi County|Yizhou District|Yilong County|Albi|Microrregião Três Marias|بخش سیلوانه","Biqec|a7dfix20um0\nBiqeira|9algah20g8\nBiqi|93blnn207z2\nBiqiao|9c5n2m40b83\nBiqicun|8txmae20764\nBiquan|9dom3q406r5\nBique|8ep8aw10t4\nBiquet|abpe2810rv6\nBiquette|8en8ax10t4\nBiquinhas|5hwadi403b7\nBiquipamba|71c7xl10y3\nBiquz|9ujhc8107r8"];

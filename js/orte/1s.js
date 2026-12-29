@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["1s"]=["Budapest||Жайылский район|Fuyuan|Bee County","1st district|alyfcv30030\n1st District|999g9z20d9\n1st District|7f1dze2046\n1st May|a73jlj117s2\n1st Qianshao Farm Team|anbo8o106k3\n1st Ward|9nv7nh2013\n1st, 2nd, and 3rd Street Area Colonia|94z6cl100h4"];

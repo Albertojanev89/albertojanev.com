@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["caw"]=["","Cawalo|6axna2004w\nCawarral|55dpij300p\nCawayan|7z5ncb407x\nCawayan|7uanc6407x\nCawayan|7p8nf5307x\nCawayan|7x6n9n307x\nCawayan Bugtong|85fn7i407x\nCawilayan|6d1mae004v\nCawnpore (Kanpur)|8zjk379053\nCawnporne (Kanpur)|8zjk379053\nCawood|b3jdsv3045\nCawood|9s67gt20b4\nCawston|aqm4nc301x\nCawston|b0ldz93045\nCawthons Cowpen (Dothan)|9cq7at60aa\nCawthorne|b2tdrn3045"];

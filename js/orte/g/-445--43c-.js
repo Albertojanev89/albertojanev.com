@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["хм"]=["","Хмелев (Khmeliv)|avdgh030a8\nХмельник (Khmilnyk)|arog1o50a8\nХмельник (Chmielnik)|aulfhn407z\nХмельницкий (Khmelnytskyi)|arafyy70a8\nХмельницкое (Khmelnytske)|adrghh20a7\nХмельницьке (Khmelnytske)|adrghh20a7\nХмельницький (Khmelnytskyi)|arafyy70a8\nХмельно (Chmielno)|b4xfaa307z\nХмелів (Khmeliv)|avdgh030a8\nХмільник (Khmilnyk)|arog1o50a8\nХмільник (Khmilnyk)|ao4fnl30a8\nХмјелњик (Chmielnik)|aulfhn407z"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["رِ"]=["","رِسیتا (Reşiţa)|afufkt608d\nرِشتَگان (Reshtaqūn)|9qxhrb3057\nرِشگين (Reshtaqūn)|9qxhrb3057\nرِضاّبادِ صوفيان (Reẕāābād-e Şūfīān)|9plhsr3057\nرِنِه (Rīneh)|9pohwx3057\nرِهنِه (Rīneh)|9pohwx3057\nرِياض الخَبراء (Riyāḑ al Khabrā’)|8yfh8z5093\nرِیٲسی (Riāsi)|9hwjnv4053"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["lw"]=["","Lwakyomba|714gb850a9\nLwamondo|560g8g30d6\nLwanchenghsien (Luancheng)|9v8mqh702y\nLwanda (Luanda)|69gewr9007\nLweeza|6ylgej30a9\nLwegaw (Loikaw)|8gole1506j\nLwengo|6wugb950a9\nLwif (Lviv)|asgfqq80a8\nLwiw (Lviv)|asgfqq80a8\nLwow (Lviv)|asgfqq80a8\nLwówek|azpf4y307z\nLwówek Śląski|avzf3b407z\nLwuw (Lviv)|asgfqq80a8"];

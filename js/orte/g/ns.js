@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ns"]=["","Nsang|73meqf304j\nNsanje|5n0gly506v\nN'Sankoi|7dpdl3302q\nNsara (Mango)|7qsdxb509t\nNsawam|7e5dv1604c\nNseka (Nzega)|6r4g645092\nNshamba|6t0gbn50a6\nNshavan|a17hbp3006\nNsika|6x0g8j00a9\nNsoatre|7ikdp5504c\nNsok|715erb404j\nNsoko|4uxgcq309p\nNsosso|6euf2k0007\nNsuaem (Akim Oda)|7ehdt9604c\nNsuatre (Nsoatre)|7ikdp5504c\nNsukka|7h2egk607f\nNsunga|6uugb750a6"];

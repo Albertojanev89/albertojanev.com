@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["لۆ"]=["","لۆبامبا (Lobamba)|4whgao409p\nلۆس ئانجلەس (Los Angeles)|9kl4rk90bv\nلۆس ئەلامۆس، کالیفۆرنیا (Los Alamos)|9mi4lw30bv\nلۆمپۆک، کالیفۆرنیا (Lompoc)|9m84le50bv\nلۆمێ (Lomé)|7f1dze809t\nلۆڤێچ (Lovech)|a9tfso5012\nلۆکسلی، ئەلاباما (Loxley)|9b274930aa"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["рь"]=["","Рьез (Riez)|abqecx3042\nРьеле (Rieulay)|atye513042\nРьём (Rieumes)|aaldz44042\nРьоз (Rioz)|alrecv3042\nРьом (Riom)|ahhe4n5042\nРьом-эс-Монтань (Riom-ès-Montagnes)|afse3e3042\nРьомхилд (Römhild)|au0epa303d\nРьондьо (Rendeux)|atjeba3010\nРьорос (Røros)|brterm407i\nРьюкан (Rjukan)|bkcejv407i\nРьянтек (Riantec)|amjdmt4042"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["36"]=["Caloocan||Sri Ganganagar|Kavrepalanchok|Novokuznetsky District|Aleysky District|Municipio de Río Gallegos|Izhmorsky District","36|82on82209y0\n№ 36|b8vgsg101o\n36 GB|976jk5205y2\n36 Ilir|6pnlyy20cv\n36 Kilo|92skhr10du3\n360 км|b3ekll102c4\n363 км|azmk9m102c5\n366 Viviendas|2yk8jq213b6\n3669 км|ba0klv102c7"];

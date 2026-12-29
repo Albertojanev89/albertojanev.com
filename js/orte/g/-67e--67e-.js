@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["پپ"]=["","پپ، ازبکستان (Pop)|a3jjdj50cq\nپپالوس ہلز، الینوائے (Palos Hills)|a5u74250aw\nپپر پیک، اوهایو (Pepper Pike)|a587lq40ao\nپپرنژ (Poperinge)|av9e3l5010\nپپکیو (Pepeekeo)|8h31x530ck\nپپکیو، هاوایی (Pepeekeo)|8h31x530ck\nپپیرل، ماساچوست (Pepperell)|a8j8d530bf"];

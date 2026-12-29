@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["grn"]=["|Babusnica Municipality|Loznica City|Municipality of Resen|Municipality of Gradsko|Gornji Vakuf/Uskoplje municipality","Grnča|ap6f9511cq\nGrncar|a9hfm3305h1\nGrncara|adpfdl205h2\nGrnchari|a3yfii206q3\nGrnchishte|a5ofkn208d4\nGrnica|ac6f8t20ry5"];

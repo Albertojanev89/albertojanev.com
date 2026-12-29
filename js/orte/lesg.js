@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["lesg"]=["Shani|Hawul|Kwaya Kusar|Brest|Soissons|Dax|Quimper|Agen","Lesga|7qgeth20l60\nLesga|7qsetz10l60\nLesga|7qsetj10l61\nLesga|7rdet810l62\nLesgall|aoudjw10rv3\nLesgall an Taro|aoudjv10rv3\nLesgall ar Coadic|aoudjw10rv3\nLesgall ar Piquet|aoudjw10rv3\nLesges|aqze5q40rv4\nLesgor|abudti40wg5\nLesgouesnac'h Ménez Lan Gras|an4dkk10rv6\nLesgrèzes|acxdyc10wg7\nLesguen|ancdjk10rv6"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["ban e"]=["Outhoumphone District|بخش چوار||بخش صالح آباد|Wanle Weyne|Jalalaqsi","Ban E|88slzw20ex0\nBan-e Amrud|9jthgb21041\nBan e Khan|9mzhen20mt\nBan-e Rushan|9j8hge21043\nBan-e Sarv|9jwhg521041\nBan E Soe|83xlx1212s\nBan-e Vizeh|9jfhgb21041\nBan Eak|8ewlig20nc\nBan Ee Koht|85tlvo214q\nBan Ee Mayng|85tlvz214q\nBan Erawan|88kluo21qq\nBan Eye|8gnljf20nc\nBan Eylaaw|75ihcx20e54\nBan Eyle|77nhe921a85"];

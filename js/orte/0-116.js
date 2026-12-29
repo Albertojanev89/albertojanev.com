@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["~116"]=["|Xihu District|Kure|Horqin Right Front Banner|Lianping County","謝厝寮|8qbn6020xd\n謝安里|8qan6120xd\n謝榜寮|8qgn5w10xd\n警园社区|95mmtw20nx1\n警固屋|9l1o4621xe2\n警固屋1|9l2o4721xe2\n警固屋2|9l1o4621xe2\n警固屋3|9l1o4721xe2\n警固屋4|9l1o4621xe2\n警固屋5|9l1o4621xe2\n警固屋6|9l0o4621xe2\n警固屋7|9l0o4621xe2\n警固屋8|9l0o4621xe2\n警固屋9|9kzo4721xe2\n警察坟|ajon5e206t3\n警雄村|8ttmq1201c4\n議會山莊|8stn7a10xd\n護國里|8q1n6820xd\n護鎮里|8qtn6620xd"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["ث"]=["بخش مرکزی||Mahmoudiya|بخش نیمبلوک|caïdat d'Abbou Lakhal","ثابت اله|9cdino10880\nثادج|8xsh6r20fg\nثار الله|9tti5y205s0\nثامرجاسم|9i4hbb20kr2\nثانی آباد|9dxi2q20as0\nثقوری|9kmif320b23\nثلث علیا|9bcho9108e0\nثمبه|9r5hfm207r0\nثمردشت|9mvhqc208b0\nثمه مختوم|9tei5b205s0\nثنية البيضة (تيزي تاملالت)|9f8dsh10pp4\nثنية مناسة|9fkdsa20pp4\nثويدج|8xoh6v20fg"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["сч"]=["","Счагербруг (Schagerbrug)|b0oe98307h\nСчарнегоутум (Scharnegoutum)|b1eebs307h\nСчарстербруг (Scharsterbrug)|b12ec2307h\nСчастливое (Shchaslyve)|atyg9j40a8\nСчастливое (Shchaslyve)|akbgbf30a8\nСчастли́вцева (Zelene)|agbgkh30a7\nСчастье (Shchastya)|apegwz40a8\nСчепдал (Schepdaal)|av8e7o4010\nСчипборг (Schipborg)|b1geej207h\nСчолэр (Schaller)|a826jb20be\nСчуйлер (Schuyler)|a556ee40bi"];

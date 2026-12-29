@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["سع"]=["","سعادت شهر (Sa‘ādat Shahr)|99khzl5057\nسعد آباد (Sa‘dābād)|97mhtz4057\nسعرد (Siirt)|9vdh4i60a2\nسعسع (Sa‘sa‘)|9iggo2009o\nسعيد آباد (Sa‘īdābād)|9p3hu75057\nسعيد آباد (Sa‘īdābād)|9p9hvm4057\nسعيدآباد جاجرود (Sa‘īdābād)|9p9hvm4057\nسعيدة (Saïda)|9mrdwf603j\nسعير (Sa‘īr)|9dqglm5084\nسعید آباد (Sa‘īdābād)|9x5hd24057\nسعیده، الجزایر (Saïda)|9mrdwf603j\nسعیدہ، الجزائر (Saïda)|9mrdwf603j"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["мг"]=["Korotka District|Zapolyarny District|Smalyavichy District|Mglinsky District","Мгинское городское поселение|bjqgas203n0\nМгла|c2qhbh103n1\nМглё|b4dg1z108j2\nМглин|b1egf9401o3\nМглинское городское поселение|b1dgfa201o3\nМглинщина|b1bgf4101o3"];

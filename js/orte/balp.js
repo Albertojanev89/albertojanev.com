@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["balp"]=["Sulya taluk|Pülümür|Batman merkez|Bingöl merkez|Elazığ merkez|Mazıdağı|Sur|Pütürge|고흥군|Коксуский район","Balpa|7x8jpr20490\nBalpayam|9zigza204t1\nBalpınar|9v7h22203y2\nBalpınar|9xvh07204t3\nBalpınar|9xggw6204t4\nBalpınar|9u7gzx203y5\nBalpınar|9vyh04103y6\nBalpınarı|9w9gvm204t7\nBalpo-ri|9ltnpr21578\nBalpyk|aeqjxa40879"];

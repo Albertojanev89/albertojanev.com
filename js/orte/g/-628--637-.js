@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["بط"]=["","بطرسبرغ (Petersburg)|9tf7x050ac\nبطرسبورج (Petersburg)|a6e7fh30bh\nبطرسبورج (Petersburg)|9k361s30ab\nبطرسبورغ (Petersburg)|9yb7s830bc\nبطرسبورغ (Petersburg)|a156yf30aw\nبطرسبورغ (Petersburg)|a6e7fh30bh\nبطرسبورغ (Petersburg)|9k361s30ab\nبطرسبورغ (Petersburg)|bbt3mo30c5\nبطليوس (Badajoz)|9y0dcn603r\nبطمان (Batman)|9v9h2970a2\nبطيش (Pattish)|9d1gk03051"];

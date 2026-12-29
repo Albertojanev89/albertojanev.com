@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["hu "]=["Jing County|Kyaukme District|Can Lộc District|Yanggu-gun|Yeoju-si|Yuhuan County|Hu County","Hu-ch'ung-pu;Huchongpu|9bin0y20b80\nHu Hsar|8q6le120o61\nHụ Lộc|8dcm1q215z2\nHu Ngway|8q7ldz20o61\nHu-ri|9wgnry20eh3\nHu-ri|9twnq120im4\nHu-shan-ts'un;Dianshantou|948n94206i5\nHu YI Qu|9krm9o706m6"];

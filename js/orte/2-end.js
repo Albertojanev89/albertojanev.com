@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["2$"]=["|Municipality of Mesolongi|Caloocan|Batangas City|Borsky District|Карасайский район","2|70nlkd20bq\n2|9x0fj4206j1\n2|9bkg6s21c7\n2|82qn81209y2\n2|7uqniw20b6\n2|808n8a20bk3\n№ 2|b17hwb101h4\n№ 2|a9xjt510875\n№ 2|b8wgsi101o"];

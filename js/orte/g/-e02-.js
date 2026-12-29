@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ข"]=["","ขลุง (Khlung)|7wllry509u\nขอนแก่น (Khon Kaen)|87pltn609u\nขาณุวรลักษบุรี (Khanu Woralaksaburi)|86mlle509u\nขามทะเลสอ (Kham Thale So)|83klr7009u\nขามสะแกแสง (Kham Sakae Saeng)|84llrt409u\nขุขันธ์ (Khu Khan)|82vlxg009u\nขุนตาล (Khun Tan)|8h3lmi009u\nขุนยวม (Khun Yuam)|8eblg1009u\nขุนหาญ (Khun Han)|82mly3009u"];

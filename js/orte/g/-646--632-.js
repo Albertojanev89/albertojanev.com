@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["نز"]=["","نزلة الشيخ زيد (Nazlat ash Shaykh Zayd)|9g6glq2084\nنزلة عيسى (Nazlat ‘Īsá)|9g2gle3084\nنزن (Nossen)|avuewy403d\nنزهة (Nezeheh)|9cshoh3057\nنزهه (Nezeheh)|9cshoh3057\nنزوى (Nizwá)|8ppibt607o\nنزوی (Nizwá)|8ppibt607o\nنزپرس، آیداهو (Nezperce)|aif4x420c3\nنزہنی نووگورڈ (Nizhniy Novgorod)|bahha8808f\nنزیریکورے (Nzérékoré)|7jkd7i704h"];

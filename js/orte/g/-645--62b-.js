@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["مث"]=["","مثلث الأزرق (Muthallath al Azraq)|9efgq9005c\nمثلث الجامعة (Muthallath Jāmi‘at Āl al Bayt)|9fvgon005c\nمثلث جامعة آل البيت (Muthallath Jāmi‘at Āl al Bayt)|9fvgon005c\nمثلث صبحا (Muthallath Şabḩā)|9fmgpb005c\nمثوئن، ماساچوست (Methuen)|a8p8e960bf"];

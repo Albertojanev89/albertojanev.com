@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["alx"]=["|Laasqoray لاسقرى|Pontevedra|Glonn (VGem)|A Coruña","Alxa Left Banner|9xwm1i706t\nAlxamdullileh|7q1ho7207e1\nAlxan|a7ld8620542\nAlxanlı|a00hjm21s5\nAlxasava|a2qhl71195\nAlxén|a6zd8b20542\nAlxing|aneet5200o3\nAlxofreo (Barbeito)|a9nd9d10544"];

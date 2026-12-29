@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["پھ"]=["","پھسٹانولوک (Phitsanulok)|88qlmi609u\nپھلتان (Phaltan)|8bzjmr6053\nپھلودا (Phalauda)|973jw75053\nپھلودی (Phalodi)|91djh16053\nپھونتشولنگ (Phuntsholing)|90lksb501t\nپھوکیت (Phuket)|7jxlhc609u\nپھیتسانولوک (Phitsanulok)|88qlmi609u\nپھینک (Phek)|8xbl6i5053"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["هپ"]=["","هپا آن (Hpa-An)|88xlf7606j\nهپزبا، ویرجینیای غربی (Hepzibah)|9z97ou20bc\nهپویل، جورجیا (Hapeville)|9ji7dj40ag\nهپپنر، اورگن (Heppner)|afz4nw30c7\nهپی ولی، اورقن (Happy Valley)|ag94fn50c7\nهپی ولی، اورگن (Happy Valley)|ag94fn50c7\nهپی ولی، آلاسکا (Happy Valley)|bkj26j20cl\nهپی کمپ (Happy Camp)|a634da30bv\nهپی کمپ، کالیفورنیا (Happy Camp)|a634da30bv"];

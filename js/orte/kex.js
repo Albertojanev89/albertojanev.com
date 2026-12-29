@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["kex"]=["Ayala/Aiara|Yorkshire and the Humber|Lincolnshire|York|Xinhuang Dong Autonomous County|Wuming County|Bayonne|Taishan City|Lipu County|Zhuji City","Kexaa (Quejana/Kexaa)|a9odnh20rm0\nKexbrough|b2udrp20001\nKexby|b28du320002\nKexby|b3wdte20003\nKexby CP|b28du420002\nKexi|91nmbc207c4\nKexiang|8q9m8j20765\nKexiloa|aaidrc10wg6\nKexincun|8m7mku201c7\nKexincun|8ucmet20768\nKexiwu|988n6i206i9"];

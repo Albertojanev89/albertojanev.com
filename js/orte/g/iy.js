@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["iy"]=["","Iyaba|7hxda4302q\nIyama (Iiyama)|9sdokd505d\nIyana-Ofa|7iue7c007f\nIyang|9mxnor005m\nIyanli (Yylanly)|a67ihp509y\nIyara|7jsecl007f\nIye-Ekiti|7k3eaj007f\nIyebukel Hamlet|7ifo9l2089\nIyelgava (Jelgava)|bbdfpv6065\nIyerusalim (Jerusalem)|9e9glu8051\nIyesi|7gie4u507f\nIyi-Tal|ax9l3a208q\nİyidere|a3xh0440a2\nIyo|9jro4m505d\nIyo-chhi (Iyo)|9jro4m505d\nIyotla|8ay66x306x"];

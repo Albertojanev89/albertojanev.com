@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["mq"]=["|caïdat de Sidi Abderrazak|City of Ekurhuleni Metropolitan Municipality|Umzinyathi District Municipality|Chris Hani District Municipality","Mqabba|9plf07310h\nM'Qam Tolba|9khdem21hp1\nMqansa|4xrg2g206s2\nMqhedlana|4rlg9110263\nMqorwane|4hgg1b20654"];

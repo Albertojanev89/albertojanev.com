@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["سێ"]=["","سێرت (Siirt)|9vdh4i60a2\nسێسناک، نیو ساو وێلز (Cessnock)|4etpkg500r\nسێلما، ئەلاباما (Selma)|9g176a50aa\nسێمێل (Sumayl)|9seh716056\nسێمێی (Semey)|au2k2x705t\nسێنی (Senj)|aezf1f404s\nسێواس (Sivas)|a0fgqu70a2\nسێئول (Seoul)|9udnoq905m\nسێڤیلیا (Sevilla)|9tudff803r\nسێیڵ، ڤیکتۆریا (Sale)|405p8j500s"];

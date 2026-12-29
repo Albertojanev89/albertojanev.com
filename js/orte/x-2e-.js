@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["x."]=["|Yangiyo'l tumani|Bulo Burti بولو بورتي|Qoryooley قوريولي","X. Nghi Đức|8dzm1m215m\nX. Nghi Kim|8dzm1h215m\nX. Nghi Liên|8e2m1i215m\nX. Nghi Phú|8dzm1k215m\nX. Tursunqulov nomidagi|a49j7e10rd1\nX.Gaabow|78whfx21a82\nX.Gaabow|79ehdb21a82\nX.Xassan Buulle|73uhbn20e53"];

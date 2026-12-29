@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["cj"]=["|Udine|Hidalgo County|Quispicanchi","CJ Block|8orkpm207m\nCjalcôr|aioewa110f1\nCjampiui|aj4ewn110f1\nCjasâi Cecut|ai7ewt110f1\nCjasâi Palût|aibewq210f1\nCjasâi Segatt|ai8ewt110f1\nCjasâl Muez|ai7ewt110f1\nCjase Minisìn|ai8ewt110f1\nCJRS Colonia|8z66au100h2\nCjunucunca|5w18d310jc3"];

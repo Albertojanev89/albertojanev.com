@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["بے"]=["","بے سائڈ، کوئینز (Bayside)|a3987260bk\nبے سپرنگز، مسیسپی (Bay Springs)|9eu6zz30b8\nبے سیٹی، مشی گن (Bay City)|ab37ez50bh\nبے پورت، مینیسوٹا (Bayport)|af26qa40bq\nبے ہاربر آیلینڈز، فلوریڈا (Bay Harbor Islands)|8xx7pf40af\nبےبے (Baybay)|7ronio507x\nبےٹاؤن، ٹیکساس (Baytown)|98m6k660ab\nبےپازاری، انقرہ (Beypazarı)|a1lgco50a2"];

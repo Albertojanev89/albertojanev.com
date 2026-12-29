@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["مۆ"]=["","مۆروێڵ، ڤیکتۆریا (Morwell)|3ztp6n500s\nمۆرۆنی (Moroni)|61ih86605j\nمۆریس، ئەلاباما (Morris)|9jr76v30aa\nمۆلتن، ئەلاباما (Moulton)|9ls75j40aa\nمۆنتانا، بولگاریا (Montana)|aalfoi6012\nمۆنتێڤەلۆ، ئەلاباما (Montevallo)|9hy76q40aa\nمۆنرۆڤیا (Monrovia)|7fid208061\nمۆنرۆڤیل، ئەلاباما (Monroeville)|9dl75g40aa\nمۆگادیشو (Mogadishu)|73ohdy909h\nمۆیی، ڤیکتۆریا (Moe)|3zyp6a400s"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["al e"]=["بخش مرکزی|Mazraa||Nablus Governorate|Mount Simeon District|Canton Esch-sur-Alzette|Jenin Governorate","Al-e Kabud|9pfhk720yl0\nAl Eamiliyeh|9k4gmn30of1\nAl Ebesiah|9qpgv720fi\nAl Ein Camp|9fjglx20433\nAl-Eis|9pzgqs20q94\nal-Eizariya|9e9gly2043\nAl Ereibab|82tggs20lx\nAl-Esch|ariecm21ot5\nAl-Eskan Asharki|9g6gm320436\nAl Ezayba|832ggl20lx\nAl Ezba wa al Arab|8ztgc421bw"];

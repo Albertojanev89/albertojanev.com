@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["sanr"]=["","Sanrajz (Sunrise)|8yl7ph60af\nSanrajz-Mehner (Sunrise Manor)|9ql50d70c1\nSanrajz Mejnor (Sunrise Manor)|9ql50d70c1\nSanrao|8snmwi002y\nSanremo|abqehm6059\nSanremu (Sanremo)|abqehm6059\nSānrha|8xokff4053\nSānri|8rskhj4053\nSanry-lès-Vigy|aqmedg2042"];

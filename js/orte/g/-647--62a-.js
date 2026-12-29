@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["هت"]=["","هترس، کارولینای شمالی (Hatteras)|9nu81r20an\nهتزوه (H̱atseva)|9bhgm02051\nهتشنسون (Hutchinson)|9vq6bz50aj\nهتفیلد (Hatfield)|9va75q30ay\nهتفیلد، ایندیانا (Hatfield)|9va75q30ay\nهتنسهاوزن (Hettenshausen)|aoqery303d\nهتيت (Hetit)|9swh9h3056\nهتينغن (Hettingen)|anyeln303d\nهتیزبرگ، میسیسیپی (Hattiesburg)|9d16zz60b8\nهتینگن (Hettingen)|anyeln303d\nهت‌اشتت (Hettstedt)|axherz503d"];

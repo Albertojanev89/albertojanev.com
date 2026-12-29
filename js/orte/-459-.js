@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["љ"]=["Kosova Veriore|City of Prijedor|Municipality of Istog|Bela Palanka Municipality|Rudo municipality","Љајчиће|a9bfh620um0\nЉескаре / Ljeskare|aewf6420rl1\nЉескаре и Калајево / Ljeskare i Kalajevo|aewf6530rl1\nЉошевићи|a8zfhb204z2\nЉубатовица|aa5fm8205h3\nЉубија / Ljubija|aeqf6530rl1\nЉутава|ab9fdm20rl4"];

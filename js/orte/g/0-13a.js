@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["~13a"]=["","鴛泊 (Oshidomari)|afoos9305d\n鴨島町上下島 (Kamojimachō-jōgejima)|9kno97505d\n鴨川 (Kamogawa)|9niop6505d\n鴨巴甸 (Aberdeen)|bcqdq67045\n鴨方町鴨方 (Kamogatachō-kamogata)|9lyo73505d\n鴻巣 (Kōnosu)|9q7onk605d\n鴿子谷 (Dove Valley)|9zy5st40bz\n鵜殿 (Udono)|9jqodt405d\n鵜殿村 (Udono)|9jqodt405d"];

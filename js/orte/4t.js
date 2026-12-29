@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["4t"]=["Budapest||Bayan-Ondor|Troitsky district","4th district|am6fd130030\n4th District|997g9x20d9\n4th District|7f1dzc2046\n4th Kanuwa Junction|7iqk3d10z3\n4th micro district|aq7lx120pn2\n4th microdistrict|b48imw202p\n4th Mile Post|7hck1x20z3\n4th quarter|b45ini202p3\n4th Ward|9nv7ng2013"];

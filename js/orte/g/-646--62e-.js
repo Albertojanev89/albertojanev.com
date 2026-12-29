@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["نخ"]=["","نخجوان (Naxçıvan)|9yxhe5600w\nنخشب (Qarshi)|9xyiyr70co\nنخل ابراهيمی (Nakhl-e Ebrāhīmī)|91dia33057\nنخل تقی (Nakhl-e Taqī)|92ehy35057\nنخلة الجميرة (The Palm Jumeirah)|8vsi565001\nنخوتاکوتا (Nkhotakota)|5y3gja506v\nنخون سي تمارت (Nakhon Si Thammarat)|7lfllp609u\nنخون سی تمارت (Nakhon Si Thammarat)|7lfllp609u\nنخون نائیک (Nakhon Nayok)|81glp5509u\nنخون نایوک (Nakhon Nayok)|81glp5509u\nنخچیوان (Naxçıvan)|9yxhe5600w"];

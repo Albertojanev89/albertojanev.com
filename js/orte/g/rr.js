@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["rr"]=["","Rrapë|a6sffh0005\nRrasa e Sipërme|a3tff20005\nRrashbull|a4sfe75005\nRrashbulle (Rrashbull)|a4sfe75005\nRrashbulli (Rrashbull)|a4sfe75005\nRrashbulli Arapaj (Rrashbull)|a4sfe75005\nRrëshen|a61ff84005\nRreth Tapi|a3cff83005\nRrogozhinë|a44fen4005"];

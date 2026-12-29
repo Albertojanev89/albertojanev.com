@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["ban$"]=["|Kurukshetra|Vientiane Capital|Kham District|Samtay District|Kassoum|Saint-Étienne|Niafounké Cercle","Bān|7zbgkz40ue\nBan|aktfnc20w9\nBan|99bju320781\nBan|6b3msu20iu\nBan|8bvlta21fu2\nBan|8gklvn21fo3\nban|8hmlyl21fx4\nBan|7y4dml20vo5\nBan|84ulvf1138\nBan|agbe8t11nr6\nBan|85ydla110z7"];

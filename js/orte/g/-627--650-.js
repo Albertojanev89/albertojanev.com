@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["اِ"]=["","اِجان (Ayjān)|9l8hoy3057\nاِزبورُز (Esbūzar)|9rhhzm2057\nاِسبورِز (Esbūzar)|9rhhzm2057\nاِستوه (Ostūh)|9ldhos3057\nاِستُّه (Ostūh)|9ldhos3057\nاِسكَمون (Eskamān)|9oxhu03057\nاِسلامابادِ خُشكِه (Eslāmābād)|9ozhui4057\nاِسپورِز (Esbūzar)|9rhhzm2057\nاِلام (Īlām)|9jghgy6057\nاِمامزادِه عَبد اللَّه (Emāmzādeh ‘Abdollāh)|9r5hxb4057\nاِمامشَهر (Shahrud)|9r6i4q6057"];

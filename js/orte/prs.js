@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["prs"]=["|New Gorazde municipality|Podravska|Municiplaity of Tearce|Primorje-Gorski Kotar|Municipality of Valandovo|okres Brno-venkov|okres Karviná|okres Zlín|Općina Višnjan","Prša|ao6fez21oy\nPršeši|abdfcu20rl1\nPršetinci|aj5f4r21012\nPrshovce|a6vfik20mf3\nPršleti|agif0n10rn4\nPrsten|a4rfmy20755\nPrštice|aqgf5q41nv6\nPrstná|asofbj21o07\nPrštné|aqqf9021nw8\nPršurići|afney311ox9"];

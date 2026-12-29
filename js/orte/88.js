@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["88"]=["Caloocan|Hosapete taluk|Plesetsky District|Rudaki District|Rouiba District|Sixth District","88|82qn83209y0\n88 Mudlapura|84hjs720491\n88-го квартала|bt5gz5203n2\n88-й микрорайон|9x5j6z20pl3\n882/1100 logts|9s2e5a11ht4\n884|82in85209y5"];

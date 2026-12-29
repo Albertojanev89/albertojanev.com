@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["سە"]=["","سەرگۆل (Gölbaşı)|9uygsk50a2\nسەری خاسار (Sarikhosor)|9x2j9z409v\nسەرەگۆسا (Zaragoza)|a5qdtk803r\nسەقز (Saqqez)|9qphgj6057\nسەلاحەدين (Pīrmām)|9r3has5056\nسەمسوور (Adıyaman)|9uwguc70a2\nسەمیساد (Samsat)|9ueguv40a2\nسەنتەر پۆینت، ئەلاباما (Center Point)|9jh77850aa\nسەنتەر، ئەلاباما (Centre)|9kv7a040aa\nسەنتەرڤیل، ئەلاباما (Centreville)|9hj76030aa\nسەيد سادق (Seyid Sadiq)|9o7hff0056\nسەيد صادق (Seyid Sadiq)|9o7hff0056"];

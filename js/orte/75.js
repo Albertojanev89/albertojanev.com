@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["75"]=["Caloocan|Sri Ganganagar|Novokuznetsky District|Tolyatti|Sultangazi|Yıldırım|Bozova|Şahinbey|Karabük (merkez)","75|82qn82209y0\n75 NP|97sjjj205y1\n75-й Пикет|b3aklh102c2\n75 Квартал|b2mhpa201h3\n75. Yıl|a46g4b20314\n75. Yıl|a1mg4z20315\n75. Yıl|9t8guq103y6\n75. Yıl Mahallesi|9swgrr203y7\n75.Yıl Mahallesi|a4jgeq30348"];

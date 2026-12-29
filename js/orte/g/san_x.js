@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["san x"]=["","San Xiao Ancorados (Marín)|a7rd7u503r\nSan Xoan (San Juan)|8db8sd7082\nSan Xose (San Jose)|9tq4hf80bv\nSan Xose (San José)|7pl7eg7033\nSan Xose de Mayo (San José de Mayo)|4am9ih50cn\nSan Xose del Quavyare (San José del Guaviare)|7558a86032\nSan Xuan (San Juan)|8db8sd7082\nSan Xuan (Saint John’s)|89k9486003\nSan Xuan (San Juan)|4ie8ln600a\nSan Xuan Kapistrano (San Juan Capistrano)|9j24t650bv"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["اغ"]=["","اغادیر (Agadir)|9aid5c8067\nاغدير (Iğdır)|a0whac60a2\nاغرلی (Eyerli)|9ujgst20a2\nاغري (Ağrı)|a0bh7k60a2\nاغستافا (Aghstafa)|a48he9500w\nاغسو (Aghsu)|a2phmg500w\nاغلو (Oghlū)|9w2hge3057\nاغواط (Laghouat)|9jwe3z603j\nاغوز (Oğuz)|a43hjv400w"];

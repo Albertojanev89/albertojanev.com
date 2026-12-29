@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["bw"]=["","Bwake (Bouaké)|7jddi1802q\nBwambarangwe|6qug894014\nBwangé|7nsdcf302q\nBwari|7nsegi007f\nBwcle (Buckley)|b1pdng6045\nBweeng|ayld7r2050\nBwenoze (Buenos Aires)|49v9du9008\nBwera (Bhera)|9g8jij507y\nBweyogerere|6z0geq50a9\nBwiam|7yscnb404g\nBwizibwera|6wdg9360a9"];

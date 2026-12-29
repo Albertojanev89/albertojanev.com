@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["छ"]=["","छंतू (Chengdu)|9b7lx3902y\nछतरपुर (Chhatarpur)|8v8k136053\nछतरपुरम् (Chhatarpur)|8v8k136053\nछत्रपुर (Chhatrapur)|8fskg25053\nछत्रपूर (Chhatarpur)|8v8k136053\nछपरा (Chāpra)|8xmkff7053\nछप्रा (Chāpra)|8xmkff7053\nछांगछुन (Changchun)|abwnk4902y\nछांग्षा (Changsha)|94cmlt902y\nछालातेनानगो (Chalatenango)|81070y509m\nछुटमलपुर (Chhutmalpur)|99fjvz4053\nछेल (Tsaile)|9qu5gm30by"];

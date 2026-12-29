@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["sb"]=["","Sbaytla (Sbeitla)|9nvelc509z\nSBCampo (São Bernardo do Campo)|547aao801m\nSbeitla|9nvelc509z\nSbejtla (Sbeitla)|9nvelc509z\nSbiba|9oqel7409z\nSbietochlobitse (Świętochłowice)|atqfck607z\nSbikha|9ptenu409z\nSbinooustsie (Świnoujście)|b3rezl507z\nSboghițești|afxfsx208d\nSbo’o|66oni9004w"];

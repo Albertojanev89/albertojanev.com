@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["1$"]=["|Lakki Marwat|Batangas City|Caloocan|Akzhaik District|Bokey Orda District|Карасайский район","1|70llke20bq\n1|9gpjcu21f31\n1|9blg6o21c7\n1|807n8a20bk2\n1|82qn81209y3\n1|7uqniw20b6\n1|askht310nz4\n1|apohiq10nz5\n№ 1|a9yjt610876"];

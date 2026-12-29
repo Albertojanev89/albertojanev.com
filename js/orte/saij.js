@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["saij"]=["Tampereen seutukunta|Itä-Lapin seutukunta|Budaun|Chamoli||Wuxuan County|Yilong County|Salyan","Säijä|bogfpi20vs0\nSaija|c4dg4210vs1\nsaijana|94djy0203d2\nSaiji|9ack0q201j3\nSaiji|9n3oaa10xa\nSaijia|8p6n7410xd\nSaijiao|8rdmci20765\nSaijin|9d7m3j406r6\nSaijo-cho Jike|9lmo4n10xa\nSaijo-cho Shitami|9llo4o10xa\nSaijo Chuoh|9lmo4q10xa\nSaijo Shitami|9llo4n10xa\nSaijuwal Takura|94uk8620pq7"];

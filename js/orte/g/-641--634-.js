@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["فش"]=["","فش ٹاؤن (Fish Town)|7cgda44061\nفشاكاباتنم (Visakhapatnam)|8b4kb48053\nفشتا (Vechta)|b0hej1503d\nفشتكه (Fashtakeh)|9tzhpy3057\nفشتکه (Fashtakeh)|9tzhpy3057\nفشتکه - زادگاه مهندس حسین نوروزی (Fashtakeh)|9tzhpy3057\nفشرز، انڈیانا (Fishers)|a1079360ai\nفشم (Fasham)|9pthv54057\nفشند (Fashand)|9q3ht03057"];

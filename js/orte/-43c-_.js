@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["м "]=["Makhachkala Urban Okrug|Vilyuchinsk","М-2|a9bhk5203x0\nМ-4|a9bhk4203x0\nМ-5|a9bhk4203x0\nм-н Кронштадтский|b11q41201u1\nм-н Мира|b11q41201u1\nм-н Приморский|b11q41201u1\nм-н Северный|b12q40201u1\nм-н Спортивный|b12q41201u1\nм-н Центральный|b11q40201u1"];

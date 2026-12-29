@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["saic"]=["Microrregião de Chapecó|Microrregião de Santa Maria|Jonê County|eThekwini Metropolitan Municipality|Pale municipality|Páucar del Sara Sara|Arrondissement administratif du Jura bernois|Jinping County","Saic|4up9tt208l0\nSaicã|4mt9n0208l1\nSaicang|9mnluz206o2\nSaiccor|4m3g9j20263\nSaice|abifbr20rl4\nSaichulla|5rt88q10y75\nSaicourt|al8eg130rj6\nSaicun|8zxmba20927"];

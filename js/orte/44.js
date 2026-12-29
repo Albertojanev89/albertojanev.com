@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["44"]=["Caloocan||Sri Ganganagar|Municipio de San Salvador de Jujuy|Uzlovsky District|городской округ Улан-Удэ|Yeletsky District","44|82on82209y0\n№ 44|b8wgsg101o\n44 GG|98rjka205y2\n44 Viviendas|52r8up113q3\n44-й квартал|bc7ikw202p\n44 Каменецкая|b3ugu7101o4\n44 кв.|axxm72102c5\n44 квартал|anfgh0205n\n442 км|azwgvd101o6"];

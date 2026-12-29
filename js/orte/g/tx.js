@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["tx"]=["","Txeboksari (Cheboksary)|b9xhj9708f\nTxeboksary (Cheboksary)|b9xhj9708f\nTxeliabinsk (Chelyabinsk)|b78imn808g\nTxengdu (Chengdu)|9b7lx3902y\nTxerepovets (Cherepovets)|bi9gta708f\nTxerkassi (Cherkasy)|arcgd270a8\nTxerkasy (Cherkasy)|arcgd270a8\nTxernihiv (Chernihiv)|ax3gax70a8\nTxernivtsi (Chernivtsi)|ao5fw170a8\nTxernogolovka (Chernogolovka)|b9kguk508f"];

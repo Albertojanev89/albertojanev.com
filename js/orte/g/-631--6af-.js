@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["رگ"]=["","رگبی، شمالی ڈکوٹا (Rugby)|aod66830br\nرگس پارک، واشنگٹن ڈی سی (Riggs Park)|9y77y540au\nرگن (Regen)|aq1ewh503d\nرگنسبورگ (Regensburg)|aq6etm603d\nرگنستاوف (Regenstauf)|aqgetp503d\nرگو ریور، اورگن (Rogue River)|a7w4dv30c7\nرگو پارک (Rego Park)|a3586v50bk\nرگیس-برایتینگن (Regis-Breitingen)|avxeuk403d\nرگین (Reghin)|ajxfsm008d"];

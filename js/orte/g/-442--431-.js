@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["тб"]=["","Тбенг Меанчей (Tbeng Meanchey)|80dlzm505g\nТбет (Tbeti)|a7bh9z2048\nТбилис (Tbilisi)|a5thcj8048\nТбилиси (Tbilisi)|a5thcj8048\nТбилиси ош (Tbilisi)|a5thcj8048\nТбилисская (Tbilisskaya)|ag0gzo508f\nТбіліський квартал (Tbilisi Quarter)|ax4g9g30a8\nТбілісі (Tbilisi)|a5thcj8048"];

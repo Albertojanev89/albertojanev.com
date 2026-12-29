@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["تت"]=["","تتبوری (Tetbury)|axgdq04045\nتتراكان (Tutrakan)|acdfxx4012\nتتراکان (Tutrakan)|acdfxx4012\nتترون (Titron)|98fjus5053\nتتفورد (Thetford)|azmdy35045\nتتنوایس (Tettenweis)|aokewv303d\nتته (Tete)|5p4ghb707a\nتتوفو (Tetovo)|a6pfi9606f\nتتون، آیداهو (Teton)|abx59s20cb"];

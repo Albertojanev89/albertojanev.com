@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["chn"]=["Aïn Taghrout District|Koi Sanjaq District|Yamunanagar|Bezirk Meilen|Verwaltungskreis Emmental|","Chnadra|9q2ea511rj0\nChnarok Blbas|9qdhc020mt1\nChneti|99tjuu20782\nChnolli|alcek5100b3\nChnubel|aklehn10rj4\nChnülle|akweiz10yn"];

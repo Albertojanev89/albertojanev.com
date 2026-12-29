@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["~fc"]=["","縉皇居 (Ocean Pointe)|8l71p040ck\n繁城 (Fanshi)|9yvmmm002y\n繁城镇 (Fanshi)|9yvmmm002y\n繁峙县 (Fanshi)|9yvmmm002y\n繁荣 (Fanrong)|alnni4002y\n繁荣 (Fanrong)|alenmo002y\n繁荣乡 (Fanrong)|alnni4002y\n繁荣乡 (Fanrong)|alenmo002y\n繁阳 (Fanyang)|9ccn0b002y\n繁阳镇 (Fanyang)|9ccn0b002y"];

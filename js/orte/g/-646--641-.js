@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["نف"]=["","نفاطيم (Nevatim)|9cqgkw3051\nنفتالان (Naftalan)|a2jhi2400w\nنفتجالا (Neftçala)|9zehot500w\nنفتكامسك (Neftekamsk)|b9ti2q608g\nنفتكومسك (Neftekumsk)|aechcz508f\nنفتچالا (Neftçala)|9zehot500w\nنفتکامسک (Neftekamsk)|b9ti2q608g\nنفتکومسک (Neftekumsk)|aechcz508f\nنفس (Neffs)|a177ni30ao\nنفس، اوهایو (Neffs)|a177ni30ao\nنفشف (Neufchef)|ar0ecq3042\nنفيه يامين (Nevve Yamin)|9fdgl23051\nنفی، یوتا (Nephi)|a0b59c40bx"];

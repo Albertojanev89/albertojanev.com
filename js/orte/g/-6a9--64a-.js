@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["کي"]=["","کيبويي (Kibuye)|6sag5j6092\nکيبک (Québec)|ak18e7701z\nکيدال (Kidal)|8d8dzx506g\nکيرندو (Kirundo)|6qug7m5014\nکيليس (Kilis)|9s0gr460a2\nکيمپسي (Kempsey)|4jopoj400r\nکئانیا (Coaña)|aavdd8403r\nکئور (Cahors)|adhe005042\nکئوساوکوا، آیووا (Keosauqua)|a356sk30be\nکئیمرون، باتی ویرجینیا (Cameron)|a0n7o730bc\nکئینی، کانزاس (Caney)|9st6hi30aj\nکئیک، آلاسکا (Kake)|bca3jx20c5"];

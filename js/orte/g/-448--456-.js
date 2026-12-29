@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ші"]=["","Шіара (Sciara)|9vcey83059\nШібуші (Shibushi)|9dgo06505d\nШідін (Shiding)|8vfn9y40a5\nШіллінгарид (Skillingaryd)|bdjez54097\nШільдау (Schildau)|awyevx403d\nШімабара (Shimabara)|9h2ny5505d\nШімла (Shimla)|9cejud7053\nШіофок (Siófok)|akafa6504u\nШіргісвальде (Schirgiswalde)|avwf03403d\nШієн (Skien)|bihemp607i"];

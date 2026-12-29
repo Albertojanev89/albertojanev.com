@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["saiw"]=["|Hezuo City|Xinghe County","Saiwahili|70xlfj20bq\nSaiwai Chō|9l9o7n20xa\nSaiwai Chō|9leo8c20xa\nSaiwai Ward|9oqoo030xa\nSaiwaicho|a9qot511wl\nSaiwaicho|9p9ona10xa\nSaiwaicho 2|9oqoo210xa\nSaiwaicho 3|9oqoo210xa\nSaiwudao|9mdlua206o1\nSaiwusu|a4umn8406t2"];

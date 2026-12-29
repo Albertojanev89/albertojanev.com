@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["مخ"]=["","مخا (Mocha)|7z0h8550d4\nمخا، یمن (Mocha)|7z0h8550d4\nمختار لام (Mehtar Lām)|9mbjb15002\nمختاریه (Muxtariyyat)|a3ehg3400w\nمخرم الفوقاني (Mukharram al Fawqānī)|9mqgr1409o\nمخماس (Mikhmās)|9ejgm03084\nمخمور (Mexmur)|9peh920056\nمخيلى (Mukhaylá)|9fcflw3066\nمخيم اليرموك (al-Yarmūk)|9izgou609o\nمخیلی (Mukhaylá)|9fcflw3066\nمخیکالی (Mexicali)|9gn4zb8075"];

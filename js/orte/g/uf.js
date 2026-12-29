@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["uf"]=["","Uf (Ufa)|b62i7h808g\nUfa|b62i7h808g\nUfacıklı|9txgrp30a2\nUfehn (Wufeng)|8sun7a60a5\nUfer|ao1f0a300l\nUffa (Ufa)|b62i7h808g\nUffculme|avfdmr3045\nUffelte|b0nedg307h\nUffenheim|armeof403d\nUffheim|amdego3042\nUffholtz|amuefy3042\nUffikon|al5eia202p\nUffing|amjeqz403d\nUfford|b06duy0045\nUfhusen|akwehy302p\nUfimskiy|bbjid9408g\nUftrungen|ax2eqi303d"];

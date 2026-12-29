@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["sux"]=["Burgenlandkreis||Taihe|Zhangpu County|Mingguang City|Yongcheng City|Ganluo County|A Coruña|Jiangnan District|Virton","Suxdorf|avqety20vw0\nSuxdorf|b4heqd1012\nSuxi|908mqj40nx2\nSuxi|8t6mzb204o3\nSuxiang|9hbn01407t4\nSuxiaozhuang|9jwmuk203h5\nSuxiong|96zltr406r6\nSuxo|a9od6o20547\nSuxtaqalaqışlaq|a4zhnb10qk\nSuxu|8onm8940768\nSuxy|as8eb020sd9"];

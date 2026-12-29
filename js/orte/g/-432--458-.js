@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["вј"]=["","Вјана до Каштело (Viana do Castelo)|a5td7h5086\nВјелењ (Wieleń)|b0xf4x407z\nВјелихово (Wielichowo)|aysf5f307z\nВјеличка (Wieliczka)|asvffq507z\nВјелуњ (Wieluń)|awafbl507z\nВјенцборк (Więcbork)|b27f8l407z\nВјерзон (Vierzon)|al6e1r5042\nВјерушов (Wieruszów)|awhfag407z\nВјетри на Мору (Vietri sul Mare)|a2zf0x4059\nВјетри сул Маре (Vietri sul Mare)|a2zf0x4059\nВјонжов (Wiązów)|av5f7s307z"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["мц"]=["","Мцамборо (Mtsamboro)|5yqhd740d5\nМцамдоу (Mtsamdou)|61rh8i305j\nМ'Цангамудджи (M'Tsangamouji)|5ykhd840d5\nМценск (Mtsensk)|b20gpm608f\nМценск балһсн (Mtsensk)|b20gpm608f\nМценськ (Mtsensk)|b20gpm608f\nМцхета (Mtskheta)|a69hc84048\nМцэнск (Mtsensk)|b20gpm608f"];

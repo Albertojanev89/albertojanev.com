@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["banx"]=["Yinjiang Tujia and Miao Autonomous County|Xinhuang Dong Autonomous County|Yongfu County||Wushan County|Donglan County|Du'an Yao Autonomous County|Fangcheng District|Pingguo County","Banxi|940m9c40920\nBanxi|91umb5207c1\nBanxia|8uzmds20762\nBanxia|8t6n9y10xd\nBanxiali|9mnlzh206o4\nBanxian|8tdm6720765\nBanxin|8t3m8120766\nBanxing|8m2m6r20767\nBanxiong|8r2m6p20768"];

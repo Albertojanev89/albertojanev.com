@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["fk"]=["Pachalik de Fkih Ben Salah|Fkirina District|Akamkpa","Fkih Ben Salah (Fkih Ben Salah ⴼⵇⵉⵀ ⴱⵏ ⵚⴰⵍⵃ الفقيه بن صالح)|9gbddg212e0\nFkih Ben Salah ⴼⵇⵉⵀ ⴱⵏ ⵚⴰⵍⵃ الفقيه بن صالح|9gbddg212e0\nF'Kirina|9p7egd21ts1\nFkuri Awai|7dxejb21lx2"];

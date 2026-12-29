@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["~fc"]=["|Taonan City|Yongji County|Jinxian County|Changyi District|Tonghua County|Shulan City|Hulin City|Ning'an City|Yilan County","縣口里|8ovn6c20xd\n縣衙里|8ovn6c20xd\n總榮里|8qen6320xd\n總頭寮|8q1n5w20xd\n總頭里|8q1n5x20xd\n繁荣屯|afpncy10931\n繁荣村|afpncy20931\n繁荣村|abfnmu20932\n繁荣村|95qmv920nx3\n繁荣村|ac2nn820934\n繁荣村|a5hnle20935\n繁荣村|adonps20936\n繁荣村|ahlo5b206k7\n繁荣村|acanum206k8\n繁荣村|ai4nx3206k9\n織部町|9nsogd10xa"];

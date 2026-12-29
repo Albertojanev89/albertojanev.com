@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["نپ"]=["","نپانی، انڈیانا (Nappanee)|a5479440ai\nنپتون بیچ، فلوریدا (Neptune Beach)|9a77lw40af\nنپتون سیتی، نیوجرسی (Neptune City)|a1o86d40b9\nنپتون، رومانی (Neptun)|abvg3g308d\nنپناک (Napanoch)|a5y85f30bk\nنپناک، نیویورک (Napanoch)|a5y85f30bk\nنپولیان، داکوتای شمالی (Napoleon)|aj766v30br\nنپولین، مشی گن (Napoleon)|a747dz30bh"];

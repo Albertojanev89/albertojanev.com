@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["مێ"]=["","مێتکۆڤیچ (Metković)|a9lf91504s\nمێردین (Mardin)|9tnh1660a2\nمێرگە سور (Mêrgasur)|9schb20056\nمێرگە سوور (Mêrgasur)|9schb20056\nمێرگەسور (Mêrgasur)|9schb20056\nمێزدرا (Mezdra)|a9ufpv5012\nمێندیۆرا (Mandurah)|4fnmtg600n\nمێیتلەند، نیو ساوت وێلز (Maitland)|4f3pl0600r"];

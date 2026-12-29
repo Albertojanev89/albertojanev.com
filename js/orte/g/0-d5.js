@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["~d5"]=["","檀林 (Tanlin)|9asmtt002y\n檀林镇 (Tanlin)|9asmtt002y\n檀溪 (Tanxi)|98bn56002y\n檀溪镇 (Tanxi)|98bn56002y\n檀香山 (Honolulu)|8l71pi70ck\n檜枝岐村 (Hinoemata)|9suon7205d\n檮原 (Yusuhara)|9iqo58405d\n櫟山 (Oak Hill)|acu78a20bh\n櫻井市 (Sakurai)|9luodd605d\n櫻川市 (Sakuragawa)|9qpop8505d\n櫻桃樹叢 (Cherry Grove)|ah84fi20c8\n櫻桃谷 (Cherry Valley)|9kd4v240bv"];

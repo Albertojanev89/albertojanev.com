@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["мю"]=["Aksubayevsky District|Kesovogorsky District|Bobrynets Raion|Sergokalinsky District|Kaarosta District|Ust-Aldansky Ulus|Rutulsky District","Мюд|b5zht2201h0\nМюд|bdpgrx101o1\nМюдовское сельское поселение|b5xht3201h0\nМюдівка|ancgdk20vc2\nМюрего|a7thkh203x3\nМюреля|bjsg7u103n4\nМюрюнский наслег|bs4o0c201u5\nМюхрек|a5rhjc203x6"];

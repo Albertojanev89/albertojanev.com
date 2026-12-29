@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ل "]=["","ل بارکف (Le Pallet)|akydsa3042\nل برادون (Le Bardon)|amwe0l3042\nل برنارد (Le Bernard)|aj0drx2042\nل تور (Le Thor)|ac1e9w4042\nل سولر (Le Soler)|a8ke3r4042\nل سیور، مینه‌سوتا (Le Sueur)|adi6n440bq\nل لوک (Le Luc)|aajedj4042\nل مایلی (Les Maillys)|akyeau3042\nل مویی (Le Muy)|aaree94042\nل ورسود (Le Versoud)|afmecb4042\nل کوتاو (Le Coteau)|ahue7d4042"];

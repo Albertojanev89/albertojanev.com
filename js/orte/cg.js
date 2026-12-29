@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["cg"]=["|Parinacochas|South East Delhi|Municipio de Rincón de los Sauces","CG Block|8orkpm207m\nCgencco|5t987o10y71\nCGO Complex|95fjuk200m2\nCGT|2so8nv21b0\nCGT|4qu8ta21tz\nCGT Amutepas|4248kj212k3\nCgto. El Carmen|7kp89s319x"];

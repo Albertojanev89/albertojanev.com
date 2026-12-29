@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["do$"]=["Bafing|Berkovići municipality|Hadzici municipality|Oturkpo|Kham District|City of Trebinje|City of Mostar|Neum municipality","Dô|7krdbt21eo0\nDo|a9ofa220rl1\nDo|abofa820ry2\nDo|7hzeio21bf3\nDo|8gllvs21fo4\nDo|a96fa320rl5\nDo|aa7f9p20ry6\nDo|a9af9i10ry7"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["رک"]=["","رکبرون-کاپ-مارتن (Roquebrune-Cap-Martin)|abkegs5042\nرکتاس د مار (Roquetas de Mar)|9s4dor603r\nرکتور (Rector)|9qq6x730ad\nرکریو (Recreo)|4oo8va500j\nرکسبرگ، آیداهو (Rexburg)|abr59h50cb\nرکلینگهاوزن (Recklinghausen)|axdeg0603d\nرکن آباد (Roknābād)|9fgi263057\nرکونکوئیستا (Reconquista)|4p19ab6009\nرکوہر (Riquewihr)|antega3042\nرکوی بیچ، اورقن (Rockaway Beach)|agp4bq30c7\nرکوی بیچ، اورگن (Rockaway Beach)|agp4bq30c7"];

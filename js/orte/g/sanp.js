@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["sanp"]=["","Sanpablo (San Pablo)|813n91707x\nSanpai|8uimjw002y\nSanpara|8ycky74053\nSânpaul|aj1frn408d\nSânpaul|ak8fp2308d\nSânpaul|aiifj3208d\nSanpaulu (São Paulo)|54laag901m\nSanpedro de la Pasa (San Pedro de la Paz)|43o88y602t\nSânpetru|agzfv8508d\nSânpetru de Câmpie|ajsfre308d\nSânpetru German|ai3fih308d\nSânpetru Mare|ahxfhu408d\nSânpetru Mic|ahvfig208d\nSanping|agqkga002z"];

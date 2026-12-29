@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["وِ"]=["","وِرَزگَن (Varazqān)|9xghg30057\nوِسِيان (Vasīān)|9j1hlh3057\nوِلا جنرل سان مارٹن (Villa General San Martín)|4io8lo500a\nوِلا سان آگستین (Villa San Agustín)|4kx8ol400a\nوِليسدِه (Valīsdeh)|9rahx72057\nوِلِيَن (Bīneh)|9q2ht83057\nوِنہ لانگ (Vĩnh Long)|7qhm2d60cx\nوِيسيان (Vasīān)|9j1hlh3057\nوِيسيّان (Vasīān)|9j1hlh3057"];

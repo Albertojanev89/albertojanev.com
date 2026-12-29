@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["c "]=["|Hidalgo County|Carroll County|Clearfield County|Torrance County|Sarah Baartman District Municipality|Bangalore Urban","C-1|9i3jkv20ip\nC-2|9i3jkv20ip\nC-4|9i3jkw20ip\nC A Conner Colonia|8ym6c3100h1\nC A R E P|6a2n6p20a1\nC and C Beach|a32770100z2\nC and M Junction|a447t810063\nC Block|99vjen204y\nC Davis Place|9n45p9102j4\nC I T E M U|6f6m9o208k\nC-Place|4bfft720655\nC V Raman Nagar|7y3jvq20496"];

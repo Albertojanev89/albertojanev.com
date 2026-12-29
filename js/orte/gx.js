@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["gx"]=["Alfred Nzo District Municipality|O.R. Tambo District Municipality|Amathole District Municipality|Chris Hani District Municipality","Gxenilikulu|4l6g4q20650\nGxojana|4ifg3n20651\nGxulu|4f8fza20652\nGxwalibomvu|4h2g1320653"];

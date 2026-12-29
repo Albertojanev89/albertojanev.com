@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["la w"]=["Haguenau-Wissembourg|Mbéré|Strasbourg|Jackson County|Sarrebourg-Château-Salins|Saint-Omer|Cantón Centinela del Cóndor","La Walck|appeh530rv0\nLa Wan|7fof0x21h61\nLa Wantzenau|ap6ehs30rv2\nLa Ward|9656g2600h3\nLa Wassersoupe|ap3efv10rv4\nLa Wattine|av0e1r10rv5\nLa Wintza|6mx7tg11d96"];

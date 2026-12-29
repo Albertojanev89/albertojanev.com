@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["کد"]=["","کدارتون، جورجیا (Cedartown)|9kh7b640ag\nکدو میلز، تکزاس (Caddo Mills)|9hv6gp30ab\nکدو میلز، تگزاس (Caddo Mills)|9hv6gp30ab\nکدوگلی باغ بهزاد (Bāgh-e Behzād)|9ddhu53057\nکدوگو (Kédougou)|7wwcy6509g\nکدیسویل، مریلند (Keedysville)|9zp7w630am"];

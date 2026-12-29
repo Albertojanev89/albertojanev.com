@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["mov"]=["","Movila|ae4fw5308d\nMovila|adrg0y308d\nMovila Banului|aeyfy4308d\nMovila Miresii|afmg0o308d\nMovila Oii|af3fz7208d\nMovila Verde|ac4g26208d\nMovileni|algfzz408d\nMovileni|ah4g01408d\nMovileni|ad9fsh408d\nMovileni|ag5g1o208d\nMoviliţa|ahnfza408d\nMoviliţa|ae1fxk408d\nMovilița|acdg37308d\nMoville (Mobile)|9b973g70aa\nMoville|b7bdcg3050\nMoville|a816h530be\nMovses|a3nhed3006"];

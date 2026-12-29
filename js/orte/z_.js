@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["z "]=["|gmina Jarosław|gmina Dukla|Carbon County|gmina Jasienica|gmina Grybów|gmina Rokietnica","Z A R A J T O W N|9j4jj820ir\nZ Dołu|astfn311nt1\nZ Góry|astfn211nt1\nZ Kolbio|6veh2320g3\nZ Końca|at1fna11nt1\nZ Końca|arofk511nt2\nZ N Ranch|a5o5nj106e3\nZ Pól|asbfcj11094\nZ Potoka|arqfia11pc5\nZ Roli|aslfmw11nt6"];

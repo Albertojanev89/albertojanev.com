@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["1°"]=["Municipio de San Lorenzo|Municipio de Las Heras|Partido de Bahía Blanca|Municipio de Río Gallegos|Centenario|Departamento General Roca","1° de Julio|4f197b21ey0\n1° de Mayo|3cq8kh213b1\n1° de Mayo|3yg92x20n32\n1° de Mayo|2yk8ju213b3\n1° de Mayo Norte|3cq8kh213b1\n1° de Octubre|3y08mu212k4\n1° de Septiembre|3xm8o921el5"];

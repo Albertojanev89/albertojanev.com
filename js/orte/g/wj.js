@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["wj"]=["","Wjasma (Vyaz’ma)|b7dgja608f\nWjasnik (Vyazniki)|ba8h53508f\nWjatka (Kirov)|bgshpy708h\nWjedzyn (Vienna)|anxf5h800l\nWjelgopolski Uostruw (Ostrów Wielkopolski)|axif9h607z\nWjenjow (Venëv)|b4zgua508f\nWjerchnjaja Pysma (Verkhnyaya Pyshma)|bc9ika608g\nWjerchnjaja Salda (Verkhnyaya Salda)|bf8ik7608g"];

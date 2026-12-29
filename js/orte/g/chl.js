@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["chl"]=["","Chłapowo|b68fb1307z\nChlebičov|assf9x303c\nChlef|9qhdzp703j\nChlewiska|awcfhp307z\nChlístovice|aslf28203c\nChlmec|aptfky209c\nChlói|a2mfj2404k\nChłopice|asrfmz307z\nChlórakas|9moge1403a\nCh’lou|a94h393048\nChlum u Třeboně|aq0f1h303c\nChlumčany|arvewz303c\nChlumec|auueyq403c\nChlumec nad Cidlinou|atbf2y403c"];

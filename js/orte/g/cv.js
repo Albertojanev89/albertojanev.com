@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["cv"]=["","Cvajbriken (Zweibrücken)|aqtegh503d\nCvajbrjukken (Zweibrücken)|aqtegh503d\nCven|ajbf52209a\nCver (Tver)|bbygnq708f\nCvetković|agtf3h204s\nCvetovo|a6afjh206f\nCvikau (Zwickau)|auxeup603d\nCvikava (Zwickau)|auxeup603d\nCvikkau (Zwickau)|auxeup603d\nCvikov|av2f0n403c\nCvrčovice|ateezb203c\nCvrčovice|aq3f5v203c"];

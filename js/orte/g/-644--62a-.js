@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["لت"]=["","لتراپ، میشیقان (Lathrup Village)|a827gu40bh\nلتروب، پنسیلوانیا (Latrobe)|a207ri40ba\nلتست دو بوک (La Teste-de-Buch)|adzdst5042\nلتن، آیووا (Lawton)|a806gu30be\nلتن، اکلاهما (Lawton)|9m56ap60ap\nلتور دو پلز (La Tour-de-Peilz)|aj1ef2402p\nلتھونیا، جارجیا (Lithonia)|9jn7ed30ag\nلتھگو (Lithgow)|4d0ph3400r\nلتیسیا (Leticia)|6mb8hq6032\nلتینگان (Latīngān)|9rrhv73057\nلتینگان (Latīngān)|9rrhv83057"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["lc"]=["Alessandria|Todee||okres Prachatice|North Yorkshire","lcalità Areglia|aecelg10ni0\nLCC Camp 1|7g8d2q11d01\nLchap|a2ehd620gq\nLchashen|a2khct20gq\nLchavаn|a1jhep20gq\nLchkadzor|a4ehcr20hs\nLčovice|aqgeyh31o53\nLCPs of Fylingdales and Hawsker-cum-Stainsacre|b54duk20004"];

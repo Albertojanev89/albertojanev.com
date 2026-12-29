@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["jn"]=["Tehri Garhwal|Dehradun|pachalik de Tanger طنجة|Bangalore Urban|caïdat de Jnan Bouih|Ras Beirut","JN1|9a0jy3201j0\nJN3|9bujw8201j1\nJnan Kaptan|9pfdfv10li2\nJnana Bharathi|7xyjvb20493\nJnane Bouih (Jnane Bouih اجنان بويه)|9etd7r30q04\nJnane Bouih اجنان بويه|9etd7r30q04\nJnublat|9k6gml30of5"];

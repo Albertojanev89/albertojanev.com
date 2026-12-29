@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["بب"]=["","ببا (Bibā)|96cga3603n\nببانزا (Bubanza)|6pgg5n5014\nبباوليستا (Paulínia)|56sa91601m\nببر بايك (Pepper Pike)|a587lq40ao\nببرا (Bebra)|avlen8503d\nببيلا (Babīlā)|9izgox609o\nببیت، مینه‌سوتا (Babbitt)|amj6sm30bq\nببینگتون (Bebington)|b27dnm6045"];

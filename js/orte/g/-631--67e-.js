@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["رپ"]=["","رپانتینی، کبک (Repentigny)|ah287z601z\nرپس (Reps)|a6bffn3005\nرپلا (Rapla)|bhxfsv403m\nرپلی، مسیسپی (Ripley)|9mh70x40b8\nرپن (Ripon)|b4edrr5045\nرپوبلیک، پنسیلوانیا (Republic)|a107q430ba\nرپید سیتی، داکوتای جنوبی (Rapid City)|acg5x960ci\nرپید ولی، داکوتای جنوبی (Rapid Valley)|ace5xh40ci\nرپیدز (Rapids)|a9q7tk30bk\nرپیدز، نیویورک (Rapids)|a9q7tk30bk"];

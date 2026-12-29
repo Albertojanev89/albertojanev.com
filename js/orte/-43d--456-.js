@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["ні"]=["Novomykolaivka Raion|Makariv Raion|Krolevets Raion|Nikolske Raion|Shakhtarsk Raion|Tiachiv Raion|Manevychi Raion","Ніженка|amvgny10330\nНіжиловичі|au9g6d30821\nНіжинське|axeggp104l2\nНікольська селищна рада|al8grn301z3\nНікішинська сільська рада|ao0gv3201z4\nНімецька Мокра|aoefq9203k5\nНічогівка|avzfvx203e6"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["rj"]=["Bagrationovsky District|Littoral–Inner Carniola Region|Khasansky District|Gus-Khrustalny District|Ozyorsky District|City of Doboj||Notodden|Tinn","Rjabinowka (Рябиновка)|b56fhd103n0\nRjavče|agnez621011\nRjazanovka|a8vo0l101u2\nRjazanovo|b7rh0a101o3\nRjazanskoe|b56flb203n4\nRječica Donja|advfaa20rl5\nRječica Gornja|adxfaa20rl5\nRjiei|66uqdz21mm\nRjomestul|bjhem710x07\nRjukan|bkcejv50x08"];

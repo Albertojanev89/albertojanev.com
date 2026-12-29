@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["lesd"]=["Cambrai|Tournai|Pontivy|Mayo-Rey|Gap|Saint-Quentin|Quimper|Lorient","Lesdain|at5e5340rv0\nLesdain|auce5f20sd1\nLesdanic|anhdo710rv2\nLesdi_boderi|7mreyr20ve3\nLesdiguières|aedecm10rv4\nLesdins|asme5740rv5\nLesdomini|amxdlk10rv6\nLesdour|amkdne10rv7"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["gs"]=["","Gschaid bei Birkfeld|aljf3m300l\nGschnitz|akoerj200l\nGschwandt|an6eyh300l\nGschwandt|ammex8300l\nGschwandt|ambexu200l\nGschwend|apxen2403d\nGschwendt|al2f39300l\nGschwendt|amkexb200l\nGSFC Complex INA|8o5jj73053\nGshatsk (Gagarin)|b8bgl8508f\nGstaad|aj3eg9402p\nGstadt am Chiemsee|an0eui303d\nGsteig|ajnehv302p"];

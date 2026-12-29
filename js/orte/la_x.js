@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["la x"]=["Asturias|Marina Alta|","La Xabina|ab1dfw10680\nLa Xagosa|aa6dg110680\nLa Xamonda|aa1dg810680\nLa Xana|ab1dg310680\nla Xara|9xvdw620wm1\nLa Xenra|ab5dfn1068\nLa Xerra|aa9dgi10680\nLa Xerruca|aaedgi10680\nLa Xuga|aa8dga10680\nLa Xuliana|aa9dgc10680\nLa Xunca|ab2dfw10680\nLa Xuncar|aa3dfq10680\nLa Xungal|aardeu10680\nLa Xungueira|ab0dcp10680\nLa Xusta|aacdg510680"];

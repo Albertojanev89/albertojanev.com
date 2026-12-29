@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["~137"]=["|South District","鮎川１丁目|9mqocn10xa\n鮎川２丁目|9mqocn10xa\n鮎川３丁目|9mqoco10xa\n鮎川４丁目|9mqoco10xa\n鮎川５丁目|9mpoco10xa\n鮎河|9n4oeq10xa\n鯉魚潭村|8tmn7g20xd\n鯏浦町|9nkofs10xa\n鯤江里|8qpn5r20xd\n鯤洲里|8phn6o20xd\n鯤溟里|8qjn5u20xd\n鯤鯓里|8psn5t21sw1\n鯤鯓里|8qgn5m20xd"];

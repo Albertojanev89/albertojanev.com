@@ -17,6 +17,7 @@ Live unter <https://albertojanev.com>, gehostet mit GitHub Pages. Ohne Cookies u
 | Standortfrage und Ortszeile | `js/standort.js` (Texte 7 Sprachen, Ort nur in der Adresse) |
 | Seite `/astro/beschreibung/` | Texte `tools/beschreibung/text.txt`, Aufbau `seite.py`, Bildschirmfotos `bilder.py` (nach Änderungen am Design neu laufen lassen) |
 | Ortsliste im Planer (GeoNames, CC BY 4.0) | `tools/orte_bauen.py` erzeugt `js/orte.js` |
+| Alle Orte der Welt für die Ortssuche (OpenStreetMap über OSMNames, ODbL 1.0; ab 500 Einwohnern GeoNames, CC BY 4.0) | `tools/orte_welt.py` erzeugt `js/orte/` (von Hand, nicht im Bau) |
 
 Danach immer:
 

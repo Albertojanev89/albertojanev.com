@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["miw"]=["|Xifeng District|Choman|Hanstein-Rusteberg|군산시|Sangdang-gu|Xingbin District","Miwadai|9jmnyb10xa\nMiwadai New Town|9jnnyb10xa\nMiwafi|85qh8o21q7\nMiwal|8q7ia520ty\nMiwang|9oym71206o1\nMiwani|6xsgl620g5\nMiwanzi|6lffbi20mq\nMiwanzi|6k9f8x20mq\nMiwatan|9rvhd520mt2\nMiwepa|awqenr101w3\nMiwon-dong|9pyno021l34\nMiwon-myeon|9rtnqn40l55\nMiwon-ri|9rrnqn20l55\nMiwon-ri|9pynoc21l34\nMiwu|8s8mby20766"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["vv"]=["Bangalore Urban|Chuhuiv Raion|Lipetsky District|Ryazhsky District|Domodedovsky District|Rakityansky District|Lorient","VV Puram|7xzjvi20490\nVvedenka|asfgpf500v1\nVvedenka|b0fgy7201o2\nVvedenovka|b32gza201o3\nVvedenskoye|b7lgtl101o4\nVvedensky|av2gnp101o5\nVVF Villages|alkdn510rv6"];

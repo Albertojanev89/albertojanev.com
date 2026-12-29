@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["فَ"]=["","فَراغِه (Farāgheh)|9c9hzb3057\nفَرامَرزان (Jenāḩ)|912i2s4057\nفَرسَفَج (Farsafaj)|9lthm43057\nفَرن آباد (Ferūnābād)|9oohve5057\nفَرهان آباد (Jāber-e Ansār)|9hkhjs3057\nفَروان آباد (Ferūnābād)|9oohve5057\nفَرَب (Farap)|9ytisp509y\nفَرَغان (Fāreghān)|93ti893057\nفَرَقان (Fāreghān)|93ti893057\nفَشَند (Fasham)|9pthv54057\nفَچَم (Fasham)|9pthv54057"];

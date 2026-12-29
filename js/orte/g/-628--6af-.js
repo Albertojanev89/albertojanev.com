@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["بگ"]=["","بگ بیئر لیک، کیلیفورنیا (Big Bear Lake)|9l44v940bv\nبگ ریپڈز، مشی گن (Big Rapids)|abe7ak40bh\nبگ لیک، مینیسوٹا (Big Lake)|afx6nl40bq\nبگادئو (Vegadeo)|aardcf403r\nبگرامی (Bagrāmī)|9ltj8f0002\nبگل (Bègles)|aehduh5042\nبگلی، مینه‌سوتا (Bagley)|am06j030bq\nبگلے، مینیسوٹا (Bagley)|am06j030bq\nبگنوی‌اشتات (Bergneustadt)|avqeha503d\nبگوٹا (Bogotá)|7at8689032"];

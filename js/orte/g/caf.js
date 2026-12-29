@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["caf"]=["","Cafarnaum|61jaot501j\nCafasse|afpegw3059\nCafasso-Borgo Nuovo|a2cf1p3059\nCafayate|4xl8sq500b\nCafayete (Cafayate)|4xl8sq500b\nCafe|84mn7b307x\nCafeara|56p9wc301m\nCafelândia|51m9rw501m\nCafelândia|59ga27501m\nCafezal do Sul|53m9rd401m\nCaffa (Feodosiya)|af3gma60a7\nCafia Quingi (Kafia Kingi)|7nrfru509k\nCafra (Zafra)|9wrde6503r\nCafunfo|69nfa06007"];

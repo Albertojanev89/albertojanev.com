@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["фъ"]=["","Фъгъраш (Făgăraș)|ahdftd508d\nФъджет (Făget)|ahdflm408d\nФълтичени (Fălticeni)|altfx2508d\nФърбан (Ferbane)|b1zda93050\nФъркрест (Fircrest)|al84fo40c8\nФърмой (Fermoy)|ayud904050\nФърндейл (Ferndale)|app4fh50c8\nФърндейл (Ferndale)|a2q4au30bv\nФърнс (Ferns)|b03ddy3050"];

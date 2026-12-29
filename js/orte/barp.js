@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["barp"]=["Belluno|Yarmein|Gorkha|Ilam|Suakoko||Barpeta|Katihar","Barp|ai8ets206l0\nBarpa|7j2d8811cx1\nBarpak|94ckfe30dt2\nBarpani|90fko620bc3\nBarpelah-Ta|7htd5e11144\nBarpeta|8z5kwt5064\nBarpeta Road|8zmkwp40646\nBarphalyan|90dkof20bc3\nBarpokhar|8xmko1209o7"];

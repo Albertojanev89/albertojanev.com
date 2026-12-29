@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["saiz"]=["Torrance County|Tierralta|Falam District|Dole|Nancy|Montbard|Pravdinsky District|Clamecy","Saiz Place|9m95on102j0\nSaiza|7jj7zr21bz1\nSaizang|8qql4421ai2\nSaizenay|akhech40rv3\nSaizerais|apjecs40rv4\nSaizerey|alge8510rv5\nSaizewo (Зайцево)|b5bfi0103n6\nSaizy|alke6a40rv7"];

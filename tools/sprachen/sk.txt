@@ -94,7 +94,7 @@
 97 Súhvezdia: <1>d3-celestial<2>, autor Olaf Frohn, licencia BSD.
 98 Objekty: <1>OpenNGC<2>, autor Mattia Verga, <3>CC BY-SA 4.0<4>, doplnené.
 99 Vzdialenosti sú zaokrúhlené, najmä pri hmlovinách sa údaje líšia.
-100 Údaje o miestach: <1>GeoNames<2>, <3>CC BY 4.0<4>, skrátené.
+100 Údaje o miestach: © <1>prispievatelia OpenStreetMap<2>, <3>ODbL 1.0<4>, <5>GeoNames<6>, <7>CC BY 4.0<8>, skrátené.
 101 Mapa Mesiaca: NASA/GSFC/Arizona State University.
 102 Ochrana súkromia
 103 Tiráž

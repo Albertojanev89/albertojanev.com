@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["pex"]=["Microrregião de Purus|Pontevedra|A Coruña|Ourense|Carcassonne|Landkreis Regensburg|Lunéville|Turunmaan seutukunta","Pexe Boi|6d890411hn0\nPexegueiro|a6sd7u20541\nPexegueiros|a9yd9710542\nPexeiroos|a6mdai10543\nPexeiros|a6mdaf10543\nPexiora|aa7e1o40rv4\nPexmühle|aqhesq100o5\nPexonne|aonef440rv6\nPexornäs|blfflu10vs7"];

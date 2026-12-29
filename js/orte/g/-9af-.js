@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["য"]=["","যশৱন্তনগর (Jaswantnagar)|90ojz65053\nয়াউকো (Yauco)|8c38qb5082\nয়েবলা (Yeola)|8hojmx6053\nয়েলাহান্কা (Yelahanka)|7yejvk6053\nয়্যাদগির (Yadgir)|88ljua6053\nযাদগিরি (Yadgir)|88ljua6053\nযোদপুর (Jodhpur)|8yzjit8053\nযোধপুর (Jodhpur)|8yzjit8053"];

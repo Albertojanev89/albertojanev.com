@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["caa"]=["","Caabiangan|86pn54307x\nCaabudwaaq (Cabudwaaq)|7fdhge609i\nCaacupé|4zh9ha608a\nCaadah (Sa'dah)|892h9k60d4\nCaaguazú|4z99ke608a\nCaála|5ybf386007\nCaam (Caen)|aqndv06042\nCaan|au7eh6203d\nCaapiranga|6or95z501i\nCaaporã|6d4b71501c\nCaapucú|4x49h6308a\nCaarapó|5759nq501n\nCaaschwitz|avjetc203d\nCaasimada Kansas (Kansas City)|9ym6la70b7\nCaatiba|5searr401j\nCaayr Oklahoma (Oklahoma City)|9oj6d480ap\nCaazapá|4x89jf508a"];

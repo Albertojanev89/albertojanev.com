@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["prc"]=["Kotor Municipality|Čapljina municipality|Novi Pazar City|okres Nový Jičín|okres Benešov|okres Příbram","Prčanj|a7xfc320ru0\nPrćavci|a9vf9120ry1\nPrcenova|a9yfh0205h2\nPrchalov|arxfac21o03\nPrchovka|asaf0d119v4\nPrčice|arqf0e219v5"];

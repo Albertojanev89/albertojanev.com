@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["نۆ"]=["","نۆریمبێرگ (Nuremberg)|ardeqs703d\nنۆورا، نیو ساوت وێڵز (Nowra)|494pic400r\nنۆڤا زاگۆرا (Nova Zagora)|a80fwa5012\nنۆڤالا (Novalja)|adsf1d304s\nنۆڤی پازار، سربیا (Novi Pazar)|a9ufgz608e\nنۆڤی ڤینۆدۆلسکی (Novi Vinodolski)|afdf13404s\nنۆڤیگراد (Novigrad)|afwexo304s"];

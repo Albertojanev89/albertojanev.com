@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["48"]=["Caloocan|Nazyvayevsky District||Municipio de Rincón de los Sauces|Centenario|Dar El Beida District","48|82on82209y0\n№ 48|b87jep102c1\n№ 48|b8wgsg101o\n48 Viviendas|4258kk212k3\n48 Viviendas|3y68mq212k4\n48/84/192/346 logts|9s6e5311ht5"];

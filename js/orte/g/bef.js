@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["bef"]=["","Befandriana|5rmhmu506c\nBefandriana Avaratra (Befandriana)|5rmhmu506c\nBefandriana Nord (Befandriana)|5rmhmu506c\nBeferungen (Beverungen)|axjem1503d\nBeffert (Belfort)|amcef16042\nBeffes|akte4d2042\nBèfla|7i1dey502q\nBefoussam (Bafoussam)|7d8eoy702x"];

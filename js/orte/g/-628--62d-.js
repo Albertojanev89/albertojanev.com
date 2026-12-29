@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["بح"]=["","بحر دار (Bahir Dar)|7u7grv703u\nبحركة (Baḥarkah)|9qwhac6056\nبحري (Khartoum North)|85hged8096\nبحمدون (Bhamdoûn el Mhatta)|9jxgn2405x\nبحيرة اروهيد (Lake Arrowhead)|9l54uh50bv\nبحيرة النجمة (Star Lake)|aco83l30bk\nبحيرة النجمه (Star Lake)|aco83l30bk\nبحيرة موهيجان (Lake Mohegan)|a4s86v40bk\nبحيرة موهيغان (Lake Mohegan)|a4s86v40bk\nبحیر سه (Sharī Marī)|9dqhns2057"];

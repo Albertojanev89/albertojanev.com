@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["qr"]=["Nukus Tumani|caïdat d'Ain Chaib||Nontron","Qrantaw|a8gih7209t0\nQrawit (Qrawit ⴽⵔⴰⵡⵉⵟ الكراويط)|9a4d6c21811\nQrawit ⴽⵔⴰⵡⵉⵟ الكراويط|9a4d6c21811\nQrayet Nafi|9ejgnv202e\nQrendi|9pjf05310h\nQrga|9oqhec20mt\nQri|8qcicp20t5\nQrız|a4hhm0116m\nQrızdəhnə|a4khm6116m\nQrta Bulaqi|9rvj7c11f2\nQrtis|agcdyv10wg3\nQrusu al Fawqa|9ohgo0210n"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["فس"]=["","فس لویل (Fosses-la-Ville)|au0e924010\nفسا (Fasā)|96ei116057\nفستربورغ (Westerburg)|augei5403d\nفسترشتيده (Westerstede)|b1yei1503d\nفستوس، میزوری (Festus)|9w66ww50b7\nفسن (Füssen)|am5epq503d\nفسندوز (Fesendūz)|9t3hfe3057\nفسوطة‎ (Fassūta)|9htgm34051\nفسيتين (Vsetín)|ar2fa0503c\nفسيفولوجسك (Vsevolozhsk)|bkqg97608f\nفسیل، اورگن (Fossil)|af04m220c7"];

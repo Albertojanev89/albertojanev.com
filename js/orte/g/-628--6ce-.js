@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["بێ"]=["","بێتیسدا (Bethesda)|9ya7xu60am\nبێرد (Berd)|a3khe34006\nبێرن (Bern)|akfegp602p\nبێسنی (Besni)|9upgt650a2\nبێلی ماناستیر (Beli Manastir)|ah5fbo404s\nبێلیتسا (Belitsa)|a6jfpg4012\nبێلیشچێ (Belišće)|agwfb5404s\nبێنالا (Benalla)|44hp5i400s\nبێندیگۆ (Bendigo)|43wp0s600s\nبێچێی (Bečej)|agqffn508e\nبێکاباد (Bekobod)|a1qj8f60cq\nبێگۆڤا (Begova)|9tgh7w5056"];

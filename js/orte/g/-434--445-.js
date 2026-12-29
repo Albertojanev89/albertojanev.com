@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["дх"]=["","Дхабуа (Jhābua)|8p9jn75053\nДханбад (Dhanbad)|8s4kk38053\nДхангадхи (Dhangaḍhi̇̄)|95qk3v707j\nДханкута (Dhankutā)|90ykml507j\nДхар (Dhār)|8orjp66053\nДхарамсала (Dharamsala)|9fijs05053\nДхарангаон (Dharangaon)|8kdjp35053\nДхармапури (Dharmapuri)|7vpjx46053\nДхидху (Dhihdhoo)|7h5jj3406u\nДхинг (Dhing)|8zjl0v5053\nДхуле (Dhule)|8k2jnq7053\nДхусамареб (Dhuusamarreeb)|7dehgv409h"];

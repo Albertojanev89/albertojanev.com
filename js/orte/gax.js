@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["gax"]=["Pontevedra|Verwaltungsverband Tannhausen|Zhugqu County|Asturias|Ngawa County|Dongxiang Autonomous County|Strömsunds kommun","Gaxate|a7pd8l10540\nGaxhardt|aq6eop200p1\nGaxia|9jflxt206o2\nGaxín|ab0dfi10683\nGaxin|a8ad8t10540\nGaxiugongma|9hilql206r4\nGaxiyuan|9piluv206o5\nGåxsjö|buvf1y104b6"];

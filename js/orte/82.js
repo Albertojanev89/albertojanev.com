@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["82"]=["Caloocan|Сєвєродонецька міська рада||Tarsus|Municipio de Puerto Deseado|Rudaki District|Жанааркинский район|Baxoi County","82|82qn83209y0\n82|apxgv0103f1\n82 Division Army Barracks|7fzegw21vh\n82 Evler Mahallesi|9skgkz202l3\n82 Viviendas|39d8t0213b4\n82-й микрорайон|9x6j6z20pl5\n82 км|apajff10on6\n82道班|97xlci20id7"];

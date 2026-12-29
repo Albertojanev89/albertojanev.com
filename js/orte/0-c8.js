@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["~c8"]=["Taishan City|Chancheng District|Jin'an District|Honggutan New District|Chongli|Huishui County|Benxi Manchu Autonomous County||Fengman District","搓洲 Cuo Zhou|8ndmlc201c0\n搪坊村|8pymm9201c1\n摄头|8yzn34104o2\n摄溪村|959mtf20nx3\n摆察村|a3ymrh20524\n摆金镇|8yim4p40925\n摩天岭村|a3snfo20376\n摩天嶺|8srn7b10xd\n摩天村|aavnnt20938"];

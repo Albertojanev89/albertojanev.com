@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["r."]=["Departamento Bermejo|Shahapura taluku||Departamento Aguirre|Khotang|Kakata","R. Enrique|52x95i11410\nR. N Tanda Ukkinal|88kjsz20491\nR. Porto Real|72jegl11hd\nR. Sebastiani|4oc939113m3\nR.A. Padilla|86cn8720bd\nR.Maheswori|920kkv30bc4\nR.P.M. Amandelbult|512fzu20tj\nR.S.S. Bright Farm (N|7g1d3711eu5\nR.S.S. Bright Farm (One)|7g2d3911eu5"];

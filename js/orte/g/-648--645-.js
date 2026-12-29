@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["وم"]=["","وم، شروپ‌شر (Wem)|b0udog4045\nومال (Owmāl)|9rqi003057\nومبلڈن، لندن (Wimbledon)|awudvf6045\nومبلی (Wembley)|ax7dv66045\nومبو (Woumpou)|841cwn406q\nومدلن (Vemdalen)|brheyj2097\nومدینگ (Wemding)|apreps403d\nومل (Wemmel)|avfe7z5010\nومو (Vamo)|91m7iu40af\nومو، فلوریدا (Vamo)|91m7iu40af"];

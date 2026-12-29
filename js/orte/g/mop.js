@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["mop"]=["","Mop|8hfjsy3053\nMop|8h3juy3053\nMopa|7kiecd007f\nMoparipālaiyam|7sxjub4053\nMopé|7eedky302q\nMopertingen|avaebi3010\nMoping|9blmer002y\nMopipi|5b6ft4401u\nMopodji|7dxdlz302q\nMopoyem|7csdjm302q\nMoppo (Mokpo)|9mpnn3705m\nMopti|828dke706g\nMoptis (Mopti)|828dke706g"];

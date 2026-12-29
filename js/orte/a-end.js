@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["a$"]=["|Meldal|Empalme|Aconchi|Zhukovsky District|Sundsvall Municipality|Andøy|Argentan|Örnsköldsviks kommun|Skellefteå kommun|Nordanstigs kommun","Å|c9wf78212b\nÅ|c6kew2212g\nÅ|bsyen221a01\nA|93t5ct20bv2\nA|98t5du20bv3\nA|98s5e420bv3\nA|b2pghp201o4\nÅ|bqzf86104b5\nÅ|c9tf44112g6\nÅ|b7eenp10s3\nA|apcduy10rv7\nÅ|bttfat104b8\nÅ|bxafhd104b9\nÅ|bq6f7y104ba"];

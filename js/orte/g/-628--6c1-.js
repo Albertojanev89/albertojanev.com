@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["بہ"]=["","بہادرگڑھ (Bahadurgarh)|95pjtq6053\nبہارلی (Bäherden)|9wsibj509y\nبہارلے (Bäherden)|9wsibj509y\nبہارک (Bahārak)|9ssjcz5002\nبہاولپور (Bahawalnagar)|99cjjh707y\nبہاینسدیہی (Bhainsdehi)|8m4jvn5053\nبہجوئی (Bahjoi)|94wjyf5053\nبہرام پور (Baharampur)|8sykp57053\nبہوپال (Bhopal)|8qljv08053"];

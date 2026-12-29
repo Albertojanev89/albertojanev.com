@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["саз"]=["","Саз (Sasovo)|b4zh4g508f\nСазерленд (Sutherland)|a4c63330bi\nСазерленд (Sutherland)|a9d6iq20be\nСазерлин (Sutherlin)|aaj4dh40c7\nСазерлін (Sutherlin)|aaj4dh40c7\nСазоново (Sazonovo)|bi5glv408f\nСазонівка (Sazonivka)|asige530a8\nСазэрланд (Sutherland)|a4c63330bi\nСазэрлин (Sutherlin)|aaj4dh40c7"];

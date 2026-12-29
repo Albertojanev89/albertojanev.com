@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["lv"]=["","Lvea|7zglw3305g\nLvea Leu|7wam0g405g\nLvea Sa|7tum07305g\nLviv|asgfqq80a8\nLvivo (Lviv)|asgfqq80a8\nL'vou (Lviv)|asgfqq80a8\nL'vov (Lviv)|asgfqq80a8\nL'vov osh (Lviv)|asgfqq80a8\nLvova (Lviv)|asgfqq80a8\nLvovas (Lviv)|asgfqq80a8\nLvove|ajzgg330a8\nL’vovskiy|b7ogs8408f"];

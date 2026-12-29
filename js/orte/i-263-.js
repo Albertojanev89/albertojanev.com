@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["iɣ"]=["Maatkas District|Draa El Mizan District|Ain El Hammam District|Beni Yenni District|Draa Ben Khedda District|Boghni District","Iɣendusen|9rre7321n60\nIɣerbiyen|9rne6u21n61\nIɣil n Ugni|9rle7t21n62\nIɣil n Wammas|9rge7u21n63\nIɣil Ugemmun|9rve7021n64\nIɣil Ɛewwan|9rqe6z21n60\nIɣzer n Cbel|9rce7021n65"];

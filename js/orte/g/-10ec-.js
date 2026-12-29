@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["წ"]=["","წავკისი (Ts’avk’isi)|a5rhca3048\nწალენჯიხა (Tsalenjikha)|a8dh4v3048\nწალკა (Tsalka)|a5khah4048\nწალკოტი (Ts’alk’ot’i)|aakgz92048\nწაღვერი (Tsaghveri)|a64h8s2048\nწაღკაძორი (Tsaghkadzor)|a2lhc83006\nწინანდალი (Ts’inandali)|a6dhel3048\nწინუბანი (Ts’inubani)|a5uhd13048\nწნორი (Tsnori)|a5mhfq4048\nწყალტუბო (Tsqaltubo)|a7lh6c4048\nწყნეთი (Tsqnet’i)|a5thc64048"];

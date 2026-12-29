@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["gq"]=["Chris Hani District Municipality|Amathole District Municipality|City of Ekurhuleni Metropolitan Municipality|Nelson Mandela Bay Metropolitan Municipality|Umkhanyakude District Municipality|Alfred Nzo District Municipality","Gqadu|4hsfzo20650\nGqadushe|4eqfyx20651\nGqagqeni|4xrg2e206s2\nGqebera|4blfv340653\nGqoyeni Bush Lodge|4rigch20264\nGqumashe|4ezfyn20651\nGqweza|4kyg4v20655"];

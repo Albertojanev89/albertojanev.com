@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["yp"]=["","Ypacarai|4zf9gv408a\nYpäjä|bmwfoo303v\nYpenburg|ayke85507h\nYper (Ieper)|av9e415010\nYpern (Ieper)|av9e415010\nYport|as6dww3042\nYpr (Ieper)|av9e415010\nYpra (Ieper)|av9e415010\nYpras (Ieper)|av9e415010\nYpres (Ieper)|av9e415010\nYpry (Ieper)|av9e415010\nYpsilanti|a7c7fr50bh\nÝpsonas|9mdgfk403a\nYpsos|a09ff4304k"];

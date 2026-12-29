@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["تُ"]=["","تُربت (Turbat)|8y8ir5607y\nتُركَمَن (Deh-e Torkaman)|9p4hvd3057\nتُلور (Talūr)|9s1i1p3057\nتُلَشكی (Tol-e Ashkī)|96rhu12057\nتُلَن پَم (Ţavīlān-e Soflá)|9mohkz3057\nتُویِن کوانگ (Tuyên Quang)|8mmm0960cw\nتُوے ہوا (Tuy Hòa)|7yembo60cx\nتُّيسِركَن (Tūyserkān)|9lzhmk6057"];

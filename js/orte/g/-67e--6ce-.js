@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["پێ"]=["","پێتا تیکڤا (Petaẖ Tiqva)|9f5gkx7051\nپێترۆپاڤل (Petropavl)|b6fj83705t\nپێرتاگە (Pertek)|9xzgx840a2\nپێرنیک (Pernik)|a8cfnz6012\nپێل سیتی، ئەلاباما (Pell City)|9jb78b50aa\nپێلھەم، ئەلاباما (Pelham)|9ih76v50aa\nپێنجوێن (Baynjiwayn)|9oyhfn5056\nپێکەن (Beijing)|a0vmvc902y"];

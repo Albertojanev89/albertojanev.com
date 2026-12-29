@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["pax"]=["","Pax (La Paz)|5o68mp801a\nPaxtakor (Paxtakor Shahri)|a1zj4s50co\nPaxtakor Shahri|a1zj4s50co\nPaxtang (Harrisburg)|a1v7yg60ba\nPaxtang|a1u7yl30ba\nPaxtaobod|a3pjhe50cq\nPaxtepec|8hp6al306x\nPaxtle|8ki62c306x\nPaxton|a2e73a40aw\nPaxton|a7j8c740bf\nPaxton|4elpk8300r\nPaxton|9c278920av\nPaxtonia|a207yp40ba"];

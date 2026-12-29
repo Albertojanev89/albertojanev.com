@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ψ"]=["","Ψαγκότ (Pesagot)|9emglu3085\nΨαθόπυργος (Psathópyrgos)|9whfkr204k\nΨαρά (Psará)|9x2fv0204k\nΨαχνά (Psachná)|9x6fpo404k\nΨευδάς (Psevdás)|9n2ggy303a\nΨιμολόφου (Psimolofou)|9negge303a\nΨυχικό (Psychikó)|9vlfq1404k\nΨυχικό (Psychikó)|a3wfpn304k\nΨυχικόν (Psychikó)|a3wfpn304k"];

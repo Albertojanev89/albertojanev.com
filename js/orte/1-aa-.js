@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["1ª"]=["Microrregião de Goiânia|Microrregião Sudoeste de Goiás|Huelva","1ª Etapa (Conjunto Habitacional Madre Germana - 1ª Etapa)|5n9a2w20x20\n1ª Etapa (Conjunto Rio Claro - 1ª Etapa)|5kc9wa20x21\n1ª Etapa (Residencial Portal do Sol - 1ª Etapa)|5kg9wb20x21\n1ª Etapa (Setor Serra Dourada - 1ª Etapa)|5n9a3520x20\n1ª Fase|9ssddt200k2"];

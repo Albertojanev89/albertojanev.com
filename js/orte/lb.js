@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["lb"]=["Rangareddy District||Sukhum District|okres Teplice|okres Litoměřice|gmina Piaseczno|okres Benešov|gmina Czerwińsk nad Wisłą","LB Nagar|8a7jy720xu0\nLb Puding Baru|6nkltn20cv\nLb Puding Lama|6nhltl20cv\nLbaashtkhua|a9ih1x20l12\nLbín|auleyi21o33\nLbín|auiez921o34\nŁbiska|ayifib210g5\nLBLAD|970f4u20vj\nLbosín|asbf17219v6\nŁbowo|azpfgs210g7"];

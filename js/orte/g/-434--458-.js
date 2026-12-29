@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["дј"]=["","Дје на Мези (Dieue-sur-Meuse)|aqbeb23042\nДјез (Dieuze)|apleeo4042\nДјелфи (Dieulefit)|adpea24042\nДјемоз (Diémoz)|agnea53042\nДјеп (Dieppe)|asodz05042\nДјетва (Detva)|aowfdy509c\nДјечин (Děčín)|av2ezh603c\nДјузбери (Dewsbury)|b35drh6045\nДјуи (Dewey)|9s86hi40ap\nДјуивил (Deweyville)|9a66nm30ab\nДјуранд (Durand)|a977eq40bh\nДјуранд (Durand)|adz6sj30bm"];

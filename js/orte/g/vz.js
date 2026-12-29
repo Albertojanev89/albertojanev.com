@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["vz"]=["","Vzesn (Września)|azdf8t507z\nVzesna (Września)|azdf8t507z\nVzesnia (Września)|azdf8t507z\nVzheshnja (Września)|azdf8t507z\nVzhesna (Września)|azdf8t507z\nVzhes'nja (Września)|azdf8t507z\nVzhes'nya (Września)|azdf8t507z\nVzhodni Jeruzalem (East Jerusalem)|9eaglv7084\nVzmor’ye|amxovw3090\nVzmorye|b5yfg8308j"];

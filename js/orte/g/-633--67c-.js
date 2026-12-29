@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["سټ"]=["","سټارسې (Starše)|aj3f3t309a\nسټانس (Stans)|akgej9402p\nسټاونجر (Stavanger)|bhtebx607i\nسټاين کجر (Steinkjer)|bvtery507i\nسټر گیان (Stêr Giyān)|9hmj8p0002\nسټنګ ترنګ (Stung Treng)|7zlm2d505g\nسټوتګارت (Stuttgart)|apieli703d\nسټور (Štore)|aief2j309a\nسټيفان ووډا (Ştefan Vodă)|aj7g6e4069"];

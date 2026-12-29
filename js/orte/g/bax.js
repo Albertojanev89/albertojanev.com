@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["bax"]=["","Baxi Gudang (Pasir Gudang)|722lwn7078\nBaxian (Yudong)|97mm3w602y\nBaxiangshan|8s1mu5002y\nBaxilea (Basel)|am4eh1702p\nBaxili (Kampong Pasir Ris)|71ulwp6098\nBaxley|9ea7j940ag\nBaxmut (Bakhmut)|aozgtk60a8\nBaxter|aiq6m340bq\nBaxter|3zwp37300s\nBaxter|9qf7a430ar\nBaxter|a676p930be\nBaxter Estates|a3f87a30bk\nBaxter Springs|9su6ku40aj\nBaxtla|8fs6em206x"];

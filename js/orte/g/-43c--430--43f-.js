@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["мап"]=["","Мапл Хэйтс (Maple Heights)|a527lf50ao\nМапл Шэйд Тауншип (Maple Shade)|a0z83p50b9\nМаплвуд (Maplewood)|9x96x440b7\nМаплтон (Mapleton)|a756hx30be\nМаплтон (Mapleton)|ac16n030bq\nМапоу (Mapou)|5e8ic0306t\nМапуса (Mapusa)|85bjl15053\nМапуто (Maputo)|4xvgei807a\nМапуту (Maputo)|4xvgei807a"];

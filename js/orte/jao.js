@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["jao"]=["|Microrregião de Purus|Microrregião de Rosário Oeste|Gouré|Kenema District|Ratlam|Comilla District|Saint-Girons|Municipality of Struga","Jao|5hhfmm20ej\nJao|6ae8ya11hn1\nJaocoarinha|5rd9i910x22\nJaogari|81neno20o93\nJaomahun|7lkczz10e64\nJaong|69xn6b20a1\nJaora|8rojop705e5\nJaotola|8r6kxa205u6\nJaou|a94dzn10rv7\nJaovce|a4lfhf10n28"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["67"]=["Caloocan||Mogoytuysky District|городской округ Набережные Челны|Fifth District","67|82pn82209y0\n67|9a9gc520jh\n67 (разъезд 67)|awzmqi102c2\n67 комплекс|b8xhxp201h3\n678|82in83209y4\n67ha Est|5hihjz20yr\n67ha Nord|5hihjz20yr\n67ha Sud|5hhhjz20yr"];

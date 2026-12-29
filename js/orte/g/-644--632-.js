@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["لز"]=["","لزابيم (Les Abymes)|877955604i\nلزبن فالز، میئن (Lisbon Falls)|ac88he40bg\nلزبن، آئیووا (Lisbon)|a6g6u530be\nلزبن، شمالی ڈکوٹا (Lisbon)|aj06co30br\nلزبیم (Les Abymes)|877955604i\nلزنوی قورودوک (Lesnoy Gorodok)|b8kgrd408f\nلزور (Lazūr)|9pnhy13057\nلزولی (Les Ulis)|ap8e215042"];

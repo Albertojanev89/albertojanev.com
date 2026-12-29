@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["qq"]=["Canchis|Melgar|Provincia de Parinacota|Cotabambas|Espinar|Antabamba","Qqehuar|5ug8e120jc0\nQqenamani|5ui8fe20bp1\nQquea|5um8ds20jc0\nQquecalane|5ka8io21u52\nQquello|5v38b920zg3\nQqueroccollana|5t08cv20jc4\nQqueunayoc|5u48b910zg3\nQquinaccocha|5ta8a510zg5"];

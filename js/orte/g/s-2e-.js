@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["s."]=["","S. Giovanni Valdarno (San Giovanni Valdarno)|ab1es15059\nS. Lugares (Santos Lugares)|49w9de5008\nS. Rayavaram|8ahka14053\nS.A.S. Nagar (Mohali)|9b8jt46053\nS.Antonio dei Lazzari|a5if0r3059\nS.Maria Fiumicello|a17f402059\nS.P. in Palazzi|aadep74059\nS.S. de los Reyes (San Sebastián de los Reyes)|a2odlx603r"];

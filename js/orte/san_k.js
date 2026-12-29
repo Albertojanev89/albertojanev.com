@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["san k"]=["|Sittwe District|Maungdaw District|Mrauk-U District|Macenta Prefecture|Vitoria-Gasteizko Eskualdea / Cuadrilla de Vitoria","San Kamphaeng|8e2ljc40nc\nSan Kar Maw|8hfl2d211v1\nSan Kar Pin Yin|8knl0g211v2\nSan Kar Pin Yin (Myo)|8kpl0e211v2\nSan Kar Taung|8khl29211v3\nSan Kemantan|714mhy202k\nSan Kolodou|7lod6410r74\nSan Kristobal/San Cristóbal|a90dol20rm5"];

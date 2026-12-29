@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["пн"]=["","Пнампень (Phnom Penh)|7u4lzg805g\nПнев (Pniv)|ap1fs540a8\nПневи (Pniewy)|azvf56407z\nПневно (Pnivne)|axkfu720a8\nПневы (Pniewy)|azvf56407z\nПникут (Pnikut)|as3fo930a8\nПном Пен (Phnom Penh)|7u4lzg805g\nПном Пэнь (Phnom Penh)|7u4lzg805g\nПномпень (Phnom Penh)|7u4lzg805g\nПнів (Pniv)|ap1fs540a8\nПнівне (Pnivne)|axkfu720a8\nПнікут (Pnikut)|as3fo930a8\nПніўнэ (Pnivne)|axkfu720a8"];

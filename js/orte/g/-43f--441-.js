@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["пс"]=["","Псагот (Pesagot)|9emglu3085\nПсара (Psará)|9x2fv0204k\nПсебай (Psebay)|ackh1d408f\nПседах (Psedakh)|aarhbt408f\nПскент (Piskent)|a3mj8n50cq\nПсков (Pskov)|bemg2p708f\nПсков ош (Pskov)|bemg2p708f\nПскоў (Pskov)|bemg2p708f\nПсху (Pskhu)|aajh1d3048\nПсыгансу (Psygansu)|aalh9n408f\nПсыж (Psyzh)|acvh4q408f"];

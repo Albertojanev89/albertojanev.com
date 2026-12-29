@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["lm"]=["El Kseur District|Janikhel||caïdat de Lmechrek|Larbaa N'Ait Irathen District|Sidi Khaled District|caïdat d'Aglou|Téra","Lmaârbi|9sce9j11ns0\nLmarkhel|9jlj9r20pk1\nLMD|70xgxl21fv\nLmechrek|9gyd8g21ep3\nLmiser|9rre7t21n64\nLmizat|9lie9r11rb5\nLmkayem|98fd4d21816\nLmoti|72vgrw10ze\nLmoudaka Kogané|80mdxh214y7"];

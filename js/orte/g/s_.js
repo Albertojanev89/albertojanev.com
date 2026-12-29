@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["s "]=["","S B Ventura (Ventura)|9l84on60bv\ns-Gravendeel|axue8u407h\n's-Gravenland|ay8e8n407h\n's Gravenmoer|axie9q307h\n's-Gravenvoeren|av0ec03010\n's-Gravenwezel|awee8o4010\n's-Gravenzande|ayge7l507h\n's-Heerenberg|ay4ede407h\n's Herenelderen|av5eba2010\n's-Hertogenbosch|axmeaq607h\nS-jen (Shiyan)|9gpmfq902y\nS-pching (Siping)|a9wnhi702y\nS'-tia-cuang (Shijiazhuang)|9vomq0902y"];

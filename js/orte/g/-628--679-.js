@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["بٹ"]=["","بٹاویا، الینوائے (Batavia)|a6972p50aw\nبٹلر، الاباما (Butler)|9f572y30aa\nبٹلر، انڈیانا (Butler)|a537c930ai\nبٹلر، جارجیا (Butler)|9gg7e030ag\nبٹلر، مسوری (Butler)|9wa6lz40b7\nبٹلر، نیو جرسی (Butler)|a3w85i40b9\nبٹلر، پنسلوانیا (Butler)|a3i7q250ba\nبٹلر، کینٹکی (Butler)|9xr7dn20b4\nبٹوال (Butwāl)|92xkbt707j\nبٹولا (Bitola)|a3zfja606f\nبٹکینے (Bitkine)|7vafal509r"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["dl"]=["","Dlemer|6eomlh004v\nDlemmer|6e5mli004v\nDlhá nad Váhom|antf9m309c\nDlhé diely|anrf7d509c\nDlouhá Loučka|asef7r303c\nDlouhá Loučka|as2f68203c\nDlouhá Třebová|asqf5m303c\nDlouhá Ves|aqoexj303c\nDlouhoňovice|at3f5o303c\nDlouhý Most|auvf1w203c\nDługie|arqfl8307z\nDługołęka|aw6f7r307z\nDługomiłowice|atofaf307z\nDługosiodło|b0kfjz307z\nDłutów|ax8fdv307z"];

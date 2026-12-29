@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["سُ"]=["","سُرخ رود (Sorkhrūd-e Gharbī)|9rwhxp4057\nسُرخرود (Sorkhrūd-e Gharbī)|9rwhxp4057\nسُرخرودِ غَربی (Sorkhrūd-e Gharbī)|9rwhxp4057\nسُلطان آباد (Arāk)|9kphq27057\nسُلطانابادِ اَران (Solţānābād)|9pmhst3057\nسُهران (Sohran)|9kjhmo3057\nسُورنکوٹ (Surankōt)|9jfjmb4053\nسُوَيْحَان (Suwayḩān)|8tyi5q4001\nسُّلِغَن (Sūleqān)|9pihue4057"];

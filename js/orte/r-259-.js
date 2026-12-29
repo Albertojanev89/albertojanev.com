@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["rə"]=["","Rəcəbli|a2ehic218o\nRəhimağalı|a2ihmo1190\nRəhimli|a4rhnv20qi\nRəhimli|a2qhhv21ef\nRəhimli|a2dhme1190\nRəhimoba|a4yhnn10qk\nRəmə|a39hf521eh\nRəncbər|a1dhob21iu\nRəncbərlər|a19hje218q\nRəngdar|a3phnc116m\nRəstəcə|a2lhkh218p\nRəsullu|a2ehfj20zx\nRəsullu|a0nhlf20g1\nRəsulzadə|a2bhqg20kw\nRəsulzadə|a36hkj1192\nRəzgov|9xfhmm11mv\nRəzəvül|9xvhmn11mv"];

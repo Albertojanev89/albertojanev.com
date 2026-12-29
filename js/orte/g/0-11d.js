@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["~11d"]=["","車剌潘治 (Cherrapunjee)|8wakyq5053\n車士打 (Chester)|b1rdnz6045\n車士打菲特 (Chesterfield)|b1xds26045\n車士打菲特 (Chesterfield)|a1f7a830ai\n車爾尼雪夫斯科耶 (Chernyshevskoye)|b5sfn5308j\n車路士 (Chelsea)|ax1dvj6045\n車車爾勒格 (Tsetserleg)|alwlpt506m\n車里雅賓斯克 (Chelyabinsk)|b78imn808g\n車頓咸 (Cheltenham)|ay6dq86045\n軒化達 (Hinthada)|8b1l96606j\n軒頓堡 (Hintonburg)|ag481n401z\n軽井沢 (Karuizawa)|9qzol3505d\n軽米 (Karumai)|a20osy405d\n軽米町 (Karumai)|a20osy405d"];

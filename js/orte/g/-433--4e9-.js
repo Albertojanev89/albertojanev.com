@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["гө"]=["","Гөйчай (Göyçay)|a2xhkm500w\nГөкпынар (Gökpınar)|9s3g7730a2\nГөкчелер (Gökçeler)|9spglj30a2\nГөкчеөрен (Gökçeören)|9qog6230a2\nГөлбашы (Gölbaşı)|9smglu30a2\nГөловасы (Gölovası)|9sggnp20a2\nГөмөшхан (Gümüşhane)|a2egxn50a2\nГөрлиц (Görlitz)|aw4f1n603d\nГөрциг (Görzig)|axietc303d\nГөрәдил (Goradil)|a2nhqf300w\nГөҗек (Göcek)|9s3g4f40a2"];

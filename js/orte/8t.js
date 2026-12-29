@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["8t"]=["|Marseille|Budapest|Fuyuan","8th|9a6gc620jh\n8th arrondissement of Marseille|aa5eay20rv1\n8th district|alxfd130032\n8th District|99ag9y20d9\n8th Mile Post|7hmk5q20z3\n8th Mile Post Thalahena WP|7h7k2210z3\n8th Qianshao Farm Team|an5o98106k3"];

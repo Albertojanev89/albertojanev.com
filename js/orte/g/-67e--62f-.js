@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["پد"]=["","پدرا بادیجو (Pedra Badejo)|842c2n4036\nپدرنالس (Pedernales)|8c48cp403i\nپدرو برناردو (Pedro Bernardo)|a1sdid303r\nپدرو خوآن کابالرو (Pedro Juan Caballero)|57d9l6608a\nپدریک‌تاون (Pedricktown)|a0g82j20b9\nپدریک‌تاون، نیوجرسی (Pedricktown)|a0g82j20b9\nپدلی (Pedley)|9ke4to50bv\nپدلی، کالیفورنیا (Pedley)|9ke4to50bv\nپدلینتس (Podolínec)|aqufh2409c\nپدوکا، کنتاکی (Paducah)|9t071w50ak"];

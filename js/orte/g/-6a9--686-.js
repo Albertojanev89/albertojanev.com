@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["کچ"]=["","کچام، آیداهو (Ketchum)|abc52c30cb\nکچران، جورجیا (Cochran)|9fz7gh40ag\nکچنر (Kitchener)|aan7od701z\nکچوت (Kechut)|a0khev3006\nکچکمیت (Kecskemét)|akbfep604u\nکچکیمت (Kecskemét)|akbfep604u\nکچی، کانزاس (Kechi)|9v06ds30aj\nکچیووو (Kičevo)|a5bfi8506f\nکچیکان، آلاسکا (Ketchikan)|b7q3qb40c5"];

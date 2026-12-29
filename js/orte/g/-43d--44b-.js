@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ны"]=["","Ныда (Nyda)|c32jik308g\nНыжні Пэтрыўці (Nyzhni Petrivtsi)|anffvh40a8\nНыжні Сірагозы (Nyzhni Sirohozy)|ak5gjh40a8\nНызы (Nyzy)|av2gkm30a8\nНызы (Nyzy)|aq9gha20a8\nНымме (Nõmme)|biyfsl503m\nНыо (Nõo)|bfwfxq303m\nНыраб (Nyrob)|bmpi9k408g\nНырков (Nyrkiv)|aplfv430a8\nНыроб (Nyrob)|bmpi9k408g\nНырыб (Nyrob)|bmpi9k408g\nНыса (Nysa)|au7f85607z\nНытва (Nytva)|beyi5q508g"];

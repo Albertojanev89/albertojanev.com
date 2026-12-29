@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["сај"]=["","Сајама (Sayama)|9plon9605d\nСајгон (Ho Chi Minh City)|7s2m4790cx\nСајенс Хил (Science Hill)|9ta7cw20b4\nСајксвил (Sykesville)|9zd7y740am\nСајкстон (Sikeston)|9sg6z550b7\nСајлер Сити (Siler City)|9p87ra40an\nСајлом Спрингс (Siloam Springs)|9qj6le50ad\nСајотодејл (Sciotodale)|9xn7ht30ao\nСајпрес (Cypress)|9jy4s460bv\nСајпрес Квортерс (Cypress Quarters)|91p7nj30af\nСајпрес Лејк (Cypress Lake)|8zq7ki50af"];

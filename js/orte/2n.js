@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["2n"]=["Budapest||Bayan-Ondor|Fuyuan","2nd district|am2fcp30030\n2nd District|998g9y20d9\n2nd District|7f6dzi2046\n2nd microdistrict|aq7lx220pn2\n2nd Qianshao Farm Team|an9o8v106k3\n2nd tsutsujigaoka housing complex|9pyop910xa\n2nd Ward|9nu7ng2013"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["80"]=["Caloocan|Microrregião de Caxias do Sul|Municipio de Fontana|Municipio de Paso de los Libres|Rouiba District|Mêdog County","80|82qn82209y0\n80 da Leopoldina|4oy9wm108l1\n80 Viviendas|4tu9c121l02\n80 Viviendas Grupo 1|4nh9hc20oj3\n80+24|9s2e5b11ht4\n80k|98el9920id5"];

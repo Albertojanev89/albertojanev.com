@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["ln"]=["okres Strakonice|gmina Lniano|gmina Żukowo|gmina Stanin|gmina Jeleśnia|gmina Godzianów|okres České Budějovice|Haradok District","Lnáře|areeya31o50\nLnářský Málkov|ar7ey921o50\nLnianek|b2qfam21ol1\nLniańska Warszawa|b2nfam11ol1\nLniska|b4yfb421ny2\nLniska|ay7flm11oi3\nLnisko|artfdi11094\nLnisno|ay3ffs21nz5\nLniště|apnf0m11o56\nĹnozavod (Льнозавод)|b8og73102x7"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["نق"]=["","نقاب (Neqāb)|9rzibi5057\nنقادة (Naqādah)|8xygew503n\nنقاوس (N’Gaous)|9osebl503j\nنقاوندري (Ngaoundéré)|7idexq702x\nنقده (Naqadeh)|9sohe36057\nنقره ده (Noqreh Deh)|9tthqp3057\nنقطه سیاه (Black Point)|8sy7zu001s\nنقنه (Naqneh)|9ephul4057\nنقوزي (Ngozi)|6pxg6v6014\nنقونه، میشیقان (Negaunee)|aj674n40bh"];

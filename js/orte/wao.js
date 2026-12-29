@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["wao"]=["|Konshisha|Tharparkar District|Guéckédou Prefecture","Wao|7j8nih40r8\nWaode Buri|6l0ne420dn\nWaoleona|6jtndh20dn\nWaoleona|6jnndi20dn\nWaolo|6zane420ts\nWaondo Wolio|6jjnda20dn\nWaonu|6iknc820dn\nWaor|7hlek821bf1\nWaori|8vnjbp109n2\nWaotu|402rg110n0\nWaoundé|84ecw941i7\nWaouto|7lrd3u20r73"];

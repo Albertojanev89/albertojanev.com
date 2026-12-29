@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["کە"]=["","کەراچی (Karachi)|8v2j25907y\nکەربەلا (Karbala)|9gmhaa8056\nکەرکووک (Kirkuk)|9ojhbb8056\nکەرەج (Karaj)|9pjhtn8057\nکەسڵمێین، ڤیکتۆریا (Castlemaine)|431p0m400s\nکەلمەن، ئەلاباما (Cullman)|9kx76s50aa\nکەلکەتە (Kolkata)|8ookpg9053\nکەیپ تاون (Cape Town)|4brfb690d6"];

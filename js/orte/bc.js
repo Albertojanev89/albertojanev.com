@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["bc"]=["|Kumarambheem Asifabad District|Jagtial District|Bangalore Urban|Biu|Mount Simeon District","BC Block|8orkpk207m\nBC Colony|8g1jzp10xu1\nBC Colony|8ffk0i10xu1\nBC Colony Mallial|8dzjza20xu2\nBCC Layout|7y0jvd20493\nBCG Wakama|7rhetp20l64\nBchaaleh|9l0gni20fv\nBchakouh|9oago2210n\nBchanntara|9qmgqs20q95"];

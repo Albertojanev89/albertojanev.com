@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["saie"]=["|Koinadugu District|بخش حلب|New Castle County|Nedryhailiv Raion","SAIE|6iyp43119u\nSaiela|7opd1310e71\nSa'ien|9r9hl820mk2\nSaiendo|65hfh6213x\nSaiendo|602f2020vv\nSaienni Farms|a0481y10563\nSaies|48oraj20n0\nSaieve|auzgiv204l4"];

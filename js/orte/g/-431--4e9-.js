@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["бө"]=["","Бөгелмә (Bugulma)|b5ihyo608f\nБөзенбрунн (Bösenbrunn)|au0etm303d\nБөке (Boko)|aqak6s305t\nБөкөнбай (Bokombayevskoye)|a70jtv505f\nБөнг Қан (Bueng Kan)|8d0lvx409u\nБөре (Birsk)|b7yi6a508g\nБөрлі (Burlin)|awvhyf405p\nБөрнаби (Burnaby)|aqv4eh701x\nБөрө (Birsk)|b7yi6a508g"];

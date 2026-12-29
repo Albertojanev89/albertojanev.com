@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["mm"]=["","Mmaaf|674nie004w\nMmabatho|4y7fv760d6\nMmabato (Mmabatho)|4y7fv760d6\nMmadinare|598g13501u\nMmametlhake|509g3b40d6\nMmankgodi|51bfv9401u\nMmathete|4zofu7401u\nMmathubudukwane|51ofxf301u\nMme-Bafumen|7fleof402x\nMmem (Mim)|7h6dow504c\nMmokolodi|51efvo201u\nMmopane Lands (Mmopone)|51rfvv501u\nMmopone|51rfvv501u"];

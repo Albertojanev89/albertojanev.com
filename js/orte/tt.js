@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["tt"]=["|Grau|Melgar|Quispicanchi|Paucartambo|Azángaro|Oloron-Sainte-Marie","Ttaba|6ykge0208p\nTtallaray|5uf8ab10zg1\nTtamana|5s88fz10bp2\nTtanda|6z2gd9208p\nTTDI Alam Impian|76glpy2090\nTTDI Jaya (Section U2)|76mlq33090\nTte Montania|59h99e218e\nTtio|5vr8d720jc3\nTtio|5wf8f210jc3\nTtio|5x88ck10jc4\nTtipin|5vm8an20zg1\nTtujur|a2xhdw20gq\nTtujur|a2phbi20gd\nTturupampa|5ta8hf10bp5\nTtuttua|a9rdtm10wg6"];

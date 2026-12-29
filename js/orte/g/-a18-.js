@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["ਘ"]=["","ਘਜ਼ਨੀ (Ghazni)|9j7j626002\nਘਰਮਾਚ (Ghormach)|9p9it65002\nਘਾਕਸਾਕ (Għaxaq)|9plf0c406s\nਘਾਜਨਸੀਲਮ (Għajnsielem)|9q3ezp306s\nਘਾਟ (Ghat)|8vceoa5066\nਘਾਨਜ਼ੀ (Ghanzi)|59qfk5501u\nਘਾਰਦਾਇਆ (Ghardaïa)|9g9e67603j\nਘਾਰਬ (Għarb)|9q6ezh306s\nਘਾਰਿਆਨ (Gharyan)|9fdew65066\nਘੁਰੈਦ ਘਾਰਾਮੇ (Ghurayd Gharamē)|9rgjcn0002\nਘੋਰਿਯਾਨ (Ghōriyān)|9leimt0002"];

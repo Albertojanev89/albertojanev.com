@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["zae"]=["Pinezhsky District|Arlanza|Noroeste|Canton Esch-sur-Alzette|Mulhouse|Smolian","Zaedov'e|burheh103n0\nZael|a6zdlc20q11\nZaén de Abajo|9w6dq711rv2\nZaén de Arriba|9w7dq711rv2\nZaepert|arjecl21ot3\nZaessingue|amaegh40rv4\nZaevite|a5rfs920wo5"];

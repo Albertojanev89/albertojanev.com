@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["60"]=["Caloocan||Municipio de General Fernández Oro|Municipio de Paso de los Libres|городской округ Казань|Şahinbey|Lázaro Cárdenas|Bandırma|Dar El Beida District","60|82pn82209y0\n60 Mile|8zcj64109n\n60 Viviendas|3xt8nb21el2\n60 Viviendas|4ni9hc20oj3\n60-й квартал|b92hoi101h4\n60. Yıl Mahallesi|9sxgrq203y5\n600 Casas|8bx60220md6\n600 Evler|a21g1r20317\n600/1100 lpp|9s8e5111ht8"];

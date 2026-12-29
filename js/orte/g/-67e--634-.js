@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["پش"]=["","پشابادی (Pāshābādī)|9n5hhv2057\nپشاور (Peshawar)|9khjeu907y\nپشت پیان (Posht-e Pīān)|9ethqa3057\nپشته (Poshteh)|9v6hny3057\nپشتیقو، ویسکانسین (Peshtigo)|af574940bm\nپشتیگو، ویسکانسین (Peshtigo)|af574940bm\nپشمول (Pāshmūl)|9doixr0002\nپشه آباد (Pāshābādī)|9n5hhv2057\nپشکوپی (Peshkopi)|a5sfgr5005\nپشکوپیا (Peshkopi)|a5sfgr5005\nپشی (Pishin)|9ayj23507y"];

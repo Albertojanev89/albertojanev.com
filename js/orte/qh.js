@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["qh"]=["|Joe Gqabi District Municipality|Las Ánimas|Huancayo|Alfred Nzo District Municipality|Ayopaya|Butha-Buthe District|Thabo Mofutsanyana District Municipality|Carrasco","Qhadimah|8o3gwr401b\nQhemegha|4lmg0c20651\nQhiado|7ck7z711j92\nQhichuay|61382z20yo3\nQhobosheaneng|4ljg3f20654\nQhochi Pampa|5mp8q610zn5\nQholaqhoe|4qcg2w21546\nQholaqhwe|4qsg4520e17\nQhopi|5kv8uh20zn8\nQhopi Esquina|5kw8ug10zn8"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["qr"]=["","Qranada (Granada)|9tbdlz703r\nQrand-Preri (Grande Prairie)|b794q0601y\nQras (Graz)|akrf2w700l\nQrendi|9pjf06406s\nQrinic (Greenwich)|ax0dvz5045\nQrinok (Greenock)|b9fdis5045\nQrinsboro (Greensboro)|9q77qd70an\nQroenobl (Grenoble)|afiebv6042\nQroningen (Groningen)|b1uee9707h\nQrönobl (Grenoble)|afiebv6042\nQrozni (Grozny)|aabhex708f"];

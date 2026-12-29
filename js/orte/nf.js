@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["nf"]=["Menoua|Kurmi|Manyu|Etung||caïdat de Nfifa-Ouad L’Bour|Pointe-Noire|Ogoja|Yala","Nfa|7d2enm21h50\nNfa|7hqeq520uk1\nNfaitock|7d2ema20o42\nNfaitok|7d6emd20o42\nNfamebine Akpama|7e1eka21lx3\nnfiea|89yh7q113s\nNfifa|9csd7e20q05\nNfignou|6l7etd11gz6\nNfom|7g4ejt21lx7\nNfom (1)|7g5ejt21lx8\nNfom (2)|7g4ejt21lx7\nNfuka|701gc5208p\nNfunvo|5z5h0q20dl"];

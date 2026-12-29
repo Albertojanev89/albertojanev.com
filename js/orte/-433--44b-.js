@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["гы"]=["|Lensky District|Kezsky District|Черемховский район|Shegarsky District|Sharkansky District|Priluzsky District|Nikolayevsky District|Kudymkarsky District","Гыбдан|bb4hve101h\nГыжег|bq4hmh203n1\nГыинское сельское поселение|bfhi0q301h2\nГымыль|b11ltm102c3\nГынгазово|bbckc6202c4\nГырдымово|bdli1r101h5\nГыркашор|bl9hq3103n6\nГырман|b21op6101u7\nГырова|bhli38101h8\nГыявыр|bfli19101h2"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["هک"]=["","هکاری (Hakkâri)|9udh9i60a2\nهکت (Hackett)|9nr6lr30ad\nهکتور، مینه‌سوتا (Hector)|aea6kw30bq\nهکسهام (Hexham)|b6pdq64045\nهکلبرگ، آلاباما (Hackleburg)|9l874130aa\nهکلینگن (Hecklingen)|ay1es1403d\nهکنساک جنوبی، نیوجرسی (South Hackensack)|a3i86b30b9\nهکنساک، نیوجرسی (Hackensack)|a3l86c60b9\nهکینان، آیچی (Hekinan)|9mwogi605d"];

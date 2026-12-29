@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["muv"]=["Mubi North||Hong|Ernakulam|Salgótarjáni járás|Khammam","Muva|7qyewx20la0\nMuvamba|56hgm210r2\nMuvataful|7r7ew520la2\nMuvattupuzha|7pqjsq50633\nMűvésztelep|anoff321pe4\nMuvi|7qwex420la0\nMuvidi|7qpewz20la0\nMuvidi|7ln7l011qf\nMuvivire|5qvguh20av\nMuvule|68ifzl20ce\nMuvva guduru|89vk3k20xu5"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["تپ"]=["","تپلنا (Tepelenë)|a1yffm5005\nتپلنه (Tepelenë)|a1yffm5005\nتپلنہ (Tepelenë)|a1yffm5005\nتپلودار (Teplodar)|aj6g8840a8\nتپلچانی (Topoľčany)|aowfah509c\nتپلیتسه (Teplice)|auoeye603c\nتپن (Töpen)|atzesz303d\nتپه جورج (George Hill)|8ck90t0004\nتپه سرهنگ (Colonel Hill)|8p785w201s\nتپه شنی (Sandy Hill)|8cm90z3004\nتپه میمون (Monkey Hill)|8a491r205k\nتپیک (Tepic)|8lr5sn7074"];

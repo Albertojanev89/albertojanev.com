@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["el 1"]=["Municipio de Joaquín V. González|El Carmen de Atrato|Terrenos del Lote   Paso Real|Departamento Juan Felipe Ibarra","El 103|51u909113p0\nEl 11|7e080711j91\nEl 12|7dz80511j91\nEl 14 (Hidalgo Amajac)|8k06ct10ix2\nEl 15|7dw80111j91\nEl 18|7dw7zv11j91\nEl 19|4ru90l113m3"];

@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["аі"]=["","Аї-ле-О-Клоше (Ailly-le-Haut-Clocher)|at4e1j3042\nАї-сюр-Нуа (Ailly-sur-Noye)|as8e2k3042\nАї-сюр-Сомм (Ailly-sur-Somme)|aspe244042\nАїджал (Aizawl)|8rxl1k7053\nАїкур (Haillicourt)|au8e354042\nАїна (Ayna)|9x3dq8303r\nАїналоа (Ainaloa)|8g91xh40ck\nАїнг (Aying)|an9esq403d\nАїсіритс-Каму-Сюаст (Aïcirits-Camou-Suhast)|aaedt62042"];

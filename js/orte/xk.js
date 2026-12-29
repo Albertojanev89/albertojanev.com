@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["xk"]=["Chankom|Tizimín||Acanceh|Hopelchén|Buctzotz|Champotón|Tekax|Copanatoyac","Xkalakdzonot|8is71z41i00\nXkalakmul|8l373g11i01\nXkalax de Dzibalkú|8lf73n21i01\nXkaliahche|8ij76c1072\nXkanchakan|8jv6ze11i03\nXkanha|8f26zv20f34\nXkanhá|8l372411i05\nXkeulil|8gj6w920f36\nXkilimil|8ks74111i01\nXkiridz|8go6zq11i07\nXkopteil|8iz71y41i00\nXkua Xtuti|8a769y10gj8"];

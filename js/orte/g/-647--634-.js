@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. Ortsdaten: GeoNames (geonames.org), CC BY 4.0, gekürzt und umgeformt */
+(window.ORTG=window.ORTG||{})["هش"]=["","هشتجین (Hashatjīn)|9tthm84057\nهشترود (Hashtrūd)|9u4hip5057\nهشتل (Hashtal)|9rehxn3057\nهشتپر (Hashtpar)|9v0hnv6057\nهشتپر توالش (Hashtpar)|9v0hnv6057\nهشتگرد (Hashtgerd)|9pwhss6057\nهشينغن (Hechingen)|aobekw503d\nهشچه سفلی (Hashcheh-ye Soflá)|9bbhoh3057\nهشینگن (Hechingen)|aobekw503d"];

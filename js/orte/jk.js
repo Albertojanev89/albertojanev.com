@@ -1,0 +1,2 @@
+/* Automatisch erzeugt mit tools/orte_welt.py. © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright). Diese Datei: ODbL 1.0 */
+(window.ORTT=window.ORTT||{})["jk"]=["Microrregião do Sertão do Moxotó|Microrregião Viçosa|Microrregião Paracatu|Microrregião Belo Horizonte|Microrregião de São Miguel do Araguaia|Microrregião de Anápolis","JK|6akb11218d0\nJK|5cdakv203b1\nJK|5m6a9u203b2\nJK|5eaagz203b3\nJK|5x4a1910x24\nJK Nova Capital|5ola4320x25\nJK Setor Oeste|5ola4220x25"];
