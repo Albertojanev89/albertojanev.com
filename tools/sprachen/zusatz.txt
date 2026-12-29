@@ -15,7 +15,7 @@ Cirrusnebel|Veil Nebula|Riasnatá hmlovina|Nebulosa Velo|Nebulosa del Velo|Kopre
 Markarjan|Markarian’s Chain|Markarianova reťaz|Catena di Markarian|Cadena de Markarian|Markarjanov lanac|Цепочка Маркаряна
 LeoTriplett|Leo Triplet|Triplet v Levovi|Tripletto del Leone|Triplete de Leo|Lavov triplet|Триплет Льва
 Süden|South|Juh|Sud|Sur|Jug|Юг
-<1>Astronomical Visibility Model<2>: Nachtfotos planen, Einstellungen berechnen|<1>Astronomical Visibility Model<2>: plan night photos and calculate settings|<1>Astronomical Visibility Model<2>: naplánuj nočné fotky, vypočítaj nastavenia|<1>Astronomical Visibility Model<2>: pianificare foto notturne, calcolare le impostazioni|<1>Astronomical Visibility Model<2>: planificar fotos nocturnas, calcular ajustes|<1>Astronomical Visibility Model<2>: planiraj noćne fotografije, izračunaj postavke|<1>Astronomical Visibility Model<2>: планирование ночных фото и расчёт настроек
+<1>Stelluxia<2>: Nachtfotos planen, Einstellungen berechnen|<1>Stelluxia<2>: plan night photos and calculate settings|<1>Stelluxia<2>: naplánuj nočné fotky, vypočítaj nastavenia|<1>Stelluxia<2>: pianificare foto notturne, calcolare le impostazioni|<1>Stelluxia<2>: planificar fotos nocturnas, calcular ajustes|<1>Stelluxia<2>: planiraj noćne fotografije, izračunaj postavke|<1>Stelluxia<2>: планирование ночных фото и расчёт настроек
 <1>Astro-Labor<2>: vom Photon zum Pixel|<1>Astro lab<2>: from photon to pixel|<1>Astro laboratórium<2>: od fotónu k pixelu|<1>Laboratorio astro<2>: dal fotone al pixel|<1>Laboratorio astro<2>: del fotón al píxel|<1>Astro laboratorij<2>: od fotona do piksela|<1>Астролаборатория<2>: от фотона к пикселю
 Mond am Himmel|Moon in the sky|Mesiac na oblohe|Luna in cielo|Luna en el cielo|Mjesec na nebu|Луна на небе
 ca. {a}|approx. {a}|cca {a}|ca. {a}|aprox. {a}|oko {a}|около {a}
@@ -35,3 +35,57 @@ Salzburg|Salzburg|Salzburg|Salisburgo|Salzburgo|Salzburg|Зальцбург
 Kometen und Asteroiden: Bahnen aus Daten von NASA/JPL, <1>Quellen der 3D-Modelle<2>.|Comets and asteroids: orbits from NASA/JPL data, <1>sources of the 3D models<2>.|Kométy a asteroidy: dráhy z údajov NASA/JPL, <1>zdroje 3D modelov<2>.|Comete e asteroidi: orbite da dati NASA/JPL, <1>fonti dei modelli 3D<2>.|Cometas y asteroides: órbitas según datos de NASA/JPL, <1>fuentes de los modelos 3D<2>.|Kometi i asteroidi: putanje prema podacima NASA/JPL, <1>izvori 3D modela<2>.|Кометы и астероиды: орбиты по данным NASA/JPL, <1>источники 3D-моделей<2>.
 Kometen und Asteroiden sind mit den Bahndaten der NASA (JPL) und der Anziehung aller Planeten durchgerechnet.|Comets and asteroids are calculated from NASA (JPL) orbital data, including the pull of all the planets.|Kométy a asteroidy sú vypočítané z dráhových údajov NASA (JPL) vrátane príťažlivosti všetkých planét.|Comete e asteroidi sono calcolati con i dati orbitali della NASA (JPL) e l’attrazione di tutti i pianeti.|Los cometas y asteroides se calculan con los datos orbitales de la NASA (JPL) y la atracción de todos los planetas.|Kometi i asteroidi izračunani su prema NASA-inim (JPL) podacima o putanjama i privlačenju svih planeta.|Кометы и астероиды рассчитаны по орбитальным данным NASA (JPL) с учётом притяжения всех планет.
 Koma und Schweif sind nachgezeichnet, nicht gemessen.|Coma and tail are drawn in, not measured.|Kóma a chvost sú dokreslené, nie namerané.|Chioma e coda sono disegnate, non misurate.|La coma y la cola están dibujadas, no medidas.|Koma i rep su docrtani, a ne izmjereni.|Кома и хвост дорисованы, а не измерены.
+Schritte|Steps|Kroky|Passi|Pasos|Koraci|Шаги
+Motiv|Subject|Motív|Soggetto|Motivo|Motiv|Объект
+Bilder|Photos|Snímky|Foto|Fotos|Snimke|Снимки
+Ergebnis|Result|Výsledok|Risultato|Resultado|Rezultat|Результат
+Milchstraße mit Landschaft|Milky Way with landscape|Mliečna cesta s krajinou|Via Lattea con paesaggio|Vía Láctea con paisaje|Mliječna staza s krajolikom|Млечный Путь с пейзажем
+Panorama|Panorama|Panoráma|Panorama|Panorama|Panorama|Панорама
+Fotos|Photos|Fotky|Foto|Fotos|Fotografije|Фото
+Darks|Darks|Darky|Dark|Darks|Darkovi|Дарки
+Laden|Load|Nahrať|Carica|Cargar|Učitaj|Загрузить
+Flats|Flats|Flaty|Flat|Flats|Flatovi|Флеты
+Bias|Bias|Bias|Bias|Bias|Bias|Биас
+Bilder stacken|Stack photos|Zložiť snímky|Somma le foto|Apilar fotos|Složi snimke|Сложить снимки
+{n} Bilder stacken|Stack {n} photos|Zložiť snímky: {n}|Somma {n} foto|Apilar {n} fotos|Složi snimke: {n}|Сложить снимки: {n}
+Landschaft|Landscape|Krajina|Paesaggio|Paisaje|Krajolik|Пейзаж
+Fortschritt|Progress|Priebeh|Avanzamento|Progreso|Napredak|Ход работы
+Ganz|Whole|Celé|Intera|Entera|Cijela|Целиком
+Namen|Names|Názvy|Nomi|Nombres|Nazivi|Названия
+Horizont|Horizon|Obzor|Orizzonte|Horizonte|Obzor|Горизонт
+Einzelbild|Single frame|Jedna snímka|Foto singola|Foto suelta|Jedna snimka|Один кадр
+Gestackt|Stacked|Zložené|Sommata|Apilada|Složeno|Сложено
+Werkzeuge|Tools|Nástroje|Strumenti|Herramientas|Alati|Инструменты
+Licht|Light|Svetlo|Luce|Luz|Svjetlo|Свет
+Farbe|Colour|Farba|Colore|Color|Boja|Цвет
+Details|Details|Detaily|Dettagli|Detalles|Detalji|Детали
+Objekte|Objects|Objekty|Oggetti|Objetos|Objekti|Объекты
+Form|Shape|Tvar|Forma|Forma|Oblik|Форма
+Daten|Data|Údaje|Dati|Datos|Podaci|Данные
+Stil|Style|Štýl|Stile|Estilo|Stil|Стиль
+Original|Original|Originál|Originale|Original|Original|Оригинал
+Automatik|Automatic|Automatika|Automatico|Automático|Automatika|Автоматика
+Dunkel|Dark|Tmavý|Scuro|Oscuro|Tamno|Тёмный
+Helligkeit|Brightness|Jas|Luminosità|Brillo|Svjetlina|Яркость
+Kontrast|Contrast|Kontrast|Contrasto|Contraste|Kontrast|Контраст
+Auto|Auto|Auto|Auto|Auto|Auto|Авто
+Flach|Flat|Plochá|Piana|Plana|Ravna|Плоская
+Kugel|Sphere|Guľa|Sfera|Esfera|Kugla|Сфера
+Bearbeitet|Edited|Upravené|Ritoccata|Editada|Obrađeno|С обработкой
+Darks, Flats und Bias|Darks, flats and bias|Darky, flaty a bias|Dark, flat e bias|Darks, flats y bias|Darkovi, flatovi i bias|Дарки, флеты и биас
+Landschaft:|Landscape:|Krajina:|Paesaggio:|Paisaje:|Krajolik:|Пейзаж:
+. Sterne:|. Stars:|. Hviezdy:|. Stelle:|. Estrellas:|. Zvijezde:|. Звёзды:
+ATHYG-Katalog|ATHYG catalogue|Katalóg ATHYG|Catalogo ATHYG|Catálogo ATHYG|Katalog ATHYG|Каталог ATHYG
+. Sternbilder:|. Constellations:|. Súhvezdia:|. Costellazioni:|. Constelaciones:|. Zviježđa:|. Созвездия:
+von Olaf Frohn, BSD-Lizenz. Objekte:|by Olaf Frohn, BSD licence. Objects:|, autor Olaf Frohn, licencia BSD. Objekty:|di Olaf Frohn, licenza BSD. Oggetti:|de Olaf Frohn, licencia BSD. Objetos:|, autor Olaf Frohn, licenca BSD. Objekti:|, автор Olaf Frohn, лицензия BSD. Объекты:
+von Mattia Verga,|by Mattia Verga,|, autor Mattia Verga,|di Mattia Verga,|de Mattia Verga,|, autor Mattia Verga,|, автор Mattia Verga,
+{n} Bilder|{n} frames|{n} snímok|{n} foto|{n} fotos|{n} snimaka|Кадров: {n}
+Licht gesammelt|Light collected|Zozbierané svetlo|Luce raccolta|Luz recogida|Skupljeno svjetla|Собрано света
+{n} von {m}|{n} of {m}|{n} z {m}|{n} di {m}|{n} de {m}|{n} od {m}|{n} из {m}
+{n} gefunden|{n} found|nájdené: {n}|{n} trovati|{n} encontrados|pronađeno: {n}|найдено: {n}
+beste {n} von {a}|best {n} of {a}|najlepších {n} z {a}|i migliori {n} di {a}|los mejores {n} de {a}|najboljih {n} od {a}|лучшие {n} из {a}
+{n} Fotos|{n} photos|fotky: {n}|{n} foto|{n} fotos|fotografije: {n}|снимков: {n}
+Die {n} schärfsten|The {n} sharpest|{n} najostrejších|I {n} più nitidi|Los {n} más nítidos|{n} najoštrijih|{n} самых резких
+von {a} Bildern|of {a} frames|z {a} snímok|su {a} fotogrammi|de {a} fotogramas|od {a} snimaka|из {a} кадров
+{a}-mal|{a} times|{a}-krát|{a} volte|{a} veces|{a} puta|в {a} раза
+Blickwinkel|Angle of view|Uhol záberu|Angolo di campo|Ángulo de visión|Vidni kut|Угол обзора

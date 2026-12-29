@@ -28,12 +28,12 @@
 .u1 #p-wort::before{border-color:#fff;background:linear-gradient(90deg,var(--gold) 50%,transparent 50%)}
 #p-grund{color:#f0f0f0;max-width:52ch;line-height:1.5}
 #p-weiter{pointer-events:auto;margin-top:14px;background:var(--gold);border-color:#fff;color:#020304;border-radius:5px;text-shadow:none}
-#p-weiter:hover{background:#afe4fd}
+#p-weiter:hover{background:#d6d6d6}
 /* Zeitleiste */
 .pl-leiste{background:#020304;border-radius:0 0 22px 22px;padding:18px clamp(14px,2.4vw,30px) 22px}
 .pl-jetzt{display:flex;align-items:center;gap:14px;margin:0 0 14px}
 #p-play{flex:none;width:56px;height:56px;padding:0;border-radius:50%;background:var(--gold);border-color:#fff;display:grid;place-items:center}
-#p-play:hover{background:#afe4fd}
+#p-play:hover{background:#d6d6d6}
 #p-play svg{width:22px;height:22px;fill:#020304}#p-play .pa,#p-play[aria-pressed=true] .pp{display:none}#p-play[aria-pressed=true] .pa{display:block}
 .pl-jetzt p{margin:0;line-height:1.35}
 #p-uhr{color:#fff;font-size:1.5rem;font-weight:300;font-variant-numeric:tabular-nums}
@@ -42,14 +42,14 @@
 .pl-gitter>span{color:#cfcfcf;font-size:.88rem;line-height:1.2}
 .pl-b{position:relative;height:12px;margin:6px 0;border-radius:6px;background:#080b0f;overflow:hidden}
 .pl-b i{position:absolute;top:0;bottom:0;border-radius:6px}
-#b-dunkel i{background:#3fa5d4}#b-gc i{background:#61cafb}#b-mond i{background:#9ddefc}#b-gut i{background:var(--gold)}
+#b-dunkel i{background:#ff3b49}#b-gc i{background:#ff6d77}#b-mond i{background:#cccccc}#b-gut i{background:var(--gold)}
 .pl-b.gross{height:22px;border-radius:8px}.pl-gitter>.gutt{color:var(--gold);font-weight:600}
 .pl-spur{position:relative;height:44px}
 .pl-spur input{position:absolute;inset:0 -12px;width:calc(100% + 24px);height:44px;margin:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
-.pl-spur input::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:#2a3f5e}
-.pl-spur input::-moz-range-track{height:4px;border-radius:2px;background:#2a3f5e}
-.pl-spur input::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-10px;border-radius:50%;background:#fff;border:0;box-shadow:0 0 0 5px rgba(157,222,252,.4)}
-.pl-spur input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:0;box-shadow:0 0 0 5px rgba(157,222,252,.4)}
+.pl-spur input::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:#444444}
+.pl-spur input::-moz-range-track{height:4px;border-radius:2px;background:#444444}
+.pl-spur input::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-10px;border-radius:50%;background:#fff;border:0;box-shadow:0 0 0 5px rgba(204,204,204,.4)}
+.pl-spur input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:0;box-shadow:0 0 0 5px rgba(204,204,204,.4)}
 #p-stunden{position:relative;height:20px}
 #p-stunden span{position:absolute;transform:translateX(-50%);color:#b5b5b5;font-size:.84rem;line-height:20px;font-variant-numeric:tabular-nums}
 .pl-bars{position:relative;display:grid}
@@ -60,13 +60,13 @@
 /* Wegweiser und Hilfen */
 .pl h2{margin:clamp(36px,5vw,56px) 0 12px;scroll-margin-top:16px}.pl #wahl{margin-top:22px}.pl #himmel{margin-top:14px}
 .pl-leiste+.pl-hilfe{margin-top:14px}.pl-hilfe{margin:0 0 16px;color:#bdbdbd;font-size:.95rem}
-#p-beste{color:#afe4fd;font-size:1.12rem;margin-bottom:4px}
+#p-beste{color:#d6d6d6;font-size:1.12rem;margin-bottom:4px}
 /* Checkliste */
 #p-checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 #p-checks li{padding:18px;border-radius:8px;background:#030405;border:1px solid #0a0d13}
 #p-checks span{display:inline-flex;align-items:center;gap:8px;color:#cfcfcf;font-size:.86rem;margin-bottom:12px}
 #p-checks span::before{content:"";width:22px;height:22px;border-radius:50%;background:#0d1219 center/14px no-repeat}
-#p-checks .c2 span{color:#afe4fd}#p-checks .c2 span::before{background-color:var(--gold);background-image:url("/bilder/ja.svg")}
+#p-checks .c2 span{color:#d6d6d6}#p-checks .c2 span::before{background-color:var(--gold);background-image:url("/bilder/ja.svg")}
 #p-checks .c0 span::before{background-color:#d9d9d9;background-image:url("/bilder/nein.svg")}
 #p-checks .c1 span::before{background:linear-gradient(90deg,var(--gold) 50%,#0d1219 50%)}
 #p-checks b{display:block;color:var(--mut);font-weight:400;font-size:.9rem}
@@ -75,17 +75,17 @@
 /* Wetter */
 .pl-w{padding:clamp(18px,2.4vw,28px);border-radius:8px;background:#020304}
 .pl-w p{max-width:none}#w-text{margin:0 0 16px;color:#eee}
-#w-knopf{background:var(--gold);border-color:#fff;color:#020304;border-radius:5px;padding:10px 26px}#w-knopf:hover{background:#afe4fd}
+#w-knopf{background:var(--gold);border-color:#fff;color:#020304;border-radius:5px;padding:10px 26px}#w-knopf:hover{background:#d6d6d6}
 #w-hinweis{margin:14px 0 0}#w-stand{margin:18px 0 0}
 #w-werte{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px 24px;margin:0}
 #w-werte dt{color:var(--mut);font-size:.88rem}#w-werte dd{margin:0;color:#fff;font-size:1.25rem;font-weight:300;line-height:1.35}#w-werte .kl{color:#bdbdbd;font-size:.84rem;font-weight:400}
 #w-tage{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(118px,1fr);gap:8px;overflow-x:auto;margin-top:22px;padding:3px}
 #w-tage:empty,#w-werte:empty{display:none}
 #w-tage button{display:grid;justify-items:start;align-content:start;gap:4px;padding:12px;border-radius:8px;border-color:#0a0d13;background:#030506;text-align:left}
-#w-tage b{font-weight:600}#w-tage i{width:100%;height:8px;border-radius:4px;margin:4px 0;background:linear-gradient(90deg,#7bd3fc var(--w),#22324b var(--w))}
+#w-tage b{font-weight:600}#w-tage i{width:100%;height:8px;border-radius:4px;margin:4px 0;background:linear-gradient(90deg,#ff7f88 var(--w),#373737 var(--w))}
 #w-tage span{font-weight:500;font-size:.86rem;color:#eee}#w-tage small,#w-tage em{font:400 .8rem/1.3 var(--sans);color:#b9b9b9}
 #w-tage .top{border-color:#fff;background:#090c10}#w-tage [aria-pressed=true]{outline:2px solid #fff;outline-offset:1px}
-#b-wolken i{background:#75d1fb}
+#b-wolken i{background:#ff7b84}
 /* Mondkalender */
 .pl-mk{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:clamp(44px,6vw,68px) 0 14px}
 .pl-mk h2{margin:0}.pl-mk div{display:flex;gap:8px;align-items:center}
@@ -95,14 +95,14 @@
 #k-tage button{display:grid;justify-items:center;align-content:center;gap:5px;min-height:98px;padding:8px 2px;border-color:#080a0f;background:#020304;border-radius:8px}
 #k-tage b{font-weight:500;font-size:1rem;line-height:1}
 #k-tage small{font-weight:400;font-size:.8rem;color:#b9b9b9;line-height:1}
-#k-tage .u2{background:#090c10;border-color:#fff}#k-tage .u2 b{color:#afe4fd}
+#k-tage .u2{background:#090c10;border-color:#fff}#k-tage .u2 b{color:#d6d6d6}
 #k-tage .u1{border-color:#fff;border-style:dashed}
 #k-tage .heute b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
 #k-tage [aria-pressed=true]{outline:2px solid #fff;outline-offset:1px}
-.mo0{fill:#0c1117}.mo1{fill:#cbeefe}
+.mo0{fill:#0c1117}.mo1{fill:#e4e4e4}
 .pl-leg{display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 0;color:#cfcfcf;font-size:.88rem;max-width:none}
 .pl-leg span::before{content:"";display:inline-block;width:14px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px;border:1px solid #080a0f;background:#020304}
-.pl-leg .a::before{background:#090c10;border-color:#fff}.pl-leg .b::before{border:1px dashed #fff}.pl-leg .c::before{border-color:#263854}
+.pl-leg .a::before{background:#090c10;border-color:#fff}.pl-leg .b::before{border:1px dashed #fff}.pl-leg .c::before{border-color:#3d3d3d}
 @media (max-width:760px){
 .w.pl{padding-left:14px;padding-right:14px}#k-tage small span{display:none}.pl-wahl{grid-template-columns:minmax(0,1fr)}
 .pl-buehne{height:clamp(480px,74vh,620px)}

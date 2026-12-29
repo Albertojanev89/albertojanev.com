@@ -1,0 +1,251 @@
+1|What is a star?|stars shine why|A ball of hot gas held together by its own weight. In the core hydrogen fuses into helium. That energy pushes outwards while gravity pulls inwards, and the two stay balanced for billions of years.
+2|Where does the Sun get its energy?|fusion hydrogen helium|From nuclear fusion. Four hydrogen nuclei become one helium nucleus, and about 0.7 percent of the mass turns into energy. The Sun converts more than 4 million tonnes of mass into light every second.
+3|How can nuclei fuse at all?|tunnel effect fusion|Nuclei repel each other, and even 15 million degrees is not really enough. Quantum tunnelling helps: sometimes a particle passes a barrier it lacks the energy for. Without it the Sun would not shine.
+4|How hot is the Sun?|temperature|About 5,500 degrees Celsius at the visible surface and around 15 million in the core. The thin outer corona is again more than a million degrees hot. Exactly why is not fully understood.
+5|What are sunspots?|spots cycle magnetic|Places where strong magnetic fields slow the heat from below. They are over 1,000 degrees cooler and look dark. Their number follows a cycle of about 11 years. **Only photograph the Sun with a solar filter in front of the lens.**
+6|How do auroras form?|northern lights polar aurora|Charged particles from the Sun are guided by Earth's magnetic field and make the upper air glow. Green and red mostly come from oxygen, violet from nitrogen. After a strong solar storm they can be seen in Austria too.
+7|How is a star born?|formation birth cloud|In a cold, dense gas cloud gravity wins over pressure. The cloud collapses and heats up until fusion starts in the core. Usually many stars form together, which is why there are star clusters.
+8|How long do stars live?|lifetime age|It depends on mass. The Sun lives about 10 billion years and is nearly halfway through. Heavy stars burn out in millions of years. Small red dwarfs last longer than the present age of the universe.
+9|What happens to the Sun in the end?|death dies end|In about 5 billion years it swells into a red giant, sheds its shell and remains as a white dwarf the size of Earth. For life on Earth it will get too warm much earlier.
+10|What is a red giant?|betelgeuse arcturus|An old star whose core has run out of hydrogen. Its shell expands and cools, so it glows orange to red. Arcturus and Aldebaran are examples; Betelgeuse is even a supergiant.
+11|What is a white dwarf?|sirius b|The burnt-out core of a star like the Sun: as big as Earth, as heavy as the Sun. A teaspoon of it would weigh tonnes. A quantum effect of the electrons holds it up, but only to about 1.4 solar masses.
+12|What is a neutron star?|magnetar density|The remnant of a supernova: more than one solar mass squeezed into about 20 kilometres. Electrons and protons have become neutrons.
+13|What is a pulsar?|crab blinking|A fast-spinning neutron star whose beam sweeps past us like a lighthouse. The pulsar in the Crab Nebula M1 spins about 30 times per second.
+14|What is a supernova?|explosion|The explosion of a star. Either the iron core of a very massive star collapses, or a white dwarf exceeds its mass limit. For weeks it can shine like a whole galaxy. M1 is the remnant of a supernova from the year 1054.
+15|What is the difference between a nova and a supernova?||In a nova only a thin layer of hydrogen ignites on a white dwarf, and the star survives. In a supernova the star is destroyed or its core collapses.
+16|Where do the elements come from?|gold iron carbon stardust|Hydrogen and most helium date from the first minutes after the Big Bang. Carbon, oxygen and much up to iron form in stars. Gold needs many neutrons, for example when neutron stars merge. You really are made of stardust.
+17|Why do stars have different colours?|color blue red|Colour shows temperature. Red stars have about 3,000 kelvin, yellow ones like the Sun nearly 6,000, blue ones over 10,000. Compare Betelgeuse and Rigel in Orion, and expose briefly so the colours do not burn out.
+18|What are spectral classes?|type obafgkm|An order of stars by temperature: O, B, A, F, G, K, M, from hot to cool, recognised by dark lines in the spectrum. The Sun is a G star, Vega an A star, Betelgeuse an M star.
+19|What does the Hertzsprung-Russell diagram show?|main sequence|It plots stars by temperature and luminosity. Most lie on a diagonal band, the main sequence, where they burn hydrogen. Giants are at the top right, white dwarfs at the bottom left.
+20|What is a double star?|binary albireo|Two stars orbiting each other. Their orbits are the only direct way to measure stellar masses. Albireo in Cygnus is a lovely target, one orange and one blue.
+21|What are variable stars?|cepheid algol|Stars whose brightness changes. Some pulsate, others are covered by a companion like Algol. Cepheids are useful: the slower they pulse, the brighter they really are, which gives distances.
+22|How big can stars get?|largest biggest|By mass from about a twelfth to well over a hundred Suns. Supergiants like Betelgeuse can be several hundred times wider than the Sun.
+23|What is a brown dwarf?||An object between planet and star. Below about 0.08 solar masses it cannot fuse hydrogen steadily. It glows faintly in infrared and slowly cools.
+24|Why do stars have spikes in photos?|rays starburst aperture|That is diffraction at the straight blades of the aperture or the struts of a telescope. An even number of blades gives the same number of spikes, an odd number twice as many. For round stars open the aperture fully.
+25|Why do stars twinkle?|flicker|Layers of air with different temperatures keep bending the light slightly. Planets are small discs, so it averages out. For planet photos you want calm air with little twinkling.
+26|What are open star clusters?|pleiades|Groups of dozens to thousands of stars born together. The Pleiades M45 are about 100 million years old and worth shooting from 85 mm.
+27|What are globular clusters?|m13 hercules|Dense balls of up to a million very old stars, mostly over 10 billion years old. M13 in Hercules is the finest in the northern sky, from about 400 mm.
+28|What is a black hole?|gravity|A region nothing can escape from, not even light. It forms when enough mass sits in too little space. Its edge is the event horizon. Gravity and hot infalling gas give it away.
+29|How big is a black hole?|radius size horizon|About 3 kilometres in radius per solar mass. A hole with 10 solar masses has 30 kilometres. Earth would have to be squeezed to a radius of just under 9 millimetres.
+30|What is at the centre of the Milky Way?|sagittarius center core|A black hole with about 4 million solar masses called Sagittarius A*. Stars orbiting it closely reveal its mass. Dust hides it in visible light; your photo shows the star clouds in front.
+31|Does a black hole suck everything in?|danger|No. From afar it acts like any body of the same mass. If the Sun suddenly became a black hole, Earth would keep its orbit, only dark and cold.
+32|What is an accretion disc?|disk hot gas|Gas falling onto a compact object first circles it in a disc. Friction heats it until it shines, often in X-rays, releasing far more energy than fusion.
+33|What is a quasar?|active galaxy|The bright core of a distant galaxy where a giant black hole swallows gas. The brightest is 3C 273 in Virgo, about magnitude 13 and over 2 billion light-years away. With tracking you can photograph it as a point.
+34|What are gamma-ray bursts?||Short, violent flashes of gamma rays from distant galaxies. Long ones mostly come from collapsing massive stars, short ones from merging neutron stars.
+35|What are gravitational waves?|ligo|Tiny distortions of space travelling at the speed of light, made for example by two merging black holes. They were first measured directly in 2015.
+36|How big is the Milky Way?|size diameter|The disc is about 100,000 light-years across with roughly 100 to 400 billion stars. We live about 26,000 light-years from the centre, in the Orion Arm.
+37|Why do we see the Milky Way as a band?|stripe|We sit inside the disc and look at it edge-on. Along the disc billions of stars line up. The dark gaps are not holes but dust hiding the light behind.
+38|When is the Milky Way centre best seen?|best time season month core|In Central Europe from about April to September: before dawn in spring, around midnight in June and July, in the early evening in September. It always stays low, so find a clear view to the south.
+39|Can I see the Milky Way in winter?|orion|Yes, the fainter side. In winter we look away from the centre. The band runs through Orion, Gemini and Auriga, with the Orion Nebula, Rosette Nebula and Pleiades.
+40|How fast does the Milky Way rotate?|rotation orbit|The Sun moves at about 220 to 240 kilometres per second and still needs about 230 million years per lap. Last time we were here, the first dinosaurs lived.
+41|How do spiral arms form?|spiral|The arms are mostly density waves, like a traffic jam. Stars and gas pass through, gas is compressed and new stars form. That is why arms look blue with red nebulae.
+42|What types of galaxies are there?|kinds elliptical spiral|Spirals with a disc and arms, ellipticals of mostly old stars, and irregular ones. Many spirals have a central bar, including the Milky Way.
+43|How far away is the Andromeda Galaxy?|m31 distance|About 2.5 million light-years. It is the most distant thing easily seen with the naked eye. It spans over 3 degrees, six full Moons. 85 to 200 mm are enough.
+44|Will Andromeda collide with us?|collision merge|It is moving towards us. Whether they really merge in some billion years is open according to newer calculations. Stars would hardly ever collide.
+45|What is the Local Group?||Our galaxy family: the Milky Way, Andromeda, M33 and many dwarf galaxies, a few million light-years across.
+46|What is a galaxy cluster?|virgo coma|Hundreds to thousands of galaxies held together by gravity, with very hot gas between them. The nearest big one is the Virgo Cluster, about 55 million light-years away, a spring target.
+47|What is dark matter?|invisible mass|Matter that emits no light but shows itself through gravity. Stars at the edge of galaxies orbit far too fast for the visible mass. There is about five times as much of it as normal matter. Nobody knows what it is.
+48|What is a gravitational lens?|einstein ring lensing|Mass bends space and light. If a heavy galaxy sits in front of a more distant one, we see the rear one distorted, multiplied or as a ring.
+49|What are stellar populations?|metal old|Young disc stars contain more heavy elements made by earlier stars: population I, like the Sun. Old stars in the halo have hardly any: population II.
+50|What are cosmic rays?|hot pixel|Fast charged particles from space, mostly protons. If one hits your sensor, a bright dot or short streak appears in one frame. Stacking removes it.
+51|What is a nebula?|nebulae kinds|A cloud of gas and dust between the stars. There are glowing nebulae, reflection nebulae that scatter starlight, dark nebulae, and remains of dead stars such as the Ring and Crab nebulae.
+52|Why are many nebulae red?|hydrogen glow|Hot young stars strip electrons from hydrogen. When one is caught again it steps down, and the jump from level 3 to 2 always gives red light at 656 nanometres, called H-alpha.
+53|Why are some nebulae blue?|reflection|Fine dust scatters starlight, and blue more than red. You see this around the Pleiades. Narrowband filters do not help here, only dark skies and long total exposure.
+54|Why are nebulae turquoise or green?|oiii oxygen teal|That is oxygen missing two electrons, OIII, glowing at 496 and 501 nanometres. You see it in the Ring Nebula M57, the Dumbbell M27 and the Veil Nebula.
+55|What is a planetary nebula?|ring dumbbell|The shed shell of a dying star like the Sun. It has nothing to do with planets and glows only a few ten thousand years. Good targets are M57 and M27.
+56|What are dark nebulae?|horsehead dust|Dense, cold dust clouds that block the light behind them, like the Horsehead Nebula or the dark lanes in the Milky Way. New stars form inside.
+57|What is interstellar dust made of?|grains|Tiny grains, mostly under a thousandth of a millimetre: silicates, carbon and ice. It absorbs blue more than red, so stars behind it look redder.
+58|How thin is the gas in space?|density vacuum|On average about one atom per cubic centimetre, in bright nebulae hundreds to thousands. A nebula is visible only because it is light-years thick.
+59|What is H-alpha?|modified camera filter|The deep red light of hydrogen at 656 nanometres. The filter in normal cameras often passes only part of it. An astro-modified camera records much more, but Orion and Lagoon nebulae work without.
+60|What does a narrowband filter do?|light pollution duoband|It passes only the colours gas nebulae glow in and blocks most city light. It does nothing useful for galaxies, clusters and reflection nebulae.
+61|What is the 21-centimetre line?|radio hydrogen|Radio waves from cold hydrogen, made when the electron's spin flips. They pass through dust and helped map the arms of the Milky Way.
+62|How old is the universe?|age world|About 13.8 billion years, from its expansion and the cosmic background radiation.
+63|What was the Big Bang?|beginning|Not a bang in one place but the hot, dense early state of all space, which has been expanding ever since. What was at the very start, physics cannot say today.
+64|Is the universe expanding?|hubble expansion|Yes. The farther a galaxy, the faster its distance grows, by about 70 kilometres per second for every 3.26 million light-years. Different methods give 67 to 73, still unexplained.
+65|What is redshift?|doppler|Light from distant galaxies arrives with longer, redder waves because space stretched on the way. At z = 1 each wave is twice as long as at the start.
+66|What is the cosmic background radiation?|cmb microwave|The oldest light we can see. About 380,000 years after the Big Bang the universe became transparent. Today that light is microwaves at 2.7 kelvin.
+67|What is dark energy?|accelerating|A name for whatever speeds up the expansion of the universe, discovered in 1998 with distant supernovae. It makes up about 70 percent of all energy.
+68|What is the universe made of?|composition|About 5 percent normal matter, 27 percent dark matter and 68 percent dark energy.
+69|How big is the universe?|size observable infinite|The observable part reaches about 46 billion light-years in every direction, because space stretched while light travelled. Nobody knows how big the whole is.
+70|Why is the night sky dark?|olbers paradox|Because the universe has an age: light from very far away has not reached us yet. Expansion weakens it further.
+71|What happened in the first minutes?|helium|It was hot enough for fusion everywhere. Afterwards matter was about three quarters hydrogen and one quarter helium, with traces of lithium.
+72|What was inflation?||A theory that space expanded extremely fast in the first tiny fraction of a second. It would explain why the universe looks so even. It is not proven.
+73|How did the first galaxies form?|early|Small density differences grew through gravity. Dark matter clumped first, gas fell in and became stars. The first appeared a few hundred million years after the Big Bang.
+74|What is spacetime?|relativity einstein|Einstein joined space and time into one. Mass curves it, and we feel this as gravity. Clocks run slower near large masses, which satellite navigation must take into account.
+75|How did the solar system form?|origin|About 4.6 billion years ago a gas cloud collapsed. The Sun formed in the middle with a flat disc around it, where dust and ice clumped into planets.
+76|Which planets are there?|list order eight|From the inside: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Besides Earth you can see five of them with the naked eye.
+77|Why is Pluto no longer a planet?|dwarf|Since 2006 a planet must have cleared its orbit. Pluto shares its zone with many icy bodies, so it counts as a dwarf planet.
+78|What are Saturn's rings made of?|ring|Almost only ice, from dust to house size. They are about 280,000 kilometres across but mostly just tens of metres thick. You see them from about 25x magnification.
+79|Why is Mars sometimes so bright?|opposition|About every 26 months Earth overtakes Mars. Then it is close to us and visible all night. That is the best time for photos.
+80|What is an opposition?|conjunction|An outer planet stands exactly opposite the Sun. It rises at sunset and is brightest and largest. Venus and Mercury never have one.
+81|Why do planets sometimes move backwards?|retrograde|It only looks that way when Earth overtakes an outer planet. Photograph Mars every few days at the same focal length and you get the loop in one picture.
+82|What do Kepler's laws say?|orbit ellipse|Planets move on ellipses with the Sun at one focus. They are faster near the Sun. The larger the orbit, the longer the year.
+83|Why does Jupiter have stripes?|red spot moons|It rotates in under 10 hours, pulling its clouds into bands. The Great Red Spot is a storm larger than Earth. You can catch the four bright moons with 200 mm and under a second.
+84|Why is Venus so bright?|morning evening star|It is close and its thick clouds reflect about three quarters of the sunlight. In a telescope it shows phases like the Moon.
+85|What are asteroids?|belt|Chunks of rock and metal, mostly between Mars and Jupiter. Jupiter kept them from becoming a planet. The belt is far emptier than in films.
+86|What is a comet?|tail|A chunk of ice and dust a few kilometres wide. Near the Sun ice evaporates into a head and two tails, a curved dust tail and a straight bluish gas tail, both pointing away from the Sun.
+87|What are shooting stars?|meteor meteors perseids|Dust and small stones burning up about 100 kilometres high. Best nights: Perseids around 12 August, Geminids around 14 December. Use a wide lens, open aperture and shoot without pauses.
+88|What is zodiacal light?||A faint cone of light on the horizon: sunlight scattered by dust between the planets. Best in February and March after dusk, under very dark skies.
+89|How are planets around other stars found?|exoplanet transit|Mostly indirectly: the star dims as the planet passes in front, or it wobbles slightly. Several thousand are confirmed.
+90|Is there life in space?|aliens extraterrestrial|None has been found so far. The ingredients are everywhere, and scientists look on Mars, icy moons and distant planets. I do not count, I am made of calculated dots.
+91|Why does the Moon have phases?|crescent|Half of the Moon is always lit. Depending on its position we see more or less of it. Earth's shadow has nothing to do with it. A cycle takes 29.5 days.
+92|Why do we always see the same side of the Moon?|far side|It turns once on its axis per orbit, slowed by Earth's tides. Because it wobbles a little we see about 59 percent over time.
+93|When and how do I photograph the Moon?|settings craters exposure|Around half Moon, when low light gives craters long shadows. Start with ISO 100, f/8, 1/125 s, shorter at full Moon, then check the histogram.
+94|How did the Moon form?|origin theia|Probably a Mars-sized body hit the young Earth about 4.5 billion years ago, and the debris became the Moon.
+95|What is earthshine?||The faint glow of the Moon's dark side at a thin crescent: sunlight reflected by Earth. Try one to two seconds at f/4 and ISO 800, plus a shorter shot for the crescent.
+96|What is a supermoon?|perigee|A full Moon near Earth, up to about 14 percent larger than a distant one. The huge Moon at the horizon is an illusion.
+97|How does a lunar eclipse happen?|blood moon|The full Moon passes through Earth's shadow. Our atmosphere bends red light into it. During totality expose much longer, often about a second at ISO 800 and f/5.6.
+98|How does a solar eclipse happen?|corona|The new Moon passes in front of the Sun. It fits because the Sun is about 400 times larger and 400 times farther away. **Never look or shoot without a proper solar filter, except during totality.**
+99|Why are there tides?|ebb flow|The Moon pulls harder on the near side of Earth than on the far side, making two bulges. At full and new Moon the Sun adds to it.
+100|How far away is the Moon?|distance|384,400 kilometres on average, 1.3 seconds for light. It moves away by almost 4 centimetres a year.
+101|Why do the stars move?|rotation|Earth rotates, 15 degrees per hour. In long exposures stars become trails, longest at the celestial equator and shortest near the Pole Star.
+102|What is the Pole Star?|polaris north find|The star Earth's axis almost points at, so it stays put. Extend the two rear stars of the Big Dipper's bowl five times. Its height equals your latitude.
+103|What are right ascension and declination?|coordinates|The longitude and latitude of the sky. Declination runs from +90 to −90 degrees, right ascension from 0 to 24 hours.
+104|What do azimuth and altitude mean?|height direction|Azimuth is the compass direction: north 0, east 90, south 180, west 270. Altitude is the angle above the horizon. A fist at arm's length is about 10 degrees.
+105|What is sidereal time?|star day|A clock set by the stars. Earth turns once relative to them in 23 hours 56 minutes, so each star rises about 4 minutes earlier every day.
+106|Why are there seasons?|axis tilt|Because Earth's axis is tilted by 23.4 degrees. Distance to the Sun plays no role; we are closest in January.
+107|What is astronomical twilight?|dark dusk|Only when the Sun is 18 degrees below the horizon is the sky fully dark. Civil twilight ends at 6, nautical at 12 degrees.
+108|What is the blue hour?|golden|When the Sun is about 4 to 8 degrees below the horizon. The sky is deep blue and the landscape still has light, ideal for your foreground frame.
+109|What is precession?|axis vega|Earth's axis wobbles like a top, one turn in about 26,000 years. In about 12,000 years it will point near Vega.
+110|Why are winter constellations different from summer ones?|season|At night we always look away from the Sun, and Earth circles it. After half a year we look the other way: Orion in winter, Scorpius in summer.
+111|What is the ecliptic?|zodiac|The line the Sun follows through the constellations. The Moon and planets always stay close to it. A bright steady point there is usually a planet.
+112|What is a light-year?|distance|The distance light covers in a year, about 9.5 trillion kilometres. The nearest star after the Sun is 4.2 light-years away.
+113|What is a parsec?|parallax|A distance of 3.26 light-years. From there the Earth-Sun distance spans one arcsecond.
+114|How is the distance to stars measured?|parallax ladder|Nearby by parallax: how far a star shifts over half a year. Farther out by comparing true and apparent brightness, for example of Cepheids and supernovae.
+115|What does magnitude mean?|brightness|The scale of brightness. Small numbers are bright, and five steps are a factor of 100. Sirius has −1.5, the Pole Star about 2, the naked eye reaches about 6.
+116|What is absolute magnitude?|luminosity|The brightness a star would have from 32.6 light-years. The Sun would be only magnitude 4.8.
+117|Why do I look into the past?|old light|Because light takes time. You see the Sun as it was 8 minutes ago, the Orion Nebula about 1,350 years ago, Andromeda 2.5 million years ago.
+118|What is extinction?|airmass horizon|Air absorbs and scatters light. At 30 degrees altitude there is twice as much air as overhead, at 10 degrees almost six times. Shoot targets when they are high.
+119|What is light?|wave particle|An electromagnetic wave that arrives in tiny portions, photons. It travels like a wave and lands like a particle. Your sensor counts those hits.
+120|What is a photon?|energy|The smallest portion of light. Its energy depends only on colour; blue has more than red. There are no half photons, which is why faint light is noisy.
+121|What does the double-slit experiment show?|interference|Single particles land as dots, yet many of them form a wave pattern. If you measure which slit they take, the pattern disappears.
+122|What is the uncertainty principle?|heisenberg|Position and momentum cannot both be fixed exactly. That is a limit of nature, not of instruments.
+123|What is the Schrödinger equation?|wave function|It describes how a particle's wave changes, and so how likely the particle is found where. It explains the energy levels of atoms.
+124|What is entanglement?|bell spooky|Two particles share one state. Measure one and the other fits at once, however far away. You cannot send messages faster than light with it.
+125|What is superposition?|cat|A quantum system can be in a mixture of possibilities until it is measured. Schrödinger's cat shows how strange that would be for big things.
+126|What is quantum tunnelling?|tunneling barrier|A particle can pass a barrier without having enough energy. The Sun's fusion needs it, and memory cards use it.
+127|What is spin?|electron qubit|A basic property like a tiny angular momentum. Measured on electrons it is only up or down. Magnetism builds on it.
+128|What are fermions and bosons?|pauli|Fermions such as electrons never share the same state, so atoms have shells. Bosons such as photons can, which makes lasers possible.
+129|Why do atoms emit only certain colours?|lines energy levels|Electrons sit on fixed levels. A jump down releases exactly one energy, so one colour. Each element has its own pattern, which tells us what stars are made of.
+130|What is a spectrum?|prism spectroscopy|Light split into colours. Dark lines show what a star's shell absorbs, bright lines show glowing gas, and small shifts reveal speed.
+131|What is a black body?|planck radiation|An ideal emitter whose light depends only on temperature. Twice the temperature gives 16 times the radiation. White balance in kelvin is based on it.
+132|What kinds of radiation are there?|electromagnetic xray infrared|Radio, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. All are light with different wavelengths.
+133|What is synchrotron radiation?||It arises when very fast electrons circle magnetic field lines. The bluish glow inside the Crab Nebula comes from it.
+134|How fast is light?|speed|299,792 kilometres per second. 1.3 seconds to the Moon, a good 8 minutes to the Sun. Nothing moves faster through space.
+135|Why is the sky blue?|sunset red|Air scatters blue light far more than red. In the evening the path is so long that mostly red remains.
+136|What are neutrinos?||Almost massless particles that hardly react with matter. About 65 billion from the Sun pass through every square centimetre of you per second.
+137|Which telescopes are there?|buy refractor reflector|Refractors are sturdy and contrasty, reflectors give much aperture for the money. To start astrophotography, good tracking matters more than the telescope.
+138|What does more aperture bring?|resolution diameter|More light and finer detail. Twice the diameter collects four times the light. Our air usually limits sharpness to about 2 arcseconds.
+139|What is diffraction?|sharpness|Light spreads behind an opening, so every point becomes a small disc. Stopping down makes it larger. For stars f/2 to f/4 is usually ideal; from about f/11 you lose sharpness.
+140|What is seeing?|turbulence|The unrest of the air. It blurs stars to about 2 to 4 arcseconds. That is why planets are filmed and only the sharpest frames are stacked.
+141|What is an equatorial mount?|tracker polar alignment|One axis points at the celestial pole and turns with the sky, so stars stay points. Travel trackers do this on a photo tripod. The longer the lens, the more exact the alignment must be.
+142|Why are telescopes sent into space?|hubble webb|No twinkling, and light our air blocks, such as infrared and X-rays, gets through. James Webb sees infrared and looks through dust.
+143|How do radio telescopes work?|dish|Big dishes collect radio waves. Linking many makes them as sharp as one the size of their distance. That gave the first image of a black hole's shadow in 2019.
+144|Which settings for the Milky Way?|iso exposure camera start|Start with 14 to 24 mm, aperture wide open, ISO 3200 to 6400, 8 to 20 seconds, RAW, about 4,000 to 5,000 kelvin. Tell me camera, focal length and aperture and I will calculate the longest time.
+145|How do I focus at night?|sharp infinity|Autofocus off, live view on a bright star at full magnification, turn until it is as small as possible. Check again after an hour, because cold shifts focus.
+146|Which ISO at night?|noise|ISO collects no light. Many cameras gain little above ISO 800 to 3200. With a wide lens under dark skies ISO 1600 to 6400 is common. More time or frames always help more.
+147|How many frames should I stack?|number photos images|Noise falls with the square root: 4 frames halve it, 16 quarter it. For the Milky Way 10 to 30 are worthwhile, for nebulae as many hours as possible.
+148|What does stacking do?|why benefit|The subject is the same in every frame, noise is different. The average keeps the subject and smooths the noise.
+149|What are darks, flats and bias?|calibration|**Darks**: cap on, same time, ISO and temperature. **Flats**: an evenly lit surface, same focus and aperture. **Bias**: cap on, shortest time. They remove hot pixels, dust, dark corners and the base pattern. 15 to 30 each.
+150|What are lights?||The actual photos of the sky. Keep time, ISO, aperture and focus the same.
+151|How do I shoot star trails?|circles|Many frames of 30 seconds without pauses, f/2.8 to f/4, ISO 400 to 1600, then combine. Point north for circles. It looks impressive from two hours.
+152|How do I photograph planets?|video jupiter saturn|With 1,000 mm or more, as a video. Record thousands of short frames and stack only the sharpest.
+153|How do I shoot nebulae without tracking?|tripod untracked|With many short frames: 85 to 135 mm, f/2, 1 to 3 seconds, ISO 3200, 200 or more. The Orion Nebula M42 in winter is the best start.
+154|What is the 500 rule?|npf formula|500 divided by focal length gives the seconds. On modern sensors stars already trail with it. The NPF rule is more exact; give me camera, focal length and aperture.
+155|How do I find a dark place?|light pollution location|The farther from cities the better, and the direction of your subject matters most. Go around new Moon in clear, dry air.
+156|Does the Moon disturb astrophotography?|moonlight|Yes, for everything faint. A full Moon almost hides the Milky Way. Plan around new Moon. A thin crescent can light the landscape nicely.
+157|Why are my stars streaks?|trails blurry oval|All in one direction: exposure too long or tracking off. Only in the corners: the lens, stop down one step. Jagged: shake, so turn off stabilisation and use the self-timer.
+158|How do I prevent dew on the lens?|fog condensation|With a heating strap on a power bank around the front of the lens. Do not wipe, warm it slowly.
+159|How do I save the battery in the cold?|winter|Keep spare batteries close to your body or use a power bank. Cold is good for the picture though: less noise.
+160|Which white balance for stars?|kelvin|Daylight, about 5,500 kelvin, for natural colours. Many use 4,000 to 4,800 for the Milky Way. In RAW you can change it later.
+161|Why shoot RAW?|jpeg format|RAW keeps all brightness levels, usually 14 instead of 8 bits. You brighten dark areas a lot, so every level counts. Always RAW for stacking.
+162|How do I make a Milky Way panorama?|stitching arch|Camera upright, exposure and focus fixed, 30 to 40 percent overlap. In spring the arch lies flat and fits best.
+163|What is the histogram?|exposure check|The distribution of brightness. At night the sky peak should be clear of the left edge, about a quarter to a third in. Do not trust the display.
+164|What is noise?|grain|Random variation from pixel to pixel, mostly from the light itself. 100 photons vary by 10, 10,000 only by 100. More collected light helps.
+165|What are image scale and pixel size?|sampling|Arcseconds per pixel: 206 times pixel size in micrometres divided by focal length in millimetres. 1 to 3 is good for nebulae and galaxies.
+166|Which object should I start with?|beginner first target tips|Winter: Orion Nebula and Pleiades. Summer: Milky Way. Autumn: Andromeda. Spring: the Moon and the Leo Triplet. Ask me “What can I see tonight?”
+167|Can I photograph stars with a phone?|smartphone iphone|Yes: constellations, a bright Milky Way, the Moon with landscape. Use a tripod and night mode at 30 seconds. For nebulae the lens is too small.
+168|Why can't my eyes see colour in nebulae?|grey|In dim light we see with rods, which know no colour. Your camera collects for minutes and shows real colours too faint for us.
+169|Who are you?|name alien|I am Kosmo, the creature of Stelluxia. I answer questions about sky, physics and astrophotography, calculate exposure times and tell you what is up tonight.
+170|What can you do?|help|Ask me “What can I see tonight?”, “How long to expose with 20 mm, f/1.8?”, “Where is M31?” or “What is a pulsar?”. If I do not know something, I say so.
+171|Where does your knowledge come from?|books ai source|From ten textbooks on astronomy, astrophysics and quantum physics and from the courses here, in our own words. I am not a language model: I look up and calculate, I do not invent.
+172|Do you store my questions?|privacy data|No. They stay on your device. Nothing is sent or saved.
+173|Thank you|thanks great cool|You are welcome! Clear skies.
+174|Hello|hi hey good evening|Hello! What would you like to know about the sky?
+175|How do I plan a photo?|planner start|On the Stelluxia start page choose place, subject, camera and lens. You get time, direction and exposure and can download the plan as a PDF.
+176|Where do I download the plan?|pdf save|Under “Your plan” once place, subject, camera and lens are chosen. As PDF or image.
+177|How do I stack my photos?|stacker program instructions|Take many identical shots, at least 8. A stacking program aligns the stars and averages the frames. Darks, flats and bias are optional and make the result cleaner. Then edit the picture as usual.
+178|Where do I see the live sky?|map now|Under “Live sky”: what is above your place right now, with a time slider.
+179|Where are the courses?|learn lessons quiz|There are ten free courses with experiments, exercises and quiz. Start with “Understanding light”.
+180|Where do I find nebulae and galaxies as targets?|object list|The object list has 335 nebulae, galaxies and clusters with focal length and best months.
+181|Where is the exposure calculator?|field of view|Under “Calculators”. You can also ask me: “How long to expose with 20 mm, f/1.8?”
+182|When are the next eclipses and events?|calendar dates|All dates with times for your place are under “Events”.
+183|Where can I fly through the Milky Way?|journey nasa voyager|Under “Milky Way”. You fly from the galaxy to the planets and probes such as Voyager and can move time.
+184|Who made Stelluxia?|alberto janev author|Alberto Janev, photography mentor and astrophotographer from Schärding, Austria. He also wrote the book Principium about light in photography.
+185|What does Stelluxia cost?|price free|Nothing. It is free and needs no account.
+186|How did the universe begin?|origin|From an extremely hot, dense state 13.8 billion years ago. Hydrogen and helium formed in minutes, atoms after 380,000 years, stars and galaxies after a few hundred million years. Why it began, nobody knows.
+187|How many stars are there?|number|About 3,000 are visible at once to the naked eye. The Milky Way has 100 to 400 billion.
+188|How many galaxies are there?|number|Estimates run from a few hundred billion to a few trillion in the observable universe.
+189|What is gravity?|newton attraction|The attraction between all masses. Twice the distance means a quarter of the force. According to Einstein mass curves space and time.
+190|What is a wormhole?||An imagined tunnel through spacetime. Einstein's equations allow it on paper, but none has been observed.
+191|Are there parallel universes?|multiverse|Nobody knows. Some theories allow them, but there is no observation and no way to test it so far.
+192|What is time dilation?|clock slower|Clocks run slower at high speed and near large masses. Without correcting for it, satellite positioning would be off by kilometres after a day.
+193|What is antimatter?|positron|Each particle has a counterpart with opposite charge. When they meet, both turn into light. Why the universe is almost only matter is open.
+194|What is an atom made of?|nucleus|A tiny nucleus of protons and neutrons and a shell of electrons. The nucleus holds over 99.9 percent of the mass.
+195|What is a quantum leap?|jump|An electron changing its energy level. It is tiny, the opposite of the saying, and releases or absorbs exactly one photon.
+196|How does a camera sensor work?|cmos pixel|A photon can free an electron in silicon. Each pixel collects them and the camera counts. Colour comes from red, green and blue filters in front of the pixels.
+197|Is astrology true?|horoscope|There is no evidence that stars influence your fate. Astronomy measures and tests, astrology interprets.
+198|What is the meaning of life?|42|I cannot calculate that. But the atoms in you were made in stars, and now you look up at them. Not a bad start.
+199|What will the weather be like?|clouds rain forecast|I do not know the weather here. On the start page choose your place and tap “Next: load weather” to see the clouds.
+200|How big is Jupiter?|size|About 143,000 kilometres, eleven Earths wide and 318 times as heavy.
+201|How big is Saturn?|size titan|About 120,500 kilometres, nine Earths wide. On average it is lighter than water. Its largest moon Titan has a dense atmosphere.
+202|How big is Mars?|size temperature|Almost 6,800 kilometres, about half of Earth. A day lasts 24 hours 37 minutes, and it averages minus 60 degrees Celsius.
+203|How big is Venus?|size hot|12,100 kilometres, almost Earth's size. Its carbon dioxide air keeps the surface at about 460 degrees Celsius.
+204|What is special about Mercury?|size|It is the smallest planet, closest to the Sun, with about 430 degrees by day and minus 180 at night.
+205|What is special about Uranus?|size axis|Its axis is tilted by 98 degrees, so it almost rolls along. At about magnitude 5.7 it is easy in binoculars.
+206|What is special about Neptune?|size wind|The outermost planet takes 165 years per orbit and has winds of about 2,000 kilometres per hour. It was found in 1846 by calculation.
+207|How big is the Earth?|size diameter age|12,756 kilometres across at the equator, about 40,000 around, and about 4.5 billion years old.
+208|How big is the Sun?|size diameter|1.39 million kilometres, 109 Earths wide. It holds about 99.8 percent of the solar system's mass.
+209|How big is the Moon?|size diameter|3,474 kilometres, about a quarter of Earth. In the sky it spans about half a degree.
+210|Did people land on the Moon?|apollo landing|Yes, twelve people between 1969 and 1972. They brought back 382 kilograms of rock, and lasers still use their mirrors.
+211|What is the ISS?|space station|The space station, about 400 kilometres up. It crosses the sky as a bright steady dot in a few minutes. Use a wide lens and 20 to 30 seconds.
+212|What are the light streaks in my photo?|satellite plane line|An even line is usually a satellite, one with blinking dots a plane. A meteor is short and brightest in the middle. Stacking removes satellites.
+213|How do I photograph shooting stars?|meteor perseids settings|14 to 24 mm, aperture open, ISO 3200 to 6400, 10 to 20 seconds, frame after frame for hours, aimed about 45 degrees up. Most come after midnight.
+214|When are the big meteor showers?|dates list|Quadrantids 3/4 January, Lyrids 22 April, Perseids 12/13 August, Orionids 21 October, Leonids 17 November, Geminids 13/14 December.
+215|Which lens for the Milky Way?|wide angle|A wide lens with f/2.8 or faster: 14 to 24 mm full frame, 10 to 16 mm APS-C. A 20 mm f/1.8 is a very good compromise.
+216|Which camera for astrophotography?|buy|Almost any with interchangeable lenses, RAW and bulb is fine to start. Lens, tripod and dark skies matter more than the sensor.
+217|What do I need for the first night?|checklist gear equipment|Camera with a wide lens, solid tripod, remote or self-timer, full batteries, red headlamp, warm clothes. See the place by daylight and tell someone where you are.
+218|What is the Bortle scale?|sky quality|Nine steps of night sky. 1 is perfectly dark, 4 decent countryside, 9 the inner city. For the Milky Way aim for 4 or better.
+219|What is airglow?|green sky|The upper atmosphere glows very faintly by itself, mostly green. In long exposures it shows as delicate bands. It is not a camera fault.
+220|What is dithering?||Shifting the camera a few pixels between frames. Hot pixels and patterns then land elsewhere and vanish in the stack.
+221|What is autoguiding?|guide|A second small camera watches a star and keeps correcting the mount. Worthwhile from about 300 to 400 mm and long exposures.
+222|What is vignetting?|dark corners|Corners darker than the middle, mostly at open aperture. Flats remove it best.
+223|What is coma in a lens?|corners birds|A flaw that makes corner stars look like little birds or comets. Stopping down one step almost always helps.
+224|How do I edit an astrophoto?|editing processing luminar|Stack, remove city light and dark corners, brighten gently, balance colour, add contrast, smooth noise, sharpen last. The sky may stay dark.
+225|How do I get a bright foreground?|landscape|Shoot it separately in the blue hour, or much longer at ISO 800 to 1600 without moving the camera. A thin crescent Moon helps too.
+226|How do I avoid camera shake?|blurry tripod wind|Tripod low and wide, centre column down, stabilisation off, two-second timer or remote.
+227|Is a laser pointer allowed?||Never point a laser at aircraft, vehicles, people or animals. It can blind and is a crime. Many countries have strict rules for strong pointers.
+228|May I photograph the Sun?|solar filter|**Only with a proper solar filter in front of the lens, never through an optical finder without one.** ND filters are not enough. With it, sunspots show from 400 mm.
+229|How do I find Orion?|constellation belt|In winter look south for three equal stars in a row, the belt. Upper left glows reddish Betelgeuse, lower right bluish Rigel. Below the belt hangs the sword with M42.
+230|How do I find the Big Dipper?|bear plough|Seven bright stars in the north: four as a bowl, three as a handle. In Central Europe it never sets.
+231|What is the Summer Triangle?|vega deneb altair|Three bright stars high in summer: Vega, Deneb and Altair. The Milky Way runs between them.
+232|How do I find the Andromeda Galaxy in the sky?|locate cassiopeia|In autumn. The deeper point of the W of Cassiopeia is like an arrow towards it. Under dark skies you see an elongated smudge.
+233|Which star is the brightest?|sirius|After the Sun it is Sirius, magnitude −1.5, 8.6 light-years away. Only the Moon, Venus, mostly Jupiter and sometimes Mars are brighter.
+234|What is the nearest star?|proxima closest|The Sun. Then Proxima Centauri at 4.2 light-years, a faint red dwarf in the southern sky.
+235|How far away is the Sun?|distance|149.6 million kilometres on average, one astronomical unit. Light takes 8 minutes 19 seconds.
+236|How cold is space?|temperature|Far from stars about 2.7 kelvin, minus 270 degrees Celsius. Near Earth sunlit surfaces exceed 100 degrees, shaded ones are far below zero.
+237|Why is there no sound in space?|noise hear|Sound needs something that vibrates, such as air. Space gas is far too thin.
+238|Are astronauts weightless because there is no gravity?|weightlessness|No. At the height of the ISS about 90 percent of gravity still acts. They keep falling around Earth, so they float.
+239|Which languages do you speak?|language german|I answer in the language chosen on the page: German, English, Slovak, Italian, Spanish, Croatian or Russian.
+240|Can you talk?|voice speak|No, I answer only in text. But I show a fitting animation for many topics.
+241|How are you?||Fine, all my dots are here. In the mood for stars? Ask me: “What can I see tonight?”
+242|What is quantum physics?|mechanics basics|The rules of the very small. Energy comes in portions, particles also behave like waves, and only probabilities can be predicted. Without it there would be no camera sensors or lasers.
+243|Is the Earth flat?|round|No, it is a slightly flattened sphere. At every lunar eclipse its shadow is round, and if you travel south the Pole Star sinks.
+244|Who created the universe?|god|Physics cannot answer that. It describes how the universe developed since the Big Bang. The rest belongs to faith and philosophy.
+245|My picture is too dark, what can I do?|underexposed|Open the aperture, then raise ISO, then expose longer while stars stay points. Stacking several frames and brightening them helps most.
+246|My picture is too bright or orange, what can I do?|overexposed yellow|Mostly city light. Expose shorter, take more frames, turn away from the bright horizon.
+247|How far away is Mars?|distance travel|From about 55 to 400 million kilometres. Light takes 3 to 22 minutes, probes about seven months.
+248|Why is Mars red?|rust|Its soil and dust contain iron oxide, simply rust. Expose briefly or it turns white.
+249|How do I get better at astrophotography?|improve practice|Shoot the same subject several times and change only one thing. Stack from the start, note place, time and settings, and try the courses here.
+250|How old are you?||I was born at the end of December 2026. The light you see today from Andromeda is about 2.5 million years older.
+251|Is ISO or aperture more important?|triangle|Aperture. It decides how much light arrives; ISO only amplifies. Open it, expose as long as stars stay points, then set ISO.

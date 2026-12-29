@@ -1,0 +1,251 @@
+1|Što je zvijezda?|zvijezde sjaje|Kugla vrućeg plina koju drži vlastita težina. U jezgri se vodik pretvara u helij. Energija gura van, gravitacija unutra, i to je u ravnoteži milijardama godina.
+2|Odakle Suncu energija?|fuzija vodik helij|Iz nuklearne fuzije. Četiri jezgre vodika postaju jedna jezgra helija, a oko 0,7 posto mase pretvara se u energiju. Sunce svake sekunde u svjetlost pretvori više od 4 milijuna tona mase.
+3|Kako se jezgre uopće mogu spojiti?|tunel efekt|Jezgre se odbijaju i ni 15 milijuna stupnjeva zapravo nije dovoljno. Pomaže kvantna fizika: čestica ponekad prođe prepreku za koju nema energije. Bez toga Sunce ne bi sjalo.
+4|Koliko je Sunce vruće?|temperatura|Na površini oko 5.500 stupnjeva Celzija, u jezgri oko 15 milijuna. Vanjska korona opet ima više od milijun stupnjeva. Točan razlog još nije posve jasan.
+5|Što su Sunčeve pjege?|ciklus magnetsko|Mjesta gdje jaka magnetska polja koče toplinu odozdo. Hladnija su za više od 1.000 stupnjeva pa izgledaju tamno. Broj im se mijenja u ciklusu od oko 11 godina. **Sunce snimaj samo sa solarnim filtrom ispred objektiva.**
+6|Kako nastaje polarna svjetlost?|aurora|Nabijene čestice sa Sunca vodi Zemljino magnetsko polje i one zapale visoku atmosferu. Zelena i crvena su uglavnom od kisika, ljubičasta od dušika.
+7|Kako nastaje zvijezda?|rađanje oblak|U hladnom, gustom oblaku plina gravitacija nadjača tlak. Oblak se uruši i zagrije dok u jezgri ne počne fuzija. Obično nastane mnogo zvijezda odjednom, zato postoje skupovi.
+8|Koliko dugo žive zvijezde?|starost trajanje|Ovisi o masi. Sunce živi oko 10 milijardi godina i gotovo je na pola puta. Teške zvijezde žive samo milijune godina, mali crveni patuljci dulje od starosti svemira.
+9|Što će biti sa Suncem na kraju?|smrt umire kraj|Za oko 5 milijardi godina postat će crveni div, odbaciti omotač i ostat će bijeli patuljak velik kao Zemlja. Za život na Zemlji bit će prevruće mnogo ranije.
+10|Što je crveni div?|betelgez arktur|Stara zvijezda koja je u jezgri potrošila vodik. Omotač se širi i hladi pa sjaji narančasto do crveno. Primjeri su Arktur i Aldebaran, a Betelgez je čak superdiv.
+11|Što je bijeli patuljak?|sirius b|Ugašena jezgra zvijezde poput Sunca: velika kao Zemlja, teška kao Sunce. Žličica bi težila tone. Drži ga kvantni učinak elektrona, ali samo do oko 1,4 Sunčeve mase.
+12|Što je neutronska zvijezda?|magnetar|Ostatak supernove: više od Sunčeve mase u oko 20 kilometara. Elektroni i protoni postali su neutroni.
+13|Što je pulsar?|rakova|Neutronska zvijezda koja se brzo vrti, a snop joj prelazi preko nas poput svjetionika. Pulsar u Rakovoj maglici M1 okrene se oko 30 puta u sekundi.
+14|Što je supernova?|eksplozija|Eksplozija zvijezde. Ili se uruši željezna jezgra vrlo teške zvijezde ili bijeli patuljak prijeđe svoju granicu. Tjednima može sjati kao cijela galaksija. M1 je ostatak supernove iz 1054. godine.
+15|Koja je razlika između nove i supernove?||Kod nove se na bijelom patuljku zapali samo tanak sloj vodika i zvijezda preživi. Kod supernove se zvijezda uništi ili joj se uruši jezgra.
+16|Odakle potječu elementi?|zlato željezo ugljik|Vodik i većina helija iz prvih minuta nakon Velikog praska. Ugljik, kisik i mnogi do željeza iz zvijezda. Zlato, primjerice, kad se spoje neutronske zvijezde. Zaista si od zvjezdane prašine.
+17|Zašto zvijezde imaju različite boje?|boja plava crvena|Boja pokazuje temperaturu. Crvene imaju oko 3.000 kelvina, žute poput Sunca gotovo 6.000, plave više od 10.000. Usporedi Betelgez i Rigel u Orionu uz kratku ekspoziciju.
+18|Što su spektralne klase?|obafgkm|Red zvijezda po temperaturi: O, B, A, F, G, K, M, od vrućih do hladnih. Sunce je G, Vega A, Betelgez M.
+19|Što pokazuje Hertzsprung-Russellov dijagram?|glavni niz|Temperaturu i sjaj zvijezda. Većina leži na kosoj traci, glavnom nizu. Gore desno su divovi, dolje lijevo bijeli patuljci.
+20|Što je dvojna zvijezda?|albireo|Dvije zvijezde koje kruže jedna oko druge. Samo se iz njihovih staza masa zvijezda mjeri izravno. Lijep cilj je Albireo u Labudu, jedna narančasta i jedna plava.
+21|Što su promjenjive zvijezde?|cefeide algol|Zvijezde kojima se sjaj mijenja. Neke pulsiraju, druge zakriva pratilac, kao Algol. Cefeide služe za mjerenje udaljenosti: što sporije pulsiraju, to su sjajnije.
+22|Koliko velike mogu biti zvijezde?|najveća|Po masi od oko dvanaestine do više od sto Sunaca. Superdivovi poput Betelgeza mogu biti stotinama puta širi od Sunca.
+23|Što je smeđi patuljak?||Tijelo između planeta i zvijezde. Ispod oko 0,08 Sunčevih masa ne može trajno spajati vodik. Slabo tinja u infracrvenom i hladi se.
+24|Zašto zvijezde na fotografijama imaju krakove?|zrake šiljci blenda|To je ogib svjetla na lamelama blende ili na nosačima teleskopa. Paran broj lamela daje jednak broj krakova, neparan dvostruk. Za okrugle zvijezde otvori blendu do kraja.
+25|Zašto zvijezde trepere?|svjetlucaju|Slojevi zraka različite temperature stalno malo skreću svjetlost. Planeti su mali diskovi pa se to izjednači. Za planete trebaš miran zrak.
+26|Što su otvoreni skupovi?|plejade|Skupine od desetaka do tisuća zvijezda koje su nastale zajedno. Plejade M45 stare su oko 100 milijuna godina i isplate se već od 85 mm.
+27|Što su kuglasti skupovi?|m13 herkul|Guste kugle do milijun vrlo starih zvijezda, uglavnom starijih od 10 milijardi godina. M13 u Herkulu najljepši je na sjevernom nebu, od oko 400 mm.
+28|Što je crna rupa?|crne rupe gravitacija|Područje iz kojeg ništa ne može izaći, ni svjetlost. Nastaje kad je previše mase na premalo prostora. Granica se zove horizont događaja. Odaju je gravitacija i vrući plin koji u nju pada.
+29|Kolika je crna rupa?|velika polumjer|Oko 3 kilometra polumjera po Sunčevoj masi. Rupa od 10 Sunaca ima 30 kilometara. Zemlju bi trebalo stisnuti na manje od 9 milimetara.
+30|Što je u središtu Mliječne staze?|centar sagittarius|Crna rupa od oko 4 milijuna Sunčevih masa, Sagittarius A*. Odaju je zvijezde koje kruže oko nje. Prašina je skriva, na fotografiji vidiš oblake zvijezda ispred.
+31|Usisava li crna rupa sve?|opasna|Ne. Izdaleka djeluje kao svako tijelo iste mase. Kad bi Sunce postalo crna rupa, Zemlja bi ostala na istoj stazi, samo u mraku i hladnoći.
+32|Što je akrecijski disk?|plin|Plin koji pada na gusti objekt najprije kruži oko njega u disku. Trenje ga užari, često sve do rendgenskog zračenja.
+33|Što je kvazar?|aktivna galaksija|Sjajna jezgra daleke galaksije u kojoj golema crna rupa guta plin. Najsjajniji je 3C 273 u Djevici, oko 13 mag, dalji od 2 milijarde svjetlosnih godina.
+34|Što su bljeskovi gama zraka?||Kratki, siloviti bljeskovi iz dalekih galaksija. Dugi uglavnom dolaze od urušavanja teških zvijezda, kratki od spajanja neutronskih zvijezda.
+35|Što su gravitacijski valovi?|ligo|Sićušna iskrivljenja prostora koja putuju brzinom svjetlosti, primjerice pri spajanju crnih rupa. Prvi put su izravno izmjereni 2015.
+36|Kolika je Mliječna staza?|velika promjer|Disk ima oko 100.000 svjetlosnih godina i otprilike 100 do 400 milijardi zvijezda. Mi smo oko 26.000 svjetlosnih godina od središta.
+37|Zašto Mliječnu stazu vidimo kao traku?|pojas|Nalazimo se u disku i gledamo ga s boka. U tom smjeru milijarde zvijezda stoje jedna iza druge. Tamne praznine nisu rupe nego prašina.
+38|Kad se najbolje vidi središte Mliječne staze?|najbolje vrijeme mjesec sezona|U srednjoj Europi otprilike od travnja do rujna: u proljeće pred zoru, u lipnju i srpnju oko ponoći, u rujnu rano navečer. Uvijek je nisko, traži slobodan pogled na jug.
+39|Vidi li se Mliječna staza zimi?|orion|Da, njezina slabija strana. Traka ide kroz Orion, Blizance i Kočijaša, a ondje su Orionova maglica, Rozeta i Plejade.
+40|Kojom se brzinom okreće Mliječna staza?|rotacija|Sunce juri oko 220 do 240 kilometara u sekundi, a za krug ipak treba oko 230 milijuna godina.
+41|Kako nastaju spiralni krakovi?|spirala|Uglavnom su to valovi gustoće, poput zastoja na cesti. Plin se zbije i nastaju nove zvijezde, zato su krakovi plavi s crvenim maglicama.
+42|Koje vrste galaksija postoje?|eliptične|Spiralne s diskom i krakovima, eliptične od starih zvijezda i nepravilne. Mnoge spirale imaju prečku u sredini, i naša Mliječna staza.
+43|Koliko je daleko galaksija Andromeda?|m31 udaljenost|Oko 2,5 milijuna svjetlosnih godina. Najdalje je što se lako vidi golim okom. Na nebu ima više od 3 stupnja. Dovoljno je 85 do 200 mm.
+44|Hoće li se Andromeda sudariti s nama?|sudar spajanje|Približava nam se. Hoće li se za milijarde godina zaista spojiti, prema novijim je izračunima otvoreno. Zvijezde se gotovo ne bi sudarale.
+45|Što je Lokalna skupina?||Naša obitelj galaksija: Mliječna staza, Andromeda, M33 i mnogo patuljastih, široka nekoliko milijuna svjetlosnih godina.
+46|Što je skup galaksija?|djevica virgo|Stotine do tisuće galaksija koje drži gravitacija, a među njima vrlo vruć plin. Najbliži veliki je u Djevici, oko 55 milijuna svjetlosnih godina daleko.
+47|Što je tamna tvar?|materija nevidljiva|Tvar koja ne svijetli, ali se odaje gravitacijom. Zvijezde na rubu galaksija kruže prebrzo za vidljivu masu. Ima je oko pet puta više od obične. Od čega je, nitko ne zna.
+48|Što je gravitacijska leća?|einsteinov prsten|Masa zakrivljuje prostor i svjetlost. Kad je teška galaksija ispred dalje, stražnju vidimo iskrivljenu, višestruku ili kao prsten.
+49|Što su zvjezdane populacije?|metali|Mlade zvijezde u disku imaju više teških elemenata: populacija I, i Sunce. Stare u halou gotovo ih nemaju: populacija II.
+50|Što su kozmičke zrake?|vrući piksel|Brze nabijene čestice iz svemira, uglavnom protoni. Pogodi li jedna senzor, nastane točka ili crtica na jednoj snimci. Stacking je ukloni.
+51|Što je maglica?|maglice vrste|Oblak plina i prašine među zvijezdama. Postoje svijetleće, refleksijske i tamne maglice te ostaci mrtvih zvijezda, kao Prstenasta i Rakova.
+52|Zašto su mnoge maglice crvene?|vodik|Vruće zvijezde otkidaju vodiku elektrone. Kad ga opet uhvati, skok s razine 3 na 2 uvijek daje crvenu svjetlost od 656 nanometara, H-alfa.
+53|Zašto su neke maglice plave?|refleksijska|Sitna prašina raspršuje svjetlost zvijezda, plavu više nego crvenu. To se vidi oko Plejada. Uskopojasni filtar ne pomaže, samo tamno nebo i mnogo vremena.
+54|Zašto su maglice tirkizne ili zelene?|oiii kisik|To je kisik bez dva elektrona, OIII, koji svijetli na 496 i 501 nanometru. Vidi se u M57, M27 i Velu.
+55|Što je planetarna maglica?|prsten bučica|Odbačeni omotač umiruće zvijezde. S planetima nema veze i svijetli samo nekoliko desetaka tisuća godina. Dobri ciljevi su M57 i M27.
+56|Što su tamne maglice?|konjska glava|Gusti hladni oblaci prašine koji zaklanjaju svjetlost iza sebe, poput Konjske glave. U njima nastaju nove zvijezde.
+57|Od čega je međuzvjezdana prašina?|zrnca|Od sitnih zrnaca silikata, ugljika i leda. Plavo upija više nego crveno pa zvijezde iza nje izgledaju crvenije.
+58|Koliko je rijedak plin u svemiru?|gustoća vakuum|Prosječno oko jedan atom po kubičnom centimetru, u sjajnim maglicama stotine do tisuće. Maglica se vidi samo zato što je debela svjetlosne godine.
+59|Što je H-alfa?|h alpha preinačen fotoaparat|Tamnocrvena svjetlost vodika na 656 nanometara. Filtar običnih fotoaparata propušta samo dio, preinačeni fotoaparat mnogo više.
+60|Čemu služi uskopojasni filtar?|svjetlosno onečišćenje|Propušta samo boje plinskih maglica i zaustavlja većinu gradskog svjetla. Za galaksije, skupove i refleksijske maglice ne pomaže.
+61|Što je linija od 21 centimetra?|radio vodik|Radiovalovi hladnog vodika koji nastaju kad se spin elektrona preokrene. Prolaze kroz prašinu i pomogli su ucrtati krakove Mliječne staze.
+62|Koliko je star svemir?|starost svijet|Oko 13,8 milijardi godina, prema širenju i kozmičkom pozadinskom zračenju.
+63|Što je bio Veliki prasak?|početak|Nije prasak na jednom mjestu, nego vruće i gusto početno stanje cijelog prostora, koji se otad širi. Što je bilo na samom početku, fizika danas ne zna.
+64|Širi li se svemir?|hubble širenje|Da. Što je galaksija dalje, to se brže udaljava, oko 70 kilometara u sekundi na svakih 3,26 milijuna svjetlosnih godina. Razna mjerenja daju 67 do 73.
+65|Što je crveni pomak?|doppler|Svjetlost dalekih galaksija stiže s duljim valovima jer se prostor putem rastegnuo. Pri z = 1 val je dvostruko dulji nego na početku.
+66|Što je kozmičko pozadinsko zračenje?|mikrovalovi|Najstarija svjetlost koju vidimo. Oko 380.000 godina nakon Velikog praska svemir je postao proziran. Danas su to mikrovalovi od 2,7 kelvina.
+67|Što je tamna energija?|ubrzava|Naziv za ono što ubrzava širenje svemira, otkriveno 1998. pomoću supernova. Čini oko 70 posto sve energije.
+68|Od čega je svemir?|sastav|Oko 5 posto obične tvari, 27 posto tamne tvari i 68 posto tamne energije.
+69|Koliko je velik svemir?|beskonačan|Vidljivi dio seže oko 46 milijardi svjetlosnih godina u svakom smjeru jer se prostor rastezao dok je svjetlost putovala. Koliko je velika cjelina, nitko ne zna.
+70|Zašto je noćno nebo tamno?|olbers|Jer svemir ima starost: svjetlost iz velike daljine još nije stigla do nas. Širenje je još i oslabi.
+71|Što se dogodilo u prvim minutama?|helij|Posvuda je bilo dovoljno vruće za fuziju. Poslije je tvar bila oko tri četvrtine vodik i jedna četvrtina helij.
+72|Što je bila inflacija?||Teorija da se prostor u djeliću prve sekunde silno brzo proširio. Objasnila bi zašto je svemir tako ujednačen. Nije dokazana.
+73|Kako su nastale prve galaksije?|nastanak|Male razlike u gustoći rasle su zbog gravitacije. Prvo se zgusnula tamna tvar, zatim je u nju padao plin i nastale su zvijezde. Prve su nastale nekoliko stotina milijuna godina nakon Velikog praska.
+74|Što je prostorvrijeme?|relativnost einstein|Einstein je spojio prostor i vrijeme. Masa ga zakrivljuje, a mi to osjećamo kao gravitaciju. Blizu velikih masa satovi idu sporije.
+75|Kako je nastao Sunčev sustav?|nastanak|Prije oko 4,6 milijardi godina urušio se oblak plina. U sredini je nastalo Sunce, a oko njega ravan disk u kojem su se prašina i led slijepili u planete.
+76|Koji planeti postoje?|popis redoslijed osam|Od Sunca: Merkur, Venera, Zemlja, Mars, Jupiter, Saturn, Uran, Neptun. Osim Zemlje, pet ih vidiš golim okom.
+77|Zašto Pluton više nije planet?|patuljasti|Od 2006. planet mora imati očišćenu stazu. Pluton je dijeli s mnogim ledenim tijelima pa je patuljasti planet.
+78|Od čega su Saturnovi prsteni?|led|Gotovo samo od leda, od prašine do veličine kuće. Široki su oko 280.000 kilometara, a debeli uglavnom samo desetke metara. Vide se od povećanja oko 25 puta.
+79|Zašto je Mars ponekad tako sjajan?|opozicija|Otprilike svakih 26 mjeseci Zemlja ga pretekne. Tada je blizu i vidi se cijelu noć. To je najbolje vrijeme za snimanje.
+80|Što je opozicija?|konjunkcija|Vanjski planet stoji točno nasuprot Suncu. Izlazi kad Sunce zalazi i tada je najsjajniji. Venera i Merkur nikad je nemaju.
+81|Zašto se planeti ponekad kreću unatrag?|retrogradno|Samo se tako čini kad Zemlja pretječe vanjski planet. Snimaj Mars svakih nekoliko dana istom žarišnom duljinom i dobit ćeš petlju.
+82|Što kažu Keplerovi zakoni?|staza elipsa|Planeti se kreću po elipsama sa Suncem u žarištu. Blizu Sunca su brži. Što je staza veća, godina je dulja.
+83|Zašto Jupiter ima pruge?|pjega mjeseci|Okrene se za manje od 10 sati i oblake razvuče u pojaseve. Velika crvena pjega oluja je veća od Zemlje. Četiri sjajna mjeseca snimiš s 200 mm ispod jedne sekunde.
+84|Zašto je Venera tako sjajna?|zornjača večernjača|Blizu je, a gusti oblaci odbijaju oko tri četvrtine Sunčeve svjetlosti. U teleskopu ima mijene poput Mjeseca.
+85|Što su asteroidi?|pojas|Komadi stijena i metala, uglavnom između Marsa i Jupitera. Jupiter je spriječio da postanu planet. Pojas je mnogo prazniji nego u filmovima.
+86|Što je komet?|rep|Komad leda i prašine od nekoliko kilometara. Blizu Sunca led isparava i nastaju dva repa, savijeni od prašine i ravni plavkasti od plina. Oba pokazuju od Sunca.
+87|Što su zvijezde padalice?|meteori perzeidi|Prašina i kamenčići koji izgaraju na visini od oko 100 kilometara. Najbolje noći: Perzeidi oko 12. kolovoza i Geminidi oko 14. prosinca.
+88|Što je zodijačka svjetlost?||Slab stožac svjetla na obzoru: Sunčeva svjetlost raspršena na prašini među planetima. Najbolje u veljači i ožujku nakon sumraka pod vrlo tamnim nebom.
+89|Kako se pronalaze planeti oko drugih zvijezda?|egzoplanet tranzit|Uglavnom posredno: zvijezda malo potamni kad planet prođe ispred nje ili se lagano njiše. Potvrđeno ih je nekoliko tisuća.
+90|Ima li života u svemiru?|izvanzemaljci|Zasad nije pronađen. Traži se na Marsu, ledenim mjesecima i dalekim planetima. Ja se ne računam, od izračunatih sam točkica.
+91|Zašto Mjesec ima mijene?|pun mlad|Polovica Mjeseca uvijek je osvijetljena. Ovisno o položaju vidimo je više ili manje. Zemljina sjena s time nema veze. Ciklus traje 29,5 dana.
+92|Zašto uvijek vidimo istu stranu Mjeseca?|tamna|Okrene se jednom po obilasku jer su ga usporile Zemljine plime. Budući da se malo njiše, s vremenom vidimo oko 59 posto.
+93|Kada i kako snimiti Mjesec?|postavke krateri ekspozicija|Oko polumjeseca, kad krateri bacaju duge sjene. Počni s ISO 100, f/8, 1/125 s, kod punog Mjeseca kraće, i provjeri histogram.
+94|Kako je nastao Mjesec?|nastanak|Vjerojatno je tijelo veličine Marsa udarilo mladu Zemlju prije oko 4,5 milijardi godina, a od krhotina je nastao Mjesec.
+95|Što je pepeljasta svjetlost?||Slab sjaj tamne strane uz tanak srp: Sunčeva svjetlost odbijena od Zemlje. Probaj jednu do dvije sekunde na f/4 i ISO 800.
+96|Što je supermjesec?|perigej|Pun Mjesec blizu Zemlje, do oko 14 posto veći od dalekog. Golem Mjesec na obzoru je varka.
+97|Kako nastaje pomrčina Mjeseca?|krvavi|Pun Mjesec prolazi kroz Zemljinu sjenu. Atmosfera u nju skreće crvenu svjetlost. Tijekom potpune faze snimaj mnogo dulje, često oko sekunde na ISO 800 i f/5,6.
+98|Kako nastaje pomrčina Sunca?|korona|Mlad Mjesec prođe ispred Sunca. Poklapa se jer je Sunce oko 400 puta veće i 400 puta dalje. **Nikad ne gledaj i ne snimaj bez solarnog filtra, osim u potpunoj fazi.**
+99|Zašto postoje plima i oseka?|morske mijene|Mjesec jače privlači bližu stranu Zemlje nego dalju pa nastaju dva izbočenja. Kod punog i mladog Mjeseca pridruži se Sunce.
+100|Koliko je daleko Mjesec?|udaljenost|Prosječno 384.400 kilometara, 1,3 sekunde za svjetlost. Svake se godine udalji gotovo 4 centimetra.
+101|Zašto se zvijezde kreću?|rotacija|Okreće se Zemlja, 15 stupnjeva na sat. Na dugim ekspozicijama zvijezde postanu crte, najdulje uz nebeski ekvator, najkraće uz Sjevernjaču.
+102|Što je Sjevernjača?|polaris sjever naći|Zvijezda prema kojoj gotovo točno pokazuje Zemljina os pa miruje. Produži pet puta stražnje dvije zvijezde Velikih kola. Njezina visina je tvoja zemljopisna širina.
+103|Što su rektascenzija i deklinacija?|koordinate|Dužina i širina neba. Deklinacija ide od +90 do −90 stupnjeva, rektascenzija od 0 do 24 sata.
+104|Što znače azimut i visina?|smjer|Azimut je strana svijeta: sjever 0, istok 90, jug 180, zapad 270. Visina je kut iznad obzora. Šaka na ispruženoj ruci je oko 10 stupnjeva.
+105|Što je zvjezdano vrijeme?|dan|Sat prema zvijezdama. Zemlja se prema njima okrene za 23 sata i 56 minuta pa svaka zvijezda izlazi svaki dan oko 4 minute ranije.
+106|Zašto postoje godišnja doba?|os nagib|Jer je Zemljina os nagnuta 23,4 stupnja. Udaljenost od Sunca nije važna, u siječnju smo mu najbliže.
+107|Što je astronomski sumrak?|mrak|Nebo je posve tamno tek kad je Sunce 18 stupnjeva ispod obzora. Građanski sumrak završava na 6, nautički na 12 stupnjeva.
+108|Što je plavi sat?|zlatni|Kad je Sunce oko 4 do 8 stupnjeva ispod obzora. Nebo je duboko plavo, a krajolik još ima svjetla, idealno za prednji plan.
+109|Što je precesija?|os vega|Zemljina os njiše se poput zvrka, krug traje oko 26.000 godina. Za oko 12.000 godina pokazivat će blizu Vege.
+110|Zašto su zimi druga zviježđa nego ljeti?|sezona|Noću uvijek gledamo od Sunca, a Zemlja ga obilazi. Nakon pola godine gledamo na suprotnu stranu: Orion zimi, Škorpion ljeti.
+111|Što je ekliptika?|zodijak|Crta kojom Sunce ide kroz zviježđa. Mjesec i planeti uvijek su blizu nje. Sjajna mirna točka ondje obično je planet.
+112|Što je svjetlosna godina?|udaljenost|Put koji svjetlost prijeđe u godini, oko 9,5 bilijuna kilometara. Najbliža zvijezda nakon Sunca udaljena je 4,2 svjetlosne godine.
+113|Što je parsek?|paralaksa|Udaljenost od 3,26 svjetlosnih godina. Odande se udaljenost Zemlja–Sunce vidi pod kutom od jedne lučne sekunde.
+114|Kako se mjeri udaljenost zvijezda?|paralaksa ljestvica|Bliske paralaksom: koliko se zvijezda pomakne za pola godine. Dalje usporedbom stvarnog i prividnog sjaja, primjerice cefeida i supernova.
+115|Što znači magnituda?|sjaj|Ljestvica sjaja. Mali broj znači sjajno, pet stupnjeva je sto puta. Sirius ima −1,5, Sjevernjača oko 2, golo oko vidi do oko 6.
+116|Što je apsolutna magnituda?|sjaj|Sjaj koji bi zvijezda imala s 32,6 svjetlosnih godina. Sunce bi imalo samo 4,8.
+117|Zašto gledam u prošlost?|stara svjetlost|Jer svjetlosti treba vremena. Sunce vidiš od prije 8 minuta, Orionovu maglicu od prije oko 1.350 godina, Andromedu od prije 2,5 milijuna godina.
+118|Što je ekstinkcija?|zrak obzor|Zrak upija i raspršuje svjetlost. Na 30 stupnjeva visine zraka je dvostruko više nego iznad glave, na 10 gotovo šest puta. Snimaj ciljeve visoko na nebu.
+119|Što je svjetlost?|svjetlo val čestica|Elektromagnetski val koji stiže u najmanjim obrocima, fotonima. Putuje kao val, stiže kao čestica. Senzor broji upravo te pogotke.
+120|Što je foton?|energija|Najmanji obrok svjetlosti. Energija mu ovisi samo o boji, plavi je ima više od crvenog. Pola fotona ne postoji, zato slabo svjetlo šumi.
+121|Što pokazuje pokus s dva proreza?|interferencija|Pojedine čestice padaju kao točke, ali zajedno tvore valni uzorak. Ako izmjeriš kroz koji prorez idu, uzorak nestane.
+122|Što kaže načelo neodređenosti?|heisenberg|Položaj i količina gibanja ne mogu se istodobno točno odrediti. To je granica prirode, a ne instrumenata.
+123|Što je Schrödingerova jednadžba?|valna funkcija|Opisuje kako se mijenja val čestice, a time i s kojom je vjerojatnošću gdje nalazimo. Objašnjava energijske razine atoma.
+124|Što je kvantna isprepletenost?|bell|Dvije čestice dijele jedno stanje. Izmjeriš jednu i druga odmah odgovara, ma koliko daleko bila. Poruke brže od svjetlosti time ne možeš slati.
+125|Što je superpozicija?|mačka|Kvantni sustav može biti u mješavini mogućnosti dok ga ne izmjeriš. Schrödingerova mačka pokazuje kako bi to bilo čudno za velike stvari.
+126|Što je tunel-efekt?|tuneliranje prepreka|Čestica može proći prepreku i bez dovoljno energije. Treba ga fuzija u Suncu, a koriste ga memorijske kartice.
+127|Što je spin?|elektron|Osnovno svojstvo čestica nalik sićušnoj kutnoj količini gibanja. Kod elektrona mjeriš samo gore ili dolje. Na njemu počiva magnetizam.
+128|Što su fermioni i bozoni?|pauli|Fermioni poput elektrona nikad ne dijele isto stanje, zato atomi imaju ljuske. Bozoni poput fotona mogu, zato postoje laseri.
+129|Zašto atomi zrače samo određene boje?|linije razine|Elektroni su na stalnim razinama. Skok prema dolje oslobađa točno jednu energiju, dakle jednu boju. Svaki element ima svoj uzorak i tako znamo od čega su zvijezde.
+130|Što je spektar?|prizma|Svjetlost razložena na boje. Tamne linije pokazuju što zvijezda upija, svijetle užareni plin, a mali pomaci brzinu.
+131|Što je crno tijelo?|planck|Idealno tijelo čija svjetlost ovisi samo o temperaturi. Dvostruka temperatura daje 16 puta više zračenja. Na tome počiva i balans bijele u kelvinima.
+132|Koje vrste zračenja postoje?|elektromagnetsko rendgen infracrveno|Radiovalovi, mikrovalovi, infracrveno, vidljivo, ultraljubičasto, rendgensko i gama. Sve je to svjetlost različite valne duljine.
+133|Što je sinkrotronsko zračenje?||Nastaje kad vrlo brzi elektroni kruže oko magnetskih silnica. Od njega je plavkasti sjaj u Rakovoj maglici.
+134|Kolika je brzina svjetlosti?|brzo|299.792 kilometra u sekundi. Do Mjeseca 1,3 sekunde, do Sunca nešto više od 8 minuta. Ništa se kroz prostor ne kreće brže.
+135|Zašto je nebo plavo?|zalazak crveno|Zrak raspršuje plavu svjetlost mnogo više od crvene. Navečer je put tako dug da ostane uglavnom crvena.
+136|Što su neutrini?||Čestice gotovo bez mase koje jedva reagiraju s tvari. Kroz svaki kvadratni centimetar tijela svake sekunde prođe ih oko 65 milijardi sa Sunca.
+137|Koji teleskopi postoje?|kupiti refraktor|Refraktori su čvrsti i kontrastni, reflektori daju mnogo otvora za novac. Za početak je dobro praćenje važnije od teleskopa.
+138|Što donosi veći otvor?|razlučivost promjer|Više svjetla i sitnije detalje. Dvostruki promjer skupi četiri puta više svjetla. Oštrinu uglavnom ograniči zrak na oko 2 lučne sekunde.
+139|Što je difrakcija?|ogib oštrina|Svjetlost se iza otvora raširi pa točka postane mali disk. Što više zatvoriš blendu, to je veći. Za zvijezde je najbolje f/2 do f/4, od oko f/11 gubiš oštrinu.
+140|Što je seeing?|turbulencija|Nemir zraka. Zvijezde razmaže na oko 2 do 4 lučne sekunde. Zato se planeti snimaju videom i slažu samo najoštrije sličice.
+141|Što je ekvatorijalna montaža?|tracker poravnanje|Jedna os pokazuje na nebeski pol i okreće se s nebom pa zvijezde ostaju točke. Putni trackeri to rade na fotografskom stativu. Što dulji objektiv, to točnije poravnanje.
+142|Zašto se teleskopi šalju u svemir?|hubble webb|Nema treperenja i stiže svjetlost koju zrak zaustavi. James Webb vidi infracrveno i kroz prašinu.
+143|Kako rade radioteleskopi?|antena|Velike antene skupljaju radiovalove. Spojiš li ih mnogo, oštri su kao jedna velika koliko i njihova udaljenost. Tako je 2019. nastala prva slika sjene crne rupe.
+144|Koje postavke za Mliječnu stazu?|iso ekspozicija fotoaparat|Počni s 14 do 24 mm, blenda posve otvorena, ISO 3200 do 6400, 8 do 20 sekundi, RAW, oko 4.000 do 5.000 kelvina. Reci mi fotoaparat, žarišnu duljinu i blendu pa ću izračunati najdulje vrijeme.
+145|Kako izoštriti noću?|fokus oštro beskonačno|Isključi autofokus, uključi live view na sjajnoj zvijezdi uz najveće povećanje i okreći dok ne bude najmanja. Provjeri opet za sat vremena, hladnoća pomiče fokus.
+146|Koji ISO noću?|šum|ISO ne skuplja svjetlo. Iznad ISO 800 do 3200 mnogi fotoaparati malo dobivaju. Sa širokokutnim je uobičajeno ISO 1600 do 6400. Više vremena ili snimaka uvijek pomaže više.
+147|Koliko snimaka trebam složiti?|broj fotografija stacking|Šum pada s korijenom: 4 snimke ga prepolove, 16 smanji na četvrtinu. Za Mliječnu stazu 10 do 30, za maglice što više sati.
+148|Čemu služi stacking?|slaganje zašto|Motiv je na svakoj snimci isti, šum je svaki put drukčiji. U prosjeku motiv ostane, a šum se izgladi.
+149|Što su darkovi, flatovi i bias?|kalibracija|**Darkovi**: s poklopcem, isto vrijeme, ISO i temperatura. **Flatovi**: jednolično svijetla ploha, isti fokus i blenda. **Bias**: s poklopcem, najkraće vrijeme. Uklanjaju vruće piksele, prašinu i tamne kutove. Po 15 do 30.
+150|Što su lightovi?|lights|Prave snimke neba. Vrijeme, ISO, blenda i fokus neka ostanu isti.
+151|Kako snimiti tragove zvijezda?|krugovi|Mnogo snimaka po 30 sekundi bez stanke, f/2,8 do f/4, ISO 400 do 1600, zatim ih spoji. Prema sjeveru nastaju krugovi. Od dva sata izgleda dojmljivo.
+152|Kako snimiti planete?|video jupiter saturn|S 1.000 mm ili više i kao video. Snimi tisuće kratkih sličica i složi samo najoštrije.
+153|Kako snimiti maglice bez praćenja?|stativ|S mnogo kratkih snimaka: 85 do 135 mm, f/2, 1 do 3 sekunde, ISO 3200, 200 ili više. Najbolji početak je Orionova maglica M42 zimi.
+154|Što je pravilo 500?|npf formula|500 podijeljeno sa žarišnom duljinom daje sekunde. Na modernim senzorima zvijezde su već crtice. Točnije je pravilo NPF, reci mi fotoaparat, žarišnu duljinu i blendu.
+155|Kako naći tamno mjesto?|svjetlosno onečišćenje|Što dalje od gradova, to bolje, a važan je smjer motiva. Idi oko mladog Mjeseca kad je zrak suh i čist.
+156|Smeta li Mjesec u astrofotografiji?|mjesečina|Da, za sve slabo. Pun Mjesec gotovo prekrije Mliječnu stazu. Planiraj oko mladog Mjeseca. Tanak srp može lijepo osvijetliti krajolik.
+157|Zašto su moje zvijezde crtice?|mutne|Sve u istom smjeru: preduga ekspozicija ili netočno praćenje. Samo u kutovima: objektiv, zatvori blendu za jedan stupanj. Cik-cak: trešnja, isključi stabilizaciju i koristi samookidač.
+158|Kako spriječiti rosu na objektivu?|zamagljen|Grijačom na powerbank oko prednjeg dijela objektiva. Ne briši, polako zagrijavaj.
+159|Kako sačuvati bateriju na hladnoći?|zima|Rezervne baterije drži uz tijelo ili koristi powerbank. Za sliku je hladnoća dobra: manje šuma.
+160|Koji balans bijele za zvijezde?|kelvin|Dnevno svjetlo, oko 5.500 kelvina, za prirodne boje. Za Mliječnu stazu mnogi biraju 4.000 do 4.800. U RAW-u to mijenjaš poslije.
+161|Zašto snimati u RAW-u?|jpeg|RAW čuva sve razine svjetline, obično 14 umjesto 8 bita. Tamne dijelove jako posvjetljuješ pa vrijedi svaka razina. Za stacking uvijek RAW.
+162|Kako napraviti panoramu Mliječne staze?|luk|Fotoaparat uspravno, stalna ekspozicija i fokus, preklapanje 30 do 40 posto. U proljeće je luk nizak i najbolje stane.
+163|Što je histogram?|ekspozicija|Raspodjela svjetline. Noću vrh neba mora biti jasno odvojen od lijevog ruba, na oko četvrtini do trećini. Ne vjeruj zaslonu.
+164|Što je šum?|zrno|Slučajne razlike među pikselima, uglavnom od samog svjetla. 100 fotona varira za 10, 10.000 samo za 100. Pomaže više skupljenog svjetla.
+165|Što su mjerilo slike i veličina piksela?|uzorkovanje|Lučne sekunde po pikselu: 206 puta veličina piksela u mikrometrima podijeljeno sa žarišnom duljinom u milimetrima. Za maglice i galaksije dobro je 1 do 3.
+166|S kojim objektom početi?|početnik prvi savjeti|Zima: Orionova maglica i Plejade. Ljeto: Mliječna staza. Jesen: Andromeda. Proljeće: Mjesec i Lavov triplet. Pitaj me: „Što vidim večeras?“
+167|Mogu li snimiti zvijezde mobitelom?|telefon iphone|Da: zviježđa, sjajnu Mliječnu stazu, Mjesec s krajolikom. Koristi stativ i noćni način od 30 sekundi. Za maglice je objektiv premalen.
+168|Zašto okom ne vidim boje maglica?|sivo|Pri slabom svjetlu gledamo štapićima, koji ne poznaju boje. Fotoaparat skuplja minutama i pokazuje prave boje.
+169|Tko si ti?|ime izvanzemaljac|Ja sam Kosmo, biće iz Stelluxije. Odgovaram na pitanja o nebu, fizici i astrofotografiji, računam ekspoziciju i kažem ti što je večeras na nebu.
+170|Što sve znaš?|pomoć možeš|Pitaj me: „Što vidim večeras?“, „Koliko eksponirati s 20 mm, f/1.8?“, „Gdje je M31?“ ili „Što je pulsar?“. Ako nešto ne znam, reći ću.
+171|Odakle ti znanje?|knjige izvor ai|Iz deset stručnih knjiga o astronomiji, astrofizici i kvantnoj fizici i iz tečajeva ovdje, vlastitim riječima. Nisam jezični model: tražim i računam, ne izmišljam.
+172|Spremaš li moja pitanja?|privatnost podaci|Ne. Ostaju na tvom uređaju. Ništa se ne šalje i ne sprema.
+173|Hvala|super odlično|Nema na čemu! Vedro nebo.
+174|Bok|zdravo dobar dan večer|Bok! Što želiš znati o nebu?
+175|Kako planirati fotografiju?|planer početi|Na početnoj stranici Stelluxije odaberi mjesto, motiv, fotoaparat i objektiv. Dobiješ vrijeme, smjer i ekspoziciju, a plan preuzmeš kao PDF.
+176|Gdje preuzimam plan?|pdf spremiti|Pod „Tvoj plan“, kad su odabrani mjesto, motiv, fotoaparat i objektiv. Kao PDF ili slika.
+177|Kako složiti svoje fotografije?|stacker program upute|Snimi mnogo jednakih snimaka, barem 8. Program za slaganje poravna zvijezde i izračuna prosjek. Darkovi, flatovi i bias nisu obavezni, ali rezultat je s njima čišći. Zatim sliku obradiš kao i inače.
+178|Gdje vidim nebo uživo?|karta sada|Pod „Nebo uživo“: što je upravo iznad tvog mjesta, s klizačem vremena.
+179|Gdje su tečajevi?|učiti lekcije kviz|Deset je besplatnih tečajeva s pokusima, vježbama i kvizom. Počni s prvim, o svjetlosti.
+180|Gdje naći maglice i galaksije kao ciljeve?|popis objekata|Popis sadrži 335 maglica, galaksija i skupova sa žarišnom duljinom i najboljim mjesecima.
+181|Gdje je kalkulator ekspozicije?|vidno polje|Među kalkulatorima. Možeš pitati i mene: „Koliko eksponirati s 20 mm, f/1.8?“
+182|Kad su sljedeće pomrčine i događaji?|kalendar datumi|Svi datumi s vremenom za tvoje mjesto su među događajima.
+183|Gdje mogu letjeti kroz Mliječnu stazu?|putovanje nasa voyager|Pod „Mliječna staza“. Letiš od galaksije do planeta i sondi poput Voyagera i pomičeš vrijeme.
+184|Tko je napravio Stelluxia?|alberto janev autor|Alberto Janev, mentor fotografije i astrofotograf iz Schärdinga u Austriji. Napisao je i knjigu Principium o svjetlosti u fotografiji.
+185|Koliko stoji Stelluxia?|cijena besplatno|Ništa. Besplatan je i ne traži račun.
+186|Kako je nastao svemir?|nastanak|Iz iznimno vrućeg i gustog stanja prije 13,8 milijardi godina. U minutama su nastali vodik i helij, nakon 380.000 godina atomi, nakon stotina milijuna godina zvijezde i galaksije. Zašto je počelo, nitko ne zna.
+187|Koliko ima zvijezda?|broj|Golim okom vidi ih se oko 3.000 odjednom. Mliječna staza ima ih 100 do 400 milijardi.
+188|Koliko ima galaksija?|broj|Procjene za vidljivi svemir idu od nekoliko stotina milijardi do nekoliko bilijuna.
+189|Što je gravitacija?|sila teža newton|Privlačenje među svim masama. Dvostruka udaljenost znači četvrtinu sile. Prema Einsteinu masa zakrivljuje prostor i vrijeme.
+190|Što je crvotočina?||Zamišljeni tunel kroz prostorvrijeme. Einsteinove jednadžbe ga na papiru dopuštaju, ali nijedan nije opažen.
+191|Postoje li paralelni svemiri?|multisvemir|Nitko ne zna. Neke ih teorije dopuštaju, ali nema opažanja ni načina provjere.
+192|Što je dilatacija vremena?|satovi|Satovi idu sporije pri velikoj brzini i blizu velikih masa. Bez ispravka satelitska navigacija griješila bi za kilometre u jednom danu.
+193|Što je antimaterija?|pozitron|Svaka čestica ima par suprotnog naboja. Kad se sretnu, postaju svjetlost. Zašto je svemir gotovo samo od materije, otvoreno je pitanje.
+194|Od čega je atom?|jezgra|Od sićušne jezgre s protonima i neutronima i omotača elektrona. Jezgra ima više od 99,9 posto mase.
+195|Što je kvantni skok?||Elektron mijenja energijsku razinu. Sićušan je, suprotno od poznate izreke, i oslobodi ili upije točno jedan foton.
+196|Kako radi senzor fotoaparata?|cmos piksel|Foton može u siliciju osloboditi elektron. Pikseli ih skupljaju, a fotoaparat broji. Boju daju crveni, zeleni i plavi filtri ispred piksela.
+197|Je li astrologija istinita?|horoskop|Nema dokaza da zvijezde utječu na tvoju sudbinu. Astronomija mjeri i provjerava, astrologija tumači.
+198|Koji je smisao života?|42|To ne znam izračunati. Ali atomi u tebi nastali su u zvijezdama, a sada ih gledaš. Nije loš početak.
+199|Kakvo će biti vrijeme?|oblaci kiša prognoza|Ovdje ne znam prognozu. Na početnoj stranici odaberi mjesto i učitaj vrijeme pa ćeš vidjeti oblake.
+200|Koliko je velik Jupiter?|veličina|Oko 143.000 kilometara, jedanaest Zemalja u širinu i 318 puta teži.
+201|Koliko je velik Saturn?|veličina titan|Oko 120.500 kilometara, više od devet Zemalja. Prosječno je lakši od vode. Najveći mjesec Titan ima gustu atmosferu.
+202|Koliko je velik Mars?|veličina temperatura|Gotovo 6.800 kilometara, oko pola Zemlje. Dan traje 24 sata i 37 minuta, a prosjek je minus 60 stupnjeva.
+203|Koliko je velika Venera?|veličina vruća|12.100 kilometara, gotovo kao Zemlja. Ugljikov dioksid drži površinu na oko 460 stupnjeva.
+204|Po čemu je Merkur poseban?|veličina|Najmanji je i najbliži Suncu, danju oko 430 stupnjeva, noću minus 180.
+205|Po čemu je Uran poseban?|veličina os|Os mu je nagnuta 98 stupnjeva pa se gotovo kotrlja po stazi. S oko 5,7 mag lako se vidi dalekozorom.
+206|Po čemu je Neptun poseban?|veličina vjetar|Najdalji planet treba 165 godina za krug i ima vjetrove od oko 2.000 kilometara na sat. Pronađen je 1846. računanjem.
+207|Kolika je Zemlja?|veličina promjer starost|Na ekvatoru 12.756 kilometara u promjeru, oko 40.000 opsega i oko 4,5 milijardi godina starosti.
+208|Koliko je veliko Sunce?|veličina promjer|1,39 milijuna kilometara, 109 Zemalja. Sadrži oko 99,8 posto mase Sunčeva sustava.
+209|Koliko je velik Mjesec?|veličina promjer|3.474 kilometra, oko četvrtine Zemlje. Na nebu mjeri oko pola stupnja.
+210|Jesu li ljudi bili na Mjesecu?|apollo slijetanje|Da, dvanaest ljudi od 1969. do 1972. Donijeli su 382 kilograma stijena, a njihova se zrcala i danas koriste za mjerenje laserom.
+211|Što je ISS?|svemirska postaja|Svemirska postaja na oko 400 kilometara. Nebo prijeđe kao sjajna mirna točka za nekoliko minuta. Za snimku širokokutni objektiv i 20 do 30 sekundi.
+212|Što su svijetle crte na mojoj fotografiji?|satelit avion|Jednolična crta obično je satelit, s točkama koje trepere avion. Meteor je kratak i najsjajniji u sredini. Stacking uklanja satelite.
+213|Kako snimiti zvijezde padalice?|meteori postavke|14 do 24 mm, blenda otvorena, ISO 3200 do 6400, 10 do 20 sekundi, snimka za snimkom satima, oko 45 stupnjeva visoko. Najviše ih je iza ponoći.
+214|Kad su veliki meteorski pljuskovi?|datumi|Kvadrantidi 3./4. siječnja, Liridi 22. travnja, Perzeidi 12./13. kolovoza, Orionidi 21. listopada, Leonidi 17. studenoga, Geminidi 13./14. prosinca.
+215|Koji objektiv za Mliječnu stazu?|širokokutni|Širokokutni s f/2,8 ili svjetliji: 14 do 24 mm na punom formatu, 10 do 16 mm na APS-C. Vrlo dobar kompromis je 20 mm f/1,8.
+216|Koji fotoaparat za astrofotografiju?|kupiti|Za početak gotovo svaki s izmjenjivim objektivima, RAW-om i bulbom. Objektiv, stativ i tamno nebo važniji su od senzora.
+217|Što mi treba za prvu noć?|popis oprema|Fotoaparat sa širokokutnim objektivom, čvrst stativ, okidač, pune baterije, crvena čeona svjetiljka i topla odjeća. Pogledaj mjesto po danu i reci nekome gdje si.
+218|Što je Bortleova ljestvica?|kvaliteta neba|Devet stupnjeva noćnog neba. 1 je potpuni mrak, 4 pristojno selo, 9 središte grada. Za Mliječnu stazu ciljaj na 4 ili bolje.
+219|Što je airglow?|zračni sjaj zeleno nebo|Visoka atmosfera sama vrlo slabo svijetli, uglavnom zeleno. Na dugim ekspozicijama vidi se kao nježne trake. Nije greška fotoaparata.
+220|Što je dithering?||Između snimaka pomakneš fotoaparat za nekoliko piksela. Vrući pikseli tada su svaki put drugdje i nestanu pri slaganju.
+221|Što je autoguiding?|vođenje|Druga mala kamera prati zvijezdu i stalno ispravlja montažu. Isplati se od oko 300 do 400 mm i kod dugih ekspozicija.
+222|Što je vinjetiranje?|tamni kutovi|Kutovi su tamniji od sredine, osobito pri otvorenoj blendi. Najbolje ga uklone flatovi.
+223|Što je koma objektiva?|kutovi ptice|Greška zbog koje zvijezde u kutovima izgledaju kao ptičice. Zatvaranje blende za jedan stupanj gotovo uvijek pomaže.
+224|Kako obraditi astrofotografiju?|obrada luminar|Složi, ukloni gradsko svjetlo i tamne kutove, nježno posvijetli, uskladi boje, dodaj kontrast, izgladi šum, na kraju izoštri. Nebo smije ostati tamno.
+225|Kako dobiti svijetli prednji plan?|krajolik|Snimi ga zasebno u plavom satu ili mnogo dulje na ISO 800 do 1600 bez pomicanja fotoaparata. Pomaže i tanak Mjesečev srp.
+226|Kako izbjeći trešnju?|mutno stativ vjetar|Stativ nisko i široko, stup dolje, stabilizacija isključena, samookidač od dvije sekunde ili daljinski okidač.
+227|Je li laserski pokazivač dopušten?||Nikad ga ne usmjeravaj na zrakoplove, vozila, ljude ili životinje. Može zaslijepiti i kažnjivo je. U mnogim zemljama vrijede stroga pravila.
+228|Smijem li snimati Sunce?|solarni filtar|**Samo sa solarnim filtrom ispred objektiva, nikad bez njega kroz optičko tražilo.** ND filtri nisu dovoljni. S filtrom se pjege vide od 400 mm.
+229|Kako naći Orion?|zviježđe pojas|Zimi na jugu traži tri jednake zvijezde u nizu, pojas. Gore lijevo je crvenkasti Betelgez, dolje desno plavkasti Rigel. Ispod pojasa visi mač s M42.
+230|Kako naći Velika kola?|medvjed|Sedam sjajnih zvijezda na sjeveru: četiri kao kola, tri kao rudo. U srednjoj Europi nikad ne zalaze.
+231|Što je ljetni trokut?|vega deneb altair|Tri sjajne zvijezde visoko ljeti: Vega, Deneb i Altair. Među njima prolazi Mliječna staza.
+232|Kako naći galaksiju Andromedu na nebu?|kasiopeja tražiti|U jesen. Dublji vrh slova W u Kasiopeji pokazuje prema njoj kao strelica. Pod tamnim nebom vidiš izduženu mrlju.
+233|Koja je zvijezda najsjajnija?|sirius|Nakon Sunca to je Sirius, −1,5 mag, 8,6 svjetlosnih godina daleko. Sjajniji su samo Mjesec, Venera, uglavnom Jupiter i ponekad Mars.
+234|Koja je zvijezda najbliža?|proxima|Sunce. Zatim Proxima Centauri na 4,2 svjetlosne godine, slab crveni patuljak južnog neba.
+235|Koliko je daleko Sunce?|udaljenost|Prosječno 149,6 milijuna kilometara, jedna astronomska jedinica. Svjetlost putuje 8 minuta i 19 sekundi.
+236|Koliko je hladno u svemiru?|temperatura|Daleko od zvijezda oko 2,7 kelvina, minus 270 stupnjeva. Blizu Zemlje osunčane plohe prelaze 100 stupnjeva, a u sjeni su daleko ispod nule.
+237|Zašto u svemiru nema zvuka?|buka tišina|Zvuku treba nešto što titra, primjerice zrak. Plin u svemiru je prerijedak.
+238|Lebde li astronauti jer nema gravitacije?|bestežinsko|Ne. Na visini ISS-a djeluje još oko 90 posto gravitacije. Stalno padaju oko Zemlje, zato lebde.
+239|Koje jezike govoriš?|jezik hrvatski|Odgovaram na jeziku odabranom na stranici: njemački, engleski, slovački, talijanski, španjolski, hrvatski ili ruski.
+240|Znaš li govoriti?|glas|Ne, odgovaram samo tekstom. Uz mnoge teme ipak pokažem prikladnu animaciju.
+241|Kako si?||Dobro, sve su moje točkice tu. Raspoložen za zvijezde? Pitaj me: „Što vidim večeras?“
+242|Što je kvantna fizika?|mehanika osnove|Pravila najsitnijega. Energija dolazi u obrocima, čestice se ponašaju i kao valovi, a predvidjeti se mogu samo vjerojatnosti. Bez nje ne bi bilo senzora ni lasera.
+243|Je li Zemlja ravna?|okrugla|Ne, ona je malo spljoštena kugla. Pri svakoj pomrčini Mjeseca sjena joj je okrugla, a putuješ li na jug, Sjevernjača se spušta.
+244|Tko je stvorio svemir?|bog|Na to fizika ne može odgovoriti. Opisuje razvoj od Velikog praska. Ostalo pripada vjeri i filozofiji.
+245|Slika mi je pretamna, što da radim?|podeksponirana|Otvori blendu, zatim povećaj ISO, zatim eksponiraj dulje dok zvijezde ostaju točke. Najviše pomaže složiti više snimaka i posvijetliti ih.
+246|Slika mi je presvijetla ili narančasta, što da radim?|preeksponirana|Uglavnom je to gradsko svjetlo. Eksponiraj kraće, snimi više i okreni se od svijetlog obzora.
+247|Koliko je daleko Mars?|udaljenost put|Od oko 55 do 400 milijuna kilometara. Svjetlost putuje 3 do 22 minute, sonde oko sedam mjeseci.
+248|Zašto je Mars crven?|hrđa|Tlo i prašina sadrže željezov oksid, dakle hrđu. Eksponiraj kratko, inače pobijeli.
+249|Kako napredovati u astrofotografiji?|vježba bolji|Snimaj isti motiv više puta i mijenjaj samo jednu stvar. Slaži od početka, zapisuj mjesto, vrijeme i postavke i prođi tečajeve ovdje.
+250|Koliko imaš godina?|star|Rođen sam krajem prosinca 2026. Svjetlost Andromede koju danas vidiš starija je oko 2,5 milijuna godina.
+251|Je li važniji ISO ili blenda?|trokut|Blenda. Ona odlučuje koliko svjetla stigne, ISO ga samo pojača. Otvori je, eksponiraj dok zvijezde ostaju točke, pa namjesti ISO.

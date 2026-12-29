@@ -1,0 +1,251 @@
+1|¿Qué es una estrella?|estrellas brillan|Una esfera de gas muy caliente que se mantiene unida por su propio peso. En el núcleo el hidrógeno se fusiona en helio. La energía empuja hacia fuera y la gravedad hacia dentro, en equilibrio durante miles de millones de años.
+2|¿De dónde saca el Sol su energía?|fusión hidrógeno helio|De la fusión nuclear. Cuatro núcleos de hidrógeno forman uno de helio y cerca del 0,7 por ciento de la masa se convierte en energía. Cada segundo el Sol transforma en luz más de 4 millones de toneladas de masa.
+3|¿Cómo pueden fusionarse los núcleos?|efecto túnel|Los núcleos se repelen y ni 15 millones de grados bastarían. Ayuda la física cuántica: a veces una partícula atraviesa una barrera sin tener energía suficiente. Sin eso el Sol no brillaría.
+4|¿Qué temperatura tiene el Sol?|calor caliente|Unos 5.500 grados Celsius en la superficie y unos 15 millones en el núcleo. La corona exterior vuelve a superar el millón de grados. Aún no se sabe del todo por qué.
+5|¿Qué son las manchas solares?|ciclo magnético|Zonas donde fuertes campos magnéticos frenan el calor de abajo. Son más de 1.000 grados más frías y por eso se ven oscuras. Su número sigue un ciclo de unos 11 años. **Fotografía el Sol solo con un filtro solar delante del objetivo.**
+6|¿Cómo se forma la aurora polar?|boreal|Partículas cargadas del Sol, guiadas por el campo magnético terrestre, hacen brillar la alta atmósfera. El verde y el rojo suelen venir del oxígeno, el violeta del nitrógeno.
+7|¿Cómo nace una estrella?|formación nube|En una nube fría y densa la gravedad vence a la presión. La nube se hunde y se calienta hasta que en el núcleo empieza la fusión. Suelen nacer muchas a la vez, por eso hay cúmulos.
+8|¿Cuánto viven las estrellas?|edad duración|Depende de la masa. El Sol vive unos 10.000 millones de años y va casi por la mitad. Las pesadas viven solo millones de años, las pequeñas enanas rojas más que la edad del universo.
+9|¿Qué le pasará al Sol al final?|muerte muere|Dentro de unos 5.000 millones de años será una gigante roja, perderá su capa y quedará una enana blanca del tamaño de la Tierra. Para la vida hará demasiado calor mucho antes.
+10|¿Qué es una gigante roja?|betelgeuse arturo|Una estrella vieja que ha agotado el hidrógeno del núcleo. Su capa se expande y se enfría, por eso brilla naranja o roja. Ejemplos: Arturo y Aldebarán; Betelgeuse es una supergigante.
+11|¿Qué es una enana blanca?|sirio b|El núcleo apagado de una estrella como el Sol: grande como la Tierra, pesada como el Sol. Una cucharadita pesaría toneladas. La sostiene un efecto cuántico de los electrones, hasta unas 1,4 masas solares.
+12|¿Qué es una estrella de neutrones?|magnetar|El resto de una supernova: más de una masa solar en unos 20 kilómetros. Electrones y protones se han convertido en neutrones.
+13|¿Qué es un púlsar?|cangrejo|Una estrella de neutrones que gira muy rápido y cuyo haz nos barre como un faro. El de la Nebulosa del Cangrejo M1 gira unas 30 veces por segundo.
+14|¿Qué es una supernova?|explosión|La explosión de una estrella. O se hunde el núcleo de hierro de una muy masiva, o una enana blanca supera su límite. Durante semanas puede brillar como una galaxia. M1 es el resto de una supernova del año 1054.
+15|¿Qué diferencia hay entre nova y supernova?||En una nova solo se enciende una fina capa de hidrógeno sobre una enana blanca y la estrella sobrevive. En una supernova la estrella se destruye o su núcleo se hunde.
+16|¿De dónde vienen los elementos?|oro hierro carbono|El hidrógeno y casi todo el helio, de los primeros minutos tras el Big Bang. El carbono, el oxígeno y muchos hasta el hierro, de las estrellas. El oro, por ejemplo, de la fusión de estrellas de neutrones. Eres polvo de estrellas de verdad.
+17|¿Por qué las estrellas tienen distintos colores?|color azul rojo|El color indica la temperatura. Las rojas tienen unos 3.000 kelvin, las amarillas como el Sol casi 6.000, las azules más de 10.000. Compara Betelgeuse y Rigel en Orión con exposiciones cortas.
+18|¿Qué son las clases espectrales?|obafgkm|Un orden de las estrellas por temperatura: O, B, A, F, G, K, M, de calientes a frías. El Sol es una G, Vega una A, Betelgeuse una M.
+19|¿Qué muestra el diagrama de Hertzsprung-Russell?|secuencia principal|La temperatura y la luminosidad de las estrellas. La mayoría está en una franja diagonal, la secuencia principal. Arriba a la derecha, las gigantes; abajo a la izquierda, las enanas blancas.
+20|¿Qué es una estrella doble?|binaria albireo|Dos estrellas que giran una alrededor de la otra. Solo así se mide directamente la masa de las estrellas. Un bonito objetivo es Albireo en el Cisne, una naranja y una azul.
+21|¿Qué son las estrellas variables?|cefeidas algol|Estrellas cuyo brillo cambia. Unas pulsan, a otras las tapa una compañera, como Algol. Las cefeidas sirven para medir distancias: cuanto más lento pulsan, más brillantes son.
+22|¿Qué tamaño pueden tener las estrellas?|grande máxima|En masa, de una doceava parte a más de cien Soles. Supergigantes como Betelgeuse pueden ser cientos de veces más anchas que el Sol.
+23|¿Qué es una enana marrón?||Un objeto entre planeta y estrella. Por debajo de unas 0,08 masas solares no fusiona hidrógeno de forma estable. Brilla débilmente en infrarrojo y se enfría.
+24|¿Por qué las estrellas tienen puntas en las fotos?|rayos diafragma|Es difracción en las láminas del diafragma o en los soportes de un telescopio. Un número par de láminas da los mismos rayos, uno impar el doble. Para estrellas redondas abre todo el diafragma.
+25|¿Por qué titilan las estrellas?|centelleo parpadean|Capas de aire a distinta temperatura desvían la luz sin parar. Los planetas son pequeños discos y el efecto se promedia. Para planetas quieres aire tranquilo.
+26|¿Qué son los cúmulos abiertos?|pléyades|Grupos de decenas a miles de estrellas nacidas juntas. Las Pléyades M45 tienen unos 100 millones de años y merecen la pena desde 85 mm.
+27|¿Qué son los cúmulos globulares?|m13 hércules|Esferas densas de hasta un millón de estrellas muy viejas, casi siempre de más de 10.000 millones de años. M13 en Hércules es el más bello del cielo norte, desde unos 400 mm.
+28|¿Qué es un agujero negro?|agujeros negros gravedad|Una región de la que nada puede salir, ni la luz. Surge cuando hay demasiada masa en muy poco espacio. Su borde es el horizonte de sucesos. Lo delatan su gravedad y el gas caliente que cae.
+29|¿Qué tamaño tiene un agujero negro?|radio grande|Unos 3 kilómetros de radio por masa solar. Uno de 10 Soles tiene 30 kilómetros. Habría que comprimir la Tierra a menos de 9 milímetros de radio.
+30|¿Qué hay en el centro de la Vía Láctea?|sagitario|Un agujero negro de unos 4 millones de masas solares, Sagitario A*. Lo revelan las estrellas que lo rodean. El polvo lo oculta; en tu foto ves las nubes de estrellas de delante.
+31|¿Un agujero negro lo absorbe todo?|traga peligro|No. De lejos actúa como cualquier cuerpo de la misma masa. Si el Sol se volviera un agujero negro, la Tierra seguiría en su órbita, solo a oscuras y fría.
+32|¿Qué es un disco de acreción?|gas|El gas que cae sobre un objeto compacto primero gira a su alrededor en un disco. El rozamiento lo calienta hasta brillar, a menudo en rayos X.
+33|¿Qué es un cuásar?|galaxia activa|El núcleo brillante de una galaxia lejana donde un enorme agujero negro devora gas. El más brillante es 3C 273 en Virgo, de magnitud 13, a más de 2.000 millones de años luz.
+34|¿Qué son los brotes de rayos gamma?|estallidos|Destellos breves y violentos de rayos gamma en galaxias lejanas. Los largos suelen venir del colapso de estrellas masivas, los cortos de la fusión de estrellas de neutrones.
+35|¿Qué son las ondas gravitacionales?|ligo|Mínimas deformaciones del espacio que viajan a la velocidad de la luz, por ejemplo al fusionarse agujeros negros. Se midieron directamente por primera vez en 2015.
+36|¿Qué tamaño tiene la Vía Láctea?|grande diámetro|El disco mide unos 100.000 años luz y tiene entre 100.000 y 400.000 millones de estrellas. Estamos a unos 26.000 años luz del centro.
+37|¿Por qué vemos la Vía Láctea como una banda?|franja|Estamos dentro del disco y lo miramos de canto. En esa dirección hay miles de millones de estrellas en fila. Los huecos oscuros no son agujeros, sino polvo.
+38|¿Cuándo se ve mejor el centro de la Vía Láctea?|época mes temporada|En Europa central, de abril a septiembre más o menos: en primavera antes del amanecer, en junio y julio hacia medianoche, en septiembre al anochecer. Siempre está bajo, busca vista libre al sur.
+39|¿Se ve la Vía Láctea en invierno?|orión|Sí, su lado más débil. La banda pasa por Orión, Géminis y el Cochero, con la Nebulosa de Orión, la Roseta y las Pléyades.
+40|¿A qué velocidad gira la Vía Láctea?|rotación|El Sol se mueve a unos 220-240 kilómetros por segundo y aun así tarda unos 230 millones de años en dar una vuelta.
+41|¿Cómo se forman los brazos espirales?|espiral|Son sobre todo ondas de densidad, como un atasco. El gas se comprime y nacen estrellas nuevas, por eso los brazos son azules con nebulosas rojas.
+42|¿Qué tipos de galaxias hay?|elípticas|Espirales con disco y brazos, elípticas de estrellas viejas e irregulares. Muchas espirales tienen una barra central, también la Vía Láctea.
+43|¿A qué distancia está la galaxia de Andrómeda?|m31 lejos|A unos 2,5 millones de años luz. Es lo más lejano que se ve fácilmente a simple vista. En el cielo mide más de 3 grados. Bastan 85-200 mm.
+44|¿Chocará Andrómeda con nosotros?|colisión fusión|Se acerca. Si de verdad se fusionará con nosotros en miles de millones de años no está claro según cálculos recientes. Las estrellas apenas chocarían.
+45|¿Qué es el Grupo Local?||Nuestra familia de galaxias: la Vía Láctea, Andrómeda, M33 y muchas enanas, de unos millones de años luz.
+46|¿Qué es un cúmulo de galaxias?|virgo|Cientos o miles de galaxias unidas por la gravedad, con gas muy caliente entre ellas. El grande más cercano es el de Virgo, a unos 55 millones de años luz.
+47|¿Qué es la materia oscura?|invisible|Materia que no brilla pero se delata por su gravedad. Las estrellas del borde de las galaxias giran demasiado rápido para la masa visible. Hay unas cinco veces más que materia normal. Nadie sabe de qué está hecha.
+48|¿Qué es una lente gravitacional?|anillo einstein|La masa curva el espacio y la luz. Si una galaxia pesada está delante de otra más lejana, vemos la de atrás deformada, repetida o como un anillo.
+49|¿Qué son las poblaciones estelares?|metales|Las estrellas jóvenes del disco tienen más elementos pesados: población I, como el Sol. Las viejas del halo casi ninguno: población II.
+50|¿Qué son los rayos cósmicos?|píxel caliente|Partículas cargadas muy rápidas del espacio, sobre todo protones. Si una golpea el sensor aparece un punto o una rayita en una sola foto. El apilado la elimina.
+51|¿Qué es una nebulosa?|nebulosas tipos|Una nube de gas y polvo entre las estrellas. Las hay brillantes, de reflexión, oscuras y restos de estrellas muertas como el Anillo y el Cangrejo.
+52|¿Por qué muchas nebulosas son rojas?|hidrógeno|Estrellas calientes arrancan electrones al hidrógeno. Al recuperar uno, el salto del nivel 3 al 2 siempre da luz roja de 656 nanómetros, H-alfa.
+53|¿Por qué algunas nebulosas son azules?|reflexión|El polvo fino dispersa la luz de las estrellas, el azul más que el rojo. Se ve alrededor de las Pléyades. Los filtros de banda estrecha no ayudan, solo cielo oscuro y tiempo.
+54|¿Por qué las nebulosas son turquesa o verdes?|oiii oxígeno|Es oxígeno sin dos electrones, OIII, que brilla a 496 y 501 nanómetros. Se ve en M57, M27 y la Nebulosa del Velo.
+55|¿Qué es una nebulosa planetaria?|anillo dumbbell|La capa expulsada por una estrella moribunda. No tiene nada que ver con planetas y brilla solo unas decenas de miles de años. Buenos objetivos: M57 y M27.
+56|¿Qué son las nebulosas oscuras?|cabeza caballo|Nubes de polvo densas y frías que tapan la luz de detrás, como la Cabeza de Caballo. Dentro nacen estrellas.
+57|¿De qué está hecho el polvo interestelar?|granos|De granos diminutos de silicatos, carbono y hielo. Absorbe el azul más que el rojo, por eso las estrellas de detrás se ven más rojas.
+58|¿Qué tan tenue es el gas del espacio?|densidad vacío|De media un átomo por centímetro cúbico, en nebulosas brillantes de cientos a miles. Una nebulosa se ve solo porque mide años luz de grosor.
+59|¿Qué es H-alfa?|h alpha cámara modificada|La luz rojo oscuro del hidrógeno a 656 nanómetros. El filtro de las cámaras normales solo deja pasar una parte; una cámara modificada, mucha más.
+60|¿Para qué sirve un filtro de banda estrecha?|contaminación lumínica|Deja pasar solo los colores de las nebulosas de gas y bloquea casi toda la luz de la ciudad. No sirve para galaxias, cúmulos ni nebulosas de reflexión.
+61|¿Qué es la línea de 21 centímetros?|radio hidrógeno|Ondas de radio del hidrógeno frío, cuando el espín del electrón se invierte. Atraviesan el polvo y permitieron cartografiar los brazos de la Vía Láctea.
+62|¿Qué edad tiene el universo?|años mundo|Unos 13.800 millones de años, según su expansión y la radiación cósmica de fondo.
+63|¿Qué fue el Big Bang?|comienzo|No fue un estallido en un lugar, sino el estado inicial caliente y denso de todo el espacio, que desde entonces se expande. Qué hubo al principio, la física no lo sabe hoy.
+64|¿Se expande el universo?|hubble expansión|Sí. Cuanto más lejos está una galaxia, más rápido crece la distancia, unos 70 kilómetros por segundo cada 3,26 millones de años luz. Distintas medidas dan entre 67 y 73.
+65|¿Qué es el corrimiento al rojo?|redshift doppler|La luz de galaxias lejanas llega con ondas más largas porque el espacio se estiró en el viaje. Con z = 1 la onda mide el doble que al salir.
+66|¿Qué es la radiación cósmica de fondo?|microondas|La luz más antigua que vemos. Unos 380.000 años tras el Big Bang el universo se volvió transparente. Hoy son microondas a 2,7 kelvin.
+67|¿Qué es la energía oscura?|aceleración|El nombre de lo que acelera la expansión del universo, descubierto en 1998 con supernovas. Es cerca del 70 por ciento de toda la energía.
+68|¿De qué está hecho el universo?|composición|Alrededor de un 5 por ciento de materia normal, 27 de materia oscura y 68 de energía oscura.
+69|¿Qué tamaño tiene el universo?|grande infinito|La parte observable llega a unos 46.000 millones de años luz en cada dirección, porque el espacio se estiró mientras la luz viajaba. Nadie sabe el tamaño total.
+70|¿Por qué el cielo nocturno es oscuro?|olbers|Porque el universo tiene una edad: la luz de muy lejos aún no ha llegado. Además, la expansión la debilita.
+71|¿Qué pasó en los primeros minutos?|helio|Hacía calor suficiente para la fusión en todas partes. Después la materia era unas tres cuartas partes de hidrógeno y una de helio.
+72|¿Qué fue la inflación?||Una teoría: en la primera fracción de segundo el espacio se expandió rapidísimo. Explicaría por qué el universo es tan uniforme. No está demostrada.
+73|¿Cómo surgieron las primeras galaxias?|formación|Pequeñas diferencias de densidad crecieron por la gravedad. Primero se agrupó la materia oscura, luego cayó gas y nacieron estrellas. Aparecieron unos cientos de millones de años tras el Big Bang.
+74|¿Qué es el espacio-tiempo?|relatividad einstein|Einstein unió espacio y tiempo. La masa lo curva y lo sentimos como gravedad. Cerca de grandes masas los relojes van más lentos.
+75|¿Cómo se formó el sistema solar?|origen|Hace unos 4.600 millones de años se hundió una nube de gas. En el centro nació el Sol y alrededor un disco plano donde polvo y hielo formaron los planetas.
+76|¿Qué planetas hay?|lista orden ocho|Desde el Sol: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano, Neptuno. Además de la Tierra, cinco se ven a simple vista.
+77|¿Por qué Plutón ya no es un planeta?|enano|Desde 2006 un planeta debe haber limpiado su órbita. Plutón la comparte con muchos cuerpos helados, por eso es un planeta enano.
+78|¿De qué están hechos los anillos de Saturno?|hielo|Casi solo de hielo, desde polvo hasta el tamaño de una casa. Miden unos 280.000 kilómetros, pero solo decenas de metros de grosor. Se ven desde unos 25 aumentos.
+79|¿Por qué Marte brilla tanto a veces?|oposición|Cada 26 meses más o menos la Tierra lo adelanta. Entonces está cerca y se ve toda la noche. Es el mejor momento para fotos.
+80|¿Qué es una oposición?|conjunción|Un planeta exterior está justo enfrente del Sol. Sale al ponerse el Sol y es cuando más brilla. Venus y Mercurio nunca la tienen.
+81|¿Por qué los planetas a veces retroceden?|retrógrado|Solo lo parece, cuando la Tierra adelanta a un planeta exterior. Fotografía Marte cada pocos días con la misma focal y tendrás el bucle.
+82|¿Qué dicen las leyes de Kepler?|órbita elipse|Los planetas se mueven en elipses con el Sol en un foco. Cerca del Sol van más rápido. Cuanto mayor la órbita, más largo el año.
+83|¿Por qué Júpiter tiene franjas?|mancha lunas|Gira en menos de 10 horas y estira las nubes en bandas. La Gran Mancha Roja es una tormenta mayor que la Tierra. Las cuatro lunas brillantes salen con 200 mm y menos de un segundo.
+84|¿Por qué Venus brilla tanto?|lucero|Está cerca y sus densas nubes reflejan unas tres cuartas partes de la luz solar. Con telescopio muestra fases como la Luna.
+85|¿Qué son los asteroides?|cinturón|Trozos de roca y metal, casi todos entre Marte y Júpiter. Júpiter impidió que fueran un planeta. El cinturón está mucho más vacío que en las películas.
+86|¿Qué es un cometa?|cola|Un bloque de hielo y polvo de pocos kilómetros. Cerca del Sol el hielo se evapora y surgen dos colas, una curva de polvo y otra recta y azulada de gas, ambas en dirección opuesta al Sol.
+87|¿Qué son las estrellas fugaces?|meteoros perseidas|Polvo y piedrecitas que arden a unos 100 kilómetros de altura. Mejores noches: Perseidas hacia el 12 de agosto y Gemínidas hacia el 14 de diciembre.
+88|¿Qué es la luz zodiacal?||Un cono débil de luz en el horizonte: luz solar dispersada por el polvo entre los planetas. Mejor en febrero y marzo tras el crepúsculo, con cielo muy oscuro.
+89|¿Cómo se encuentran planetas en otras estrellas?|exoplaneta tránsito|Casi siempre de forma indirecta: la estrella se atenúa cuando el planeta pasa por delante o se balancea un poco. Hay varios miles confirmados.
+90|¿Hay vida en el espacio?|extraterrestres alienígenas|Hasta ahora no se ha encontrado. Se busca en Marte, lunas heladas y planetas lejanos. Yo no cuento, estoy hecho de puntos calculados.
+91|¿Por qué la Luna tiene fases?|llena nueva|La mitad de la Luna siempre está iluminada. Según su posición vemos más o menos. La sombra de la Tierra no tiene nada que ver. Un ciclo dura 29,5 días.
+92|¿Por qué vemos siempre la misma cara de la Luna?|oculta|Gira una vez sobre sí misma por órbita, frenada por las mareas de la Tierra. Como se balancea un poco, con el tiempo vemos cerca del 59 por ciento.
+93|¿Cuándo y cómo fotografío la Luna?|ajustes cráteres exposición|En torno a la media Luna, cuando los cráteres dan sombras largas. Empieza con ISO 100, f/8, 1/125 s, menos con Luna llena, y mira el histograma.
+94|¿Cómo se formó la Luna?|origen|Probablemente un cuerpo del tamaño de Marte chocó con la joven Tierra hace unos 4.500 millones de años y los restos formaron la Luna.
+95|¿Qué es la luz cenicienta?||El brillo débil de la parte oscura con la Luna muy fina: luz solar reflejada por la Tierra. Prueba uno o dos segundos a f/4 e ISO 800.
+96|¿Qué es una superluna?|perigeo|Una Luna llena cerca de la Tierra, hasta un 14 por ciento mayor que una lejana. La Luna enorme en el horizonte es una ilusión.
+97|¿Cómo se produce un eclipse de Luna?|sangre|La Luna llena cruza la sombra de la Tierra. La atmósfera desvía hacia ella luz roja. En la totalidad expón mucho más, a menudo un segundo a ISO 800 y f/5,6.
+98|¿Cómo se produce un eclipse de Sol?|corona|La Luna nueva pasa delante del Sol. Encaja porque el Sol es unas 400 veces mayor y está 400 veces más lejos. **Nunca mires ni fotografíes sin filtro solar, salvo en la totalidad.**
+99|¿Por qué hay mareas?|alta baja|La Luna atrae más el lado cercano de la Tierra que el lejano y crea dos abultamientos. Con Luna llena y nueva se suma el Sol.
+100|¿A qué distancia está la Luna?|lejos|A 384.400 kilómetros de media, 1,3 segundos para la luz. Se aleja casi 4 centímetros al año.
+101|¿Por qué se mueven las estrellas?|rotación|Gira la Tierra, 15 grados por hora. En exposiciones largas las estrellas dejan trazos, más largos en el ecuador celeste y más cortos junto a la Polar.
+102|¿Qué es la Estrella Polar?|norte encontrar|La estrella a la que apunta casi exactamente el eje terrestre, por eso no se mueve. Prolonga cinco veces las dos estrellas traseras del Carro. Su altura es tu latitud.
+103|¿Qué son ascensión recta y declinación?|coordenadas|La longitud y latitud del cielo. La declinación va de +90 a −90 grados, la ascensión recta de 0 a 24 horas.
+104|¿Qué significan acimut y altura?|dirección|El acimut es la dirección: norte 0, este 90, sur 180, oeste 270. La altura es el ángulo sobre el horizonte. Un puño con el brazo estirado mide unos 10 grados.
+105|¿Qué es el tiempo sidéreo?|día|Un reloj según las estrellas. La Tierra gira respecto a ellas en 23 horas y 56 minutos, así que cada estrella sale unos 4 minutos antes cada día.
+106|¿Por qué hay estaciones?|eje inclinación|Porque el eje terrestre está inclinado 23,4 grados. La distancia al Sol no importa, en enero estamos más cerca.
+107|¿Qué es el crepúsculo astronómico?|oscuro|El cielo está del todo oscuro solo con el Sol 18 grados bajo el horizonte. El crepúsculo civil acaba a 6 grados y el náutico a 12.
+108|¿Qué es la hora azul?|dorada|Cuando el Sol está unos 4-8 grados bajo el horizonte. El cielo es azul intenso y el paisaje aún tiene luz, ideal para el primer plano.
+109|¿Qué es la precesión?|eje vega|El eje terrestre se bambolea como una peonza, una vuelta en unos 26.000 años. En unos 12.000 años apuntará cerca de Vega.
+110|¿Por qué las constelaciones de invierno son otras que en verano?|estación|De noche miramos siempre al lado contrario del Sol y la Tierra lo rodea. Tras medio año miramos al otro lado: Orión en invierno, Escorpio en verano.
+111|¿Qué es la eclíptica?|zodiaco|La línea que sigue el Sol entre las constelaciones. La Luna y los planetas están siempre cerca. Un punto brillante y fijo ahí suele ser un planeta.
+112|¿Qué es un año luz?|distancia|La distancia que recorre la luz en un año, unos 9,5 billones de kilómetros. La estrella más cercana tras el Sol está a 4,2 años luz.
+113|¿Qué es un pársec?|paralaje|Una distancia de 3,26 años luz. Desde allí la distancia Tierra-Sol se ve bajo un segundo de arco.
+114|¿Cómo se mide la distancia de las estrellas?|paralaje escalera|Las cercanas por paralaje: cuánto se desplaza la estrella en medio año. Más lejos, comparando brillo real y aparente, por ejemplo de cefeidas y supernovas.
+115|¿Qué significa magnitud?|brillo|La escala del brillo. Un número pequeño es brillante y cinco grados son un factor 100. Sirio tiene −1,5, la Polar unos 2, a simple vista se llega a 6.
+116|¿Qué es la magnitud absoluta?|luminosidad|El brillo que tendría una estrella a 32,6 años luz. El Sol tendría solo 4,8.
+117|¿Por qué veo el pasado?|luz antigua|Porque la luz tarda. Ves el Sol de hace 8 minutos, la Nebulosa de Orión de hace unos 1.350 años y Andrómeda de hace 2,5 millones de años.
+118|¿Qué es la extinción?|aire horizonte|El aire absorbe y dispersa la luz. A 30 grados de altura hay el doble de aire que en el cenit, a 10 casi seis veces más. Fotografía los objetivos cuando están altos.
+119|¿Qué es la luz?|onda partícula|Una onda electromagnética que llega en porciones mínimas, los fotones. Viaja como onda y llega como partícula. Tu sensor cuenta esos impactos.
+120|¿Qué es un fotón?|energía|La porción más pequeña de luz. Su energía depende solo del color, el azul tiene más que el rojo. No hay medios fotones, por eso la luz débil tiene ruido.
+121|¿Qué muestra el experimento de la doble rendija?|interferencia|Las partículas sueltas llegan como puntos, pero juntas forman un patrón de ondas. Si mides por qué rendija pasan, el patrón desaparece.
+122|¿Qué dice el principio de incertidumbre?|heisenberg|Posición y momento no se pueden fijar a la vez con exactitud. Es un límite de la naturaleza, no de los aparatos.
+123|¿Qué es la ecuación de Schrödinger?|función onda|Describe cómo cambia la onda de una partícula y, por tanto, dónde es más probable hallarla. Explica los niveles de energía de los átomos.
+124|¿Qué es el entrelazamiento?|bell|Dos partículas comparten un estado. Mides una y la otra encaja al instante, por lejos que esté. No sirve para enviar mensajes más rápido que la luz.
+125|¿Qué es la superposición?|gato|Un sistema cuántico puede estar en una mezcla de posibilidades hasta que se mide. El gato de Schrödinger muestra lo raro que sería con cosas grandes.
+126|¿Qué es el efecto túnel?|barrera|Una partícula puede atravesar una barrera sin energía suficiente. Lo necesita la fusión del Sol y lo usan las tarjetas de memoria.
+127|¿Qué es el espín?|electrón|Una propiedad básica parecida a un diminuto momento angular. En los electrones solo se mide arriba o abajo. En él se basa el magnetismo.
+128|¿Qué son fermiones y bosones?|pauli|Los fermiones, como los electrones, nunca comparten el mismo estado, por eso los átomos tienen capas. Los bosones, como los fotones, sí, y así existen los láseres.
+129|¿Por qué los átomos emiten solo ciertos colores?|líneas niveles|Los electrones están en niveles fijos. Un salto hacia abajo libera una energía exacta, es decir, un color. Cada elemento tiene su patrón y así sabemos de qué están hechas las estrellas.
+130|¿Qué es un espectro?|prisma|Luz separada en colores. Las líneas oscuras muestran qué absorbe la estrella, las claras el gas brillante y los pequeños desplazamientos la velocidad.
+131|¿Qué es un cuerpo negro?|planck|Un emisor ideal cuya luz depende solo de la temperatura. El doble de temperatura da 16 veces más radiación. En eso se basa el balance de blancos en kelvin.
+132|¿Qué tipos de radiación hay?|electromagnética rayos x infrarrojo|Ondas de radio, microondas, infrarrojo, luz visible, ultravioleta, rayos X y gamma. Todo es luz con distinta longitud de onda.
+133|¿Qué es la radiación de sincrotrón?||Surge cuando electrones muy rápidos giran alrededor de líneas magnéticas. De ahí viene el brillo azulado de la Nebulosa del Cangrejo.
+134|¿Qué velocidad tiene la luz?|rápida|299.792 kilómetros por segundo. 1,3 segundos a la Luna, algo más de 8 minutos al Sol. Nada se mueve más rápido por el espacio.
+135|¿Por qué el cielo es azul?|atardecer rojo|El aire dispersa el azul mucho más que el rojo. Al atardecer el camino es tan largo que queda sobre todo el rojo.
+136|¿Qué son los neutrinos?||Partículas casi sin masa que apenas reaccionan con la materia. Unos 65.000 millones del Sol atraviesan cada segundo cada centímetro cuadrado de tu cuerpo.
+137|¿Qué telescopios hay?|comprar refractor|Los refractores son robustos y con contraste, los reflectores dan mucha apertura por su precio. Para empezar importa más un buen seguimiento que el telescopio.
+138|¿Qué aporta más apertura?|resolución diámetro|Más luz y detalle más fino. El doble de diámetro recoge cuatro veces más luz. El aire suele limitar la nitidez a unos 2 segundos de arco.
+139|¿Qué es la difracción?|nitidez|Tras una abertura la luz se abre, por eso un punto se vuelve un disquito. Cuanto más cierras, mayor es. Para estrellas f/2-f/4 es ideal; desde f/11 pierdes nitidez.
+140|¿Qué es el seeing?|turbulencia|La inquietud del aire. Emborrona las estrellas a unos 2-4 segundos de arco. Por eso los planetas se graban en vídeo y se apilan solo los fotogramas más nítidos.
+141|¿Qué es una montura ecuatorial?|tracker polar|Un eje apunta al polo celeste y gira con el cielo, así las estrellas siguen siendo puntos. Los trackers de viaje lo hacen sobre un trípode. Cuanto más larga la focal, más exacta la alineación.
+142|¿Por qué se envían telescopios al espacio?|hubble webb|No hay centelleo y llega luz que el aire bloquea. James Webb ve el infrarrojo y a través del polvo.
+143|¿Cómo funcionan los radiotelescopios?|antena|Grandes antenas recogen ondas de radio. Al unir muchas se logra la nitidez de una tan grande como su distancia. Así se obtuvo en 2019 la primera imagen de la sombra de un agujero negro.
+144|¿Qué ajustes para la Vía Láctea?|iso exposición cámara|Empieza con 14-24 mm, diafragma abierto, ISO 3200-6400, 8-20 segundos, RAW, unos 4.000-5.000 kelvin. Dime cámara, focal y diafragma y calculo el tiempo máximo.
+145|¿Cómo enfoco de noche?|nítido infinito|Autoenfoque apagado, pantalla en vivo sobre una estrella brillante al máximo aumento, gira hasta que sea lo más pequeña posible. Revisa tras una hora, el frío mueve el foco.
+146|¿Qué ISO de noche?|ruido|El ISO no recoge luz. Por encima de ISO 800-3200 muchas cámaras ganan poco. Con gran angular es normal ISO 1600-6400. Más tiempo o más fotos siempre ayudan más.
+147|¿Cuántas fotos debo apilar?|número tomas|El ruido baja con la raíz: 4 fotos lo reducen a la mitad, 16 a la cuarta parte. Para la Vía Láctea 10-30, para nebulosas todas las horas posibles.
+148|¿Para qué sirve apilar?|apilado stacking|El motivo es igual en cada foto, el ruido cambia. En la media el motivo queda y el ruido se suaviza.
+149|¿Qué son darks, flats y bias?|calibración|**Darks**: con tapa, mismo tiempo, ISO y temperatura. **Flats**: superficie uniforme, mismo enfoque y diafragma. **Bias**: con tapa, tiempo mínimo. Quitan píxeles calientes, polvo y esquinas oscuras. 15-30 de cada.
+150|¿Qué son los lights?||Las fotos del cielo propiamente dichas. Mantén iguales tiempo, ISO, diafragma y enfoque.
+151|¿Cómo fotografío trazos de estrellas?|startrails círculos|Muchas fotos de 30 segundos sin pausa, f/2,8-f/4, ISO 400-1600, y luego unirlas. Hacia el norte salen círculos. Desde dos horas impresiona.
+152|¿Cómo fotografío planetas?|vídeo júpiter saturno|Con 1.000 mm o más y en vídeo. Graba miles de fotogramas cortos y apila solo los más nítidos.
+153|¿Cómo fotografío nebulosas sin seguimiento?|trípode|Con muchas fotos cortas: 85-135 mm, f/2, 1-3 segundos, ISO 3200, 200 o más. El mejor comienzo es la Nebulosa de Orión M42 en invierno.
+154|¿Qué es la regla del 500?|npf fórmula|500 dividido por la focal da los segundos. Con sensores modernos ya salen trazos. Más exacta es la regla NPF: dime cámara, focal y diafragma.
+155|¿Cómo encuentro un lugar oscuro?|contaminación lumínica|Cuanto más lejos de ciudades, mejor, y cuenta la dirección del motivo. Ve en torno a la Luna nueva con aire limpio y seco.
+156|¿Molesta la Luna en astrofotografía?|luz lunar|Sí, para todo lo débil. La Luna llena casi borra la Vía Láctea. Planea en torno a la Luna nueva. Una Luna fina puede iluminar bien el paisaje.
+157|¿Por qué mis estrellas son rayas?|movidas borrosas|Todas en una dirección: exposición larga o mal seguimiento. Solo en las esquinas: el objetivo, cierra un paso. En zigzag: vibración, apaga el estabilizador y usa el temporizador.
+158|¿Cómo evito el rocío en el objetivo?|condensación empañado|Con una cinta calefactora y una batería externa en la parte delantera. No frotes, calienta despacio.
+159|¿Cómo cuido la batería con frío?|invierno|Lleva las de repuesto junto al cuerpo o usa una batería externa. Para la imagen el frío es bueno: menos ruido.
+160|¿Qué balance de blancos para estrellas?|kelvin|Luz de día, unos 5.500 kelvin, para colores naturales. Para la Vía Láctea muchos usan 4.000-4.800. En RAW lo cambias después.
+161|¿Por qué disparar en RAW?|jpeg|El RAW guarda todos los niveles de brillo, normalmente 14 bits en vez de 8. Aclaras mucho las zonas oscuras y cada nivel cuenta. Para apilar, siempre RAW.
+162|¿Cómo hago un panorama de la Vía Láctea?|arco|Cámara en vertical, exposición y enfoque fijos, 30-40 por ciento de solape. En primavera el arco está bajo y cabe mejor.
+163|¿Qué es el histograma?|exposición|La distribución del brillo. De noche el pico del cielo debe separarse del borde izquierdo, entre un cuarto y un tercio. No te fíes de la pantalla.
+164|¿Qué es el ruido?|grano|Variaciones al azar entre píxeles, sobre todo por la propia luz. 100 fotones varían en 10, 10.000 solo en 100. Ayuda recoger más luz.
+165|¿Qué son la escala de imagen y el tamaño de píxel?|muestreo|Segundos de arco por píxel: 206 por el tamaño del píxel en micrómetros, dividido por la focal en milímetros. Para nebulosas y galaxias van bien de 1 a 3.
+166|¿Con qué objeto empiezo?|principiante primero consejos|Invierno: Nebulosa de Orión y Pléyades. Verano: Vía Láctea. Otoño: Andrómeda. Primavera: la Luna y el Triplete de Leo. Pregúntame «¿Qué veo esta noche?»
+167|¿Puedo fotografiar estrellas con el móvil?|teléfono iphone celular|Sí: constelaciones, Vía Láctea brillante, Luna con paisaje. Usa trípode y modo noche de 30 segundos. Para nebulosas el objetivo es demasiado pequeño.
+168|¿Por qué no veo colores en las nebulosas a simple vista?|gris|Con poca luz vemos con los bastones, que no distinguen colores. La cámara recoge minutos y muestra los colores reales.
+169|¿Quién eres?|nombre extraterrestre|Soy Kosmo, el ser de Stelluxia. Respondo preguntas sobre cielo, física y astrofotografía, calculo exposiciones y te digo qué hay en el cielo esta noche.
+170|¿Qué sabes hacer?|ayuda puedes|Pregúntame «¿Qué veo esta noche?», «¿Cuánto expongo con 20 mm, f/1.8?», «¿Dónde está M31?» o «¿Qué es un púlsar?». Si no sé algo, lo digo.
+171|¿De dónde viene tu saber?|libros fuente ia|De diez libros de astronomía, astrofísica y física cuántica y de los cursos de aquí, con palabras propias. No soy un modelo de lenguaje: busco y calculo, no invento.
+172|¿Guardas mis preguntas?|privacidad datos|No. Se quedan en tu dispositivo. No se envía ni se guarda nada.
+173|Gracias|genial super|¡De nada! Cielos despejados.
+174|Hola|buenas buenos días noches|¡Hola! ¿Qué quieres saber del cielo?
+175|¿Cómo planeo una foto?|planificador empezar|En la página inicial de Stelluxia elige lugar, motivo, cámara y objetivo. Obtienes hora, dirección y exposición y descargas el plan en PDF.
+176|¿Dónde descargo el plan?|pdf guardar|En «Tu plan», cuando has elegido lugar, motivo, cámara y objetivo. Como PDF o imagen.
+177|¿Cómo apilo mis fotos?|stacker programa instrucciones|Haz muchas tomas iguales, al menos 8. Un programa de apilado alinea las estrellas y promedia las fotos. Darks, flats y bias son opcionales y dejan el resultado más limpio. Después editas la foto como siempre.
+178|¿Dónde veo el cielo en vivo?|mapa ahora|En «Cielo en vivo»: lo que hay ahora sobre tu lugar, con un control de tiempo.
+179|¿Dónde están los cursos?|aprender lecciones quiz|Hay diez cursos gratuitos con experimentos, ejercicios y quiz. Empieza por el primero, sobre la luz.
+180|¿Dónde encuentro nebulosas y galaxias como objetivos?|lista objetos|La lista tiene 335 nebulosas, galaxias y cúmulos con focal y mejores meses.
+181|¿Dónde está la calculadora de exposición?|campo visión|En las calculadoras. También puedes preguntarme: «¿Cuánto expongo con 20 mm, f/1.8?»
+182|¿Cuándo son los próximos eclipses y eventos?|calendario fechas|Todas las fechas con hora para tu lugar están en los eventos.
+183|¿Dónde puedo volar por la Vía Láctea?|viaje nasa voyager|En «Vía Láctea». Vuelas de la galaxia a los planetas y a sondas como Voyager y puedes mover el tiempo.
+184|¿Quién hizo Stelluxia?|alberto janev autor|Alberto Janev, mentor de fotografía y astrofotógrafo de Schärding, Austria. También escribió el libro Principium sobre la luz en la fotografía.
+185|¿Cuánto cuesta Stelluxia?|precio gratis|Nada. Es gratuito y no necesita cuenta.
+186|¿Cómo surgió el universo?|origen|De un estado extremadamente caliente y denso hace 13.800 millones de años. En minutos, hidrógeno y helio; tras 380.000 años, átomos; tras cientos de millones, estrellas y galaxias. Por qué empezó, nadie lo sabe.
+187|¿Cuántas estrellas hay?|número|A simple vista se ven unas 3.000 a la vez. La Vía Láctea tiene de 100.000 a 400.000 millones.
+188|¿Cuántas galaxias hay?|número|Las estimaciones para el universo observable van de cientos de miles de millones a unos pocos billones.
+189|¿Qué es la gravedad?|atracción newton|La atracción entre todas las masas. Al doble de distancia, un cuarto de la fuerza. Según Einstein la masa curva el espacio y el tiempo.
+190|¿Qué es un agujero de gusano?||Un túnel imaginado en el espacio-tiempo. Las ecuaciones de Einstein lo permiten sobre el papel, pero no se ha observado ninguno.
+191|¿Existen universos paralelos?|multiverso|Nadie lo sabe. Algunas teorías los permiten, pero no hay observación ni forma de comprobarlo.
+192|¿Qué es la dilatación del tiempo?|relojes|Los relojes van más lentos a gran velocidad y cerca de grandes masas. Sin corregirlo, la navegación por satélite fallaría kilómetros en un día.
+193|¿Qué es la antimateria?|positrón|Cada partícula tiene una pareja de carga opuesta. Si se encuentran, se vuelven luz. Por qué el universo es casi solo materia sigue abierto.
+194|¿De qué está hecho un átomo?|núcleo|De un núcleo diminuto de protones y neutrones y una envoltura de electrones. El núcleo tiene más del 99,9 por ciento de la masa.
+195|¿Qué es un salto cuántico?||Un electrón que cambia de nivel de energía. Es diminuto, lo contrario de la frase hecha, y emite o absorbe un solo fotón.
+196|¿Cómo funciona un sensor de cámara?|cmos píxel|Un fotón puede liberar un electrón en el silicio. Los píxeles los reúnen y la cámara los cuenta. El color viene de filtros rojos, verdes y azules delante de los píxeles.
+197|¿Es verdad la astrología?|horóscopo|No hay pruebas de que las estrellas influyan en tu destino. La astronomía mide y comprueba, la astrología interpreta.
+198|¿Cuál es el sentido de la vida?|42|Eso no lo sé calcular. Pero tus átomos nacieron en estrellas y ahora tú las miras. No es mal comienzo.
+199|¿Qué tiempo hará?|clima nubes lluvia pronóstico|Aquí no conozco el tiempo. En la página inicial elige tu lugar y carga el tiempo para ver las nubes.
+200|¿Qué tamaño tiene Júpiter?|grande|Unos 143.000 kilómetros, once Tierras de ancho, y pesa 318 veces más.
+201|¿Qué tamaño tiene Saturno?|grande titán|Unos 120.500 kilómetros, más de nueve Tierras. De media es más ligero que el agua. Su mayor luna, Titán, tiene una atmósfera densa.
+202|¿Qué tamaño tiene Marte?|grande temperatura|Casi 6.800 kilómetros, la mitad de la Tierra. El día dura 24 horas y 37 minutos y la media es de 60 grados bajo cero.
+203|¿Qué tamaño tiene Venus?|grande caliente|12.100 kilómetros, casi como la Tierra. El dióxido de carbono mantiene la superficie a unos 460 grados.
+204|¿Qué tiene de especial Mercurio?|tamaño|Es el más pequeño y cercano al Sol: unos 430 grados de día y 180 bajo cero de noche.
+205|¿Qué tiene de especial Urano?|tamaño eje|Su eje está inclinado 98 grados, casi rueda por su órbita. Con magnitud 5,7 se ve bien con prismáticos.
+206|¿Qué tiene de especial Neptuno?|tamaño viento|El planeta más lejano tarda 165 años por órbita y tiene vientos de unos 2.000 kilómetros por hora. Se halló en 1846 mediante cálculo.
+207|¿Qué tamaño tiene la Tierra?|grande diámetro edad|12.756 kilómetros en el ecuador, unos 40.000 de circunferencia y unos 4.500 millones de años.
+208|¿Qué tamaño tiene el Sol?|grande diámetro|1,39 millones de kilómetros, 109 Tierras. Contiene cerca del 99,8 por ciento de la masa del sistema solar.
+209|¿Qué tamaño tiene la Luna?|grande diámetro|3.474 kilómetros, cerca de un cuarto de la Tierra. En el cielo mide medio grado.
+210|¿Estuvo el hombre en la Luna?|apolo alunizaje|Sí, doce personas entre 1969 y 1972. Trajeron 382 kilos de roca y sus espejos aún se usan con láser.
+211|¿Qué es la ISS?|estación espacial|La estación espacial, a unos 400 kilómetros. Cruza el cielo como un punto brillante y fijo en pocos minutos. Para la foto, gran angular y 20-30 segundos.
+212|¿Qué son las rayas de luz en mi foto?|satélite avión línea|Una línea uniforme suele ser un satélite, una con puntos que parpadean un avión. Un meteoro es corto y más brillante en el centro. El apilado quita los satélites.
+213|¿Cómo fotografío estrellas fugaces?|meteoros ajustes|14-24 mm, diafragma abierto, ISO 3200-6400, 10-20 segundos, foto tras foto durante horas, a unos 45 grados de altura. La mayoría llega tras la medianoche.
+214|¿Cuándo son las grandes lluvias de meteoros?|fechas|Cuadrántidas 3/4 de enero, Líridas 22 de abril, Perseidas 12/13 de agosto, Oriónidas 21 de octubre, Leónidas 17 de noviembre, Gemínidas 13/14 de diciembre.
+215|¿Qué objetivo para la Vía Láctea?|gran angular lente|Un gran angular de f/2,8 o más luminoso: 14-24 mm en formato completo, 10-16 mm en APS-C. Un 20 mm f/1,8 es un compromiso muy bueno.
+216|¿Qué cámara para astrofotografía?|comprar|Para empezar, casi cualquiera con objetivos intercambiables, RAW y modo bulb. Objetivo, trípode y cielo oscuro importan más que el sensor.
+217|¿Qué necesito para la primera noche?|lista equipo|Cámara con gran angular, trípode firme, disparador, baterías llenas, frontal de luz roja y ropa de abrigo. Mira el lugar de día y di a alguien dónde estás.
+218|¿Qué es la escala de Bortle?|calidad cielo|Nueve grados de cielo nocturno. 1 es oscuridad total, 4 un campo decente, 9 el centro de la ciudad. Para la Vía Láctea busca 4 o mejor.
+219|¿Qué es el airglow?|luminiscencia cielo verde|La alta atmósfera brilla sola, muy débil y casi siempre verde. En exposiciones largas aparece como bandas suaves. No es un fallo de la cámara.
+220|¿Qué es el dithering?||Mueves la cámara unos píxeles entre fotos. Los píxeles calientes caen cada vez en otro sitio y desaparecen al apilar.
+221|¿Qué es el autoguiado?|autoguiding|Una segunda cámara pequeña sigue una estrella y corrige la montura sin parar. Conviene desde unos 300-400 mm y con exposiciones largas.
+222|¿Qué es el viñeteo?|esquinas oscuras|Esquinas más oscuras que el centro, sobre todo con diafragma abierto. Los flats lo quitan mejor.
+223|¿Qué es el coma de un objetivo?|esquinas pájaros|Un defecto por el que las estrellas de las esquinas parecen pajaritos. Cerrar un paso casi siempre ayuda.
+224|¿Cómo edito una astrofoto?|edición revelado luminar|Apila, quita luz de ciudad y esquinas oscuras, aclara con cuidado, equilibra colores, añade contraste, suaviza ruido y enfoca al final. El cielo puede quedar oscuro.
+225|¿Cómo consigo un primer plano claro?|paisaje|Hazlo aparte en la hora azul, o con mucho más tiempo a ISO 800-1600 sin mover la cámara. También ayuda una Luna fina.
+226|¿Cómo evito que la foto salga movida?|vibración trípode viento|Trípode bajo y abierto, columna abajo, estabilizador apagado, temporizador de dos segundos o disparador remoto.
+227|¿Está permitido el puntero láser?||Nunca lo apuntes a aviones, vehículos, personas o animales. Puede cegar y es delito. En muchos países hay normas estrictas.
+228|¿Puedo fotografiar el Sol?|filtro solar|**Solo con filtro solar delante del objetivo, nunca sin él por un visor óptico.** Los filtros ND no bastan. Con filtro se ven manchas desde 400 mm.
+229|¿Cómo encuentro Orión?|constelación cinturón|En invierno busca al sur tres estrellas iguales en fila, el cinturón. Arriba a la izquierda, la rojiza Betelgeuse; abajo a la derecha, la azulada Rigel. Bajo el cinturón cuelga la espada con M42.
+230|¿Cómo encuentro la Osa Mayor?|carro|Siete estrellas brillantes al norte: cuatro forman el carro y tres la vara. En Europa central nunca se pone.
+231|¿Qué es el Triángulo de Verano?|vega deneb altair|Tres estrellas brillantes altas en verano: Vega, Deneb y Altair. Entre ellas pasa la Vía Láctea.
+232|¿Cómo encuentro la galaxia de Andrómeda en el cielo?|casiopea buscar|En otoño. La punta más profunda de la W de Casiopea la señala como una flecha. Con cielo oscuro ves una mancha alargada.
+233|¿Cuál es la estrella más brillante?|sirio|Tras el Sol es Sirio, magnitud −1,5, a 8,6 años luz. Solo brillan más la Luna, Venus, casi siempre Júpiter y a veces Marte.
+234|¿Cuál es la estrella más cercana?|próxima|El Sol. Después Próxima Centauri, a 4,2 años luz, una débil enana roja del cielo sur.
+235|¿A qué distancia está el Sol?|lejos|A 149,6 millones de kilómetros de media, una unidad astronómica. La luz tarda 8 minutos y 19 segundos.
+236|¿Qué frío hace en el espacio?|temperatura|Lejos de las estrellas unos 2,7 kelvin, 270 grados bajo cero. Cerca de la Tierra las superficies al sol pasan de 100 grados y a la sombra están muy por debajo de cero.
+237|¿Por qué no hay sonido en el espacio?|ruido silencio|El sonido necesita algo que vibre, como el aire. El gas del espacio es demasiado tenue.
+238|¿Flotan los astronautas porque no hay gravedad?|ingravidez|No. A la altura de la ISS actúa aún cerca del 90 por ciento de la gravedad. Caen sin parar alrededor de la Tierra, por eso flotan.
+239|¿Qué idiomas hablas?|idioma español|Respondo en el idioma elegido en la página: alemán, inglés, eslovaco, italiano, español, croata o ruso.
+240|¿Puedes hablar?|voz|No, respondo solo por escrito. Pero en muchos temas te muestro una animación adecuada.
+241|¿Cómo estás?||Bien, todos mis puntos están aquí. ¿Te apetecen estrellas? Pregúntame: «¿Qué veo esta noche?»
+242|¿Qué es la física cuántica?|mecánica bases|Las reglas de lo más pequeño. La energía llega en porciones, las partículas también se comportan como ondas y solo se predicen probabilidades. Sin ella no habría sensores ni láseres.
+243|¿Es plana la Tierra?|redonda|No, es una esfera algo achatada. En cada eclipse de Luna su sombra es redonda, y al viajar al sur la Polar baja.
+244|¿Quién creó el universo?|dios|La física no puede responderlo. Describe la evolución desde el Big Bang. Lo demás pertenece a la fe y la filosofía.
+245|Mi foto está demasiado oscura, ¿qué hago?|subexpuesta|Abre el diafragma, luego sube el ISO, luego expón más mientras las estrellas sean puntos. Lo que más ayuda es apilar varias fotos y aclararlas.
+246|Mi foto está demasiado clara o naranja, ¿qué hago?|sobreexpuesta|Suele ser luz de ciudad. Expón menos, haz más fotos y aléjate del horizonte claro.
+247|¿A qué distancia está Marte?|lejos viaje|De unos 55 a 400 millones de kilómetros. La luz tarda 3-22 minutos, las sondas unos siete meses.
+248|¿Por qué Marte es rojo?|óxido|Su suelo y polvo contienen óxido de hierro, es decir, herrumbre. Expón poco o saldrá blanco.
+249|¿Cómo mejoro en astrofotografía?|practicar|Fotografía el mismo motivo varias veces y cambia solo una cosa. Apila desde el principio, anota lugar, hora y ajustes y prueba los cursos de aquí.
+250|¿Cuántos años tienes?|edad|Nací a finales de diciembre de 2026. La luz de Andrómeda que ves hoy es unos 2,5 millones de años más vieja.
+251|¿Importa más el ISO o el diafragma?|triángulo|El diafragma. Decide cuánta luz llega, el ISO solo la amplifica. Ábrelo, expón mientras las estrellas sean puntos y ajusta después el ISO.

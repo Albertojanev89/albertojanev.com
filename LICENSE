@@ -23,7 +23,7 @@ Ausgenommen sind freie Quellen, für die ihre eigenen Lizenzen gelten
 - bilder/countdown/*.webp: aus diesen Karten berechnet, CC BY 4.0 für die Kartengrundlage; mond.webp und blutmond.webp aus der gemeinfreien Mondkarte; finsternis.webp: eigene Berechnung
 - js/ausruestung.js: Objektivliste ergänzt aus Lensfun, CC BY-SA 3.0, geändert
 - bilder/astro/mond-farbe.jpg, mond-hoehe.jpg: NASA/GSFC/ASU, gemeinfrei
-- schrift/: Mulish, Exo 2 und JetBrains Mono, SIL Open Font License 1.1 (Umrisse von Exo 2 auch in bilder/astro/astronomical-visibility-model.svg)
+- schrift/: Mulish, Exo 2 und JetBrains Mono, SIL Open Font License 1.1 (Umrisse von Exo 2 auch in bilder/astro/stelluxia.svg)
 
 Dass dieses Repository öffentlich sichtbar ist, erlaubt keine Nutzung. Jede
 Vervielfältigung, Bearbeitung oder Veröffentlichung, auch auszugsweise,

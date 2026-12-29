@@ -1,0 +1,45 @@
+/* Design des Astro-Bereichs: Schwarz, Rot, Weiß. Farben nur hier oben ändern. Wird nach allen anderen Astro-Dateien geladen. */
+:root{--r:#ff2d3c;--r2:#ff6470;--cy:#ff4d5a;--cy2:#ff2d3c;--gd:#ff2d3c;--gd2:#e01f2e;--ro:#ff5a4d;--ok:#2fd98a;--ge:#ff9a5a;--wei:#fff;--txt:#d6d6da;--mu:#9a9aa2;--linie:rgba(255,255,255,.17);--linie2:rgba(255,255,255,.42);--glas:rgba(6,5,6,.8);--glas2:rgba(10,8,9,.78);--schein-c:0 0 0 1px rgba(255,45,60,.8),0 0 26px rgba(255,45,60,.3)}
+body.as,#astro{background:radial-gradient(760px 460px at 82% 2%,rgba(255,45,60,.13),transparent 70%),radial-gradient(620px 520px at 4% 46%,rgba(255,45,60,.07),transparent 70%),#000!important}
+#astro::before,body.as::before{background:radial-gradient(circle,rgba(255,255,255,.17) .8px,transparent 1.2px) 0 0/22px 22px!important;opacity:.6}
+body.as main{position:relative}
+/* Titel: klare Kante statt Leuchten, rotes Feld davor */
+body.as main h1,#astro .as-t{text-shadow:none!important;letter-spacing:.02em}
+body.as .ob-kopf h1::before,body.as .lk h1::before,body.as .pl-kopf h1::before{content:"";display:inline-block;width:.36em;height:.74em;margin-right:.38em;background:var(--r);box-shadow:0 0 22px rgba(255,45,60,.6)}
+/* Überschriften: rotes Schild und gestreifte Linie */
+:is(#astro,body.as) main :is(.ob h2,.st-h),body.as .ob h2{text-shadow:none}
+/* Navigation */
+body .as-nav a[aria-current]{color:#fff!important}body .as-nav a[aria-current]::before{background:var(--r)!important;opacity:1}body .as-nav a[aria-current]::after{height:3px!important;background:var(--r)!important;box-shadow:0 0 14px var(--r)!important}
+/* Haupttaste rot gefüllt */
+.kn1:not(.kn-h),#astro .haupt:not(#x):not(#y){color:#fff!important}.kn1:not(.kn-h),#astro .haupt:not(#x):not(#y):not(:disabled){--tg:repeating-linear-gradient(0deg,rgba(0,0,0,.13) 0 1px,transparent 1px 3px),linear-gradient(180deg,#ff3a48,#d91526)}.kn1:not(.kn-h) small{color:#ffe1e3!important}
+.rund.emp::after,#h-bl .emp::after{background:var(--r)!important;box-shadow:0 0 8px var(--r)!important}
+:is(#astro,body.as) input[type=range]{background:linear-gradient(90deg,#8d101c,var(--r)) 0 50%/var(--v,100%) 4px no-repeat,repeating-linear-gradient(90deg,rgba(255,255,255,.34) 0 2px,transparent 2px 7px) 50% 50%/100% 4px no-repeat}
+:is(#astro,body.as) input[type=range]::-webkit-slider-thumb{box-shadow:0 0 0 2px var(--r),0 0 16px rgba(255,45,60,.7)}:is(#astro,body.as) input[type=range]::-moz-range-thumb{box-shadow:0 0 0 2px var(--r)}
+::selection{background:var(--r);color:#fff}
+/* Bühne der Startseite: Farben des schwarzen Lochs in Rot und Weiß */
+#cockpit:is(.c-ort,.c-mot):not(.c-flug) .bu{filter:grayscale(1) contrast(1.2) brightness(.78)!important}#cockpit:is(.c-ort,.c-mot):not(.c-flug)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(62% 80% at 24% 52%,rgba(255,20,40,.95),rgba(255,20,40,.35) 55%,transparent 78%);mix-blend-mode:overlay}
+/* Himmelskonsole */
+.kons{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center}.kons canvas{display:block}.kons-r{width:190px;height:190px}.kons-b{width:100%;height:46px;margin-top:10px}
+.kons-t{margin:0 0 8px!important;color:var(--r2)!important;font:600 .8rem/1.2 var(--mn)!important}
+.kons-w{display:grid;grid-template-columns:repeat(2,auto);gap:8px 26px;justify-content:start;margin:0}.kons-w div{display:block;margin:0;padding:0;border:0}.kons-w dt{margin:0;color:var(--mu);font:400 .78rem/1.3 var(--ds)}.kons-w dd{margin:0;color:#fff;font:600 1.02rem/1.25 var(--mn);white-space:nowrap}.kons-w dd.gut{color:var(--r2)}
+@media (min-width:1000px){body.as .ob-kopf:not(.lk){display:grid;grid-template-columns:minmax(0,1fr) 480px;column-gap:40px;align-items:start}body.as .ob-kopf:not(.lk)>*{grid-column:1}body.as .ob-kopf>.kons{grid-column:2;grid-row:1/span 9;align-self:center}}
+@media (max-width:999px){body.as .ob-kopf>.kons{margin:4px 0 18px;padding:12px 0;border-block:1px solid var(--linie);gap:16px}body.as .ob-kopf .kons-r{width:104px;height:104px}body.as .ob-kopf .kons-b{height:30px}.kons-w{gap:4px 18px}body.as .ob-kopf .kons-w dd{font-size:.86rem}}
+.kons-gr{position:relative;z-index:2;max-width:1220px;margin:0 auto;padding:26px;grid-template-columns:auto minmax(0,1fr);gap:40px}.kons-gr .kons-r{width:270px;height:270px}.kons-gr .kons-b{height:96px;margin-top:20px}.kons-gr .kons-w{grid-template-columns:repeat(4,auto);gap:10px 44px}.kons-gr .kons-w dd{font-size:1.4rem}
+@media (max-width:820px){.kons-gr{grid-template-columns:minmax(0,1fr);gap:14px;padding:22px 18px}.kons-gr .kons-r{width:230px;height:230px;margin:0 auto}.kons-gr .kons-w{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px}.kons-gr .kons-w dd{font-size:1.12rem}.kons-gr .kons-b{height:70px}}
+/* Gehirn während der Berechnung */
+@media (min-width:800px){body.as #stk #st-schr{display:grid!important;grid-template-columns:1fr 1fr;column-gap:44px;max-width:920px!important;width:100%}}body.as #stk #st-3{border-radius:4px!important;padding-top:26px!important}body.as #stk #st-3>h2{text-align:center;justify-content:center}body.as #stk #st-3 .tx{text-align:center}
+.gh-auf{position:absolute;inset:0;z-index:6;display:grid;place-items:center;pointer-events:none;background:radial-gradient(circle at 50% 50%,rgba(0,0,0,.72),rgba(0,0,0,.2) 46%,transparent 62%)}.gh-auf[hidden]{display:none}.gh-auf canvas{width:min(72%,330px);aspect-ratio:1.25;height:auto}
+.wlad{position:relative;min-height:230px;display:flex!important;align-items:flex-end;justify-content:center;text-align:center}
+@media (prefers-reduced-motion:reduce){.kons *{animation:none}}
+
+/* Lichtrat im Planer: Antwort auf Stadt, Stadtrand, Land, Berge (js/lichtrat.js) */
+.lr{display:flex;flex-direction:column;gap:14px;max-width:640px;width:100%;margin:0 auto}.lr>p,.lr-k p{margin:0;line-height:1.5}
+.lr-b{margin:0}.lr-b svg{display:block;width:100%;height:auto;border-radius:6px}.lr-b figcaption{display:flex;gap:2px;color:var(--mu);font-size:.86rem;margin-top:6px}.lr-b figcaption span{flex:1}
+#astro .lr-u{font:600 1.35rem/1.25 "Exo 2",sans-serif;color:#fff;padding-left:14px;border-left:4px solid var(--ok)}#astro .lr-u.a0{border-color:var(--r)}#astro .lr-u.a1{border-color:var(--ge)}
+.lr-k{display:flex;flex-direction:column;gap:8px;padding:14px 16px;border:1px solid var(--linie);border-radius:6px;background:var(--glas2)}#astro .lr-k h3{margin:0;font:600 .86rem/1.3 "Exo 2",sans-serif;color:var(--mu);letter-spacing:.02em}.lr-k b{font-size:1.08rem;color:#fff}.f-ja,.f-mono,.f-smart{border-color:rgba(47,217,138,.6)}
+.lr-a{color:var(--ge)}.lr-g{color:var(--ok)}.lr-m{color:var(--mu)}
+#astro .lr .lr-t{align-self:flex-start;min-height:46px;padding:0 18px;border:1px solid var(--linie2);border-radius:4px;background:rgba(0,0,0,.6);color:#fff;font:600 1rem/1.2 inherit;cursor:pointer}#astro .lr .lr-t[aria-pressed=true]{border-color:var(--ok);box-shadow:0 0 0 1px var(--ok),0 0 18px rgba(47,217,138,.3)}#astro .lr .lr-t:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.lr-e{max-width:640px;margin:18px auto 0;color:var(--mu);font-size:.95rem;line-height:1.45;text-align:center;min-height:2.9em}#astro .kappe small.lr-v{color:var(--ok)}
+.lr-k ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px;line-height:1.45}.lr-o{display:flex;flex-direction:column;gap:14px}.lr-o:empty{display:none}#astro a.lr-l{display:block;width:max-content;max-width:100%;margin:10px auto 0;padding:10px 4px;color:#fff;text-decoration:underline;text-underline-offset:3px}
+#hb-e:has(.lr) .lr{padding-bottom:4px}.lr .wa-k{margin-top:2px}
+.lr-f summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline;text-underline-offset:3px}.lr-f summary::-webkit-details-marker{display:none}.lr-f summary::before{content:'+';margin-right:8px;color:var(--mu)}.lr-f[open] summary::before{content:'–'}.lr-f p{margin:8px 0}.lr-f ul{margin:0 0 12px}.lr-f li small{display:block;color:var(--mu);font-size:.88rem}

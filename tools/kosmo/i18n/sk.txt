@@ -1,0 +1,251 @@
+1|Čo je hviezda?|hviezdy svietia prečo|Guľa horúceho plynu, ktorú drží pokope vlastná váha. V jadre sa vodík mení na hélium. Energia tlačí von, gravitácia dovnútra a obe sú miliardy rokov v rovnováhe.
+2|Odkiaľ má Slnko energiu?|fúzia vodík hélium|Z jadrovej fúzie. Zo štyroch jadier vodíka vznikne jedno jadro hélia a asi 0,7 percenta hmoty sa zmení na energiu. Slnko takto každú sekundu premení na svetlo viac než 4 milióny ton hmoty.
+3|Ako sa môžu jadrá zlúčiť?|tunelový jav fúzia|Jadrá sa odpudzujú a ani 15 miliónov stupňov vlastne nestačí. Pomáha kvantová fyzika: častica niekedy prejde prekážkou, na ktorú nemá energiu. Bez toho by Slnko nesvietilo.
+4|Aké horúce je Slnko?|teplota|Na povrchu asi 5 500 stupňov Celzia, v jadre okolo 15 miliónov. Vonkajšia koróna má opäť vyše milióna stupňov. Prečo presne, ešte nie je úplne jasné.
+5|Čo sú slnečné škvrny?|magnetické cyklus|Miesta, kde silné magnetické polia brzdia teplo zdola. Sú o vyše 1 000 stupňov chladnejšie, preto vyzerajú tmavé. Ich počet kolíše asi v 11-ročnom rytme. **Slnko fotografuj len so slnečným filtrom pred objektívom.**
+6|Ako vzniká polárna žiara?|aurora severná|Nabité častice zo Slnka vedie magnetické pole Zeme a rozžiaria vysokú atmosféru. Zelená a červená sú väčšinou z kyslíka, fialová z dusíka. Po silnej slnečnej búrke ju vidno aj u nás.
+7|Ako vzniká hviezda?|zrod vznik oblak|V chladnom hustom oblaku plynu zvíťazí gravitácia nad tlakom. Oblak sa zrúti a zohreje, až sa v jadre zapáli fúzia. Väčšinou vznikne veľa hviezd naraz, preto existujú hviezdokopy.
+8|Ako dlho žijú hviezdy?|vek životnosť|Závisí to od hmotnosti. Slnko žije asi 10 miliárd rokov a je takmer v polovici. Ťažké hviezdy žijú len milióny rokov, malé červené trpaslíky dlhšie, než je vek vesmíru.
+9|Čo sa stane so Slnkom na konci?|zánik smrť koniec|Asi o 5 miliárd rokov sa nafúkne na červeného obra, odhodí obal a zostane biely trpaslík veľký ako Zem. Pre život na Zemi bude príliš teplo oveľa skôr.
+10|Čo je červený obor?|betelgeuze arktúr|Stará hviezda, ktorej v jadre došiel vodík. Obal sa rozpína a chladne, preto svieti oranžovo až červeno. Príkladmi sú Arktúr a Aldebaran, Betelgeuze je dokonca nadobor.
+11|Čo je biely trpaslík?|sírius b|Vyhorené jadro hviezdy ako Slnko: veľké ako Zem, ťažké ako Slnko. Lyžička by vážila tony. Drží ho kvantový jav elektrónov, ale len do asi 1,4 hmotnosti Slnka.
+12|Čo je neutrónová hviezda?|magnetar hustota|Zvyšok supernovy: viac než hmotnosť Slnka stlačená na asi 20 kilometrov. Z elektrónov a protónov sa stali neutróny.
+13|Čo je pulzar?|bliká krabia|Rýchlo rotujúca neutrónová hviezda, ktorej lúč nás míňa ako svetlo majáka. Pulzar v Krabej hmlovine M1 sa otočí asi 30-krát za sekundu.
+14|Čo je supernova?|výbuch explózia|Výbuch hviezdy. Buď sa zrúti železné jadro veľmi ťažkej hviezdy, alebo biely trpaslík prekročí svoju hranicu. Celé týždne môže svietiť ako celá galaxia. M1 je zvyšok supernovy z roku 1054.
+15|Aký je rozdiel medzi novou a supernovou?||Pri nove sa na bielom trpaslíkovi zapáli len tenká vrstva vodíka a hviezda prežije. Pri supernove sa hviezda zničí alebo sa zrúti jej jadro.
+16|Odkiaľ pochádzajú prvky?|zlato železo uhlík|Vodík a väčšina hélia sú z prvých minút po Veľkom tresku. Uhlík, kyslík a prvky po železo vznikajú vo hviezdach. Zlato napríklad pri zrážke neutrónových hviezd. Naozaj si z hviezdneho prachu.
+17|Prečo majú hviezdy rôzne farby?|farba modrá červená|Farba ukazuje teplotu. Červené majú okolo 3 000 kelvinov, žlté ako Slnko takmer 6 000, modré vyše 10 000. Porovnaj Betelgeuze a Rigel v Orióne a exponuj krátko.
+18|Čo sú spektrálne triedy?|obafgkm typ|Poradie hviezd podľa teploty: O, B, A, F, G, K, M, od horúcich po chladné. Slnko je hviezda G, Vega A, Betelgeuze M.
+19|Čo ukazuje Hertzsprungov-Russellov diagram?|hlavná postupnosť|Zobrazuje teplotu a svietivosť hviezd. Väčšina leží na šikmom páse, hlavnej postupnosti. Vpravo hore sú obri, vľavo dole bieli trpaslíci.
+20|Čo je dvojhviezda?|albireo|Dve hviezdy, ktoré obiehajú okolo seba. Len z ich dráh sa dá priamo určiť hmotnosť hviezd. Krásny cieľ je Albireo v Labuti, jedna oranžová a jedna modrá.
+21|Čo sú premenné hviezdy?|cefeidy algol|Hviezdy s meniacou sa jasnosťou. Niektoré pulzujú, iné zakrýva sprievodca ako Algol. Cefeidy pomáhajú merať vzdialenosti: čím pomalšie pulzujú, tým sú jasnejšie.
+22|Aké veľké môžu byť hviezdy?|najväčšia veľkosť|Podľa hmotnosti od asi dvanástiny po vyše sto Sĺnk. Nadobri ako Betelgeuze môžu mať priemer niekoľko stoviek Sĺnk.
+23|Čo je hnedý trpaslík?||Teleso medzi planétou a hviezdou. Pod asi 0,08 hmotnosti Slnka nedokáže trvalo spaľovať vodík. Slabo žiari v infračervenom svetle a chladne.
+24|Prečo majú hviezdy na fotkách lúče?|cípy hroty clona|Je to ohyb svetla na rovných lamelách clony alebo na ramenách teleskopu. Párny počet lamiel dá rovnaký počet lúčov, nepárny dvojnásobný. Pre okrúhle hviezdy otvor clonu naplno.
+25|Prečo hviezdy blikajú?|trblietanie mihotanie|Vrstvy vzduchu s rôznou teplotou stále mierne ohýbajú svetlo. Planéty sú malé kotúčiky, preto sa to spriemeruje. Na planéty chceš pokojný vzduch.
+26|Čo sú otvorené hviezdokopy?|plejády|Skupiny desiatok až tisícov hviezd, ktoré vznikli spolu. Plejády M45 majú asi 100 miliónov rokov a oplatia sa už od 85 mm.
+27|Čo sú guľové hviezdokopy?|m13 herkules|Husté gule z až milióna veľmi starých hviezd, väčšinou nad 10 miliárd rokov. M13 v Herkulovi je najkrajšia na severnej oblohe, od asi 400 mm.
+28|Čo je čierna diera?|čierne diery gravitácia|Oblasť, z ktorej nič neunikne, ani svetlo. Vznikne, keď je priveľa hmoty na malom mieste. Hranica sa volá horizont udalostí. Prezradí ju gravitácia a horúci plyn, ktorý do nej padá.
+29|Aká veľká je čierna diera?|veľkosť polomer horizont|Asi 3 kilometre polomeru na jednu hmotnosť Slnka. Diera s 10 Slnkami má 30 kilometrov. Zem by sa musela stlačiť na necelých 9 milimetrov.
+30|Čo je v strede Mliečnej cesty?|centrum sagittarius|Čierna diera s asi 4 miliónmi hmotností Slnka, Sagittarius A*. Prezrádzajú ju hviezdy, ktoré ju obiehajú. Vo viditeľnom svetle ju zakrýva prach, na fotke vidíš oblaky hviezd pred ňou.
+31|Nasaje čierna diera všetko?|vysaje nebezpečná|Nie. Zďaleka pôsobí ako každé teleso s rovnakou hmotnosťou. Keby sa Slnko zmenilo na čiernu dieru, Zem by obiehala ďalej, len v tme a zime.
+32|Čo je akrečný disk?|plyn|Plyn padajúci na hustý objekt okolo neho najprv krúži v disku. Trenie ho rozžeraví, často až do röntgenového žiarenia.
+33|Čo je kvazar?|aktívna galaxia|Jasné jadro ďalekej galaxie, v ktorom obria čierna diera pohlcuje plyn. Najjasnejší je 3C 273 v Panne, asi 13 mag a vyše 2 miliardy svetelných rokov ďaleko.
+34|Čo sú gama záblesky?||Krátke a prudké záblesky gama žiarenia z ďalekých galaxií. Dlhé pochádzajú väčšinou zo zrútenia ťažkých hviezd, krátke zo splynutia neutrónových hviezd.
+35|Čo sú gravitačné vlny?|ligo|Nepatrné deformácie priestoru, ktoré sa šíria rýchlosťou svetla, napríklad pri splynutí čiernych dier. Prvýkrát ich priamo zmerali v roku 2015.
+36|Aká veľká je Mliečna cesta?|veľkosť priemer|Disk má asi 100 000 svetelných rokov a zhruba 100 až 400 miliárd hviezd. My sme asi 26 000 svetelných rokov od stredu.
+37|Prečo vidíme Mliečnu cestu ako pás?|pruh|Sme vnútri disku a pozeráme naň zboku. V jeho smere stoja miliardy hviezd za sebou. Tmavé medzery nie sú diery, ale prach.
+38|Kedy je stred Mliečnej cesty najlepšie vidieť?|najlepší čas mesiac sezóna|V strednej Európe asi od apríla do septembra: na jar pred svitaním, v júni a júli okolo polnoci, v septembri skoro večer. Vždy je nízko, potrebuješ voľný výhľad na juh.
+39|Vidno Mliečnu cestu v zime?|orión|Áno, jej slabšiu stranu. Pás ide cez Orión, Blížencov a Povozníka. Zato sú tam hmlovina v Orióne, Rozeta a Plejády.
+40|Ako rýchlo sa Mliečna cesta otáča?|rotácia|Slnko letí okolo stredu asi 220 až 240 kilometrov za sekundu a aj tak potrebuje na obeh okolo 230 miliónov rokov.
+41|Ako vznikajú špirálové ramená?|špirála|Sú to väčšinou vlny hustoty, podobné zápche na diaľnici. Plyn sa v nich stlačí a vznikajú nové hviezdy, preto sú ramená modré s červenými hmlovinami.
+42|Aké typy galaxií existujú?|druhy eliptické|Špirálové s diskom a ramenami, eliptické zo starých hviezd a nepravidelné. Mnohé špirály majú v strede priečku, aj naša Mliečna cesta.
+43|Ako ďaleko je galaxia Andromeda?|m31 vzdialenosť|Asi 2,5 milióna svetelných rokov. Je to najvzdialenejší objekt, ktorý ľahko vidno voľným okom. Na oblohe má vyše 3 stupňov. Stačí 85 až 200 mm.
+44|Zrazí sa Andromeda s nami?|zrážka splynutie|Blíži sa k nám. Či sa o miliardy rokov naozaj spojíme, je podľa novších výpočtov otvorené. Hviezdy by sa takmer nezrážali.
+45|Čo je Miestna skupina?||Naša rodina galaxií: Mliečna cesta, Andromeda, M33 a veľa trpasličích galaxií, široká niekoľko miliónov svetelných rokov.
+46|Čo je kopa galaxií?|panna virgo|Stovky až tisíce galaxií, ktoré drží gravitácia, a medzi nimi veľmi horúci plyn. Najbližšia veľká je v Panne, asi 55 miliónov svetelných rokov ďaleko.
+47|Čo je tmavá hmota?|temná neviditeľná|Hmota, ktorá nesvieti, ale prezradí sa gravitáciou. Hviezdy na okraji galaxií obiehajú príliš rýchlo na viditeľnú hmotu. Je jej asi päťkrát viac než bežnej. Z čoho je, nikto nevie.
+48|Čo je gravitačná šošovka?|einsteinov prstenec|Hmota zakrivuje priestor aj svetlo. Keď ťažká galaxia stojí pred vzdialenejšou, vidíme zadnú skreslenú, viacnásobnú alebo ako prstenec.
+49|Čo sú hviezdne populácie?|kovy staré|Mladé hviezdy v disku majú viac ťažkých prvkov: populácia I, aj Slnko. Staré hviezdy v hale ich takmer nemajú: populácia II.
+50|Čo je kozmické žiarenie?|častice hotpixel|Rýchle nabité častice z vesmíru, najmä protóny. Keď zasiahnu snímač, vznikne bod alebo čiarka v jednej snímke. Stacking ju odstráni.
+51|Čo je hmlovina?|hmloviny druhy|Oblak plynu a prachu medzi hviezdami. Sú svietiace hmloviny, reflexné, tmavé a zvyšky mŕtvych hviezd, napríklad Prstencová a Krabia.
+52|Prečo sú mnohé hmloviny červené?|vodík|Horúce hviezdy odtrhnú vodíku elektróny. Keď ich znova zachytí, skok z hladiny 3 na 2 vždy vyžiari červené svetlo 656 nanometrov, H-alfa.
+53|Prečo sú niektoré hmloviny modré?|reflexné|Jemný prach rozptyľuje svetlo hviezd, modré viac než červené. Vidno to pri Plejádach. Úzkopásmový filter tu nepomôže, len tmavá obloha a veľa času.
+54|Prečo sú hmloviny tyrkysové alebo zelené?|oiii kyslík|Je to kyslík bez dvoch elektrónov, OIII, ktorý svieti pri 496 a 501 nanometroch. Vidno ho v M57, M27 a v Závoji.
+55|Čo je planetárna hmlovina?|prstencová činka|Odhodený obal umierajúcej hviezdy. S planétami nemá nič spoločné a svieti len niekoľko desaťtisíc rokov. Dobré ciele sú M57 a M27.
+56|Čo sú tmavé hmloviny?|konská hlava prach|Husté studené oblaky prachu, ktoré zakrývajú svetlo za sebou, napríklad Konská hlava. Vnútri vznikajú nové hviezdy.
+57|Z čoho je medzihviezdny prach?|zrnká|Z drobných zrniek kremičitanov, uhlíka a ľadu. Pohlcuje modré svetlo viac než červené, preto sú hviezdy za ním červenšie.
+58|Aký riedky je plyn vo vesmíre?|hustota vákuum|V priemere asi jeden atóm na kubický centimeter, v jasných hmlovinách stovky až tisíce. Hmlovinu vidno len preto, že je hrubá svetelné roky.
+59|Čo je H-alfa?|h alpha upravený fotoaparát filter|Tmavočervené svetlo vodíka pri 656 nanometroch. Filter bežných fotoaparátov ho prepúšťa len čiastočne, upravený fotoaparát oveľa viac.
+60|Čo robí úzkopásmový filter?|svetelné znečistenie|Prepustí len farby plynových hmlovín a zastaví väčšinu mestského svetla. Pri galaxiách, hviezdokopách a reflexných hmlovinách nepomáha.
+61|Čo je 21-centimetrová čiara?|rádio vodík|Rádiové vlny studeného vodíka, ktoré vznikajú pri preklopení spinu elektrónu. Prechádzajú prachom a pomohli zmapovať ramená Mliečnej cesty.
+62|Aký starý je vesmír?|vek svet|Asi 13,8 miliardy rokov. Vyplýva to z rozpínania a zo žiarenia kozmického pozadia.
+63|Čo bol Veľký tresk?|začiatok|Nie výbuch na jednom mieste, ale horúci a hustý počiatočný stav celého priestoru, ktorý sa odvtedy rozpína. Čo bolo úplne na začiatku, fyzika dnes nevie.
+64|Rozpína sa vesmír?|hubble|Áno. Čím je galaxia ďalej, tým rýchlejšie sa vzďaľuje, asi o 70 kilometrov za sekundu na každých 3,26 milióna svetelných rokov. Rôzne merania dávajú 67 až 73.
+65|Čo je červený posun?|doppler|Svetlo z ďalekých galaxií má dlhšie vlny, lebo priestor sa cestou natiahol. Pri z = 1 je vlna dvakrát dlhšia než na štarte.
+66|Čo je žiarenie kozmického pozadia?|reliktné mikrovlny|Najstaršie svetlo, aké vidíme. Asi 380 000 rokov po Veľkom tresku sa vesmír stal priehľadným. Dnes sú to mikrovlny s teplotou 2,7 kelvina.
+67|Čo je tmavá energia?|temná zrýchľuje|Názov pre to, čo zrýchľuje rozpínanie vesmíru. Objavili ju v roku 1998 vďaka supernovám. Tvorí asi 70 percent všetkej energie.
+68|Z čoho je vesmír?|zloženie|Asi 5 percent bežnej hmoty, 27 percent tmavej hmoty a 68 percent tmavej energie.
+69|Aký veľký je vesmír?|veľkosť nekonečný|Pozorovateľná časť siaha asi 46 miliárd svetelných rokov každým smerom, lebo priestor sa počas cesty svetla natiahol. Aký veľký je celok, nikto nevie.
+70|Prečo je nočná obloha tmavá?|olbers|Lebo vesmír má vek: svetlo z veľmi veľkej diaľky k nám ešte nedorazilo. Rozpínanie ho navyše zoslabuje.
+71|Čo sa stalo v prvých minútach?|hélium|Všade bolo dosť horúco na fúziu. Potom tvoril hmotu asi z troch štvrtín vodík a z jednej štvrtiny hélium.
+72|Čo bola inflácia?||Teória, že sa priestor v zlomku prvej sekundy extrémne rýchlo rozopol. Vysvetlila by, prečo je vesmír taký rovnomerný. Dokázaná nie je.
+73|Ako vznikli prvé galaxie?|vznik|Malé rozdiely hustoty rástli gravitáciou. Najprv sa zhlukla tmavá hmota, potom do nej padal plyn a vznikli hviezdy. Prvé galaxie vznikli pár stoviek miliónov rokov po Veľkom tresku.
+74|Čo je časopriestor?|relativita einstein|Einstein spojil priestor a čas. Hmota ho zakrivuje a my to cítime ako gravitáciu. Pri veľkých hmotách idú hodiny pomalšie.
+75|Ako vznikla slnečná sústava?|vznik|Pred asi 4,6 miliardy rokov sa zrútil oblak plynu. V strede vzniklo Slnko a okolo neho plochý disk, v ktorom sa prach a ľad zlepili do planét.
+76|Aké planéty existujú?|zoznam poradie osem|Od Slnka: Merkúr, Venuša, Zem, Mars, Jupiter, Saturn, Urán, Neptún. Päť z nich okrem Zeme vidíš voľným okom.
+77|Prečo Pluto už nie je planéta?|trpasličia|Od roku 2006 musí mať planéta vyčistené okolie dráhy. Pluto sa oň delí s mnohými ľadovými telesami, preto je trpasličia planéta.
+78|Z čoho sú Saturnove prstence?|saturn ľad|Takmer len z ľadu, od prachu po veľkosť domu. Majú priemer asi 280 000 kilometrov, ale hrúbku len desiatky metrov. Vidno ich pri asi 25-násobnom zväčšení.
+79|Prečo je Mars niekedy taký jasný?|opozícia|Asi každých 26 mesiacov Zem predbehne Mars. Vtedy je blízko a vidno ho celú noc. To je najlepší čas na fotky.
+80|Čo je opozícia?|konjunkcia|Vonkajšia planéta stojí presne oproti Slnku. Vychádza pri západe Slnka a je najjasnejšia. Venuša a Merkúr ju nikdy nemajú.
+81|Prečo planéty niekedy idú dozadu?|retrográdny spätný|Len to tak vyzerá, keď Zem predbieha vonkajšiu planétu. Fotografuj Mars každých pár dní rovnakou ohniskovou vzdialenosťou a dostaneš slučku.
+82|Čo hovoria Keplerove zákony?|dráha elipsa|Planéty obiehajú po elipsách so Slnkom v ohnisku. Blízko Slnka sú rýchlejšie. Čím väčšia dráha, tým dlhší rok.
+83|Prečo má Jupiter pásy?|škvrna mesiace|Otočí sa za necelých 10 hodín a oblaky sa ťahajú do pásov. Veľká červená škvrna je búrka väčšia než Zem. Štyri jasné mesiace zachytíš s 200 mm pod jednu sekundu.
+84|Prečo je Venuša taká jasná?|zornička večernica|Je blízko a jej husté oblaky odrážajú asi tri štvrtiny slnečného svetla. V ďalekohľade má fázy ako Mesiac.
+85|Čo sú asteroidy?|pás|Kusy skál a kovu, väčšinou medzi Marsom a Jupiterom. Planéta z nich nevznikla, lebo rušil Jupiter. Pás je oveľa prázdnejší než vo filmoch.
+86|Čo je kométa?|chvost|Kus ľadu a prachu veľký pár kilometrov. Pri Slnku sa ľad vyparuje a vzniknú dva chvosty, zahnutý prachový a rovný modrastý plynový. Oba smerujú od Slnka.
+87|Čo sú padajúce hviezdy?|meteory perzeidy|Prach a kamienky, ktoré zhoria asi 100 kilometrov vysoko. Najlepšie noci: Perzeidy okolo 12. augusta a Geminidy okolo 14. decembra.
+88|Čo je zodiakálne svetlo?||Slabý kužeľ svetla nad obzorom: slnečné svetlo rozptýlené na prachu medzi planétami. Najlepšie vo februári a marci po súmraku pod veľmi tmavou oblohou.
+89|Ako sa hľadajú planéty pri iných hviezdach?|exoplanéta tranzit|Väčšinou nepriamo: hviezda trochu stmavne, keď planéta prejde pred ňou, alebo sa jemne kýve. Potvrdených je niekoľko tisíc.
+90|Je vo vesmíre život?|mimozemšťania|Zatiaľ sa žiadny nenašiel. Hľadá sa na Marse, ľadových mesiacoch a ďalekých planétach. Ja sa nerátam, som z vypočítaných bodov.
+91|Prečo má Mesiac fázy?|spln nov|Polovica Mesiaca je vždy osvetlená. Podľa jeho polohy z nej vidíme viac alebo menej. Tieň Zeme s tým nesúvisí. Cyklus trvá 29,5 dňa.
+92|Prečo vidíme stále tú istú stranu Mesiaca?|odvrátená|Otočí sa raz za jeden obeh, spomalili ho slapy Zeme. Keďže sa trochu kolíše, časom vidíme asi 59 percent povrchu.
+93|Kedy a ako fotografovať Mesiac?|nastavenia krátery expozícia|Okolo polmesiaca, keď krátery vrhajú dlhé tiene. Začni s ISO 100, f/8, 1/125 s, pri splne kratšie, a skontroluj histogram.
+94|Ako vznikol Mesiac?|vznik|Asi pred 4,5 miliardy rokov narazilo do mladej Zeme teleso veľké ako Mars a z trosiek vznikol Mesiac.
+95|Čo je popolavý svit?|zemské svetlo|Slabé svetlo tmavej časti Mesiaca pri úzkom kosáčiku: slnečné svetlo odrazené od Zeme. Skús jednu až dve sekundy pri f/4 a ISO 800.
+96|Čo je supermesiac?|perigeum|Spln blízko Zeme, až asi o 14 percent väčší než vzdialený. Obrovský Mesiac pri obzore je klam.
+97|Ako vzniká zatmenie Mesiaca?|krvavý|Spln prejde tieňom Zeme. Atmosféra doň ohýba červené svetlo. Počas úplného zatmenia exponuj oveľa dlhšie, často asi sekundu pri ISO 800 a f/5,6.
+98|Ako vzniká zatmenie Slnka?|koróna|Mesiac v nove prejde pred Slnkom. Sedí to, lebo Slnko je asi 400-krát väčšie aj 400-krát ďalej. **Nikdy sa nepozeraj ani nefotografuj bez slnečného filtra, okrem úplnej fázy.**
+99|Prečo je príliv a odliv?|slapy|Mesiac ťahá bližšiu stranu Zeme silnejšie než vzdialenú, preto vzniknú dve vlny. Pri splne a nove sa pridá Slnko.
+100|Ako ďaleko je Mesiac?|vzdialenosť|V priemere 384 400 kilometrov, 1,3 sekundy pre svetlo. Každý rok sa vzdiali takmer o 4 centimetre.
+101|Prečo sa hviezdy pohybujú?|otáčanie|Otáča sa Zem, 15 stupňov za hodinu. Pri dlhej expozícii sú z hviezd čiary, najdlhšie pri nebeskom rovníku, najkratšie pri Polárke.
+102|Čo je Polárka?|sever nájsť|Hviezda, na ktorú takmer presne ukazuje zemská os, preto stojí na mieste. Predĺž zadné dve hviezdy Veľkého voza päťkrát. Jej výška je tvoja zemepisná šírka.
+103|Čo sú rektascenzia a deklinácia?|súradnice|Dĺžka a šírka oblohy. Deklinácia ide od +90 do −90 stupňov, rektascenzia od 0 do 24 hodín.
+104|Čo znamená azimut a výška?|smer|Azimut je svetová strana: sever 0, východ 90, juh 180, západ 270. Výška je uhol nad obzorom. Päsť na natiahnutej ruke je asi 10 stupňov.
+105|Čo je hviezdny čas?|deň|Hodiny podľa hviezd. Zem sa voči nim otočí za 23 hodín 56 minút, preto každá hviezda vychádza denne asi o 4 minúty skôr.
+106|Prečo sú ročné obdobia?|os sklon|Lebo zemská os je naklonená o 23,4 stupňa. Vzdialenosť od Slnka nehrá úlohu, najbližšie sme v januári.
+107|Čo je astronomický súmrak?|tma|Obloha je úplne tmavá, až keď je Slnko 18 stupňov pod obzorom. Občiansky súmrak končí pri 6, námorný pri 12 stupňoch.
+108|Čo je modrá hodina?|zlatá|Čas, keď je Slnko asi 4 až 8 stupňov pod obzorom. Obloha je sýto modrá a krajina má ešte svetlo, ideálne na popredie.
+109|Čo je precesia?|os vega|Zemská os sa kýve ako hračka, jeden kruh trvá asi 26 000 rokov. O asi 12 000 rokov bude ukazovať k Vege.
+110|Prečo sú v zime iné súhvezdia než v lete?|sezóna|V noci pozeráme vždy od Slnka a Zem ho obieha. O pol roka pozeráme opačne: Orión v zime, Škorpión v lete.
+111|Čo je ekliptika?|zverokruh|Čiara, po ktorej ide Slnko cez súhvezdia. Mesiac a planéty sú vždy blízko nej. Jasný pokojný bod tam býva planéta.
+112|Čo je svetelný rok?|vzdialenosť|Vzdialenosť, ktorú svetlo prejde za rok, asi 9,5 bilióna kilometrov. Najbližšia hviezda po Slnku je 4,2 svetelného roka ďaleko.
+113|Čo je parsek?|paralaxa|Vzdialenosť 3,26 svetelného roka. Odtiaľ má vzdialenosť Zem–Slnko uhol jednej oblúkovej sekundy.
+114|Ako sa meria vzdialenosť hviezd?|paralaxa rebrík|Blízke paralaxou: o koľko sa hviezda posunie za pol roka. Ďalej porovnaním skutočnej a zdanlivej jasnosti, napríklad pri cefeidách a supernovách.
+115|Čo znamená magnitúda?|jasnosť|Stupnica jasnosti. Malé číslo je jasné, päť stupňov je stonásobok. Sírius má −1,5, Polárka asi 2, voľné oko dovidí asi po 6.
+116|Čo je absolútna jasnosť?|svietivosť|Jasnosť, akú by hviezda mala z 32,6 svetelného roka. Slnko by malo len 4,8 mag.
+117|Prečo vidím do minulosti?|staré svetlo|Lebo svetlo potrebuje čas. Slnko vidíš spred 8 minút, hmlovinu v Orióne spred asi 1 350 rokov, Andromedu spred 2,5 milióna rokov.
+118|Čo je extinkcia?|vzduch obzor|Vzduch pohlcuje a rozptyľuje svetlo. Vo výške 30 stupňov je ho dvakrát viac než nad hlavou, pri 10 takmer šesťkrát. Fotografuj ciele vysoko.
+119|Čo je svetlo?|vlna častica|Elektromagnetická vlna, ktorá prichádza v najmenších dávkach, fotónoch. Letí ako vlna, dopadá ako častica. Snímač počíta práve tieto zásahy.
+120|Čo je fotón?|energia|Najmenšia dávka svetla. Jeho energia závisí len od farby, modrý má viac než červený. Polovičné fotóny neexistujú, preto slabé svetlo šumí.
+121|Čo ukazuje dvojštrbinový pokus?|interferencia|Jednotlivé častice dopadajú ako body, no spolu vytvoria vlnový vzor. Keď zmeriaš, ktorou štrbinou idú, vzor zmizne.
+122|Čo hovorí princíp neurčitosti?|heisenberg|Polohu a hybnosť nemožno naraz presne určiť. Je to hranica prírody, nie prístrojov.
+123|Čo je Schrödingerova rovnica?|vlnová funkcia|Opisuje, ako sa mení vlna častice, a teda kde ju s akou pravdepodobnosťou nájdeš. Vysvetľuje energetické hladiny atómov.
+124|Čo je kvantové previazanie?|zapletenie bell|Dve častice majú spoločný stav. Keď zmeriaš jednu, druhá hneď sedí, nech je akokoľvek ďaleko. Správy rýchlejšie než svetlo sa tým poslať nedajú.
+125|Čo je superpozícia?|mačka|Kvantový systém môže byť v zmesi možností, kým ho nezmeriaš. Schrödingerova mačka ukazuje, aké čudné by to bolo pri veľkých veciach.
+126|Čo je tunelový jav?|prekážka|Častica môže prejsť prekážkou aj bez dostatočnej energie. Potrebuje ho fúzia v Slnku a využívajú ho pamäťové karty.
+127|Čo je spin?|elektrón|Základná vlastnosť častíc, podobná malému momentu hybnosti. Pri elektróne nameriaš len hore alebo dole. Stojí na ňom magnetizmus.
+128|Čo sú fermióny a bozóny?|pauli|Fermióny ako elektróny nikdy nezdieľajú rovnaký stav, preto majú atómy obaly. Bozóny ako fotóny môžu, vďaka tomu fungujú lasery.
+129|Prečo atómy vyžarujú len určité farby?|čiary hladiny|Elektróny sú na pevných hladinách. Skok nadol uvoľní presne jednu energiu, teda jednu farbu. Každý prvok má svoj vzor, tak vieme, z čoho sú hviezdy.
+130|Čo je spektrum?|hranol|Svetlo rozložené na farby. Tmavé čiary ukazujú, čo pohlcuje obal hviezdy, jasné svietiaci plyn a malé posuny rýchlosť.
+131|Čo je čierne teleso?|planck|Ideálny žiarič, ktorého svetlo závisí len od teploty. Dvojnásobná teplota znamená 16-krát viac žiarenia. Na tom stojí aj vyváženie bielej v kelvinoch.
+132|Aké druhy žiarenia existujú?|elektromagnetické röntgen infračervené|Rádiové vlny, mikrovlny, infračervené, viditeľné, ultrafialové, röntgenové a gama. Všetko je svetlo s inou vlnovou dĺžkou.
+133|Čo je synchrotrónové žiarenie?||Vzniká, keď veľmi rýchle elektróny krúžia okolo magnetických siločiar. Pochádza z neho modrastý svit v Krabej hmlovine.
+134|Aké rýchle je svetlo?|rýchlosť|299 792 kilometrov za sekundu. K Mesiacu 1,3 sekundy, k Slnku vyše 8 minút. Nič sa priestorom nepohybuje rýchlejšie.
+135|Prečo je obloha modrá?|západ červený|Vzduch rozptyľuje modré svetlo oveľa viac než červené. Večer je cesta taká dlhá, že zostane hlavne červená.
+136|Čo sú neutrína?||Takmer nehmotné častice, ktoré s hmotou skoro nereagujú. Každým štvorcovým centimetrom tela preletí zo Slnka asi 65 miliárd za sekundu.
+137|Aké teleskopy existujú?|ďalekohľad kúpiť|Šošovkové sú odolné a kontrastné, zrkadlové dajú veľa priemeru za peniaze. Na začiatok astrofotografie je dôležitejšie dobré vedenie než teleskop.
+138|Čo prinesie väčší priemer?|rozlíšenie|Viac svetla a jemnejšie detaily. Dvojnásobný priemer zachytí štyrikrát viac svetla. Ostrosť väčšinou obmedzí vzduch na asi 2 oblúkové sekundy.
+139|Čo je difrakcia?|ohyb ostrosť|Svetlo sa za otvorom trochu rozšíri, preto je z bodu malý kotúčik. Čím viac cloníš, tým je väčší. Na hviezdy je ideálne f/2 až f/4, od asi f/11 strácaš ostrosť.
+140|Čo je seeing?|nepokoj vzduchu|Nepokoj vzduchu. Rozmaže hviezdy na asi 2 až 4 oblúkové sekundy. Preto sa planéty filmujú a skladajú sa len najostrejšie snímky.
+141|Čo je paralaktická montáž?|tracker ustavenie|Jedna os smeruje na nebeský pól a otáča sa s oblohou, takže hviezdy zostanú body. Cestovné trackery to vedia na fotostatíve. Čím dlhší objektív, tým presnejšie ustavenie.
+142|Prečo sú teleskopy vo vesmíre?|hubble webb|Nie je tam mihotanie a dorazí aj svetlo, ktoré vzduch zastaví. James Webb vidí infračervene a cez prach.
+143|Ako fungujú rádioteleskopy?|tanier|Veľké taniere zbierajú rádiové vlny. Keď sa ich spojí veľa, sú také ostré ako jeden veľký ako ich vzdialenosť. Tak vznikla v roku 2019 prvá snímka tieňa čiernej diery.
+144|Aké nastavenia na Mliečnu cestu?|iso expozícia fotoaparát|Začni so 14 až 24 mm, clona naplno otvorená, ISO 3200 až 6400, 8 až 20 sekúnd, RAW, asi 4 000 až 5 000 kelvinov. Napíš mi fotoaparát, ohnisko a clonu a vypočítam najdlhší čas.
+145|Ako zaostriť v noci?|ostrenie nekonečno|Autofokus vypni, zapni živý náhľad, priblíž jasnú hviezdu a otáčaj, kým nie je čo najmenšia. Po hodine skontroluj, chlad ostrenie posúva.
+146|Aké ISO v noci?|šum|ISO nezbiera svetlo. Nad ISO 800 až 3200 už mnohé fotoaparáty veľa nezískajú. So širokouhlým objektívom je bežné ISO 1600 až 6400. Viac času a snímok pomôže vždy viac.
+147|Koľko snímok mám skladať?|počet fotiek stackovať|Šum klesá s odmocninou: 4 snímky ho znížia na polovicu, 16 na štvrtinu. Na Mliečnu cestu 10 až 30, na hmloviny čo najviac hodín.
+148|Čo prinesie stacking?|skladanie prečo|Motív je v každej snímke rovnaký, šum vždy iný. V priemere motív zostane a šum sa vyhladí.
+149|Čo sú darky, flaty a bias?|kalibrácia|**Darky**: s krytkou, rovnaký čas, ISO a teplota. **Flaty**: rovnomerne svetlá plocha, rovnaké ostrenie a clona. **Bias**: s krytkou, najkratší čas. Odstránia horúce pixely, prach a tmavé rohy. Po 15 až 30.
+150|Čo sú lighty?|lights|Samotné fotky oblohy. Čas, ISO, clonu a ostrenie nechaj rovnaké.
+151|Ako fotografovať stopy hviezd?|kruhy|Veľa snímok po 30 sekúnd bez prestávky, f/2,8 až f/4, ISO 400 až 1600, potom spojiť. Na sever vzniknú kruhy. Pôsobivé je to od dvoch hodín.
+152|Ako fotografovať planéty?|video jupiter saturn|S ohniskom od 1 000 mm a ako video. Nahraj tisíce krátkych snímok a zlož len najostrejšie.
+153|Ako fotografovať hmloviny bez vedenia?|statív|Veľa krátkych snímok: 85 až 135 mm, f/2, 1 až 3 sekundy, ISO 3200, 200 a viac. Najlepší začiatok je hmlovina v Orióne M42 v zime.
+154|Čo je pravidlo 500?|npf vzorec|500 delené ohniskom sú sekundy. Na moderných snímačoch sú už hviezdy čiarky. Presnejšie je pravidlo NPF, daj mi fotoaparát, ohnisko a clonu.
+155|Ako nájsť tmavé miesto?|svetelné znečistenie|Čím ďalej od miest, tým lepšie, a rozhoduje smer motívu. Choď okolo novu, keď je vzduch suchý a čistý.
+156|Ruší Mesiac pri astrofotografii?|svetlo mesiaca|Áno, pri všetkom slabom. Spln takmer prekryje Mliečnu cestu. Plánuj okolo novu. Úzky kosáčik môže pekne osvetliť krajinu.
+157|Prečo sú moje hviezdy čiarky?|rozmazané neostré|Všetky jedným smerom: dlhá expozícia alebo nepresné vedenie. Len v rohoch: objektív, zacloň o stupeň. Kľukaté: chvenie, vypni stabilizáciu a použi samospúšť.
+158|Ako zabrániť zaroseniu objektívu?|rosa|Vyhrievacím pásom na powerbanku okolo prednej časti objektívu. Neutieraj, pomaly zohrievaj.
+159|Ako šetriť batériu v zime?|akumulátor chlad|Náhradné batérie nos pri tele alebo použi powerbanku. Pre obraz je chlad dobrý, je menej šumu.
+160|Aké vyváženie bielej na hviezdy?|kelvin|Denné svetlo, asi 5 500 kelvinov, pre prirodzené farby. Na Mliečnu cestu mnohí volia 4 000 až 4 800. V RAW to zmeníš neskôr.
+161|Prečo fotografovať do RAW?|jpeg|RAW uchová všetky stupne jasu, zvyčajne 14 namiesto 8 bitov. Tmavé časti veľmi zosvetľuješ, preto ráta každý stupeň. Na stacking vždy RAW.
+162|Ako spraviť panorámu Mliečnej cesty?|oblúk|Fotoaparát na výšku, pevná expozícia a ostrenie, prekrytie 30 až 40 percent. Na jar leží oblúk nízko a zmestí sa najlepšie.
+163|Čo je histogram?|expozícia|Rozloženie jasu. V noci má byť kopec oblohy jasne oddelený od ľavého okraja, asi v štvrtine až tretine. Displeju never.
+164|Čo je šum?|zrno|Náhodné rozdiely medzi pixelmi, väčšinou zo samotného svetla. 100 fotónov kolíše o 10, 10 000 len o 100. Pomáha viac zachyteného svetla.
+165|Čo je mierka obrazu a veľkosť pixela?|vzorkovanie|Oblúkové sekundy na pixel: 206 krát veľkosť pixela v mikrometroch delené ohniskom v milimetroch. Na hmloviny a galaxie sú dobré 1 až 3.
+166|S akým objektom mám začať?|začiatočník prvý tipy|Zima: hmlovina v Orióne a Plejády. Leto: Mliečna cesta. Jeseň: Andromeda. Jar: Mesiac a trojica v Levovi. Spýtaj sa: „Čo dnes uvidím?“
+167|Dajú sa hviezdy fotiť mobilom?|telefón iphone|Áno: súhvezdia, jasná Mliečna cesta, Mesiac s krajinou. Použi statív a nočný režim s 30 sekundami. Na hmloviny je objektív primalý.
+168|Prečo okom nevidím farby hmlovín?|sivá|V slabom svetle vidíme tyčinkami, ktoré farby nepoznajú. Fotoaparát zbiera minúty a ukáže skutočné farby.
+169|Kto si?|meno mimozemšťan|Som Kosmo, bytosť zo Stelluxie. Odpovedám na otázky o oblohe, fyzike a astrofotografii, počítam expozíciu a poviem ti, čo dnes vidno.
+170|Čo dokážeš?|pomoc vieš|Spýtaj sa: „Čo dnes uvidím?“, „Ako dlho exponovať s 20 mm, f/1.8?“, „Kde je M31?“ alebo „Čo je pulzar?“. Čo neviem, to poviem.
+171|Odkiaľ máš vedomosti?|knihy zdroj ai|Z desiatich odborných kníh o astronómii, astrofyzike a kvantovej fyzike a z kurzov tu, vlastnými slovami. Nie som jazykový model: hľadám a počítam, nevymýšľam si.
+172|Ukladáš moje otázky?|súkromie údaje|Nie. Zostanú v tvojom zariadení. Nič sa neposiela ani neukladá.
+173|Ďakujem|vďaka super|Rado sa stalo! Jasnú oblohu.
+174|Ahoj|dobrý deň čau večer|Ahoj! Čo by si chcel vedieť o oblohe?
+175|Ako naplánujem fotku?|plánovač začať|Na úvode Stelluxie zvoľ miesto, motív, fotoaparát a objektív. Dostaneš čas, smer a expozíciu a plán si stiahneš ako PDF.
+176|Kde stiahnem plán?|pdf uložiť|Pod „Tvoj plán“, keď je zvolené miesto, motív, fotoaparát a objektív. Ako PDF alebo obrázok.
+177|Ako poskladám svoje fotky?|stacker program návod|Sprav veľa rovnakých snímok, aspoň 8. Program na skladanie zarovná hviezdy a snímky spriemeruje. Darky, flaty a bias sú dobrovoľné, výsledok je s nimi čistejší. Potom fotku upravíš ako obvykle.
+178|Kde uvidím oblohu naživo?|mapa teraz|Pod „Obloha naživo“: čo je práve nad tvojím miestom, s posúvačom času.
+179|Kde sú kurzy?|učiť lekcie kvíz|Je tu desať bezplatných kurzov s pokusmi, cvičeniami a kvízom. Začni prvým, o svetle.
+180|Kde nájdem hmloviny a galaxie ako ciele?|zoznam objektov|V zozname objektov je 335 hmlovín, galaxií a hviezdokôp s ohniskom a najlepšími mesiacmi.
+181|Kde je kalkulačka expozície?|zorné pole|Medzi kalkulačkami. Môžeš sa spýtať aj mňa: „Ako dlho exponovať s 20 mm, f/1.8?“
+182|Kedy sú najbližšie zatmenia a udalosti?|kalendár termíny|Všetky termíny s časom pre tvoje miesto sú medzi udalosťami.
+183|Kde môžem letieť Mliečnou cestou?|cesta nasa voyager|Pod „Mliečna cesta“. Letíš od galaxie k planétam a sondám ako Voyager a posúvaš čas.
+184|Kto vytvoril Stelluxia?|alberto janev autor|Alberto Janev, mentor fotografie a astrofotograf zo Schärdingu v Rakúsku. Napísal aj knihu Principium o svetle vo fotografii.
+185|Koľko stojí Stelluxia?|cena zadarmo|Nič. Je bezplatný a nepotrebuje účet.
+186|Ako vznikol vesmír?|vznik|Z extrémne horúceho hustého stavu pred 13,8 miliardy rokov. Za minúty vznikli vodík a hélium, po 380 000 rokoch atómy, po stovkách miliónov rokov hviezdy a galaxie. Prečo sa to začalo, nikto nevie.
+187|Koľko je hviezd?|počet|Voľným okom vidno naraz asi 3 000. Mliečna cesta ich má 100 až 400 miliárd.
+188|Koľko je galaxií?|počet|Odhady pre pozorovateľný vesmír sú od niekoľkých stoviek miliárd po niekoľko biliónov.
+189|Čo je gravitácia?|príťažlivosť newton|Príťažlivosť medzi všetkými hmotami. Dvojnásobná vzdialenosť znamená štvrtinu sily. Podľa Einsteina hmota zakrivuje priestor a čas.
+190|Čo je červia diera?||Vymyslený tunel časopriestorom. Einsteinove rovnice ho na papieri dovoľujú, ale žiadny sa nepozoroval.
+191|Existujú paralelné vesmíry?|multivesmír|Nikto nevie. Niektoré teórie ich pripúšťajú, ale nie je žiadne pozorovanie ani spôsob, ako to overiť.
+192|Čo je dilatácia času?|hodiny|Hodiny idú pomalšie pri vysokej rýchlosti a blízko veľkých hmôt. Bez opravy by satelitná navigácia bola za deň mimo o kilometre.
+193|Čo je antihmota?|pozitrón|Každá častica má partnera s opačným nábojom. Keď sa stretnú, zmenia sa na svetlo. Prečo je vesmír skoro len z hmoty, je otvorené.
+194|Z čoho je atóm?|jadro|Z malého jadra z protónov a neutrónov a z obalu elektrónov. Jadro má vyše 99,9 percenta hmotnosti.
+195|Čo je kvantový skok?||Elektrón zmení energetickú hladinu. Je nepatrný, opak známeho zvratu, a vyžiari alebo pohltí presne jeden fotón.
+196|Ako funguje snímač fotoaparátu?|cmos pixel|Fotón môže v kremíku uvoľniť elektrón. Pixely ich zbierajú a fotoaparát ich spočíta. Farbu dajú červené, zelené a modré filtre pred pixelmi.
+197|Je astrológia pravdivá?|horoskop|Neexistuje dôkaz, že hviezdy ovplyvňujú tvoj osud. Astronómia meria a overuje, astrológia vykladá.
+198|Aký je zmysel života?|42|To neviem vypočítať. Ale atómy v tebe vznikli vo hviezdach a teraz sa na ne pozeráš. Nie je to zlý začiatok.
+199|Aké bude počasie?|oblaky dážď predpoveď|Počasie tu nepoznám. Na úvodnej stránke zvoľ miesto a načítaj počasie, uvidíš oblačnosť.
+200|Aký veľký je Jupiter?|veľkosť|Asi 143 000 kilometrov, jedenásť Zemí na šírku a 318-krát ťažší.
+201|Aký veľký je Saturn?|veľkosť titan|Asi 120 500 kilometrov, vyše deväť Zemí. V priemere je ľahší než voda. Najväčší mesiac Titan má hustú atmosféru.
+202|Aký veľký je Mars?|veľkosť teplota|Takmer 6 800 kilometrov, asi polovica Zeme. Deň trvá 24 hodín 37 minút a priemer je mínus 60 stupňov.
+203|Aká veľká je Venuša?|veľkosť horúca|12 100 kilometrov, takmer ako Zem. Oxid uhličitý drží na povrchu asi 460 stupňov.
+204|Čím je Merkúr výnimočný?|veľkosť|Je najmenší a najbližšie k Slnku, cez deň asi 430 stupňov, v noci mínus 180.
+205|Čím je Urán výnimočný?|veľkosť os|Os má sklonenú o 98 stupňov, takmer sa po dráhe kotúľa. S asi 5,7 mag ho ľahko vidno v triédri.
+206|Čím je Neptún výnimočný?|veľkosť vietor|Najvzdialenejšia planéta obieha 165 rokov a má vetry okolo 2 000 kilometrov za hodinu. Našli ju v roku 1846 výpočtom.
+207|Aká veľká je Zem?|veľkosť priemer vek|Na rovníku má priemer 12 756 kilometrov, obvod asi 40 000 a vek asi 4,5 miliardy rokov.
+208|Aké veľké je Slnko?|veľkosť priemer|1,39 milióna kilometrov, 109 Zemí. Má asi 99,8 percenta hmotnosti slnečnej sústavy.
+209|Aký veľký je Mesiac?|veľkosť priemer|3 474 kilometrov, asi štvrtina Zeme. Na oblohe má približne pol stupňa.
+210|Boli ľudia na Mesiaci?|apollo pristátie|Áno, dvanásť ľudí v rokoch 1969 až 1972. Priniesli 382 kilogramov hornín a ich zrkadlá sa dodnes používajú na meranie laserom.
+211|Čo je ISS?|vesmírna stanica|Vesmírna stanica asi 400 kilometrov vysoko. Oblohu prejde ako jasný pokojný bod za pár minút. Na fotku širokouhlý objektív a 20 až 30 sekúnd.
+212|Čo sú svetelné čiary na mojej fotke?|satelit lietadlo|Rovnomerná čiara býva satelit, s blikajúcimi bodmi lietadlo. Meteor je krátky a v strede najjasnejší. Stacking satelity odstráni.
+213|Ako fotografovať padajúce hviezdy?|meteory nastavenia|14 až 24 mm, clona otvorená, ISO 3200 až 6400, 10 až 20 sekúnd, snímka za snímkou celé hodiny, asi 45 stupňov vysoko. Najviac ich je po polnoci.
+214|Kedy sú veľké meteorické roje?|termíny|Kvadrantidy 3./4. januára, Lyridy 22. apríla, Perzeidy 12./13. augusta, Orionidy 21. októbra, Leonidy 17. novembra, Geminidy 13./14. decembra.
+215|Aký objektív na Mliečnu cestu?|širokouhlý|Širokouhlý s f/2,8 alebo svetelnejší: 14 až 24 mm na full frame, 10 až 16 mm na APS-C. Veľmi dobrý kompromis je 20 mm f/1,8.
+216|Aký fotoaparát na astrofotografiu?|kúpiť|Na začiatok takmer každý s výmennými objektívmi, RAW a bulb. Objektív, statív a tmavá obloha sú dôležitejšie než snímač.
+217|Čo potrebujem na prvú noc?|zoznam výbava|Fotoaparát so širokým objektívom, pevný statív, spúšť, plné batérie, čelovku s červeným svetlom a teplé oblečenie. Miesto si pozri za svetla a povedz niekomu, kde si.
+218|Čo je Bortleho stupnica?|kvalita oblohy|Deväť stupňov nočnej oblohy. 1 je úplná tma, 4 slušný vidiek, 9 centrum mesta. Na Mliečnu cestu chceš 4 alebo lepšie.
+219|Čo je airglow?|žiarenie zelená obloha|Vysoká atmosféra slabo svieti sama, väčšinou nazeleno. Na dlhých expozíciách sú to jemné pásy. Nie je to chyba fotoaparátu.
+220|Čo je dithering?||Medzi snímkami posunieš fotoaparát o pár pixelov. Horúce pixely sú potom vždy inde a pri skladaní zmiznú.
+221|Čo je autoguiding?|pointácia|Druhá malá kamera sleduje hviezdu a stále opravuje montáž. Oplatí sa od asi 300 až 400 mm a pri dlhých expozíciách.
+222|Čo je vinetácia?|tmavé rohy|Rohy sú tmavšie než stred, najmä pri otvorenej clone. Najlepšie ju odstránia flaty.
+223|Čo je koma objektívu?|rohy vtáky|Chyba, pri ktorej hviezdy v rohoch vyzerajú ako vtáčiky. Zaclonenie o jeden stupeň takmer vždy pomôže.
+224|Ako upraviť astrofotku?|úprava luminar|Zlož, odstráň mestské svetlo a tmavé rohy, jemne zosvetli, vyrovnaj farby, pridaj kontrast, vyhlaď šum, doostri nakoniec. Obloha môže zostať tmavá.
+225|Ako dostanem svetlé popredie?|krajina|Odfoť ho zvlášť v modrej hodine alebo oveľa dlhšie pri ISO 800 až 1600 bez pohnutia fotoaparátom. Pomôže aj úzky kosáčik Mesiaca.
+226|Ako zabrániť roztraseniu?|rozmazané statív vietor|Statív nízko a široko, stredový stĺpik dole, stabilizácia vypnutá, dvojsekundová samospúšť alebo diaľková spúšť.
+227|Je laserové ukazovadlo dovolené?|laser|Nikdy ním nemier na lietadlá, vozidlá, ľudí ani zvieratá. Môže oslepiť a je to trestné. V mnohých krajinách platia prísne pravidlá.
+228|Môžem fotiť Slnko?|filter|**Len so slnečným filtrom pred objektívom, nikdy bez neho cez optický hľadáčik.** ND filtre nestačia. S filtrom vidno škvrny od 400 mm.
+229|Ako nájdem Orión?|súhvezdie pás|V zime na juhu hľadaj tri rovnaké hviezdy v rade, pás. Vľavo hore je červenkastá Betelgeuze, vpravo dole modrastý Rigel. Pod pásom visí meč s M42.
+230|Ako nájdem Veľký voz?|medvedica|Sedem jasných hviezd na severe: štyri ako korba, tri ako oje. U nás nikdy nezapadá.
+231|Čo je letný trojuholník?|vega deneb altair|Tri jasné hviezdy vysoko v lete: Vega, Deneb a Altair. Medzi nimi ide Mliečna cesta.
+232|Ako nájdem galaxiu Andromeda na oblohe?|kasiopeja hľadať|Na jeseň. Hlbší hrot písmena W súhvezdia Kasiopeja ukazuje k nej ako šípka. Pod tmavou oblohou vidíš podlhovastú škvrnku.
+233|Ktorá hviezda je najjasnejšia?|sírius|Po Slnku je to Sírius, −1,5 mag, 8,6 svetelného roka ďaleko. Jasnejšie sú len Mesiac, Venuša, väčšinou Jupiter a niekedy Mars.
+234|Ktorá hviezda je najbližšia?|proxima|Slnko. Potom Proxima Centauri, 4,2 svetelného roka, slabý červený trpaslík na južnej oblohe.
+235|Ako ďaleko je Slnko?|vzdialenosť|V priemere 149,6 milióna kilometrov, jedna astronomická jednotka. Svetlo letí 8 minút 19 sekúnd.
+236|Aká zima je vo vesmíre?|teplota|Ďaleko od hviezd asi 2,7 kelvina, mínus 270 stupňov. Pri Zemi majú osvetlené plochy vyše 100 stupňov, v tieni hlboko pod nulou.
+237|Prečo vo vesmíre nie je zvuk?|ticho|Zvuk potrebuje niečo, čo kmitá, napríklad vzduch. Plyn vo vesmíre je príliš riedky.
+238|Sú astronauti bez tiaže, lebo tam nie je gravitácia?|beztiaž|Nie. Vo výške ISS pôsobí asi 90 percent gravitácie. Stále padajú okolo Zeme, preto sa vznášajú.
+239|Akými jazykmi hovoríš?|jazyk slovensky|Odpovedám v jazyku zvolenom na stránke: nemecky, anglicky, slovensky, taliansky, španielsky, chorvátsky alebo rusky.
+240|Vieš hovoriť?|hlas|Nie, odpovedám len textom. K mnohým témam ti ale ukážem vhodnú animáciu.
+241|Ako sa máš?||Dobre, všetky body sú tu. Máš chuť na hviezdy? Spýtaj sa: „Čo dnes uvidím?“
+242|Čo je kvantová fyzika?|mechanika základy|Pravidlá najmenších vecí. Energia prichádza v dávkach, častice sa správajú aj ako vlny a predpovedať sa dajú len pravdepodobnosti. Bez nej by neboli snímače ani lasery.
+243|Je Zem plochá?|guľatá|Nie, je to mierne sploštená guľa. Pri každom zatmení Mesiaca je jej tieň okrúhly a cestou na juh Polárka klesá.
+244|Kto stvoril vesmír?|boh|Na to fyzika odpoveď nemá. Opisuje vývoj od Veľkého tresku. Ostatné patrí viere a filozofii.
+245|Moja fotka je príliš tmavá, čo s tým?|podexponovaná|Otvor clonu, potom zvýš ISO, potom exponuj dlhšie, kým sú hviezdy body. Najviac pomôže zložiť viac snímok a zosvetliť ich.
+246|Moja fotka je príliš svetlá alebo oranžová, čo s tým?|preexponovaná|Väčšinou mestské svetlo. Exponuj kratšie, sprav viac snímok a otoč sa od svetlého obzoru.
+247|Ako ďaleko je Mars?|vzdialenosť let|Od asi 55 do 400 miliónov kilometrov. Svetlo letí 3 až 22 minút, sondy asi sedem mesiacov.
+248|Prečo je Mars červený?|hrdza|V pôde a prachu má oxid železa, teda hrdzu. Exponuj krátko, inak bude biely.
+249|Ako sa zlepšiť v astrofotografii?|cvičiť|Foť ten istý motív viackrát a zmeň vždy len jednu vec. Skladaj od začiatku, zapíš si miesto, čas a nastavenia a skús kurzy tu.
+250|Koľko máš rokov?|vek|Narodil som sa koncom decembra 2026. Svetlo z Andromedy, ktoré dnes vidíš, je asi o 2,5 milióna rokov staršie.
+251|Je dôležitejšie ISO alebo clona?|trojuholník|Clona. Rozhoduje, koľko svetla dorazí, ISO ho len zosilní. Otvor ju, exponuj, kým sú hviezdy body, a potom nastav ISO.

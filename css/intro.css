@@ -1,18 +1,8 @@
-/* Auftakt „Astronomical Visibility Model“ (js/intro.js) */
-.mi{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;background:#000;color:#fff;text-align:center;cursor:pointer;transition:opacity .5s}
-.mi.aus{opacity:0;pointer-events:none}
-.mi-b{position:relative;width:min(64vw,46vh,380px);aspect-ratio:1;margin-bottom:44px}
-.mi-b img{display:block;width:100%;height:100%;animation:mi-auf 1.5s .25s cubic-bezier(.2,.7,.2,1) both;filter:drop-shadow(0 0 22px rgba(255,255,255,.28))}
-.mi-r{position:absolute;inset:-9%;border:1px solid rgba(230,198,126,.55);border-radius:50%;animation:mi-ring 2.6s both}
-.mi-s{position:absolute;inset:-9%;border-radius:50%;animation:mi-dreh 2.8s .1s cubic-bezier(.45,.05,.3,1) both}
-.mi-s::before{content:"";position:absolute;left:50%;top:-4px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#e6c67e;box-shadow:0 0 14px 4px rgba(230,198,126,.75)}
-.mi p{margin:0}.mi-t{text-wrap:balance;font:700 clamp(1.9rem,6vw,3.1rem)/1.1 "Exo 2","Avenir Next","Segoe UI",Arial,sans-serif;animation:mi-text .7s 1.25s both}
-.mi-u{max-width:26em;color:#e6c67e;font:500 clamp(1rem,2.6vw,1.2rem)/1.45 Mulish,"Avenir Next","Segoe UI",Arial,sans-serif;text-wrap:balance;animation:mi-text .7s 1.55s both}
-.mi-x{position:absolute;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));min-height:44px;padding:0 18px;border:1px solid rgba(255,255,255,.45);border-radius:4px;background:#000;color:#fff;font:500 .95rem/1 Mulish,"Segoe UI",Arial,sans-serif;cursor:pointer}
+/* Auftakt mit Kosmo (js/intro.js) */
+.mi{position:fixed!important;inset:0;z-index:9999;background:#050103;color:#fff;cursor:pointer;overflow:hidden;outline:0}
+.mi-offen{overflow:hidden}
+.mi-f{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}
+.mi-c{position:absolute;inset:0;width:100%;height:100%;display:block}
+.mi-x{position:absolute;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));min-height:44px;padding:0 18px;border:1px solid rgba(255,255,255,.55);border-radius:4px;background:rgba(0,0,0,.72);color:#fff;font:500 .95rem/1 Mulish,"Segoe UI",Arial,sans-serif;cursor:pointer}
 .mi-x:focus-visible{outline:3px solid #fff;outline-offset:3px}
-@keyframes mi-auf{from{clip-path:circle(0);transform:rotate(-70deg) scale(.86)}to{clip-path:circle(52%);transform:none}}
-@keyframes mi-ring{from{clip-path:inset(0 100% 0 0);opacity:0}to{clip-path:inset(-2%);opacity:1}}
-@keyframes mi-dreh{from{transform:rotate(-200deg)}to{transform:rotate(68deg)}}
-@keyframes mi-text{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.mi.ruhig *{animation:none}
-@media (max-height:480px){.mi{gap:4px;padding:12px}.mi-b{width:52vh;margin-bottom:22px}}
+.mi-ring{position:fixed!important;left:50%;top:50%;z-index:10000;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;border:2px solid #fff;box-shadow:0 0 26px 6px rgba(255,60,80,.85),inset 0 0 40px 8px rgba(255,150,140,.6)}

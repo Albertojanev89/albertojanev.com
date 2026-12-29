@@ -69,6 +69,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
 <link rel="stylesheet" href="/css/observatorium.css?v=8488ba7b">
 <link rel="stylesheet" href="/css/heute.css?v=8488ba7b">
 <link rel="stylesheet" href="/css/hud.css">
+<link rel="stylesheet" href="/css/rot.css">
+<link rel="stylesheet" href="/css/kosmo.css">
 <link rel="stylesheet" href="/css/intro.css">
 <link rel="stylesheet" href="/css/countdown.css">
 <link rel="stylesheet" href="/css/home.css?v=88b08b42">
@@ -146,7 +148,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
     <ul class="mn">
       <li><a href="/">Home</a></li>
       <li><a href="/bilder/">Bilder</a></li>
-      <li class="mn-as"><a href="/astro/"><img src="/bilder/astro/band.webp" width="2048" height="560" alt="" loading="lazy" decoding="async"><img class="mn-l" src="/bilder/astro/astronomical-visibility-model.svg" width="400" height="400" alt="" loading="lazy" decoding="async"><b>Astronomical Visibility Model</b><span>Echtzeit-Orbitdaten und Astrofotografie-Planung</span></a></li>
+      <li class="mn-as"><a href="/astro/"><img src="/bilder/astro/band.webp" width="2048" height="560" alt="" loading="lazy" decoding="async"><img class="mn-l" src="/bilder/astro/stelluxia.svg" width="400" height="400" alt="" loading="lazy" decoding="async"><b>Stelluxia</b><span>Echtzeit-Orbitdaten und Astrofotografie-Planung</span></a></li>
       <li><details><summary>Principium &amp; Produkte</summary><ul>
         <li><a href="/principium/">Principium</a></li>
         <li><a href="/produkte/">Produkte</a></li>
@@ -1148,8 +1150,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
   <div class="wrap">
     <a class="ms-band" href="/astro/" data-hm-r>
       <img class="ms-bg" src="/bilder/astro/band.webp" width="2048" height="560" alt="" loading="lazy" decoding="async">
-      <img class="ms-l" src="/bilder/astro/astronomical-visibility-model.svg" width="400" height="400" alt="" loading="lazy" decoding="async">
-      <span class="ms-t"><b id="hmMsH">Astronomical Visibility Model</b><small>Echtzeit-Orbitdaten und Astrofotografie-Planung</small><i>Mission starten</i></span>
+      <img class="ms-l" src="/bilder/astro/stelluxia.svg" width="400" height="400" alt="" loading="lazy" decoding="async">
+      <span class="ms-t"><b id="hmMsH">Stelluxia</b><small>Echtzeit-Orbitdaten und Astrofotografie-Planung</small><i>Mission starten</i></span>
     </a>
   </div>
 </div>
@@ -1607,14 +1609,16 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
 .back:hover{color:var(--ink)}
 </style>
 <!-- ================= DATENSCHUTZ ================= -->
-<section class="page astro" id="astro" data-page="astro" data-slug="astro" data-title="Astronomical Visibility Model" hidden>
+<section class="page astro" id="astro" data-page="astro" data-slug="astro" data-title="Stelluxia" hidden>
+<script src="/js/kosmo-figur.js"></script>
+<script src="/js/kosmo.js"></script>
 <script src="/js/intro.js"></script>
-  <nav class="as-nav" aria-label="Astronomical Visibility Model"><a class="hm-k" href="/" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 9.800V20h4.5v-5.5h3V20H18V9.800"/></svg></a><a href="/astro/" aria-current="page">Foto planen</a><a href="/astro/milchstrasse/">Milchstraße</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/#werkzeuge">Alles</a><button type="button" class="kn1 cta klein" id="h-cta2"><b data-t="hStart"></b></button></nav>
+  <nav class="as-nav" aria-label="Stelluxia"><a class="hm-k" href="/" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 9.800V20h4.5v-5.5h3V20H18V9.800"/></svg></a><a href="/astro/" aria-current="page">Foto planen</a><a href="/astro/milchstrasse/">Milchstraße</a><a href="/astro/live/">Live-Himmel</a><a href="/astro/#werkzeuge">Alles</a><button type="button" class="kn1 cta klein" id="h-cta2"><b data-t="hStart"></b></button></nav>
   <div class="ck" id="cockpit">
   <div class="bo">
   <div class="bu" id="buehne" data-pano="/bilder/astro/pano-nachher.jpg" data-farbe="/bilder/astro/mond-farbe.jpg" data-hoehe="/bilder/astro/mond-hoehe.jpg"><img src="/bilder/astro/pano-nachher.jpg" width="2000" height="1020" alt="Milchstraßenbogen über einem Waldstück, fotografiert von Alberto Janev" fetchpriority="high" decoding="async"></div>
     <span class="fkr" aria-hidden="true"></span>
-      <h2 class="as-t" id="axTitle" data-h1>Astronomical Visibility Model <span>Echtzeit-Orbitdaten und Astrofotografie-Planung</span></h2>
+      <h2 class="as-t" id="axTitle" data-h1>Stelluxia <span>Echtzeit-Orbitdaten und Astrofotografie-Planung</span></h2>
       <p class="as-sub">Ort wählen, Wetter ansehen, Motiv und Kamera festlegen. Am Ende lädst du deinen fertigen Plan herunter.</p>
       <div class="bk" id="h-bk"><button type="button" class="kn1 cta" id="hk1"><b data-t="hStart"></b><small id="hk1s"></small></button><a class="kn1 kn-h" href="/astro/live/"><b data-t="hLive"></b><small id="hk2s"></small></a></div>
       <div class="zl" id="h-zl" hidden><p id="h-zn"></p><p id="h-zw"></p><p id="h-tz"></p><p id="h-tt"></p></div>
@@ -1894,7 +1898,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
       <button class="back" type="button" data-back>← Zurück</button>
       <span class="label">Datenschutz</span>
       <h2 class="title" data-h1>Datenschutzerklärung</h2>
-      <p class="stand">Stand: 28. Dezember 2026</p>
+      <p class="stand">Stand: 29. Dezember 2026</p>
       <h3>1. Überblick</h3>
       <p>Diese Datenschutzerklärung informiert dich nach Art. 13 der Datenschutz-Grundverordnung (DSGVO) darüber, welche personenbezogenen Daten beim Besuch dieser Webseite verarbeitet werden. Es gelten die DSGVO, das österreichische Datenschutzgesetz (DSG) und das Telekommunikationsgesetz 2021 (TKG 2021).</p>
       <p>Diese Webseite hat kein Benutzerkonto, keine Anmeldung, kein Kontaktformular, keinen Newsletter und keinen Shop. Sie verwendet keine Cookies, keine Analyse- oder Trackingdienste, keine Werbebanner von Dritten und keine eingebetteten Inhalte von Instagram, YouTube oder anderen Plattformen. Schriften, Skripte und Bilder werden nicht von fremden Servern geladen. Die Schriften liegen auf dieser Webseite oder auf deinem Gerät.</p>
@@ -1906,13 +1910,16 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
       <p><strong>Welche Daten:</strong> Beim Aufruf der Seite verarbeitet GitHub technisch notwendige Daten, insbesondere deine IP-Adresse, Datum und Uhrzeit des Zugriffs, die abgerufene Datei sowie Angaben zu Browser und Betriebssystem. GitHub speichert die IP-Adresse aus Sicherheitsgründen in Server-Protokollen.</p>
       <p><strong>Zweck und Rechtsgrundlage:</strong> Auslieferung der Webseite, Schutz vor Angriffen und stabiler Betrieb. Rechtsgrundlage ist mein berechtigtes Interesse an einer sicheren und funktionsfähigen Webseite (Art. 6 Abs. 1 lit. f DSGVO).</p>
       <p><strong>Speicherdauer:</strong> GitHub speichert die Protokolle nach den eigenen Löschfristen. Ich selbst habe keinen Zugriff auf Protokolle mit IP-Adressen und erstelle keine Besucherstatistiken.</p>
+      <p><strong>Google Search Console:</strong> Damit sehe ich zusammengefasste Zahlen aus der Google-Suche, zum Beispiel wie oft diese Webseite dort gezeigt und angeklickt wurde. Google erhebt diese Zahlen in der eigenen Suche, nicht auf dieser Webseite. Einzelne Personen kann ich daran nicht erkennen.</p>
       <p><strong>Übermittlung in die USA:</strong> GitHub verarbeitet die Daten auch in den USA. Die Übermittlung stützt sich auf Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO). Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>
       <h3>4. Cookies und Speicherung auf deinem Gerät</h3>
       <p>Diese Webseite setzt keine Cookies und speichert auch sonst nichts auf deinem Gerät (zum Beispiel keinen Local Storage). Weil nichts gespeichert oder ausgelesen wird, ist nach § 165 Abs. 3 TKG 2021 keine Einwilligung nötig und es gibt kein Cookie-Banner.</p>
+      <p><strong>Ratgeber Kosmo:</strong> Kosmo ist ein Nachschlagewerk mit festen Texten und Rechenregeln, keine künstliche Intelligenz und kein Dienst eines anderen Anbieters. Deine Fragen werden nur in deinem Browser ausgewertet. Sie werden nicht gespeichert und an niemanden gesendet.</p>
       <p>Im Milchstraßen-Planer, im Live-Himmel und bei den Deep-Sky-Objekten kannst du freiwillig deinen Standort verwenden. Erst wenn du auf „Mein Standort“ tippst, fragt dein Browser nach deiner Erlaubnis. Der Himmel wird nur in deinem Browser berechnet. Ich bekomme deinen Standort nicht, und auf dieser Webseite wird er nicht gespeichert.</p>
       <p>Damit der gewählte Ort beim Wechsel zwischen den Astro-Seiten erhalten bleibt, steht er in der Adresszeile hinter dem Zeichen #: Name, Zeitzone und Koordinaten, bei „Mein Standort“ auf rund 1 km gerundet. Dieser Teil der Adresse wird nicht an den Server geschickt. Er kann aber im Verlauf deines Browsers stehen. Teilst du den Link, sieht der Empfänger auch den Ort.</p>
-      <p>Der Countdown auf der Startseite, der Auftakt und alle Berechnungen in „Astronomical Visibility Model“ laufen in deinem Browser. Dafür liest die Seite die Uhrzeit deines Geräts und beim Auftakt die zuletzt besuchte Seite dieser Webseite. Davon wird nichts gespeichert und nichts an mich übertragen. Die gewählte Sprache steht in der Adresse (zum Beispiel ?lang=en) und gelangt deshalb beim Seitenaufruf an den Server.</p>
+      <p>Der Countdown auf der Startseite, der Auftakt und alle Berechnungen in „Stelluxia“ laufen in deinem Browser. Dafür liest die Seite die Uhrzeit deines Geräts und beim Auftakt die zuletzt besuchte Seite dieser Webseite. Davon wird nichts gespeichert und nichts an mich übertragen. Die gewählte Sprache steht in der Adresse (zum Beispiel ?lang=en) und gelangt deshalb beim Seitenaufruf an den Server.</p>
       <p>Wolken, Luft und Sichtweite laden die Astro-Übersicht, der Milchstraßen-Planer und der Live-Himmel erst, wenn du auf „Wolken prüfen“, „Wetter laden“ oder „Wetter einschalten“ tippst. Dann ruft dein Browser die Vorhersage direkt bei zwei Diensten ab: beim Norwegischen Wetterdienst (MET Norway, api.met.no) und bei Bright Sky (api.brightsky.dev, Daten des Deutschen Wetterdienstes). Dabei gehen deine IP-Adresse und die auf zwei Nachkommastellen (rund 1 km) gerundeten Koordinaten des gewählten Orts an diese Dienste. Der Norwegische Wetterdienst speichert laut seinen Nutzungsbedingungen beides in seinen Protokollen. Wechselst du danach Ort oder Datum, wird das Wetter ohne neue Frage geladen, bis du die Seite verlässt. Der Live-Himmel ruft es außerdem alle 15 Minuten neu ab. Rechtsgrundlage ist deine Einwilligung durch den Tipp (Art. 6 Abs. 1 lit. a DSGVO).</p>
+      <p><strong>Einwilligung widerrufen:</strong> Du kannst deine Einwilligung zu Standort und Wetter jederzeit für die Zukunft widerrufen. Schließ dafür die Seite oder lade sie neu. Die Freigabe des Standorts nimmst du in den Einstellungen deines Browsers zurück. Was bis dahin verarbeitet wurde, bleibt rechtmäßig. Ohne Standort und Wetter funktioniert alles andere weiter, den Ort kannst du auch eintippen.</p>
       <h3>5. Kontakt per E-Mail oder Instagram</h3>
       <p>Wenn du mir eine E-Mail oder eine Nachricht über Instagram schickst, verarbeite ich deine Angaben (zum Beispiel Name, E-Mail-Adresse oder Profilname und den Inhalt deiner Nachricht), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um ein Angebot oder einen Auftrag geht, sonst mein berechtigtes Interesse an der Beantwortung (Art. 6 Abs. 1 lit. f DSGVO).</p>
       <p>Für E-Mails nutze ich Gmail von Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Nachrichten über Instagram verarbeitet zusätzlich Meta Platforms Ireland Limited, Merrion Road, Dublin 4, Irland, nach der eigenen Datenschutzerklärung. Dabei können Daten auch in die USA übermittelt werden.</p>
@@ -1929,21 +1936,22 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
       <p>Alle Fotos auf dieser Webseite habe ich, Alberto Janev, selbst aufgenommen und bearbeitet. Sie sind nach dem österreichischen Urheberrechtsgesetz (UrhG) geschützt. Jede Nutzung, Vervielfältigung oder Veröffentlichung, auch auszugsweise oder bearbeitet, braucht meine vorherige schriftliche Zustimmung.</p>
       <p>Die Fotos auf dieser Seite enthalten keine Metadaten wie Kameradaten oder GPS-Standort; diese wurden vor dem Hochladen entfernt.</p>
       <h3>10. Quellen und Lizenzen</h3>
-      <p>Astronomical Visibility Model und der Countdown verwenden diese freien Daten und Werke. Sie liegen auf dieser Webseite, beim Ansehen wird nichts von den Anbietern geladen:</p>
+      <p>Stelluxia und der Countdown verwenden diese freien Daten und Werke. Sie liegen auf dieser Webseite, beim Ansehen wird nichts von den Anbietern geladen:</p>
       <ul>
         <li><strong>Sterne und Milchstraßenkarte:</strong> Sternkatalog <a href="https://github.com/astronexus/ATHYG-Database" target="_blank" rel="noopener noreferrer">ATHYG</a> (astronexus), <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Daraus ausgewählt und selbst berechnet. Die Karte und die Sterndaten dürfen unter derselben Lizenz weitergegeben werden. Helle Sterne im Planer: Hipparcos-Katalog der ESA.</li>
         <li><strong>Nebel, Sternhaufen und Galaxien:</strong> <a href="https://github.com/mattiaverga/OpenNGC" target="_blank" rel="noopener noreferrer">OpenNGC</a> (Mattia Verga), <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Ergänzt und korrigiert. Die Liste darf unter derselben Lizenz weitergegeben werden.</li>
         <li><strong>Sternbilder und Umriss der Milchstraße:</strong> <a href="https://github.com/ofrohn/d3-celestial" target="_blank" rel="noopener noreferrer">d3-celestial</a>, © 2015 Olaf Frohn, <a href="/lizenzen/d3-celestial.txt">BSD</a>-Lizenz.</li>
         <li><strong>Objektive im Planer:</strong> eigene Liste, ergänzt aus der <a href="https://lensfun.github.io/" target="_blank" rel="noopener noreferrer">Lensfun</a>-Datenbank, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. Die Liste darf unter derselben Lizenz weitergegeben werden. Kameras und Teleskope: Angaben der Hersteller.</li>
-        <li><strong>Orte und Zeitzonen:</strong> <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, gekürzt.</li>
+        <li><strong>Orte und Zeitzonen:</strong> <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, gekürzt, auch die Einwohnerzahlen für die Schätzung der Himmelshelligkeit. Dazu die Nachtlichterkarte der NASA und veröffentlichte Messwerte (Posch u. a. 2018, Alarcon u. a. 2021) zum Abgleich. Die Schätzung ist eine eigene Rechnung.</li>
         <li><strong>Planeten, Erde und Sonne:</strong> Karten von <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener noreferrer">Solar System Scope</a>, erstellt aus Bilddaten der NASA, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Größe und Farben angepasst, die Wolken der Venus selbst berechnet. Auch das Modell der Milchstraße ist eine eigene Berechnung.</li>
         <li><strong>Mond:</strong> Karte und Höhendaten der Raumsonde LRO, NASA/GSFC/Arizona State University, gemeinfrei. Zwischen dieser Webseite und der NASA besteht keine Verbindung.</li>
         <li><strong>Satelliten und Raumfahrt:</strong> Daten aus <a href="https://planet4589.org/space/gcat" target="_blank" rel="noopener noreferrer">GCAT</a> (Jonathan McDowell, planet4589.org/space/gcat), <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, Auswahl und gekürzt. Aktuelle Bahnelemente: CelesTrak. Flugbahnen der Sonden: eigene Berechnung.</li>
         <li><strong>Kometen, Asteroiden und Sternschnuppen:</strong> Bahnelemente von NASA/JPL, mit den Planetendaten des JPL weitergerechnet. Ströme: Jenniskens et al. 2016 (CAMS), <a href="https://www.emeteornews.net/" target="_blank" rel="noopener noreferrer">eMeteorNews</a>. 3D-Formen: Bennu, Eros, Apophis (NASA PDS), Vesta (NASA/JPL-Caltech/UCLA/MPS/DLR/IDA), Kleopatra, Toutatis (<a href="https://github.com/nasa/NASA-3D-Resources" target="_blank" rel="noopener noreferrer">NASA 3D Resources</a>), Itokawa (ISAS/JAXA, R. Gaskell, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>), 67P (ESA/Rosetta/NAVCAM, <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0 IGO</a>). Karten: Ceres, Vesta (USGS), Itokawa (P. Stooke), Bennu, Eros (A. Anpilogov, <a href="https://creativecommons.org/licenses/by/3.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>), 67P (ItzImcool, ESA, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>). Ein Teil stammt über <a href="https://github.com/CelestiaProject/CelestiaContent" target="_blank" rel="noopener noreferrer">CelestiaContent</a>. Alles vereinfacht und angepasst, die Dateien zu 67P bleiben unter denselben Lizenzen. Kerne ohne freies Modell sind eigene Entwürfe.</li>
         <li><strong>Aktualität der Bahndaten:</strong> Die Bahnelemente der Satelliten werden automatisch einmal am Tag auf dieser Webseite erneuert. Dein Browser rechnet daraus die Position für diesen Moment und fragt dabei nicht bei CelesTrak an. Die Positionen sind Näherungen und nicht für Navigation oder Sicherheit gedacht.</li>
-        <li><strong>Wetter</strong> (nur nach deinem Tipp): MET Norway, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, sowie Deutscher Wetterdienst über Bright Sky. Werte teils gemittelt.</li>
-        <li><strong>Abzeichen und Countdown-Bilder:</strong> Das Abzeichen „Astronomical Visibility Model“ ist ein eigener Entwurf. Die Planetenbilder im Countdown sind aus den oben genannten Karten berechnet, feine Oberflächen und Licht wurden ergänzt. Es sind keine Aufnahmen.</li>
+        <li><strong>Wetter</strong> (nur nach deinem Tipp): MET Norway, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, sowie Deutscher Wetterdienst, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, über Bright Sky. Werte teils gemittelt.</li>
+        <li><strong>Abzeichen und Countdown-Bilder:</strong> Das Abzeichen „Stelluxia“ ist ein eigener Entwurf. Die Planetenbilder im Countdown sind aus den oben genannten Karten berechnet, feine Oberflächen und Licht wurden ergänzt. Es sind keine Aufnahmen.</li>
         <li><strong>Schriften:</strong> Mulish, © The Mulish Project Authors, <a href="/lizenzen/mulish-OFL.txt">SIL Open Font License</a>. Exo 2, © The Exo 2 Project Authors, <a href="/lizenzen/exo2-OFL.txt">SIL Open Font License</a>. JetBrains Mono, © The JetBrains Mono Project Authors, <a href="/lizenzen/jetbrains-mono-OFL.txt">SIL Open Font License</a>.</li>
+        <li><strong>Kosmo und seine Antworten:</strong> Die Figur ist ein eigener Entwurf und wird im Browser gezeichnet. Die Texte sind selbst geschrieben. Die genannten Fachbücher sind Hinweise zum Nachlesen, daraus wurden nur Fakten verwendet. Mit den Autoren und Verlagen besteht keine Verbindung.</li>
       </ul>
       <p>Alle Zeiten, Höhen und Wetterangaben sind Berechnungen oder Vorhersagen ohne Gewähr. Prüfe Wetter und Gelände selbst, bevor du nachts losfährst. Schau nie ohne geprüften Sonnenfilter in die Sonne.</p>
       <h3>11. Änderungen</h3>
@@ -1966,7 +1974,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
       <p>Unternehmensgegenstand: Handelsgewerbe mit Ausnahme der reglementierten Handelsgewerbe und Handelsagent (freies Gewerbe)<br>GISA-Zahl: 38678387<br>Gewerbebehörde: Bezirkshauptmannschaft Schärding, Ludwig-Pfliegl-Gasse 11–13, 4780 Schärding<br>Mitglied der Wirtschaftskammer Oberösterreich<br>Anwendbare Rechtsvorschrift: Gewerbeordnung (GewO), abrufbar unter www.ris.bka.gv.at</p>
       <h3>Art und Zweck des Angebots</h3>
       <p>Webseite von Alberto Janev zur Vorstellung seiner Fotografie, seiner Produkte im Skylum Marketplace und seines YouTube-Kanals. Grundlegende Richtung: Information und Weiterbildung rund um Fotografie und Bildbearbeitung.</p>
-      <p>Dazu gehört „Astronomical Visibility Model“, ein kostenloses Werkzeug zum Planen von Astrofotos.</p>
+      <p>Dazu gehört „Stelluxia“, ein kostenloses Werkzeug zum Planen von Astrofotos.</p>
       <h3>Skylum Marketplace</h3>
       <p>Alberto Janev ist Skylum Partner und Ambassador. Die auf der Seite Produkte gezeigten Produkte stammen von Alberto Janev und werden über den Skylum Marketplace von Skylum verkauft.</p>
       <h3>Haftungsausschluss</h3>
@@ -1977,7 +1985,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #9d9587;outline-offset:3p
       <p>Texte, Gestaltung, Programmcode, Animationen, Fotos und Logo dieser Webseite sind urheberrechtlich geschützt und stammen von Alberto Janev. Eine Verwendung über die gesetzlichen Grenzen hinaus braucht eine schriftliche Zustimmung. Ausgenommen sind Daten, Karten und Schriften aus freien Quellen. Sie stehen mit ihren Lizenzen im <a href="/datenschutz/">Datenschutz</a>, Punkt 10.</p>
       <h3>Marken</h3>
       <p>Skylum ist eine Marke der Skylum Software. Instagram ist eine Marke der Meta Platforms, Inc. YouTube ist eine Marke der Google LLC. Genannte Kamera- und Herstellernamen sind Eigentum ihrer jeweiligen Inhaber.</p>
-      <p>„Astronomical Visibility Model“ ist ein kostenloses Angebot von Alberto Janev. Es gehört nicht zur NASA, zur ESA oder zu einer anderen Raumfahrtbehörde und wird von ihnen weder unterstützt noch empfohlen. Namen von Behörden, Raumsonden und Missionen werden nur sachlich genannt. Logos dieser Einrichtungen werden nicht verwendet.</p>
+      <p>„Stelluxia“ ist ein kostenloses Angebot von Alberto Janev. Es gehört nicht zur NASA, zur ESA oder zu einer anderen Raumfahrtbehörde und wird von ihnen weder unterstützt noch empfohlen. Namen von Behörden, Raumsonden und Missionen werden nur sachlich genannt. Logos dieser Einrichtungen werden nicht verwendet.</p>
       <h3>Anwendbares Recht</h3>
       <p>Es gilt österreichisches Recht. Zwingende Verbraucherschutzvorschriften deines Wohnsitzstaates bleiben unberührt.</p>
     </div>
@@ -2060,6 +2068,10 @@ footer .legalnote{flex-basis:100%;margin:0;max-width:none;font-size:.74rem;color
 <script src="/js/buehne.js"></script>
 <script src="/js/ton.js?v=0"></script>
 <script src="/js/befehl.js?v=0"></script>
+<script src="/js/gehirn.js" defer></script>
+<script src="/js/konsole.js" defer></script>
+<script src="/js/kosmo-begleiter.js" defer></script>
+<script src="/js/lichtrat.js?v=0"></script>
 <script src="/js/heute.js?v=0"></script>
 <script src="/js/bewegung.js?v=0"></script>
 <script src="/js/astro.js?v=291381e2"></script>

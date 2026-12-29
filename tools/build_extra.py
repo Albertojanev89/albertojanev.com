@@ -22,19 +22,19 @@ PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Alberto Janev", 
 
 
 # Kopf, Menü und Fuß der übersetzten Lernseiten (/en/astro/lernen/ …)
-RAHMEN = {'en': ('Home', 'Photos', 'Astronomical Visibility Model', 'Privacy', 'Legal notice', 'Contact', 'Menu', ('Plan photo', 'Milky Way', 'Live sky', 'Everything')),
-          'sk': ('Domov', 'Fotky', 'Astronomical Visibility Model', 'Ochrana súkromia', 'Tiráž', 'Kontakt', 'Ponuka', ('Plán fotky', 'Mliečna cesta', 'Obloha naživo', 'Všetko')),
-          'it': ('Home', 'Foto', 'Astronomical Visibility Model', 'Privacy', 'Note legali', 'Contatti', 'Menu', ('Pianifica foto', 'Via Lattea', 'Cielo dal vivo', 'Tutto')),
-          'es': ('Inicio', 'Fotos', 'Astronomical Visibility Model', 'Privacidad', 'Aviso legal', 'Contacto', 'Menú', ('Planear foto', 'Vía Láctea', 'Cielo en vivo', 'Todo')),
-          'hr': ('Početna', 'Fotografije', 'Astronomical Visibility Model', 'Zaštita podataka', 'Impresum', 'Kontakt', 'Izbornik', ('Planiraj foto', 'Mliječna staza', 'Nebo uživo', 'Sve')),
-          'ru': ('Главная', 'Фото', 'Astronomical Visibility Model', 'Конфиденциальность', 'Выходные данные', 'Контакты', 'Меню', ('План съёмки', 'Млечный Путь', 'Живое небо', 'Всё'))}
+RAHMEN = {'en': ('Home', 'Photos', 'Stelluxia', 'Privacy', 'Legal notice', 'Contact', 'Menu', ('Plan photo', 'Milky Way', 'Live sky', 'Stack', 'Everything')),
+          'sk': ('Domov', 'Fotky', 'Stelluxia', 'Ochrana súkromia', 'Tiráž', 'Kontakt', 'Ponuka', ('Plán fotky', 'Mliečna cesta', 'Obloha naživo', 'Stacking', 'Všetko')),
+          'it': ('Home', 'Foto', 'Stelluxia', 'Privacy', 'Note legali', 'Contatti', 'Menu', ('Pianifica foto', 'Via Lattea', 'Cielo dal vivo', 'Stacking', 'Tutto')),
+          'es': ('Inicio', 'Fotos', 'Stelluxia', 'Privacidad', 'Aviso legal', 'Contacto', 'Menú', ('Planear foto', 'Vía Láctea', 'Cielo en vivo', 'Apilar', 'Todo')),
+          'hr': ('Početna', 'Fotografije', 'Stelluxia', 'Zaštita podataka', 'Impresum', 'Kontakt', 'Izbornik', ('Planiraj foto', 'Mliječna staza', 'Nebo uživo', 'Stacking', 'Sve')),
+          'ru': ('Главная', 'Фото', 'Stelluxia', 'Конфиденциальность', 'Выходные данные', 'Контакты', 'Меню', ('План съёмки', 'Млечный Путь', 'Живое небо', 'Стекинг', 'Всё'))}
 OGL = {'de': 'de_AT', 'en': 'en_US', 'sk': 'sk_SK', 'it': 'it_IT', 'es': 'es_ES', 'hr': 'hr_HR', 'ru': 'ru_RU'}
 
 
 def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js='', netz='', astro=''):
     de = lang == 'de'
-    nav = ([('/', 'Start'), ('/bilder/', 'Bilder'), ('/principium/', 'Principium'), ('/astro/', 'Astronomical Visibility Model'), ('/youtube/', 'YouTube')] if de else
-           [('/?lang=en', 'Home'), ('/bilder/?lang=en', 'Photos'), ('/en/principium/', 'Principium'), ('/astro/?lang=en', 'Astronomical Visibility Model'), ('/youtube/?lang=en', 'YouTube'), ('/principium/', 'Deutsch')])
+    nav = ([('/', 'Start'), ('/bilder/', 'Bilder'), ('/principium/', 'Principium'), ('/astro/', 'Stelluxia'), ('/youtube/', 'YouTube')] if de else
+           [('/?lang=en', 'Home'), ('/bilder/?lang=en', 'Photos'), ('/en/principium/', 'Principium'), ('/astro/?lang=en', 'Stelluxia'), ('/youtube/?lang=en', 'YouTube'), ('/principium/', 'Deutsch')])
     foot = ([('/datenschutz/', 'Datenschutz'), ('/impressum/', 'Impressum'), ('/#kontakt', 'Kontakt')] if de else
             [('/datenschutz/?lang=en', 'Privacy'), ('/impressum/?lang=en', 'Legal notice'), ('/?lang=en#kontakt', 'Contact')])
     asn, R = ASNAV, None
@@ -45,8 +45,8 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
         asn = [(h.split('#')[0] + q + ('#' + h.split('#')[1] if '#' in h else ''), t) for (h, _), t in zip(ASNAV, R[7])]
     u = SITE + path
     if astro:
-        js = (js + ' js/ton.js js/befehl.js').strip()
-        css = css + ' css/hud.css'
+        js = (js + ' js/ton.js js/befehl.js js/konsole.js js/kosmo-figur.js js/kosmo.js js/kosmo-begleiter.js').strip()
+        css = css + ' css/hud.css css/rot.css css/kosmo.css'
     else:
         css = css + ' css/neu.css'
     lern = '/lernen/' in path
@@ -60,8 +60,8 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
         n += '<a href="/en/principium/" lang="en">English</a>'
     unter = ''
     if astro:
-        unter = '<nav class="as-nav" aria-label="' + (R[2] if R else 'Astronomical Visibility Model') + '"><a class="hm-k" href="' + nav[0][0] + '" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 9.800V20h4.5v-5.5h3V20H18V9.800"/></svg></a>' + ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (h.endswith('#werkzeuge') and path not in [x for x, _ in ASNAV]) else '', t) for h, t in asn) + '</nav>\n'
-    crumb = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start" if de else R[0] if R else "Home", "item": SITE + "/"}, *([{"@type": "ListItem", "position": 2, "name": R[2] if R else "Astronomical Visibility Model", "item": SITE + "/astro/"}] if astro else []), {"@type": "ListItem", "position": 3 if astro else 2, "name": cur, "item": u}]}
+        unter = '<nav class="as-nav" aria-label="' + (R[2] if R else 'Stelluxia') + '"><a class="hm-k" href="' + nav[0][0] + '" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 9.800V20h4.5v-5.5h3V20H18V9.800"/></svg></a>' + ''.join('<a href="%s"%s>%s</a>' % (h, ' aria-current="page"' if h == path or (h.endswith('#werkzeuge') and path not in [x for x, _ in ASNAV]) else '', t) for h, t in asn) + '</nav>\n'
+    crumb = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start" if de else R[0] if R else "Home", "item": SITE + "/"}, *([{"@type": "ListItem", "position": 2, "name": R[2] if R else "Stelluxia", "item": SITE + "/astro/"}] if astro else []), {"@type": "ListItem", "position": 3 if astro else 2, "name": cur, "item": u}]}
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph + [PERSON, crumb]}, ensure_ascii=False).replace('</', '<\\/')
     out = f'''<!DOCTYPE html>
 <html lang="{'de-AT' if de else lang}"><head><meta charset="utf-8">
@@ -147,7 +147,7 @@ page('/principium/', 'de', 'Principium: Fotobuch über Licht von Alberto Janev',
 <h3>Worum geht es in den Videos des Bundles?</h3>
 <p>Unter anderem um RAW-Dateien und Presets, die Wahl der Kamera, die beste Zeit für Aufnahmen draußen, das Belichtungsdreieck und die Bearbeitung eines Milchstraßenfotos.</p>
 <h2>Vorher gratis ausprobieren</h2>
-<ul class="l"><li><a href="/astro/">Astronomical Visibility Model</a>: Nachtfotos planen, Einstellungen berechnen</li><li><a href="/astro/#labor">Astro-Labor</a>: vom Photon zum Pixel</li><li><a href="/milchstrassen-kalender-2027/">Milchstraßen-Kalender 2027 für Österreich</a></li></ul>
+<ul class="l"><li><a href="/astro/">Stelluxia</a>: Nachtfotos planen, Einstellungen berechnen</li><li><a href="/astro/#labor">Astro-Labor</a>: vom Photon zum Pixel</li><li><a href="/milchstrassen-kalender-2027/">Milchstraßen-Kalender 2027 für Österreich</a></li></ul>
 </div>''', book('de'), '/og.jpg', ALT, 'Principium')
 
 page('/en/principium/', 'en', 'Principium: A Photography Book About Light by Alberto Janev', 'Principium explains light, aperture, shutter speed and ISO in plain words, from physics to Milky Way photos. English eBook bundle with videos and presets.', f'''
@@ -168,7 +168,7 @@ page('/en/principium/', 'en', 'Principium: A Photography Book About Light by Alb
 <h3>Is Principium suitable for beginners?</h3><p>Yes. It is written for people who no longer want to shoot in automatic mode, and it explains aperture, shutter speed and ISO from the start.</p>
 <h3>Do I need an expensive camera?</h3><p>No. Knowledge, preparation and seeing matter more than expensive gear.</p>
 <h2>Try it for free first</h2>
-<ul class="l"><li><a href="/astro/?lang=en">Astronomical Visibility Model</a>: plan night photos and calculate settings</li><li><a href="/astro/?lang=en#labor">Astro lab</a>: from photon to pixel</li></ul>
+<ul class="l"><li><a href="/astro/?lang=en">Stelluxia</a>: plan night photos and calculate settings</li><li><a href="/astro/?lang=en#labor">Astro lab</a>: from photon to pixel</li></ul>
 </div>''', book('en'), '/og.jpg', ALT, 'Principium')
 
 # ------------------------------------------------------------------ Kalender
