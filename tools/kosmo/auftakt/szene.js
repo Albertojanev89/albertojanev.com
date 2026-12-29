@@ -92,13 +92,13 @@ function ziel(w, h) { var t = g.createTexture(), f = g.createFramebuffer(); g.bi
 /* ---------- Drehbuch ---------- */
 function s(a, b, x) { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); } function mix(a, b, k) { return a + (b - a) * k; }
 function lage(t, quer) {
-  var x0 = quer ? -9.5 : -5.4, x1 = quer ? 3.4 : 2.1, V = 3.2, po, d, yw, a, tt = Math.min(t, V), k = tt / V, sv = k < .88 ? k / .94 : (.88 + (k - .88) - Math.pow(k - .88, 2) / .24) / .94, w0 = x1 - x0, wx = x0 + w0 * Math.min(1, sv), T1 = 4.75, T2 = 6.0, T3 = 7.25;
+  var WE = 1.6, x0 = quer ? -14.6 : -7.6, x1 = quer ? 2.6 : 2.1, V = 3.2, po, d, yw, a, tt = Math.min(t, V), k = tt / V, sv = k < .88 ? k / .94 : (.88 + (k - .88) - Math.pow(k - .88, 2) / .24) / .94, w0 = x1 - x0, wx = x0 + w0 * Math.min(1, sv), T1 = 4.75, T2 = 6.0, T3 = 7.25;
   po = [wx, 0, 4.2]; d = wx - x0; a = 1 - s(V - .22, V + .08, t); yw = mix(-.80, .0, s(V - .25, V + .25, t));
   if (t > T1) { var u = Math.min(1, (t - T1) / (T2 - T1)), e = u * u * (1.6 - .6 * u); po = [mix(x1, 0, Math.min(1, e * 1.12) * (2 - Math.min(1, e * 1.12)) ), 0, mix(4.2, 1.25, e)]; d += Math.hypot(x1 - po[0], 4.2 - po[2]); a = s(T1, T1 + .2, t); yw = mix(0, x1 > 3 ? 2.25 : 2.45, s(T1 - .35, T1 + .1, t)); yw = mix(yw, Math.PI, s(T2 - .55, T2 - .05, t)); }
   if (t > T2) { var v = (t - T2) * 3.55; po = [0, Math.min(1.44, v * 1.44 / 3.7), 1.25 - v * .97]; d += v; }
   var h = t < 4.35 ? 21 * Math.pow(1 - s(1.7, 4.35, t), 1.35) : -.10 * Math.sin((t - 4.35) * 9) * Math.exp(-(t - 4.35) * 6), z = s(6.75, 8.35, t), zz = Math.pow(z, 1.35);
   return { t: t, po: po, g: d / 1.32 * 2 * Math.PI, a: a, yw: yw, h: h, ra: s(4.3, 4.85, t), li: s(4.15, 4.8, t) * (1 + 1.2 * z), fo: zz, du: s(2.0, 2.9, t) * (1 - .6 * s(4.3, 5, t)),
-    ca: [mix(quer ? -.9 + .25 * Math.min(t, 7) : -.2 + .05 * Math.min(t, 7), 0, z), mix(4.1, 3.75, z), mix(26.2 - .22 * Math.min(t, 7), 1.2, zz)], cz: [0, mix(4.1, 3.75, z), quer ? .232 : .386], dy: mix(quer ? -.025 : .0, 0, z), 
+    ca: [mix(quer ? -.9 + .25 * Math.min(t, 7) : -.2 + .05 * Math.min(t, 7), 0, z), mix(4.1, 3.75, z), mix(26.2 - .22 * Math.min(t, 7), 1.2, zz)], cz: [0, mix(4.1, 3.75, z), (quer ? .232 : .386) * mix(WE, 1, z)], dy: mix(quer ? -.025 : .0, 0, z), 
     k: [mix(mix(-.38, 0, s(V - .1, V + .3, t)), 0, 0) + (t > V && t < T1 ? -.35 * s(3.95, 4.2, t) * (1 - s(4.5, 4.75, t)) : 0), t > V ? -.24 * s(3.95, 4.2, t) * (1 - s(4.55, 4.8, t)) : .02 * Math.sin(t * 9), .05 * Math.sin(t * 5)], w: t < V ? s(.15, .5, t) : 1 - s(4.0, 4.3, t), f: .7 + .3 * s(V, V + .3, t), m: s(V, V + .2, t) * (1 - s(4.1, 4.4, t)) * .9 + .25, l: Math.pow(Math.max(0, Math.cos((t - 2.05) * 2.1)), 90), b: [t < V ? .25 : 0, t < V ? .15 : .1] };
 }
 var Z = {};
