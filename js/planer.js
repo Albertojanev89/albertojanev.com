@@ -601,9 +601,9 @@
   function eigeneZone() { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || S.ort.tz; } catch (e) { return S.ort.tz; } }
   /* Ort steht in der Adresse (#o=Breite~Länge~Zeitzone~Name) und wandert zu den anderen Seiten mit */
   function adresse(m) { return '#o=' + encodeURIComponent([S.ort.lat, S.ort.lon, S.ort.tz, S.ort.name].join('~')) + (m || ''); }
-  function links() { [].forEach.call(document.querySelectorAll('.as-nav a'), function (a) { var p = a.getAttribute('href').split('#'); if (/^\/astro\/|^\/milchstrassen-kalender|^[a-z]+\.html/.test(p[0]) && p[1] !== 'labor') { a.setAttribute('href', p[0] + adresse() + (/werkzeuge$/.test(p[1] || '') ? '&werkzeuge' : '')); } }); }
+  function links() { [].forEach.call(document.querySelectorAll('.as-nav a'), function (a) { var p = a.getAttribute('href').split('#'); if (/^\/astro\/|^\/milchstrassen-kalender|^[\w-]+\.html/.test(p[0]) && p[1] !== 'labor') { a.setAttribute('href', p[0] + adresse() + (/werkzeuge$/.test(p[1] || '') ? '&werkzeuge' : '')); } }); }
   function anfang() { S.start = false; S.d = heute(); if (nacht(S.d, S.ort).urteil < 2) { var erste = naechste(S.d); if (erste) { S.d = erste; S.start = true; } } S.mon = { y: S.d.y, m: S.d.m }; }
-  function setze(o) { if (S.ort !== o && S.start) { S.ort = o; anfang(); } S.ort = o; feld.value = o.name; zu(); meldung(o.land + ', ' + zahl(Math.abs(o.lat).toFixed(2)) + '° ' + (o.lat < 0 ? 'S' : 'N') + ', ' + zahl(Math.abs(o.lon).toFixed(2)) + '° ' + (o.lon < 0 ? 'W' : 'O') + (o.zeig ? '. Uhrzeiten nach Zeitzone ' + o.tz.replace(/^.*\//, '').replace(/_/g, ' ') + '.' : '')); S.info = $('p-info').textContent; if (bereit) { try { history.replaceState(null, '', adresse()); } catch (e) { S.info = S.info; } } if (bereit || S.mit) { links(); } rechne(); }
+  function setze(o) { if (S.ort !== o && S.start) { S.ort = o; anfang(); } S.ort = o; feld.value = o.name; zu(); meldung(o.land + ', ' + zahl(Math.abs(o.lat).toFixed(2)) + '° ' + (o.lat < 0 ? 'S' : 'N') + ', ' + zahl(Math.abs(o.lon).toFixed(2)) + '° ' + (o.lon < 0 ? 'W' : 'O') + (o.zeig ? '. Uhrzeiten nach Zeitzone ' + o.tz.replace(/^.*\//, '').replace(/_/g, ' ') + '.' : '')); S.info = $('p-info').textContent; if (bereit) { try { history.replaceState(null, '', adresse()); window.dispatchEvent(new Event('stelluxia-ort')); } catch (e) { S.info = S.info; } } if (bereit || S.mit) { links(); } rechne(); }
   function zu() { box.hidden = true; aktiv = -1; feld.setAttribute('aria-expanded', 'false'); feld.removeAttribute('aria-activedescendant'); }
   function ausKoord(k, name) {
     laden(function (ok) {
@@ -640,6 +640,7 @@
   });
   box.addEventListener('mousedown', function (e) { e.preventDefault(); });
   box.addEventListener('click', function (e) { var li = e.target.closest('li'); if (li) { nimm(+li.getAttribute('data-i')); feld.blur(); } });
+  if (window.STANDORT) { window.STANDORT.setzen = setzeVon; } else { window.PLANER_SETZE = setzeVon; } function setzeVon(o) { setze({ name: o.name, land: o.land, lat: o.lat, lon: o.lon, tz: o.tz }); }
   $('p-gps').addEventListener('click', function () {
     if (!navigator.geolocation) { meldung('Dein Browser kann den Standort nicht bestimmen. Bitte Ort eintippen.'); return; }
     meldung('Standort wird bestimmt …');

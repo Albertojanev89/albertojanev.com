@@ -21,6 +21,7 @@
   "js/kosmo-figur.js": ["astro"],
   "js/kosmo.js": ["astro"],
   "js/kosmo-begleiter.js": ["astro"],
+  "js/standort.js": ["astro"],
   "css/kosmo.css": ["astro"],
   "js/pult.js": ["astro"],
   "js/lichtrat.js": ["astro"],

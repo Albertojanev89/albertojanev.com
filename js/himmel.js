@@ -110,7 +110,8 @@
   H.adresse = function (ort, mehr) { return '#o=' + encodeURIComponent([ort.lat, ort.lon, ort.tz, ort.name].join('~')) + (mehr || ''); };
   H.schreiben = function (ort, mehr) {
     var h = H.adresse(ort, mehr); try { history.replaceState(null, '', h); } catch (e) { return; }
-    [].forEach.call(document.querySelectorAll('.as-nav a, a[data-ort]'), function (a) { var p = a.getAttribute('href').split('#'); if (/^\/astro\/|^\/milchstrassen-kalender|^[a-z]+\.html/.test(p[0]) && p[1] !== 'labor') { a.setAttribute('href', p[0] + H.adresse(ort) + (/werkzeuge$/.test(p[1] || '') ? '&werkzeuge' : '')); } });
+    [].forEach.call(document.querySelectorAll('.as-nav a, a[data-ort]'), function (a) { var p = a.getAttribute('href').split('#'); if (/^\/astro\/|^\/milchstrassen-kalender|^[\w-]+\.html/.test(p[0]) && p[1] !== 'labor') { a.setAttribute('href', p[0] + H.adresse(ort) + (/werkzeuge$/.test(p[1] || '') ? '&werkzeuge' : '')); } });
+    window.dispatchEvent(new Event('stelluxia-ort'));
   };
 
   /* ---------- Ortswahl ---------- */
@@ -167,7 +168,7 @@
         box.hidden = !treffer.length; feld.setAttribute('aria-expanded', String(!!treffer.length));
       });
     }
-    feld.value = ort.name; zeig(ort);
+    feld.value = ort.name; zeig(ort); if (window.STANDORT) { window.STANDORT.setzen = setze; } else { H._setze = setze; }
     feld.addEventListener('focus', function () { feld.select(); laden(function () {}); }); feld.addEventListener('input', suche);
     feld.addEventListener('blur', function () { setTimeout(function () { zu(); feld.value = jetzt.name; if (window.KEINORT) { zeig(jetzt); } }, 180); });
     feld.addEventListener('keydown', function (e) {

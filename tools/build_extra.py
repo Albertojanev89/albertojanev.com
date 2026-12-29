@@ -45,7 +45,7 @@ def page(path, lang, title, desc, body, graph, img, alts=(), cur='', css='', js=
         asn = [(h.split('#')[0] + q + ('#' + h.split('#')[1] if '#' in h else ''), t) for (h, _), t in zip(ASNAV, R[7])]
     u = SITE + path
     if astro:
-        js = (js + ' js/ton.js js/befehl.js js/konsole.js js/kosmo-figur.js js/kosmo.js js/kosmo-begleiter.js').strip()
+        js = (js + ' js/ton.js js/befehl.js js/konsole.js js/kosmo-figur.js js/kosmo.js js/kosmo-begleiter.js' + (' js/standort.js' if path in ('/astro/milchstrasse/', '/astro/live/', '/astro/atlas/', '/astro/objekte/', '/astro/milchstrassen-planer/') else '')).strip()
         css = css + ' css/hud.css css/rot.css css/kosmo.css'
     else:
         css = css + ' css/neu.css'
