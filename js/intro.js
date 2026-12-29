@@ -1,4 +1,4 @@
-/* Auftakt: Kosmo läuft durchs Bild, schreibt „Willkommen“, steigt in sein Raumschiff, und aus dem Licht der Tür öffnet sich das Programm.
+/* Auftakt: Luxi läuft durchs Bild, schreibt „Willkommen“, steigt in sein Raumschiff, und aus dem Licht der Tür öffnet sich das Programm.
    Der Film ist selbst gerechnet (tools/kosmo/auftakt/), die Schrift entsteht hier passend zur Sprache. Nur beim Öffnen von außen, nicht beim Wechsel
    innerhalb des Programms, beim Neuladen oder Zurückgehen. Es wird nichts gespeichert. Ohne Film (Stromsparmodus, langsames Netz, weniger Bewegung) kommt ein Standbild. */
 (function () {

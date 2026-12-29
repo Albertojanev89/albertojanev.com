@@ -1,4 +1,4 @@
-/* Kosmo als Ratgeber: versteht Fragen über Stichwörter mit Tippfehler-Toleranz, rechnet und schlägt in js/kosmo-wissen-<l>.js nach.
+/* Luxi als Ratgeber: versteht Fragen über Stichwörter mit Tippfehler-Toleranz, rechnet und schlägt in js/kosmo-wissen-<l>.js nach.
    Sieben Sprachen: Sätze und Suchmuster kommen aus window.KOSMOTEXT (tools/kosmo/texte.txt). Kein Sprachmodell, nichts wird übertragen.
    KOSMORAT.antwort('Was ist ein Pulsar?', { zeit, ort }) -> { a, form, q, l, mehr:[Fragen], sicher } */
 window.KOSMORAT = (function () {

@@ -166,7 +166,7 @@
 166|S akým objektom mám začať?|začiatočník prvý tipy|Zima: hmlovina v Orióne a Plejády. Leto: Mliečna cesta. Jeseň: Andromeda. Jar: Mesiac a trojica v Levovi. Spýtaj sa: „Čo dnes uvidím?“
 167|Dajú sa hviezdy fotiť mobilom?|telefón iphone|Áno: súhvezdia, jasná Mliečna cesta, Mesiac s krajinou. Použi statív a nočný režim s 30 sekundami. Na hmloviny je objektív primalý.
 168|Prečo okom nevidím farby hmlovín?|sivá|V slabom svetle vidíme tyčinkami, ktoré farby nepoznajú. Fotoaparát zbiera minúty a ukáže skutočné farby.
-169|Kto si?|meno mimozemšťan|Som Kosmo, bytosť zo Stelluxie. Odpovedám na otázky o oblohe, fyzike a astrofotografii, počítam expozíciu a poviem ti, čo dnes vidno.
+169|Kto si?|meno mimozemšťan|Som Luxi, bytosť zo Stelluxie. Odpovedám na otázky o oblohe, fyzike a astrofotografii, počítam expozíciu a poviem ti, čo dnes vidno.
 170|Čo dokážeš?|pomoc vieš|Spýtaj sa: „Čo dnes uvidím?“, „Ako dlho exponovať s 20 mm, f/1.8?“, „Kde je M31?“ alebo „Čo je pulzar?“. Čo neviem, to poviem.
 171|Odkiaľ máš vedomosti?|knihy zdroj ai|Z desiatich odborných kníh o astronómii, astrofyzike a kvantovej fyzike a z kurzov tu, vlastnými slovami. Nie som jazykový model: hľadám a počítam, nevymýšľam si.
 172|Ukladáš moje otázky?|súkromie údaje|Nie. Zostanú v tvojom zariadení. Nič sa neposiela ani neukladá.

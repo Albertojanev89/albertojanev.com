@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rechnet den Auftritt von Kosmo. Server auf dem Ordner über dem Repository nötig (Anschluss 8140), Playwright mit Software-WebGL, ffmpeg.
+"""Rechnet den Auftritt von Luxi. Server auf dem Ordner über dem Repository nötig (Anschluss 8140), Playwright mit Software-WebGL, ffmpeg.
 Danach: ffmpeg -framerate 30 -i hoch/%04d.png -c:v libx264 -preset slow -crf 25 -pix_fmt yuv420p -g 60 -tune film -movflags +faststart -an auftakt-hoch.mp4
 film.py probe hoch|quer ZEIT... -> einzelne Bilder; film.py hoch|quer VON BIS -> alle Bilder nach /home/claude/auf/<format>/"""
 import base64, os, sys, time

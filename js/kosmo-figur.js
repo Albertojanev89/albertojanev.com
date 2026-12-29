@@ -1,4 +1,4 @@
-/* Kosmo als 3D-Figur. Eigener Entwurf, vollständig gerechnet (Signed Distance Fields, WebGL), ohne fremde Bilder oder Modelle.
+/* Luxi als 3D-Figur. Eigener Entwurf, vollständig gerechnet (Signed Distance Fields, WebGL), ohne fremde Bilder oder Modelle.
    var f = KOSMOFIGUR(canvas); f.male({ t, blick:[x,y], kopf:[yaw,pitch,roll], lid:0..1, froh:0..1, wink:0..1, mund:0..1, da:0..1 }); liefert null, wenn WebGL fehlt */
 (function () {
   'use strict';

@@ -166,7 +166,7 @@
 166|Which object should I start with?|beginner first target tips|Winter: Orion Nebula and Pleiades. Summer: Milky Way. Autumn: Andromeda. Spring: the Moon and the Leo Triplet. Ask me “What can I see tonight?”
 167|Can I photograph stars with a phone?|smartphone iphone|Yes: constellations, a bright Milky Way, the Moon with landscape. Use a tripod and night mode at 30 seconds. For nebulae the lens is too small.
 168|Why can't my eyes see colour in nebulae?|grey|In dim light we see with rods, which know no colour. Your camera collects for minutes and shows real colours too faint for us.
-169|Who are you?|name alien|I am Kosmo, the creature of Stelluxia. I answer questions about sky, physics and astrophotography, calculate exposure times and tell you what is up tonight.
+169|Who are you?|name alien|I am Luxi, the creature of Stelluxia. I answer questions about sky, physics and astrophotography, calculate exposure times and tell you what is up tonight.
 170|What can you do?|help|Ask me “What can I see tonight?”, “How long to expose with 20 mm, f/1.8?”, “Where is M31?” or “What is a pulsar?”. If I do not know something, I say so.
 171|Where does your knowledge come from?|books ai source|From ten textbooks on astronomy, astrophysics and quantum physics and from the courses here, in our own words. I am not a language model: I look up and calculate, I do not invent.
 172|Do you store my questions?|privacy data|No. They stay on your device. Nothing is sent or saved.

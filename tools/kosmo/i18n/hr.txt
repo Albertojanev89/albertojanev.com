@@ -166,7 +166,7 @@
 166|S kojim objektom početi?|početnik prvi savjeti|Zima: Orionova maglica i Plejade. Ljeto: Mliječna staza. Jesen: Andromeda. Proljeće: Mjesec i Lavov triplet. Pitaj me: „Što vidim večeras?“
 167|Mogu li snimiti zvijezde mobitelom?|telefon iphone|Da: zviježđa, sjajnu Mliječnu stazu, Mjesec s krajolikom. Koristi stativ i noćni način od 30 sekundi. Za maglice je objektiv premalen.
 168|Zašto okom ne vidim boje maglica?|sivo|Pri slabom svjetlu gledamo štapićima, koji ne poznaju boje. Fotoaparat skuplja minutama i pokazuje prave boje.
-169|Tko si ti?|ime izvanzemaljac|Ja sam Kosmo, biće iz Stelluxije. Odgovaram na pitanja o nebu, fizici i astrofotografiji, računam ekspoziciju i kažem ti što je večeras na nebu.
+169|Tko si ti?|ime izvanzemaljac|Ja sam Luxi, biće iz Stelluxije. Odgovaram na pitanja o nebu, fizici i astrofotografiji, računam ekspoziciju i kažem ti što je večeras na nebu.
 170|Što sve znaš?|pomoć možeš|Pitaj me: „Što vidim večeras?“, „Koliko eksponirati s 20 mm, f/1.8?“, „Gdje je M31?“ ili „Što je pulsar?“. Ako nešto ne znam, reći ću.
 171|Odakle ti znanje?|knjige izvor ai|Iz deset stručnih knjiga o astronomiji, astrofizici i kvantnoj fizici i iz tečajeva ovdje, vlastitim riječima. Nisam jezični model: tražim i računam, ne izmišljam.
 172|Spremaš li moja pitanja?|privatnost podaci|Ne. Ostaju na tvom uređaju. Ništa se ne šalje i ne sprema.

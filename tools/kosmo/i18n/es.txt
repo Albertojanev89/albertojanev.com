@@ -166,7 +166,7 @@
 166|¿Con qué objeto empiezo?|principiante primero consejos|Invierno: Nebulosa de Orión y Pléyades. Verano: Vía Láctea. Otoño: Andrómeda. Primavera: la Luna y el Triplete de Leo. Pregúntame «¿Qué veo esta noche?»
 167|¿Puedo fotografiar estrellas con el móvil?|teléfono iphone celular|Sí: constelaciones, Vía Láctea brillante, Luna con paisaje. Usa trípode y modo noche de 30 segundos. Para nebulosas el objetivo es demasiado pequeño.
 168|¿Por qué no veo colores en las nebulosas a simple vista?|gris|Con poca luz vemos con los bastones, que no distinguen colores. La cámara recoge minutos y muestra los colores reales.
-169|¿Quién eres?|nombre extraterrestre|Soy Kosmo, el ser de Stelluxia. Respondo preguntas sobre cielo, física y astrofotografía, calculo exposiciones y te digo qué hay en el cielo esta noche.
+169|¿Quién eres?|nombre extraterrestre|Soy Luxi, el ser de Stelluxia. Respondo preguntas sobre cielo, física y astrofotografía, calculo exposiciones y te digo qué hay en el cielo esta noche.
 170|¿Qué sabes hacer?|ayuda puedes|Pregúntame «¿Qué veo esta noche?», «¿Cuánto expongo con 20 mm, f/1.8?», «¿Dónde está M31?» o «¿Qué es un púlsar?». Si no sé algo, lo digo.
 171|¿De dónde viene tu saber?|libros fuente ia|De diez libros de astronomía, astrofísica y física cuántica y de los cursos de aquí, con palabras propias. No soy un modelo de lenguaje: busco y calculo, no invento.
 172|¿Guardas mis preguntas?|privacidad datos|No. Se quedan en tu dispositivo. No se envía ni se guarda nada.

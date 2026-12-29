@@ -39,7 +39,7 @@ python3 tools/pruefen.py        # findet kaputte Links und fehlende Bilder
 
 ## Stelluxia (/astro/)
 
-Kosmo, der Begleiter: Figur `js/kosmo-figur.js` (WebGL, eigener Entwurf), Teilchen und Formen `js/kosmo.js`, Hinweise und Gespräch `js/kosmo-begleiter.js`, Ratgeber `js/kosmo-rat.js`. Wissen in `tools/kosmo/wissen.txt`, danach `python3 tools/kosmo/bauen.py`. Eigene Texte, aus Fachbüchern nur Fakten. Ersatzbild ohne WebGL: `bilder/astro/kosmo.webp`.
+Luxi, der Begleiter: Figur `js/kosmo-figur.js` (WebGL, eigener Entwurf), Teilchen und Formen `js/kosmo.js`, Hinweise und Gespräch `js/kosmo-begleiter.js`, Ratgeber `js/kosmo-rat.js`. Wissen in `tools/kosmo/wissen.txt`, danach `python3 tools/kosmo/bauen.py`. Eigene Texte, aus Fachbüchern nur Fakten. Ersatzbild ohne WebGL: `bilder/astro/kosmo.webp`.
 - Abzeichen `bilder/astro/stelluxia.svg` (Entwurf in `tools/marke/logo.py`), Auftakt `js/intro.js` + `css/intro.css`: nur beim Öffnen von außen, überspringbar, nichts gespeichert.
 - **Countdown** auf der Startseite: `js/countdown.js`, `css/countdown.css`. Erscheint 7 Tage vor dem nächsten Ereignis und verschwindet bei Beginn. Liste bis 2035: `tools/observatorium/countdown.py` erzeugt `js/countdown-daten.js`, Bilder `countdown_bilder.py`. Vorschau mit `/?jetzt=2027-02-19T12:00:00Z`.
 - **Übersetzung der Unterseiten** (live, atlas, objekte, ereignisse, rechner, arten, wissen, Planer, Kalender, Principium): `js/uebersetzen.js` mit `js/sprachen/a-<l>.js` und `o-<l>.js`, gebaut von `tools/sprachen/woerter.py` aus `de.txt` (Zeilennummer = Schlüssel), `<l>.txt`, `obj-<l>.txt`, `sternbilder.txt`. Neue Texte kommen in `zusatz.txt`. Fehlendes zeigt `window.__fehlt` in der Konsole.
@@ -64,9 +64,9 @@ Kosmo, der Begleiter: Figur `js/kosmo-figur.js` (WebGL, eigener Entwurf), Teilch
 - Kometen, Asteroiden und Sternschnuppenströme: `js/kleinkoerper.js` und `bilder/astro/klein/`, erzeugt mit `tools/observatorium/klein/` (Bahnen `bahnen.py` und `daten.py`, Formen `formen.py`; Rohdaten von NASA, CelestiaContent und Stellarium liegen nicht im Repository). Lizenzen je Datei stehen in `LICENSE`; Nennung muss im Datenschutz Punkt 10 und in der Ansicht bleiben.
 - Galaxie: `tools/szene/galaxie.c` erzeugt `galaxie.webp` und `galaxie-staub.webp`.
 
-## Kosmo, Auftakt, Rechtliches
+## Luxi, Auftakt, Rechtliches
 
 - Design des Astro-Bereichs: `css/rot.css` (Farben oben), `js/konsole.js` (Himmelskonsole), `js/gehirn.js` (Anzeige während jeder Berechnung).
-- Kosmo in sieben Sprachen: Antworten `tools/kosmo/wissen.txt` (Deutsch) und `tools/kosmo/i18n/<l>.txt` (gleiche Reihenfolge), Sätze und Suchmuster `tools/kosmo/texte.txt`; `python3 tools/kosmo/bauen.py` erzeugt `js/kosmo/`. Kein KI-Dienst (Entscheidung Alberto, 29.12.2026).
+- Luxi in sieben Sprachen: Antworten `tools/kosmo/wissen.txt` (Deutsch) und `tools/kosmo/i18n/<l>.txt` (gleiche Reihenfolge), Sätze und Suchmuster `tools/kosmo/texte.txt`; `python3 tools/kosmo/bauen.py` erzeugt `js/kosmo/`. Kein KI-Dienst (Entscheidung Alberto, 29.12.2026).
 - Auftakt `js/intro.js`: Film `bilder/astro/auftakt-hoch.mp4` und `-quer.mp4`, gerechnet mit `tools/kosmo/auftakt/` (`film.py`, danach ffmpeg, siehe Kopf der Datei). Die Schrift entsteht im Browser in der gewählten Sprache.
 - Gerätespeicher: Die Seite speichert nichts auf dem Gerät. Wer etwas speichert oder abruft, muss Datenschutz Punkt 4 anpassen, auch in `js/sprachen/<l>.js`.

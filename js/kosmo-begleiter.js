@@ -1,4 +1,4 @@
-/* Kosmo als kleiner Begleiter im Astro-Bereich: sagt von selbst, was als Nächstes zu tun ist, und beantwortet Fragen in Textform.
+/* Luxi als kleiner Begleiter im Astro-Bereich: sagt von selbst, was als Nächstes zu tun ist, und beantwortet Fragen in Textform.
    Läuft ganz im Browser, speichert und überträgt nichts. */
 (function () {
   'use strict';
@@ -8,7 +8,7 @@
   function t(k, a) { return T ? String(T[k]).replace('{a}', a === undefined ? '' : a) : ''; }
   function mk(g, k, x, zu) { var e = document.createElement(g); if (k) e.className = k; if (x) e.textContent = x; if (zu) zu.appendChild(e); return e; }
   function da(e) { return !!(e && e.offsetParent); } function seite(s) { return P.indexOf(s) >= 0; }
-  var box = mk('div', 'ko'), kn = mk('button', 'ko-k', '', box), bu = mk('div', 'ko-b'), bt = mk('p', '', '', bu), zu = mk('button', 'ko-x', '×', bu); box.setAttribute('data-noi18n', ''); kn.type = zu.type = 'button'; kn.setAttribute('aria-label', 'Kosmo'); bu.setAttribute('role', 'status'); bu.hidden = true; box.insertBefore(bu, kn);
+  var box = mk('div', 'ko'), kn = mk('button', 'ko-k', '', box), bu = mk('div', 'ko-b'), bt = mk('p', '', '', bu), zu = mk('button', 'ko-x', '×', bu); box.setAttribute('data-noi18n', ''); kn.type = zu.type = 'button'; kn.setAttribute('aria-label', 'Luxi'); bu.setAttribute('role', 'status'); bu.hidden = true; box.insertBefore(bu, kn);
   if (/\/astro\/milchstrasse\/?$|milchstrasse\.html/.test(P)) box.classList.add('hoch'); var K = KOSMO(mk('canvas', '', '', kn), mk('canvas', '', '', kn), { n: 1700 }); document.body.appendChild(box); setTimeout(function () { K.an(); setTimeout(function () { K.geste('winken'); }, 1500); }, document.querySelector('.mi') ? 3600 : 300);
 
   /* ---------- Hinweise: was ist jetzt zu tun? ---------- */
@@ -46,8 +46,8 @@
     }, Math.max(0, 650 - (Date.now() - t0))); }).catch(function () { w.className = 'ko-z er'; w.textContent = ''; fett(t('netz'), w); G.geste('nein'); });
   }
   function bauen() {
-    d = mk('section', 'ko-p'); d.setAttribute('data-noi18n', ''); d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Kosmo'); d.lang = LG; var k = mk('div', 'ko-kopf', '', d), bi = mk('div', 'ko-bild', '', k), te = mk('div', 'ko-te', '', k), x = mk('button', 'ko-x', '×', k); x.type = 'button'; x.setAttribute('aria-label', t('zu')); x.addEventListener('click', schliessen);
-    G = KOSMO(mk('canvas', '', '', bi), mk('canvas', '', '', bi), { n: /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent) ? 2800 : 4200, dauer: .9 }); mk('b', '', 'Kosmo', te); tipp = mk('p', '', rat(), te);
+    d = mk('section', 'ko-p'); d.setAttribute('data-noi18n', ''); d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Luxi'); d.lang = LG; var k = mk('div', 'ko-kopf', '', d), bi = mk('div', 'ko-bild', '', k), te = mk('div', 'ko-te', '', k), x = mk('button', 'ko-x', '×', k); x.type = 'button'; x.setAttribute('aria-label', t('zu')); x.addEventListener('click', schliessen);
+    G = KOSMO(mk('canvas', '', '', bi), mk('canvas', '', '', bi), { n: /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent) ? 2800 : 4200, dauer: .9 }); mk('b', '', 'Luxi', te); tipp = mk('p', '', rat(), te);
     log = mk('div', 'ko-log', '', d); log.setAttribute('aria-live', 'polite'); var f = mk('form', 'ko-f', '', d); feld = mk('input', '', '', f); feld.type = 'text'; feld.maxLength = 200; feld.placeholder = t('feldp'); feld.setAttribute('aria-label', t('feldp')); feld.autocomplete = 'off'; feld.setAttribute('enterkeyhint', 'send'); var s = mk('button', '', t('fragen'), f); s.type = 'submit'; f.addEventListener('submit', function (e) { e.preventDefault(); frage(feld.value); });
     var e = zeile('er', t('hallo')); chips([t('f_heute'), t('f_bel'), t('f_neu')], e); document.body.appendChild(d); d.addEventListener('keydown', function (v) { if (v.key === 'Escape') { v.stopPropagation(); schliessen(); } });
   }

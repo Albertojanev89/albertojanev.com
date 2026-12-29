@@ -1,4 +1,4 @@
-/* Kosmo, das Wesen von Stelluxia: verbindet die 3D-Figur (js/kosmo-figur.js) mit Teilchen, die sich zu Themen formen.
+/* Luxi, das Wesen von Stelluxia: verbindet die 3D-Figur (js/kosmo-figur.js) mit Teilchen, die sich zu Themen formen.
    Eigener Entwurf, vollständig gerechnet, ohne fremde Bildvorlage. var k = KOSMO(canvasFigur, canvasTeilchen, { dauer, n, winkt }); k.an(); k.zeige('galaxie'); k.geste('ja'); */
 (function () {
   'use strict';
@@ -44,7 +44,7 @@
     }
     x.globalCompositeOperation = 'lighter'; for (b = 0; b < EI * 2; b++) { var E = eimer[b], a = (b % EI + .6) / EI; if (!E.length) continue; x.fillStyle = b < EI ? 'rgba(' + (225 + 30 * a | 0) + ',' + (228 + 27 * a | 0) + ',255,' + a.toFixed(2) + ')' : 'rgba(255,' + (40 + 70 * a | 0) + ',' + (58 + 60 * a | 0) + ',' + Math.min(1, a * 1.15).toFixed(2) + ')'; for (i = 0; i < E.length; i += 3) { var q2 = o.punkt * E[i + 2]; x.fillRect(E[i] - q2 / 2, E[i + 1] - q2 / 2, q2, q2); } } x.globalCompositeOperation = 'source-over';
   }
-  /* das Foto, das Kosmo macht: eigene kleine Zeichnung mit Milchstraße und Bergen */
+  /* das Foto, das Luxi macht: eigene kleine Zeichnung mit Milchstraße und Bergen */
   var FO = null; function foto() { if (FO) return FO; var c = document.createElement('canvas'), y, i, r = zufall(31), a, q; c.width = 220; c.height = 250; y = c.getContext('2d'); y.fillStyle = '#f4f1ee'; y.fillRect(0, 0, 220, 250); var g = y.createLinearGradient(0, 14, 0, 200); g.addColorStop(0, '#070a1c'); g.addColorStop(.6, '#1b1440'); g.addColorStop(1, '#5b2340'); y.save(); y.beginPath(); y.rect(14, 14, 192, 190); y.clip(); y.fillStyle = g; y.fillRect(14, 14, 192, 190); y.globalCompositeOperation = 'lighter'; for (i = 0; i < 60; i++) { a = i / 60; q = y.createRadialGradient(40 + a * 150, 190 - a * 170, 0, 40 + a * 150, 190 - a * 170, 30); q.addColorStop(0, 'rgba(200,150,220,.05)'); q.addColorStop(1, 'rgba(200,150,220,0)'); y.fillStyle = q; y.fillRect(14, 14, 192, 190); } for (i = 0; i < 520; i++) { a = r(); q = i < 330 ? (r() + r() + r() - 1.5) * 34 : (r() - .5) * 300; y.fillStyle = 'rgba(255,' + (225 + r() * 30 | 0) + ',240,' + (.25 + .75 * r() * r()) + ')'; var sz = r() < .06 ? 2.2 : 1; y.fillRect(40 + a * 150 + q * .75, 190 - a * 170 + q * .66, sz, sz); } y.globalCompositeOperation = 'source-over'; y.fillStyle = '#05060b'; y.beginPath(); y.moveTo(14, 204); y.lineTo(14, 176); y.lineTo(48, 150); y.lineTo(70, 168); y.lineTo(104, 136); y.lineTo(140, 170); y.lineTo(168, 152); y.lineTo(206, 178); y.lineTo(206, 204); y.fill(); y.restore(); return (FO = c); }
   function lid(t) { var a = t % 4.7, b = t % 11.9; a = a < .24 ? Math.sin(a / .24 * Math.PI) : 0; b = b > 6 && b < 6.24 ? Math.sin((b - 6) / .24 * Math.PI) : 0; return Math.max(a, b); }
 

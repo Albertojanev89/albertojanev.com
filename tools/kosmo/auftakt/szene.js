@@ -1,4 +1,4 @@
-/* Auftritt von Kosmo: Bilder für bilder/astro/auftakt-*.mp4 (siehe film.py). Eigener Entwurf: Figur aus js/kosmo-figur.js, Raumschiff, Boden und Himmel hier gerechnet. */
+/* Auftritt von Luxi: Bilder für bilder/astro/auftakt-*.mp4 (siehe film.py). Eigener Entwurf: Figur aus js/kosmo-figur.js, Raumschiff, Boden und Himmel hier gerechnet. */
 'use strict';
 var F = KOSMOFIGUR.F;
 function er(a, b) { if (F.split(a).length !== 2) throw new Error('Stelle fehlt: ' + a.slice(0, 60)); F = F.replace(a, function () { return b; }); }
