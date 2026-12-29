@@ -89,3 +89,4 @@ Die {n} schärfsten|The {n} sharpest|{n} najostrejších|I {n} più nitidi|Los {
 von {a} Bildern|of {a} frames|z {a} snímok|su {a} fotogrammi|de {a} fotogramas|od {a} snimaka|из {a} кадров
 {a}-mal|{a} times|{a}-krát|{a} volte|{a} veces|{a} puta|в {a} раза
 Blickwinkel|Angle of view|Uhol záberu|Angolo di campo|Ángulo de visión|Vidni kut|Угол обзора
+Rechner|Calculators|Kalkulačky|Calcolatori|Calculadoras|Kalkulatori|Калькуляторы

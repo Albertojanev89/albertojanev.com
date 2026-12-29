@@ -424,6 +424,10 @@ _s.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lern
 from bauen import seiten as _lernen
 _lernen(ob)
 
+_s.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'beschreibung'))
+from seite import seite as _beschreibung
+_beschreibung(ob, VER)
+
 ob('wissen', 'Milchstraße verstehen: Aufbau, Farben und Nebel · Alberto Janev', 'Wie die Milchstraße aufgebaut ist, warum Nebel rot oder blau leuchten, was Sternfarben verraten und warum die Luft Licht schluckt. Einfach erklärt.', f'''
 <div class="w ob ob-kopf wi"><h1>Milchstraße verstehen</h1><p class="lead">Was du auf deinen Fotos siehst und warum es so aussieht.</p>
 <figure><img src="/bilder/astro/band.webp" width="2048" height="560" alt="Berechnete Karte der ganzen Milchstraße, in der Mitte das Zentrum, außen die Winterseite"><figcaption>Die ganze Milchstraße, berechnet aus rund 2,5 Millionen Sternen. In der Mitte liegt das Zentrum.</figcaption></figure>

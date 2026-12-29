@@ -650,5 +650,5 @@ bedienung();
   if (/(^#|&)werkzeuge$/.test(location.hash) || hs.werkzeuge !== undefined) { setTimeout(function () { $('werkzeuge').scrollIntoView(); }, 60); }
   window.addEventListener('hashchange', function () { if (/werkzeuge$/.test(location.hash)) { $('werkzeuge').scrollIntoView(); } });
   (function takt() { if (!document.hidden) { uhrT(); $('hk2s').textContent = H.uhr(Date.now(), S.ort.tz); } setTimeout(takt, 1000 - Date.now() % 1000); })();
-  window.HEUTE = { direkt: direkt, gps: function () { $('o-gps').click(); }, nacht: nacht, S: S, neu: alles };
+  window.HEUTE = { direkt: direkt, schritt: einzeln, gps: function () { $('o-gps').click(); }, nacht: nacht, S: S, neu: alles };
 })();

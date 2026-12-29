@@ -839,6 +839,8 @@ window.SPRACHE={
 "Beim Laden gehen deine IP-Adresse und der gerundete Ort an MET Norway und Bright Sky. Mehr dazu im <a href=\"/datenschutz/\">Datenschutz</a>.": "Pri učitavanju se tvoja IP adresa i zaokruženo mjesto šalju servisima MET Norway i Bright Sky. Više o tome pod <a href=\"/datenschutz/\">Zaštita podataka</a>.",
 "Plan teilen": "Podijeli plan",
 "Dieser Planer rechnet in deinem Browser und braucht dafür JavaScript.": "Ovaj planer računa u tvom pregledniku i za to treba JavaScript.",
+"Beschreibung": "Opis",
+"Neu hier? Beschreibung mit Bildern": "Prvi put ovdje? Opis sa slikama",
 "Alle Werkzeuge": "Svi alati",
 "Für alle, die es genauer wissen wollen.": "Za sve koji žele znati više.",
 "Standort wird bestimmt …": "Određujem lokaciju …",

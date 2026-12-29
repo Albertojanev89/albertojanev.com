@@ -67,3 +67,10 @@ body .as-nav a[aria-current]{color:#fff!important}body .as-nav a[aria-current]::
 .so-z p{margin:0;min-width:0}.so-z b{color:#fff;font-weight:600}.so-z span{margin-left:.6em;white-space:nowrap}
 .so-z button{flex:none;min-height:44px;padding:0 6px;border:0;background:none;color:#fff;font:600 .9rem/1 var(--sans,sans-serif);text-decoration:underline;text-underline-offset:3px;cursor:pointer}.so-z button:focus-visible{outline:2px solid #fff}
 html.we-fest .so-z{display:none}
+
+/* Beschreibung (/astro/beschreibung/) */
+.bs{max-width:980px!important}.bs h2{margin:56px 0 14px}.bs h2:first-child{margin-top:8px}.bs h3{margin:30px 0 8px;color:#fff;font:600 1.32rem/1.3 var(--ds,sans-serif)}.bs h3 a{color:#fff;text-decoration:underline;text-underline-offset:4px}.bs p{max-width:62ch}
+.bs-s{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px 56px;align-items:center;padding:34px 0;border-top:1px solid rgba(255,255,255,.14)}.bs-s h2,.bs-s h3{margin:0 0 10px!important}.bs-s p{margin:0}
+.bs-b{margin:0}.bs-b img{display:block;width:100%;height:auto;border:1px solid rgba(255,255,255,.4);border-radius:22px}.bs-p img{border-radius:3px}
+.bs details.fe{margin:0 0 10px}.bs summary{cursor:pointer;min-height:52px;display:flex;align-items:center;padding:8px 16px;color:#fff;font-weight:600}.bs .bs-n{margin-top:30px;color:var(--mu)}
+@media (max-width:720px){.bs-s{grid-template-columns:minmax(0,1fr)}.bs-b{width:min(100%,300px);margin:0 auto}}

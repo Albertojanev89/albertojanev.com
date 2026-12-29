@@ -12,7 +12,7 @@ def bauen():
     s = open(R + '/js/katalog.js', encoding='utf-8').read(); i = s.index('"bilder":') + 9; bilder = json.JSONDecoder().raw_decode(s[i:])[0]
     o = open(R + '/js/objekte.js', encoding='utf-8').read(); i = o.index('window.OBJEKTE=') + 15; obj = json.JSONDecoder().raw_decode(o[i:])[0]
     stb = {z.split('|')[0]: z.split('|')[1:] for z in zeilen('sternbilder.txt') if z}
-    zus = [z.split('|') for z in zeilen('zusatz.txt') if z and z[0] != '#']   # spätere Ergänzungen: de|en|sk|it|es|hr|ru
+    zus = [z.split('|') for f in ('zusatz.txt', '../beschreibung/text.txt') for z in zeilen(f) if z and z[0] != '#']   # spätere Ergänzungen: de|en|sk|it|es|hr|ru
     for n, l in enumerate(SP):
         S, M = {}, []
         for z in zeilen(l + '.txt'):

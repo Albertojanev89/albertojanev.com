@@ -832,6 +832,8 @@ window.SPRACHE={
 "Beim Laden gehen deine IP-Adresse und der gerundete Ort an MET Norway und Bright Sky. Mehr dazu im <a href=\"/datenschutz/\">Datenschutz</a>.": "Loading sends your IP address and the rounded location to MET Norway and Bright Sky. More in the <a href=\"/datenschutz/\">privacy policy</a>.",
 "Plan teilen": "Share plan",
 "Dieser Planer rechnet in deinem Browser und braucht dafür JavaScript.": "This planner runs in your browser and needs JavaScript.",
+"Beschreibung": "Guide",
+"Neu hier? Beschreibung mit Bildern": "New here? Guide with pictures",
 "Alle Werkzeuge": "All tools",
 "Für alle, die es genauer wissen wollen.": "For everyone who wants more detail.",
 "Standort wird bestimmt …": "Finding your location …",

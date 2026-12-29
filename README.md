@@ -14,6 +14,8 @@ Live unter <https://albertojanev.com>, gehostet mit GitHub Pages. Ohne Cookies u
 | Milchstraßen-Planer: Rechnung und Animation | `js/planer.js`, `css/planer.css` |
 | Milchstraße im Planer (aus Albertos Fotos entzerrt) | `bilder/astro/milchstrasse-karte.jpg` |
 | Himmelshelligkeit und Filter im Planer | `js/lichtrat.js` (Filterliste `FI`), Orte `js/licht/` aus `tools/licht_bauen.py`, Zahlenwerte aus `tools/licht_eichen.py`; Light Pollution Map ist nur verlinkt (Daten CC BY-NC) |
+| Standortfrage und Ortszeile | `js/standort.js` (Texte 7 Sprachen, Ort nur in der Adresse) |
+| Seite `/astro/beschreibung/` | Texte `tools/beschreibung/text.txt`, Aufbau `seite.py`, Bildschirmfotos `bilder.py` (nach Änderungen am Design neu laufen lassen) |
 | Ortsliste im Planer (GeoNames, CC BY 4.0) | `tools/orte_bauen.py` erzeugt `js/orte.js` |
 
 Danach immer:
