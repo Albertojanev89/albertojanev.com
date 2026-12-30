@@ -160,7 +160,7 @@ window.SPRACHE={
 "2. Verantwortlicher": "2. Ответственное лицо",
 "3. Hosting und Server-Protokolle": "3. Хостинг и журналы сервера",
 "4. Cookies und Speicherung auf deinem Gerät": "4. Cookies и хранение данных на твоём устройстве",
-"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen. Gespräche zeichne ich nicht auf.": "<strong>Телефон:</strong> Если ты мне звонишь, я обрабатываю твой номер телефона и содержание разговора, насколько это нужно для ответа. Действуют те же правовые основания. Разговоры я не записываю.",
+"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen.": "<strong>Телефон:</strong> Если ты мне звонишь, я обрабатываю твой номер телефона и содержание разговора, насколько это нужно для ответа. Действуют те же правовые основания.",
 "5. Kontakt per E-Mail, Telefon oder Instagram": "5. Связь по электронной почте, телефону или через Instagram",
 "6 LUTs": "6 LUT",
 "6. Links zu anderen Anbietern": "6. Ссылки на другие сервисы",

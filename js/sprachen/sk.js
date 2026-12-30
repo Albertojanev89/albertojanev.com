@@ -160,7 +160,7 @@ window.SPRACHE={
 "3. Hosting und Server-Protokolle": "3. Hosting a serverové protokoly",
 "4,2 Lichtjahre": "4,2 svetelného roka",
 "4. Cookies und Speicherung auf deinem Gerät": "4. Cookies a ukladanie v tvojom zariadení",
-"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen. Gespräche zeichne ich nicht auf.": "<strong>Telefón:</strong> Ak mi zavoláš, spracujem tvoje telefónne číslo a obsah hovoru v rozsahu potrebnom na odpoveď. Platia rovnaké právne základy. Hovory nenahrávam.",
+"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen.": "<strong>Telefón:</strong> Ak mi zavoláš, spracujem tvoje telefónne číslo a obsah hovoru v rozsahu potrebnom na odpoveď. Platia rovnaké právne základy.",
 "5. Kontakt per E-Mail, Telefon oder Instagram": "5. Kontakt e-mailom, telefonicky alebo cez Instagram",
 "6 LUTs": "6 LUT",
 "6. Links zu anderen Anbietern": "6. Odkazy na iných poskytovateľov",

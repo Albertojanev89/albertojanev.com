@@ -160,7 +160,7 @@ window.SPRACHE={
 "3. Hosting und Server-Protokolle": "3. Hosting e log del server",
 "4,2 Lichtjahre": "4,2 anni luce",
 "4. Cookies und Speicherung auf deinem Gerät": "4. Cookie e memorizzazione sul tuo dispositivo",
-"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen. Gespräche zeichne ich nicht auf.": "<strong>Telefono:</strong> Se mi chiami, tratto il tuo numero di telefono e il contenuto della conversazione nella misura necessaria per risponderti. Valgono le stesse basi giuridiche. Non registro le telefonate.",
+"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen.": "<strong>Telefono:</strong> Se mi chiami, tratto il tuo numero di telefono e il contenuto della conversazione nella misura necessaria per risponderti. Valgono le stesse basi giuridiche.",
 "5. Kontakt per E-Mail, Telefon oder Instagram": "5. Contatto via e-mail, telefono o Instagram",
 "6 LUTs": "6 LUT",
 "6. Links zu anderen Anbietern": "6. Link ad altri fornitori",

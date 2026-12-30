@@ -160,7 +160,7 @@ window.SPRACHE={
 "2. Verantwortlicher": "2. Responsable",
 "3. Hosting und Server-Protokolle": "3. Alojamiento y registros del servidor",
 "4. Cookies und Speicherung auf deinem Gerät": "4. Cookies y almacenamiento en tu dispositivo",
-"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen. Gespräche zeichne ich nicht auf.": "<strong>Teléfono:</strong> Si me llamas, trato tu número de teléfono y el contenido de la conversación en la medida necesaria para responderte. Se aplican las mismas bases jurídicas. No grabo las llamadas.",
+"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen.": "<strong>Teléfono:</strong> Si me llamas, trato tu número de teléfono y el contenido de la conversación en la medida necesaria para responderte. Se aplican las mismas bases jurídicas.",
 "5. Kontakt per E-Mail, Telefon oder Instagram": "5. Contacto por correo electrónico, teléfono o Instagram",
 "6 LUTs": "6 LUT",
 "6. Links zu anderen Anbietern": "6. Enlaces a otros proveedores",

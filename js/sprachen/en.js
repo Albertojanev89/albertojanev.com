@@ -153,7 +153,7 @@ window.SPRACHE={
 "2. Verantwortlicher": "2. Controller",
 "3. Hosting und Server-Protokolle": "3. Hosting and server logs",
 "4. Cookies und Speicherung auf deinem Gerät": "4. Cookies and storage on your device",
-"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen. Gespräche zeichne ich nicht auf.": "<strong>Phone:</strong> If you call me, I process your phone number and the content of the call as far as this is needed to answer you. The same legal bases apply. I do not record calls.",
+"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen.": "<strong>Phone:</strong> If you call me, I process your phone number and the content of the call as far as this is needed to answer you. The same legal bases apply.",
 "5. Kontakt per E-Mail, Telefon oder Instagram": "5. Contact by email, phone or Instagram",
 "6 LUTs": "6 LUTs",
 "6. Links zu anderen Anbietern": "6. Links to other providers",

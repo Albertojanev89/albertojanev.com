@@ -160,7 +160,7 @@ window.SPRACHE={
 "2. Verantwortlicher": "2. Voditelj obrade",
 "3. Hosting und Server-Protokolle": "3. Hosting i zapisnici poslužitelja",
 "4. Cookies und Speicherung auf deinem Gerät": "4. Kolačići i pohrana na tvom uređaju",
-"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen. Gespräche zeichne ich nicht auf.": "<strong>Telefon:</strong> Ako me nazoveš, obrađujem tvoj broj telefona i sadržaj razgovora u mjeri potrebnoj za odgovor. Vrijede iste pravne osnove. Razgovore ne snimam.",
+"<strong>Telefon:</strong> Rufst du mich an, verarbeite ich deine Telefonnummer und den Inhalt des Gesprächs, soweit das für die Antwort nötig ist. Es gelten dieselben Rechtsgrundlagen.": "<strong>Telefon:</strong> Ako me nazoveš, obrađujem tvoj broj telefona i sadržaj razgovora u mjeri potrebnoj za odgovor. Vrijede iste pravne osnove.",
 "5. Kontakt per E-Mail, Telefon oder Instagram": "5. Kontakt e-poštom, telefonom ili putem Instagrama",
 "6 LUTs": "6 LUT-ova",
 "6. Links zu anderen Anbietern": "6. Poveznice na druge pružatelje usluga",
