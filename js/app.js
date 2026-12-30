@@ -86,7 +86,7 @@ var PRODUKTE = [
   { titel:"New York: Workflow vom Smartphone bis zum Desktop", art:"Online-Kurs", preis:"$69", bild:"/bilder/newyork-bundle.webp", freigestellt:true,
     link:"https://marketplace.skylum.com/de/products/new-york-mobile-to-desktop-workflow",
     details:["13 Video-Tutorials","Über 30 Presets","6 LUTs","8 Himmel zum Austauschen","PDF-Guide zum Mitzieh-Effekt","14 RAW-Dateien"] },
-  { titel:"Cinematic Smartphone Photography Bundle", art:"Bundle", preis:"$69", bild:"/galerie/florida-DSC0018.jpg",
+  { titel:"Cinematic Smartphone Photography Bundle", art:"Bundle", preis:"$69", bild:"/galerie/keywest-IMG3870.jpg",
     link:"https://marketplace.skylum.com/de/bundles/cinematic-smartphone-photography-bundle",
     details:["Kino-Look für Smartphone-Fotos","Bundle für Luminar Neo","Mit Vorher-Nachher-Beispielen"] },
   { titel:"Straßen der Welt", art:"Luminar Presets", preis:"$19", bild:"/galerie/paris-SFT9573.jpg",
@@ -109,7 +109,7 @@ var YOUTUBE = "https://www.youtube.com/@AlbertoJanevofficial";
 
 /* Videos (optional): { titel:"…", link:"https://www.youtube.com/watch?v=…", bild:"/bilder/…jpg" } */
 var VIDEOS = [
-  { titel:"In Sekunden aufgebaut: Das Rollei Reisestativ", link:"https://www.youtube.com/watch?v=ZoTzBCnzJjw", bild:"/bilder/yt/ZoTzBCnzJjw.jpg", dauer:"14:58" },
+  { titel:"In Sekunden aufgebaut: Das Rollei Reisestativ", link:"https://www.youtube.com/watch?v=ZoTzBCnzJjw", bild:"/bilder/yt/ZoTzBCnzJjw.jpg", dauer:"14:58", werbung:true },
   { titel:"Luminar – Welches Kamera-Profil du wirklich brauchst", link:"https://www.youtube.com/watch?v=SwYJwmh-Rzg", bild:"/bilder/yt/SwYJwmh-Rzg.jpg", dauer:"7:55" },
   { titel:"Ist Luminar wirklich nur KI? Die ehrliche Antwort", link:"https://www.youtube.com/watch?v=o-CRx4YqcIA", bild:"/bilder/yt/o-CRx4YqcIA.jpg", dauer:"4:38" },
   { titel:"Das Ende der Astrofotografie? Das passiert im All", link:"https://www.youtube.com/watch?v=Xy2WrPd2mN8", bild:"/bilder/yt/Xy2WrPd2mN8.jpg", dauer:"5:44" },
@@ -217,7 +217,7 @@ function views(v){var id=(String(v.link||'').match(/[?&]v=([\w-]+)/)||[])[1],n=w
     its.forEach(function(it,i){var d=i-cur;if(d>n/2)d-=n;if(d<-n/2)d+=n;var a=Math.abs(d);
       var x=a===0?0:(W*.74+(a-1)*W*.22)*(d<0?-1:1);it.style.transform='translate(-50%,-50%) translateX('+x.toFixed(1)+'px) translateZ('+(a===0?0:-(240+(a-1)*90))+'px) rotateY('+(d===0?0:(d<0?50:-50))+'deg)';
       it.style.zIndex=100-a;it.style.opacity=a>3?0:1;it.style.pointerEvents=a>3?'none':'';it.classList.toggle('on',d===0);it.tabIndex=d===0?0:-1;it.setAttribute('aria-hidden',d===0?'false':'true')});
-    var v=VIDEOS[cur];document.getElementById('cfN').textContent=(cur+1<10?'0':'')+(cur+1)+' / '+(n<10?'0':'')+n+(v.dauer?'  ·  '+v.dauer:'')+views(v);
+    var v=VIDEOS[cur];document.getElementById('cfN').textContent=(cur+1<10?'0':'')+(cur+1)+' / '+(n<10?'0':'')+n+(v.werbung?'  ·  '+L('Werbung'):'')+(v.dauer?'  ·  '+v.dauer:'')+views(v);
     var t=document.getElementById('cfT');t.textContent=v.titel;document.getElementById('cfGo').href=v.link||YOUTUBE;
     [].forEach.call(dots.children,function(d,i){d.setAttribute('aria-current',i===cur?'true':'false')});
   }

@@ -1136,6 +1136,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
 footer a{text-decoration:none}
 footer a:hover{color:#fff}
 footer .legalnote{flex-basis:100%;margin:0;max-width:none;font-size:.74rem;color:rgba(255,255,255,.42)}
+.mk-satz{max-width:640px;margin:-26px auto 46px;color:#d8d4cc;line-height:1.7}
 /* Menü am Handy scrollbar */
 .drawer .panel{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}
 .drawer .panel>*{flex-shrink:0}
